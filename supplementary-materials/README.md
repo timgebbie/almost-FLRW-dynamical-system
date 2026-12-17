@@ -1,6 +1,6 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.5.0 · 17 December 2026 · signed near-flatness accepted checkpoint. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. Transverse and scale dynamics remain research directions.
+**Edition:** v0.5.1 · 17 December 2026 · late-time acceleration planning amendment. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. Transverse and scale dynamics remain research directions.
 
 ## 1. Scope
 
@@ -188,11 +188,43 @@ The formulation must distinguish stability from attraction, finite-time control 
 
 Work initially with the conserved branch; a homogeneous exact FLRW background alone supplies no regional derivative information. Take snapshots of margin and derivative diagnostics only after specifying physical frame, scale, constraints and representation. An observed sky or power spectrum requires a separate map from temperature to brightness (preprint Sec. VI), frame corrections and calibrated regional data/derivative envelopes. No numerical observational bounds are a deliverable of Stages A–C.
 
-### 4.4 Trace-free gravity: conserved-source null branch
+### 4.4 Trace-free gravity and late-time acceleration
 
 Paper 5 Sec. V states that the trace-free equations with $J_b=\nabla^a T_{ab}=0$ recover constant $\Lambda$ on connected domains, with the same local solution set as GR for matched sources and initial data. Therefore the first FLRW baseline and conserved dust–photon geometric estimates serve as a common GR/conserved trace-free reference. Do not assign a new observable or extra degree of freedom to a mere change of formulation.
 
 With nonconserved effective sources the preprint gives $\nabla_b\Lambda=\kappa J_b$, subject to integrability and an independently specified physical source split and well-posed closure. The Weyl constraint controls the effective density gradient, not a separate $\Lambda$ gradient without extra information. A non-null trace-free model is a later scientific decision, not an extra parameter to fit in the present portrait.
+
+**Local versus FL deceleration.** Along the exact geodesic dust congruence define $H=\Theta/3>0$, $q=-1-\dot H/H^2$, $\sigma^2=\sigma_{ab}\sigma^{ab}/2$ and $\omega^2=\omega_a\omega^a$. Raychaudhuri gives
+$$
+q=\frac{\kappa(\rho+3p)-2\Lambda+4\sigma^2-4\omega^2}{6H^2}.
+$$
+Here $\rho,p$ refer to the total non-$\Lambda$ stress in the chosen frame. This is a local diagnostic on the exact spacetime, not an observation-based or averaged deceleration parameter. It reduces to $q=\tfrac12\Omega_m+\Omega_r-\Omega_\Lambda$ for the FL dust–photon reference. The transition at $z_{\rm acc}\simeq0.635$ and future flat de Sitter limit are already present, including their signed-curvature sensitivities. They are the null comparison. No early inflationary phase is modelled, and $q<-1$ in a closed control does not require phantom sources.
+
+**A possible effective late-time branch (Stage F).** Paper 5, Sec. V, Eq. (25) gives, with $\kappa=8\pi G$ in units $c=1$,
+$$
+R_{ab}-\frac14 Rg_{ab}
+=\kappa\left(T_{ab}-\frac14Tg_{ab}\right),\qquad
+\Lambda_{\rm eff}=\frac{R+\kappa T}{4},\qquad
+\nabla_b\Lambda_{\rm eff}=\kappa J_b.
+$$
+Thus $G_{ab}+\Lambda_{\rm eff}g_{ab}=\kappa T_{ab}$ and $T_{ab}^{\rm eff}=T_{ab}-\Lambda_{\rm eff}g_{ab}/\kappa$ is conserved. Local integrability requires $\nabla_{[a}J_{b]}=0$ and global single-valuedness needs exactness. The projections must satisfy $\dot\Lambda_{\rm eff}=\kappa u^aJ_a$, $D_a\Lambda_{\rm eff}=\kappa h_a{}^bJ_b$. In an RW homogeneous source model,
+$$
+\dot\rho+3H(\rho+p)=-\frac{\dot\Lambda_{\rm eff}}{\kappa},\qquad
+\dot H=-\frac{\kappa}{2}(\rho+p)+\frac{k}{a^2}.
+$$
+One cannot prescribe a free $\Lambda_{\rm eff}(t)$ and also leave *all* non-vacuum sources separately conserved. The physical exchange or effective stress must be derived or independently motivated, including its spatial projections outside RW; the balance equation is a constraint, not a closure.
+
+Paper 5 also exposes the degeneracy
+$$
+T_{ab}\mapsto T_{ab}+\chi g_{ab},\qquad
+\Lambda_{\rm eff}\mapsto\Lambda_{\rm eff}+\kappa\chi,\qquad
+J_b\mapsto J_b+\nabla_b\chi.
+$$
+It leaves $T_{ab}^{\rm eff}$ and geometry unchanged. Consequently even a spatially homogeneous varying $\Lambda_{\rm eff}$ and exact radiation isotropy do not identify new late-time gravitational dynamics. The Weyl constraint bounds the combined effective density gradient. If an independently justified source $X$ preserves geodesic dust and collisionless photons, the inverse transport part of Paper 5 remains applicable; its geometric inequalities involve total flux/stress/derivatives, and separating the dust gradient needs control of $\kappa D_a\rho_X+D_a\Lambda_{\rm eff}$. A conserved effective anisotropic source can also modify dynamics at constant $\Lambda$.
+
+Stage E may provide a candidate coarse-grained geometric stress or exchange. Stage F then tests whether that candidate is physically identifiable, compatible with the exact constraints and smallness/regularity controls, and recovers GR/constant-$\Lambda$ TFG as the matched null. Observational discriminants would involve expansion and distance histories together with structure growth and geometrical/radiation effects; the present project has not yet derived a source, established a non-null distinction from GR with effective stress, or performed an inference.
+
+Bibliographic pointers beyond the frozen intake: Ellis, van Elst, Murugan and Uzan (2011), [Class. Quantum Grav. 28, 225007](https://doi.org/10.1088/0264-9381/28/22/225007), for the conserved equations; Josset, Perez and Sudarsky (2017), [Phys. Rev. Lett. 118, 021102](https://doi.org/10.1103/PhysRevLett.118.021102), for a possible integrable nonconservation route in unimodular gravity. These motivate the proposed branch but do not supply its closure.
 
 ### 4.5 Future direction: covariant coarse-graining and infrared cosmological dynamics
 
@@ -439,4 +471,4 @@ Tested NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0, Matplotlib 3.10.8. The scripts f
 
 ## 8. Continuity
 
-The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and GE Eq. (2.2) for the Gauss constraint; the GE single-fluid equations (2.7), (2.10)–(2.13) are checked under the stated sign translation. The analytic trajectories do not demonstrate stability of the full system. P2 finite-interval validation and dimensional reconstruction are accepted. The signed near-flatness control is accepted. Exact transverse dynamics and the covariant scale-flow problem remain future work. See [NEXT.md](../NEXT.md).
+The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and GE Eq. (2.2) for the Gauss constraint; the GE single-fluid equations (2.7), (2.10)–(2.13) are checked under the stated sign translation. The analytic trajectories do not demonstrate stability of the full system. P2 finite-interval validation and dimensional reconstruction are accepted. The signed near-flatness control is accepted. Exact transverse dynamics, the covariant scale-flow problem and an independently motivated late-time trace-free source remain future work. See [NEXT.md](../NEXT.md).

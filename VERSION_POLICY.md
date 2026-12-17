@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v0.5.0 accepted development checkpoint; policy retained; not a stable release
+**Status:** v0.5.1 documentation patch on accepted v0.5.0 checkpoint; policy retained; not a stable release
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almostFLRW-dynamical-system`)
-**Version identifier:** `0.5.0`
+**Version identifier:** `0.5.1`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -173,7 +173,8 @@ Populate the following table only with project-supported evidence.
 | 0.3.2 | P1 first working portrait | Local v0.3.2 archive | Delivered; positively reviewed | None asserted | P1 checks |
 | 0.3.3 | P1 panel and repository template | Local v0.3.3 archive and remote main | Accepted development checkpoint | ffcddf583b693a101008f30d5e99bbd5b5a804d0; no tag | P1 rerun; P2 pilot |
 | 0.4.0 | P2 scale-aware reconstruction and histories | Accepted v0.4.0 evidence and main integration | Accepted development checkpoint | 35c1ed2b28b91acf399896a6da3b9871b2d5a519; no tag | 120 directional cases and P1 regression |
-| 0.5.0 | Signed near-flatness | Certified finite domain and sensitivity, F3 | Accepted development checkpoint | Accepted for main; no tag | 72 directional cases, two systems each, P1/P2 regressions |
+| 0.5.0 | Signed near-flatness | Certified finite domain and sensitivity, F3 | Accepted development checkpoint | f5b55af11db3a227b2be776304c531902a86e010; no tag | 72 directional cases, two systems each, P1/P2 regressions |
+| 0.5.1 | Deceleration definition; late-time TFG research direction | Maintainer-requested README and plan amendment | Documentation patch | No tag | Numerical kernel, outputs and figures unchanged |
 
 For every established historical milestone, record:
 
@@ -584,11 +585,11 @@ Each milestone or development gate should conclude with the following record.
 
 ### Current situation
 
-Accepted v0.4.0 P2 is integrated on main. The signed near-flatness checkpoint v0.5.0 is accepted for main integration.
+Accepted v0.5.0 numerical checkpoint is on main. v0.5.1 implements the maintainer-requested late-time planning amendment.
 
 ### Future situation
 
-Stage D exact transverse state, constraints and conditional margin propagation, then Stage E scale closure.
+Stage D exact transverse state, constraints and conditional margin propagation; Stage E scale closure; Stage F late-time acceleration via a physically identified trace-free effective branch.
 
 ### Evidence accepted
 
@@ -596,15 +597,15 @@ Accepted v0.3.0 plan, v0.3.3 development baseline and v0.4.0 P2 numerical checkp
 
 ### Unresolved issues
 
-General closed/contracting-sector dynamics, licensing and public distribution; transverse stability and scale closure remain future research.
+General closed/contracting-sector dynamics, licensing and public distribution; transverse stability, scale closure and new late-time source physics remain future research.
 
 ### Decision required
 
-Integrate accepted v0.5.0 on main and consolidate late-time acceleration before Stage D. Approve any stable tag or release separately.
+Review the Stage D state/constraint contract as the next numerical and mathematical milestone. Late-time non-null source implementation requires a separate scientific decision. Approve any stable tag or release separately.
 
 ### Next gate
 
-Integrate the accepted signed control, then deliver the Stage D state/constraint contract; stable release separately gated.
+Deliver the Stage D state/constraint contract; stable release separately gated.
 
 No stage is considered complete merely because a planned version identifier appears in a file.
 

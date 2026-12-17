@@ -1,3 +1,14 @@
+# Documentation amendment audit — v0.5.1
+
+**Date:** 17 December 2026. Accepted v0.5.0 integrated on private main at `f5b55af11db3a227b2be776304c531902a86e010`. This patch implements the maintainer's explicit requests to define q under F2 and incorporate late-time acceleration via the trace-free research programme. It does not advance the numerical model.
+
+- The FL deceleration formula follows from the exact Raychaudhuri equation and present inputs; q0 = -0.52923284. The local covariant q identity is stated in the supplement with the geodesic-congruence hypothesis.
+- Paper 5 Sec. V, Eq. (25) provides the conserved TFG null, integrability, effective conservation and trace-reassignment degeneracy. The homogeneous exchange equation has the signs implied by that source. A varying Lambda is not assumed or implemented.
+- Stage F is a planned non-null research question, informed by Stage E closure; Stage D is still the next scientific task. No inference of a new acceleration mechanism from the accepted curves.
+- All simulation kernels, data, figures, input configurations and frozen sources are unchanged. P1 report version heading is refreshed; numerical evidence is unchanged. Relative Markdown links and manifest checked. No stable tag or release.
+
+---
+
 # Project audit — v0.5.0 signed near-flatness accepted checkpoint
 
 **Date:** 17 December 2026. **Accepted basis:** v0.4.0, private repository main commit

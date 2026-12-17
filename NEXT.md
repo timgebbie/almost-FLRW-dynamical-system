@@ -1,7 +1,7 @@
 # NEXT — Almost-FLRW dynamical systems
 
-**Current checkpoint:** v0.5.0 · 17 December 2026 · signed near-flatness control.  
-**Accepted baseline:** v0.4.0 at commit [35c1ed2b28b91acf399896a6da3b9871b2d5a519](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/35c1ed2b28b91acf399896a6da3b9871b2d5a519) on private main. No tag or release.
+**Current checkpoint:** v0.5.1 · 17 December 2026 · late-time acceleration planning amendment.  
+**Accepted numerical baseline:** v0.5.0 at commit [f5b55af11db3a227b2be776304c531902a86e010](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/f5b55af11db3a227b2be776304c531902a86e010) on private main. No tag or release.
 
 ## Cold start
 
@@ -16,12 +16,16 @@ Accepted P1/P2 verify the nonnegative flat/open FL sector. The accepted checkpoi
 ## Next task — Stage D: exact transverse state and constraints
 
 1. Start with the physical dust congruence and the exact Einstein–Liouville equations. Audit frame, units and signs against MGE and the frozen Paper 5, including its explicitly identified coefficient and divergence corrections. Retain the exact nonlinear terms.
-2. State the variables (dust/radiation energy, expansion, shear, vorticity, electric/magnetic Weyl, radiation multipoles and needed covariant derivatives) and their constraints. Identify the FL invariant subset and distinguish the isotropic radiation state from purely RW geometry. Specify a regional, positive-expansion domain and separate geometric, radiation, derivative and curvature budgets. Use conserved GR / trace-free gravity as the matched null branch.
+2. State the variables (dust/radiation energy, expansion, shear, vorticity, electric/magnetic Weyl, radiation multipoles and needed covariant derivatives) and their constraints. Identify the FL invariant subset and distinguish the isotropic radiation state from purely RW geometry. Specify a regional, positive-expansion domain and separate geometric, radiation, derivative and curvature budgets. Use conserved GR / trace-free gravity as the matched null branch. Include the local deceleration $q=-1-\dot H/H^2$ and its exact Raychaudhuri identity among the diagnostics.
 3. Map each conditional almost-EGS hypothesis to a measurable control and distinguish evolution equations, differential constraints and assumptions. Derive candidate propagation identities or expose unclosed terms; do not assert propagation or transverse stability from the FL spectra.
 4. Propose the smallest exact invariant transverse test only after the constraints are written (e.g. a homogeneous irrotational Bianchi I sector if the radiation stress and hierarchy are consistently specified). Document what that test cannot establish about general spatially inhomogeneous almost-EGS bounds. Do not impose a finite multipole truncation without justification and residual diagnostics.
 
 Deliver a separately reviewable mathematical contract, source crosswalk and initial consistency checks before extending the simulations. Stage E (resolved nonlinear classical UV, intermediate covariant coarse-graining, FLRW IR) remains a separate scale-flow and closure problem.
 
+## Future situation — late-time acceleration
+
+Stage F investigates late-time acceleration via the trace-free formulation, informed by Stage E's covariant closure. The constant-$\Lambda$ FLRW history is the null comparison, including the acceleration transition and signed curvature sensitivity. Conserved TFG is equivalent to matched GR. A varying effective Lambda requires an independently motivated integrable current and conservation of total effective stress; a trace reshuffle is not a physical observable. Test the source split, exact constraints and observational identifiability before simulations. See the plan and Sec. 4.4 of the supplement.
+
 ## Decision required
 
-v0.5.0 accepted by the maintainer; integrate on main and consolidate the late-time research direction before Stage D. A stable tag, release, licence or public distribution requires separate approval. The APS preprint remains the earlier P1 working template; REVTeX is not locally available. This is the sole live handoff.
+v0.5.0 accepted and integrated; v0.5.1 implements the requested planning clarification. Next open Stage D in v0.6.0 with a separately reviewable mathematical contract. A stable tag, release, licence or public distribution requires separate approval. The APS preprint remains the earlier P1 working template; REVTeX is not locally available. This is the sole live handoff.

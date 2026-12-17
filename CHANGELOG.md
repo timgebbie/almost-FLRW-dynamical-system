@@ -1,5 +1,11 @@
 # Change log
 
+## v0.5.1 — 17 December 2026 (documentation patch)
+- Add the definition and interpretation of the deceleration parameter below F2, including the present value and future limit of the Planck-projected reference.
+- Integrate accepted v0.5.0 at f5b55af11db3a227b2be776304c531902a86e010.
+- Record Stage F: physically motivated late-time trace-free-gravity research, linked to Stage E, with conserved null, integrability, effective-stress conservation and source-split identifiability. Extend the supplement with the local Raychaudhuri diagnostic and Paper 5 Sec. V crosswalk.
+- No changes to the simulation kernels, configuration inputs, figure files, numerical values or frozen sources. Stage D remains next; no non-null source model or new stability result. No tag or release.
+
 ## v0.5.0 — 17 December 2026 (signed near-flatness accepted checkpoint)
 - Integrate accepted v0.4.0 on main at 35c1ed2b28b91acf399896a6da3b9871b2d5a519; preserve its nonnegative kernels and earlier evidence.
 - Add signed curvature control at fixed Planck-projected dust, photon and H0 with compensating Lambda, finite expanding-domain certificate, 72 directional cases with two independent ODE systems each, and F3.

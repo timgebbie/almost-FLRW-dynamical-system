@@ -1,6 +1,6 @@
 # Project plan — Almost-FLRW dynamical systems
 
-**Version:** v0.5.0 · 17 December 2026 · signed near-flatness accepted checkpoint
+**Version:** v0.5.1 · 17 December 2026 · late-time acceleration planning amendment
 
 ## Scientific objective
 
@@ -10,7 +10,7 @@ RW denotes geometrical symmetry; FL adds the field equations and dynamics. The a
 
 ## Current situation
 
-P1 provides an analytic four-component density flow, its invariant geometry, six directed edges and reduced spectra. The two GE reference reductions, symbolic checks and short numerical comparisons pass. F1 consolidates the geometry and trajectories with a common camera and coordinate system. See the [supplement](supplementary-materials/README.md) for derivations, source conventions and actual evidence. The initial private repository is populated from this audited P1 checkpoint. The P2 pilot exposed a numerical accuracy issue. P2 now passes the declared finite-interval numerical gates using an independently integrated, rescaled physical system; see AUDIT.md and Sec. 6 of the supplement. P2 is integrated at commit 35c1ed2b28b91acf399896a6da3b9871b2d5a519. The signed near-flatness control is now an accepted verified milestone; F3 completes the FL curvature sensitivity benchmark.
+P1 provides an analytic four-component density flow, its invariant geometry, six directed edges and reduced spectra. The two GE reference reductions, symbolic checks and short numerical comparisons pass. F1 consolidates the geometry and trajectories with a common camera and coordinate system. See the [supplement](supplementary-materials/README.md) for derivations, source conventions and actual evidence. The initial private repository is populated from this audited P1 checkpoint. The P2 pilot exposed a numerical accuracy issue. P2 now passes the declared finite-interval numerical gates using an independently integrated, rescaled physical system; see AUDIT.md and Sec. 6 of the supplement. P2 is integrated at commit 35c1ed2b28b91acf399896a6da3b9871b2d5a519. The signed near-flatness control is now an accepted verified milestone; F3 completes the FL curvature sensitivity benchmark. Accepted v0.5.0 is integrated at commit f5b55af11db3a227b2be776304c531902a86e010. F2 establishes the null late-time acceleration history; v0.5.1 makes the prospective TFG investigation explicit.
 
 ## Programme
 
@@ -20,9 +20,10 @@ P1 provides an analytic four-component density flow, its invariant geometry, six
 | B / P3 | Visual grammar | F1 paired geometry and flow; F2 density/deceleration histories; F3 signed curvature response; optional alternative projection deferred |
 | C / P2 | Verified trajectories | Accepted in v0.4.0: full interval, solver sensitivity, independent dimensional reconstruction |
 | C / signed control | Near-flatness within FL | Accepted v0.5.0: signed domain, two-system sweep, analytic sensitivity and F3 |
-| P4 | Repository migration | v0.5.0 accepted for integration on main |
+| P4 | Repository migration | Accepted v0.5.0 integrated on main |
 | D | Exact almost-FLRW transverse dynamics | Specify state space, physical congruence, target, constraints, diagnostic functionals and propagation of Paper 5 hypotheses |
 | E | Covariant coarse-graining | Derive an intermediate scale-dependent model, effective constraints and closure residuals; investigate FLRW as an IR limit |
+| F | Late-time acceleration / trace-free gravity | Compare any independently motivated effective trace-free source or exchange closure with conserved GR/TFG; verify identifiability, consistency and observable differences |
 
 ## P2 — numerical cross-check and diagnostic histories (accepted)
 
@@ -63,12 +64,21 @@ Retain the tested scientific kernel, explicit model inputs, actual evidence, F1,
 
 ## Future situation
 
-**Stage D.** First produce a convention-audited state/constraint contract and propagation identities for each control; select a minimal consistent invariant transverse subsystem only thereafter. A homogeneous irrotational example such as Bianchi I is a possible test, provided the radiation stress and hierarchy are specified consistently; it would not establish inhomogeneous propagation. Paper 5 supplies conditional regional almost-EGS geometric bounds, not a time-evolution theorem. Distinguish isotropic-distribution FLRW from geometrically FLRW states. Establish how redshift, derivatives, inverse and absorption margins propagate, or fail to propagate, under exact constraints and evolution. Tangential fixed-point spectra are not transverse spectra. Treat conserved trace-free gravity and GR as a matched null comparison; investigate a nonconserved effective branch only with integrable source dynamics and motivated closure.
+**Stage D.** First produce a convention-audited state/constraint contract and propagation identities for each control; select a minimal consistent invariant transverse subsystem only thereafter. A homogeneous irrotational example such as Bianchi I is a possible test, provided the radiation stress and hierarchy are specified consistently; it would not establish inhomogeneous propagation. Paper 5 supplies conditional regional almost-EGS geometric bounds, not a time-evolution theorem. Distinguish isotropic-distribution FLRW from geometrically FLRW states. Establish how redshift, derivatives, inverse and absorption margins propagate, or fail to propagate, under exact constraints and evolution. Tangential fixed-point spectra are not transverse spectra. Treat conserved trace-free gravity and GR as a matched null comparison. Derive the local expansion deceleration from exact Raychaudhuri and track how shear, vorticity and total active gravitational mass enter it; distinguish it from a fitted observational deceleration. Establish the conserved null before investigating an effective branch.
 
 **Stage E.** Interpret exact nonlinear 1+3 dynamics as the resolved classical UV description; almost-FLRW as a candidate intermediate coarse-grained description; FLRW as a candidate IR effective limit. Time evolution at fixed resolution and scale evolution are distinct. A covariant coarse-graining must address tensor transport, frame, domain, nonlinear residuals and constraint compatibility; no claim of emergent FLRW has yet been established. See the supplement for the mathematical formulation.
 
-**Deferred:** general positive-curvature compactification, contracting or bouncing models, general spatially inhomogeneous closure, observational calibration and new trace-free source physics. The project is not an f(R) model, nor a claim to solve quantum gravity.
+**Stage F — late-time reacceleration in the trace-free formulation.** The constant-$\Lambda$ FLRW model already passes from deceleration ($q>0$) to acceleration ($q<0$); this is the null result, not a prediction unique to TFG. The project will investigate a physically distinct mechanism for the late-time acceleration, not introduce an ad hoc time dependence in $\Lambda$. Use the preferred trace-free formulation of Paper 5, Sec. V, and retain the following order:
+
+1. Fix the physical source split, congruence and observational reference, preserving the dust/photon assumptions wherever claimed. The conserved TFG branch with the same integration constant is GR; test exact agreement first.
+2. Determine whether a Stage E effective stress or exchange current follows from a stated physical hypothesis and covariant coarse-graining. A varying $\Lambda_{\rm eff}$ needs $\nabla_b\Lambda_{\rm eff}=\kappa J_b$ with integrable $J_b$, and total effective stress conservation. A conserved additional stress is another candidate. A pure trace reshuffle is physically degenerate.
+3. Require a closed, constraint-compatible FL and transverse system, with the Stage D geometric, radiation and derivative controls. Recover the accepted reference in the null limit before investigating deviations. Do not weaken the almost-EGS hypotheses silently when effective flux or anisotropic stress is present.
+4. Compare the onset redshift, $q_0$, $q\to-1$ versus other admissible asymptotics, $H(z)$ and distances; later test growth, shear/Weyl and radiation effects against independent observations. A change in $q$ alone is not enough to identify gravity, source physics or coarse-graining; a small $q<-1$ excursion in a curved constant-$\Lambda$ control is not evidence of phantom matter. The Planck-projected background is a comparison reference, not a refit of the new model.
+
+Stages E and F may inform one another, but the closure and physical source identification are separate gates. The first deliverable for F will be a mathematical consistency and identifiability proposal, not a fitted model.
+
+**Deferred:** general positive-curvature compactification, contracting or bouncing models, general spatially inhomogeneous closure, observational calibration and implementation of new trace-free source physics (Stage F). The project is not an f(R) model, nor a claim to solve quantum gravity.
 
 ## Immediate decision
 
-v0.5.0 is accepted. Integrate the checkpoint on main and consolidate the late-time research direction before opening Stage D. The nonnegative simplex remains unchanged, the signed control is finite-interval and no general closed-sector or transverse dynamics are claimed. [NEXT.md](NEXT.md) is the sole live handoff.
+v0.5.0 is accepted and integrated; v0.5.1 records the requested late-time research direction. The immediate next scientific deliverable is the Stage D exact transverse state/constraint contract. The nonnegative simplex remains unchanged, the signed control is finite-interval and no general closed-sector or transverse dynamics are claimed. [NEXT.md](NEXT.md) is the sole live handoff.

@@ -1,4 +1,4 @@
-# Configuration policy — v0.5.0
+# Configuration policy — v0.5.1
 
 Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
 
