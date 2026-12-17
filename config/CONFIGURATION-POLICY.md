@@ -1,21 +1,23 @@
-# Configuration policy — v0.4.0
+# Configuration policy — v0.5.0
 
 Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
 
 | Controlled item | Authoritative path |
 |---|---|
 | Version and scientific scope | VERSION; PROJECT-PLAN.md |
-| Exact equations, order, domain | functions/flrw.py; functions/p2.py; supplementary-materials/README.md |
-| Illustrative initial states, sampled N range, solver settings | config/p1.json; config/p2.json |
+| Exact equations, order, domain | functions/flrw.py; functions/p2.py; functions/near_flat.py; supplementary-materials/README.md |
+| Illustrative initial states, sampled N range, solver settings | config/p1.json; config/p2.json; config/near-flat.json |
 | Runtime dependencies | requirements.txt; diagnostics/P1-checks.txt |
-| Verification and outputs | tests/check_flrw.py; tests/check_p2.py; diagnostics/; outputs/ |
-| Camera, colours, arrows and layout | scripts/explore_flrw.py; scripts/make_panel.py; scripts/make_histories.py |
-| Reproduced scientific figure | figures/FLRW-baseline-panel.{png,pdf}; figures/FLRW-history-panel.{png,pdf} |
+| Verification and outputs | tests/check_flrw.py; tests/check_p2.py; tests/check_near_flat.py; diagnostics/; outputs/ |
+| Camera, colours, arrows and layout | scripts/explore_flrw.py; scripts/make_panel.py; scripts/make_histories.py; scripts/make_near_flat.py |
+| Reproduced scientific figure | figures/FLRW-baseline-panel.{png,pdf}; figures/FLRW-history-panel.{png,pdf}; figures/FLRW-near-flat-panel.{png,pdf} |
 | Preprint source and artefact provenance | preprint/ |
 | Frozen source fingerprints | source/SHA256SUMS |
 | Snapshot integrity | FILE-MANIFEST-SHA256.txt |
 
 The density order is always m,r,k,Lambda; N=ln(a/a0), with N0=0. The dilution exponents are a mathematical constant, not a tunable parameter. The flat setting agrees with the CMBR repository’s stamped Planck-normalised photon-only model; open settings are illustrative. The background is not a new cosmological fit. The portrait and smoke-test inputs are now read from config/p1.json. The camera and figure text remain in the plotting scripts; captions must be checked whenever these inputs change. Do not clip or project numerical densities to conceal drift. The P2 tolerances, gates and physical unit scale are explicit in config/p2.json; the common exponential scale is chosen from the active dilution exponents and direction only. Independent physical and raw normalised states are compared before any interpretation.
+
+The signed control fixes matter, photon and H0 reference values from P1, reads offsets, solver settings and numerical gates from config/near-flat.json, and compensates each offset with Lambda. It certifies the expanding positive-denominator interval before integrating; the nonnegative P1/P2 domain is not broadened. Offsets are illustrative, not observational posterior draws. Do not use logarithms of negative curvature contributions or integrate across a zero of H.
 
 Changes to equations, conventions, parameter defaults or solver tolerances require a comparison with the preceding result and an explicit record in the changelog. Preserve prior accepted snapshots. Run the checks and regenerate designated figures/data after each affected change; mathematical failures are recorded, not suppressed. Numerical comparisons are tolerance based; byte-level figure equality across renderers/platforms is not guaranteed. Manifest fingerprints identify the delivered files, not universal reproducibility of binary renderings.
 

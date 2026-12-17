@@ -5,11 +5,15 @@ Tested using Python 3.12.16 with pinned direct dependencies.
     python -m pip install -r requirements.txt
     python tests/check_flrw.py
     python tests/check_p2.py
+    python tests/check_near_flat.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
+    python scripts/make_near_flat.py
 
 Expected outputs:
+- diagnostics/near-flat-{checks.txt,cases.csv,summary.csv,models.csv,sensitivity.csv}: signed-domain, independent ODE and sensitivity evidence.
+- outputs/near-flat-histories.csv; figures/FLRW-near-flat-panel.{png,pdf}: nine signed/flat histories and F3.
 - diagnostics/P2-pilot.csv: frozen v0.3.3 exploratory comparison, not overwritten by P2.
 - diagnostics/P2-checks.txt, P2-cases.csv, P2-summary.csv: complete P2 verification and solver sensitivity.
 - outputs/P2-histories.csv: all 15 raw/physical/analytic histories for the tight DOP853 setting.
@@ -18,7 +22,7 @@ Expected outputs:
 - outputs/P1-trajectories.csv: analytic sampled density histories.
 - figures/P1-geometry.{png,pdf}, P1-flow.{png,pdf}, FLRW-baseline-panel.{png,pdf}.
 
-No source PDFs are needed by the scripts. In the private archive verify source bytes using `cd source && sha256sum -c SHA256SUMS`. Verify the snapshot manifest before rebuilding (regenerated file timestamps/metadata may differ). P2 passes the declared numerical gates. The optional historical pilot can be reproduced with python tests/audit_long_interval.py; it regenerates the earlier pilot record and is not required for P2.
+No source PDFs are needed by the scripts. In the private archive verify source bytes using `cd source && sha256sum -c SHA256SUMS`. Verify the snapshot manifest before rebuilding (regenerated file timestamps/metadata may differ). P2 and the signed near-flatness control pass their declared numerical gates. The optional historical pilot can be reproduced with python tests/audit_long_interval.py; it regenerates the earlier pilot record and is not required for P2.
 
 For the preprint, use a TeX installation including REVTeX 4.2, APS bibliography styles and latexmk. From the preprint directory:
 

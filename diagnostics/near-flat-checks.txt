@@ -1,0 +1,11 @@
+AlmostFLRW-DS — signed near-flatness verification
+Python 3.12.16; numpy 2.3.5; scipy 1.17.0
+PASS: 72 directional cases; two independent integrations each
+PASS: positive-denominator interval (-1.04888390606, 0.686177615726); boundary epochs N=-0.8008341542, 6
+Separate Lambda>0 restriction truncates upper bound at Omega_Lambda(flat). Boundary cases rejected.
+PASS: flat reference matches P1; maximum error 6.9944e-15
+PASS: signed support, physical Friedmann residual, curvature extremum at q=0, acceleration crossings
+PASS: second-order central sensitivity errors; E² exactly affine in delta
+N_acc'(0)=0.485693951326; max curvature derivative=1.29887002059
+No monotonicity gate for q on the signed sector. No extrapolation through H=0.
+Model offsets are illustrative, not posterior samples or almost-EGS perturbations.

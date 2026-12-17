@@ -1,3 +1,32 @@
+# Project audit — v0.5.0 signed near-flatness accepted checkpoint
+
+**Date:** 17 December 2026. **Accepted basis:** v0.4.0, private repository main commit
+`35c1ed2b28b91acf399896a6da3b9871b2d5a519`. The maintainer accepted v0.4.0 and authorised continuation. All 45 files in its integrated Git tree were checked against the local accepted snapshot. The maintainer accepted the numerical v0.5.0 checkpoint on 17 December 2026 and requested a late-time acceleration planning refinement; not a stable release.
+
+| Area | Finding |
+|---|---|
+| Scope | Separate exact FL curvature sensitivity at fixed Planck-projected matter, photon and H0 values; Lambda compensates. Nine offsets, not posterior draws or almost-EGS deviations. |
+| Domain | Analytical strict denominator-positive interval (-1.04888390606, 0.686177615726) for -12 ≤ N ≤ 6, using the past ratio's unique minimum and the monotone future ratio. Additional positive-Lambda restriction. Boundary cases rejected, sampled models have minimum E² ≥ 0.68417. No continuation through H=0. |
+| Numerical checks | 72 directional cases, 144 ODE integrations; all configured gates pass. Maximum raw density error 9.3654e-11, raw constraint drift 1.7764e-15, occupied raw density relative error 6.7502e-10, physical H² relative error 1.2204e-10, physical Friedmann relative residual 2.6556e-15. |
+| Acceleration and curvature | Exact numerator root and magnitude extremum agree with raw numerical counterparts; max epoch error 6.3516e-11, curvature extremum error 1.2998e-13. Present offsets ±0.002 attain |Omega_k| ≈0.0026 near z=0.635. |
+| Sensitivity | Exact flat-reference first derivatives; maximum curvature derivative 1.29887002059, N_acc'(0)=0.485693951326. Centred errors decrease quadratically on successive halving. The maximum relative change in H² is 0.2915%; affine in offset. |
+| Interpretation | Signed contributions invalidate the nonnegative variance argument for q monotonicity. The largest negative offset has q+1 slightly negative at the late endpoint; this is geometric, not phantom matter. Near-flatness does not imply almost-EGS smallness or the reverse. |
+| Prior evidence | P1/P2 code, configurations, prior data and all earlier figures preserved. P1 report differs only in version header; no changes to prior reported errors. |
+| Visual evidence | F3 inspected as a four-panel figure: signed histories, q and E² response and centred sensitivity. Explicit sign convention and illustrative offsets. |
+| Current limitations | Finite expanding FL benchmark only. No general closed-sector portrait, regional nonlinear transverse stability or IR closure. APS P1 preprint retained, REVTeX unavailable. |
+
+[Signed checks](diagnostics/near-flat-checks.txt) · [Model summary](diagnostics/near-flat-models.csv) · [Per-case evidence](diagnostics/near-flat-cases.csv) · [Sensitivity](diagnostics/near-flat-sensitivity.csv) · [F3](figures/FLRW-near-flat-panel.png) · [Derivation](supplementary-materials/README.md#65-signed-near-flatness-validation).
+
+## Reproduction audit
+
+In a fresh copy with caches removed, reran P1, P2, the signed checks, and all designated figure scripts with the pinned Python environment. All reports and CSVs, all five PNGs, F2 and F3 PDFs reproduce byte-for-byte. Regenerated P1 PDF timestamps change; the accepted P1 PDF bytes are preserved. Previously accepted P1 numeric report is identical after its version heading. All relative Markdown file links are checked and ZIP member hashes are independently validated. Frozen input PDFs are included only in the private project bundle and verified against their original SHA-256 records.
+
+## Next gate
+
+Integrate accepted v0.5.0 on main. The requested late-time acceleration planning amendment precedes Stage D. Stage D begins with the exact covariant state/constraint contract, sign/coefficients audit and hypothesis-propagation identities under a declared dust congruence. A minimal invariant transverse test is to be proposed only after establishing consistent equations, constraints and radiation closure conditions; the almost-EGS problem is not solved by a homogeneous test. Stage E retains the classical UV / intermediate / IR coarse-graining distinction. No tag or release authorised.
+
+---
+
 # Project audit — v0.4.0 P2 accepted development checkpoint
 
 **Date:** 17 December 2026. **Accepted basis:** v0.3.3, repository main commit

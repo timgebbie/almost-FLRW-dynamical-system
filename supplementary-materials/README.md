@@ -1,6 +1,6 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.4.0 · 17 December 2026 · P1 and P2 numerical baseline. The earlier P1 derivation and scope are retained; Sec. 6 records the P2 evidence. Signed curvature and transverse/scale dynamics remain research directions.
+**Edition:** v0.5.0 · 17 December 2026 · signed near-flatness accepted checkpoint. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. Transverse and scale dynamics remain research directions.
 
 ## 1. Scope
 
@@ -255,11 +255,11 @@ D_a R^{(3)}
 $$
 This is a conditional *derived* gradient estimate for the hypersurface scalar, not a new statement in Paper 5 or an amplitude bound. The normalised gradient also involves $R^{(3)}D_aH/H^3$; if $\mathcal K$ is independently bounded, it is controlled. Neither conclusion fixes the integration constant corresponding to homogeneous RW curvature. For a rotating congruence a different covariant projected-curvature definition is required, with appropriate constraints; no orthogonal foliation is assumed. In the coarse-graining problem, distinguish the observationally fitted curvature of the effective model from local curvature and unresolved correlations.
 
-A useful next control is a signed near-flat family at the stamped Planck densities, holding $\Omega_{m0},\Omega_{r0}$ fixed and setting $\Omega_{k0}=\delta$, $\Omega_{\Lambda0}=1-\Omega_{m0}-\Omega_{r0}-\delta$. For $B(N)=\Omega_{m0}e^{-3N}+\Omega_{r0}e^{-4N}+\Omega_{\Lambda0}^{\rm flat}$,
+The signed near-flat control is a family at the stamped Planck densities, holding $\Omega_{m0},\Omega_{r0}$ fixed and setting $\Omega_{k0}=\delta$, $\Omega_{\Lambda0}=1-\Omega_{m0}-\Omega_{r0}-\delta$. For $B(N)=\Omega_{m0}e^{-3N}+\Omega_{r0}e^{-4N}+\Omega_{\Lambda0}^{\rm flat}$,
 $$
 \Omega_k(N;\delta)=\frac{\delta e^{-2N}}{B(N)+\delta(e^{-2N}-1)}.
 $$
-The signed expression is valid only where the Friedmann denominator is positive. Test e.g. $\delta=0,\pm0.002$ as illustrative sensitivities, not posterior draws. The present kernel admits only $\Omega_k\ge0$; negative $\Omega_k$ denotes positively curved geometry and requires a separately verified extension, including the $H=0$ boundary. Use a small near-flat signed strip or a companion time-history plot rather than misrepresenting the tetrahedron as the full state space. This experiment isolates curvature sensitivity before Stage D attempts coupled geometric smallness.
+The signed expression is valid only where the Friedmann denominator is positive. The v0.5.0 signed reference and numerical validation certify this domain over the finite interval; see Sec. 6.5. Negative $\Omega_k$ denotes positively curved geometry. The nonnegative P1/P2 simplex remains unchanged. The signed companion figure isolates curvature sensitivity before Stage D attempts coupled geometric smallness.
 
 ## 5. P1 first-principles figure
 
@@ -349,7 +349,77 @@ The largest raw drift occurs on the matter/radiation edge towards positive $N$. 
 
 ![F2: density and deceleration histories](../figures/FLRW-history-panel.png)
 
-Fig. 2 displays exact density and $q$ curves with raw DOP853-tight numerical samples. Since $q'=-\mathrm{Var}_x(n)/2$ on the nonnegative simplex, $q$ decreases along a nontrivial trajectory. The open and curvature-dominated illustrative models show a finite curvature peak at the acceleration transition, as expected from $\Omega_k'=2q\Omega_k$. The exact transition epochs are $N_{\rm acc}=-0.491681$, $-0.365613$, and $-0.229878$ respectively for the three main cases. The first translates to $z_{\rm acc}=0.635062$ relative to the Planck-projected present epoch. The other reference epochs are arbitrary and their transitions are not observational determinations. The signed near-flatness experiment in Sec. 4.6 remains an independent follow-on; the current P2 calculations stay within the expanding flat/open sector.
+Fig. 2 displays exact density and $q$ curves with raw DOP853-tight numerical samples. Since $q'=-\mathrm{Var}_x(n)/2$ on the nonnegative simplex, $q$ decreases along a nontrivial trajectory. The open and curvature-dominated illustrative models show a finite curvature peak at the acceleration transition, as expected from $\Omega_k'=2q\Omega_k$. The exact transition epochs are $N_{\rm acc}=-0.491681$, $-0.365613$, and $-0.229878$ respectively for the three main cases. The first translates to $z_{\rm acc}=0.635062$ relative to the Planck-projected present epoch. The other reference epochs are arbitrary and their transitions are not observational determinations. P2 stays within the expanding flat/open sector; the independent signed control is given in Sec. 6.5.
+
+### 6.5 Signed near-flatness validation
+
+Define $m=\Omega_{m0}$, $r=\Omega_{r0}$, $L=\Omega_{\Lambda0}^{\rm flat}$ and $a=e^N$ in the Planck-projected reference. All runs have the same $H_0$, $m$ and $r$, with $\Omega_{k0}=\delta$ and $\Omega_{\Lambda0}=L-\delta$. The four dilution terms are $(ma^{-3},ra^{-4},\delta a^{-2},L-\delta)$, and
+$$
+E^2(N;\delta)=B(N)+\delta A(N),\quad B=ma^{-3}+ra^{-4}+L,\quad A=a^{-2}-1.
+$$
+Normalisation by $E^2>0$ gives each signed density. This is an exact one-parameter FL family, not a posterior conditioned on curvature or a transverse perturbation of FLRW. The negative curvature *density* corresponds to positive spatial curvature.
+
+**Expanding domain.** On the prescribed interval $-12\le N\le6$ the denominator condition is equivalent to
+$$
+P(a)=a^4E^2=r+ma+La^4+\delta a^2(1-a^2)>0.
+$$
+For $a<1$, positivity requires $\delta>-(r+ma+La^4)/[a^2(1-a^2)]$ at every $a$; for $a>1$ it requires $\delta<(r+ma+La^4)/[a^2(a^2-1)]$. At $a=1$ the constraint is automatic. The derivative of the first positive ratio has the sign of
+$$
+2La^4+3ma^3+4ra^2-ma-2r.
+$$
+Its coefficients have one sign change, the polynomial is negative at zero and positive at one, and thus it has a unique positive root below one. The minimum on the past interval is attained at the root (or the appropriate interval endpoint if the root lies outside). The derivative of the future ratio has the opposite sign, so its minimum occurs at the upper endpoint. This yields the strict denominator-positive interval
+$$
+-1.04888390606<\delta<0.686177615726
+$$
+with boundary zeros at $N=-0.8008341542$ and $N=6$, respectively. The additional matter-model restriction $L-\delta>0$ reduces the upper bound to $L=0.6861733949262446$. These are mathematical bounds for this finite family, **not observational curvature bounds**. Numerical guards reject the boundary and unresolved near-boundary cases; no calculation crosses a zero of $H$. All nine chosen offsets $0,\pm0.002,\pm0.001,\pm0.0005,\pm0.00025$ have minimum $E^2\ge0.68417$ on the interval.
+
+**Acceleration and sensitivity.** With $C=\tfrac12ma^{-3}+ra^{-4}-L$, the exact deceleration is
+$$
+q(N;\delta)=\frac{C(N)+\delta}{B(N)+\delta A(N)}.
+$$
+The numerator is strictly decreasing, giving at most one $q=0$ crossing and exactly one for the nine models here. The signed curvature extrema then follow from $\Omega_k'=2q\Omega_k$; the nonnegative-sector variance sign argument for monotonic $q$ does not hold with signed $x_i$. In particular, at late times the largest closed offset has $q+1\simeq-7.44\times10^{-9}$ at $N=6$, a geometrical effect of the signed curvature term in the FL equations, not phantom matter. We do not assume monotonic $H$ or extend the numerical domain.
+
+Writing $q_0=C/B$, the exact flat-reference derivatives are
+$$
+\left.\partial_\delta\Omega_k\right|_0=\frac{a^{-2}}{B},\qquad
+\left.\partial_\delta q\right|_0=\frac{1-q_0 A}{B},\qquad
+\left.\partial_\delta(E^2/B)\right|_0=\frac{A}{B}.
+$$
+Implicit differentiation at the acceleration crossing yields
+$$
+N_{\rm acc}'(0)=
+\frac{1}{\frac32 m e^{-3N_{\rm acc}(0)}+4r e^{-4N_{\rm acc}(0)}}=0.485693951326.
+$$
+The maximum of the curvature derivative is 1.29887002059. The quadratic convergence of centred derivative errors is checked as the offset halves; $E^2/B$ is affine in $\delta$ to roundoff. Here $h$ in the sensitivity figure denotes the offset step, not the reduced Hubble parameter.
+
+| Reference offset | $\Omega_k$ at extremum | $z_{\rm acc}$ |
+|---:|---:|---:|
+| −0.002 | −0.0026021534 | 0.63664905 |
+| 0 | 0 | 0.63506231 |
+| +0.002 | +0.0025937041 | 0.63347249 |
+
+Thus the peak normalised magnitude is approximately 30% above its present value in this example, and the maximum relative $E^2$ response is 0.2915%. A present curvature budget is not by itself a uniform regional or historical bound.
+
+**Verification.** Use the same two independent P2 systems (raw normalised and exponentially scaled physical variables), extended by a guarded signed reference. Preserve the sign and exact zero support without clipping or projection. Each of 72 cases (nine offsets, two directions, four DOP853/RK45 settings) comprises two integrations. Across all cases:
+
+| Metric | Maximum absolute or relative error |
+|---|---:|
+| Raw density (absolute) | 9.3654e−11 |
+| Raw normalised constraint drift | 1.7764e−15 |
+| Active density relative error | 6.7502e−10 |
+| Independently integrated physical $H^2$ relative error | 1.2204e−10 |
+| Physical Friedmann residual (relative) | 2.6556e−15 |
+| Deceleration (absolute) | 1.4035e−10 |
+| Acceleration epoch (absolute in $N$) | 6.3516e−11 |
+| Signed curvature extremum (absolute) | 1.2998e−13 |
+
+The flat reference agrees with P1 at $6.9944\times10^{-15}$ maximum absolute error. All declared gates pass. The largest curvature derivative error decreases from $4.4254\times10^{-6}$ at $h=0.002$ to $6.9147\times10^{-8}$ at $h=0.00025$; the corresponding $q$ and acceleration-epoch derivative errors decrease from $1.8395\times10^{-6}$ and $1.3755\times10^{-6}$ to $2.8743\times10^{-8}$ and $2.1493\times10^{-8}$. This verifies the leading sensitivity for this family, not a general perturbative expansion of the exact field equations.
+
+![F3 — signed near-flat FLRW response](../figures/FLRW-near-flat-panel.png)
+
+Fig. 3 displays the signed reference and selected numerical samples, flat-reference differences, and centred sensitivity convergence. See [configuration](../config/near-flat.json), [checks](../diagnostics/near-flat-checks.txt), [per-case evidence](../diagnostics/near-flat-cases.csv), [summary](../diagnostics/near-flat-summary.csv), [model extrema](../diagnostics/near-flat-models.csv) and [derivatives](../diagnostics/near-flat-sensitivity.csv). The [history data](../outputs/near-flat-histories.csv) includes the independently evolved raw and physical states.
+
+Near-flatness within the exact FL set and almost-RW geometry remain distinct. Stage D must specify exact transverse state and constraints rather than equating $\delta$ with Paper 5's almost-EGS smallness parameter. The scalar Gauss relation in Sec. 4.6 provides the future regional curvature budget; its evolution with the other geometric controls is not established here.
 
 ## 7. Reproduction
 
@@ -358,13 +428,15 @@ Run from the extracted project root with Python 3.12 (tested 3.12.16):
     python -m pip install -r requirements.txt
     python tests/check_flrw.py
     python tests/check_p2.py
+    python tests/check_near_flat.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
+    python scripts/make_near_flat.py
 
 Tested NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0, Matplotlib 3.10.8. The scripts flrw.py, check_flrw.py and explore_flrw.py respectively provide the kernel, verification and renderer/CSV exporter. The renderer regenerates the individual figures and CSV; the final command produces the combined panel.
 
 
 ## 8. Continuity
 
-The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and GE Eq. (2.2) for the Gauss constraint; the GE single-fluid equations (2.7), (2.10)–(2.13) are checked under the stated sign translation. The analytic trajectories do not demonstrate stability of the full system. P2 finite-interval validation and dimensional reconstruction are delivered for review. The signed near-flatness control and the exact transverse dynamics remain future work. See [NEXT.md](../NEXT.md).
+The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and GE Eq. (2.2) for the Gauss constraint; the GE single-fluid equations (2.7), (2.10)–(2.13) are checked under the stated sign translation. The analytic trajectories do not demonstrate stability of the full system. P2 finite-interval validation and dimensional reconstruction are accepted. The signed near-flatness control is accepted. Exact transverse dynamics and the covariant scale-flow problem remain future work. See [NEXT.md](../NEXT.md).

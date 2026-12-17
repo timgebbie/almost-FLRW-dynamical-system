@@ -1,29 +1,27 @@
 # NEXT — Almost-FLRW dynamical systems
 
-**Current checkpoint:** v0.4.0 · 17 December 2026 · P2 development checkpoint.  
-**Preceding baseline:** v0.3.3 at commit ffcddf583b693a101008f30d5e99bbd5b5a804d0 on the private [repository](https://github.com/timgebbie/almostFLRW-dynamical-system).  
-**Integration:** v0.4.0 accepted for integration on main on 17 December 2026; no tag or release.
+**Current checkpoint:** v0.5.0 · 17 December 2026 · signed near-flatness control.  
+**Accepted baseline:** v0.4.0 at commit [35c1ed2b28b91acf399896a6da3b9871b2d5a519](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/35c1ed2b28b91acf399896a6da3b9871b2d5a519) on private main. No tag or release.
 
 ## Cold start
 
 1. Read [README](README.md), [project plan](PROJECT-PLAN.md), [supplement](supplementary-materials/README.md) and [audit](AUDIT.md).
-2. Inspect [F1](figures/FLRW-baseline-panel.png), [F2](figures/FLRW-history-panel.png), [P2 configuration](config/p2.json), [check report](diagnostics/P2-checks.txt) and [solver sensitivity](diagnostics/P2-summary.csv).
-3. Run the commands in [BUILD.md](BUILD.md). The exact P1 kernel is functions/flrw.py; independent numerical P2 systems are in functions/p2.py.
+2. Inspect [F1](figures/FLRW-baseline-panel.png), [F2](figures/FLRW-history-panel.png), [F3](figures/FLRW-near-flat-panel.png), [configuration](config/near-flat.json), [check report](diagnostics/near-flat-checks.txt) and [sensitivity](diagnostics/near-flat-sensitivity.csv).
+3. Run [BUILD.md](BUILD.md). The nonnegative P1/P2 kernels are unchanged; the signed control is functions/near_flat.py. The private source PDFs are preserved separately from the curated repository.
 
 ## Current situation
 
-P1 regression passes unchanged. P2 meets all gates over $-12\le N\le6$: 15 histories × 2 directions × 4 solver settings. The maximum raw density error is $9.38\times10^{-8}$, constraint drift $9.40\times10^{-8}$ and independently evolved physical $H^2$ relative error $1.22\times10^{-10}$. SI dimensional Friedmann residual is below $3.08\times10^{-13}$. No projection or clipping. As predicted by the off-constraint evolution, roundoff can amplify and tighter tolerances need not reduce every raw error monotonically. F2 records density histories and acceleration crossings. The flat case retains the stamped photon-only Planck comparison; $N=0$ is today only there.
+Accepted P1/P2 verify the nonnegative flat/open FL sector. The accepted checkpoint extends the exact dilution reference to nine signed-curvature states at fixed Planck-projected matter, photon and Hubble parameters with compensating Lambda. It verifies positivity of the Friedmann denominator over $-12\le N\le6$, with 72 directional cases and two numerical integrations each. No clipping, projection, negative-component logarithm or continuation through $H=0$. The largest raw density error is $9.37\times10^{-11}$; the independently evolved physical $H^2$ relative error is $1.22\times10^{-10}$. Centred sensitivity errors exhibit second-order behaviour. For $|\delta|=0.002$, peak normalised curvature magnitude is approximately $0.0026$ at the acceleration transition. The offsets are illustrative and the constraint is separate from almost-EGS.
 
-The accepted FL/RW distinction, independent curvature budget, frozen Paper 5 source and UV/IR formulation remain unchanged.
+## Next task — Stage D: exact transverse state and constraints
 
-## Next task — signed near-flatness control
+1. Start with the physical dust congruence and the exact Einstein–Liouville equations. Audit frame, units and signs against MGE and the frozen Paper 5, including its explicitly identified coefficient and divergence corrections. Retain the exact nonlinear terms.
+2. State the variables (dust/radiation energy, expansion, shear, vorticity, electric/magnetic Weyl, radiation multipoles and needed covariant derivatives) and their constraints. Identify the FL invariant subset and distinguish the isotropic radiation state from purely RW geometry. Specify a regional, positive-expansion domain and separate geometric, radiation, derivative and curvature budgets. Use conserved GR / trace-free gravity as the matched null branch.
+3. Map each conditional almost-EGS hypothesis to a measurable control and distinguish evolution equations, differential constraints and assumptions. Derive candidate propagation identities or expose unclosed terms; do not assert propagation or transverse stability from the FL spectra.
+4. Propose the smallest exact invariant transverse test only after the constraints are written (e.g. a homogeneous irrotational Bianchi I sector if the radiation stress and hierarchy are consistently specified). Document what that test cannot establish about general spatially inhomogeneous almost-EGS bounds. Do not impose a finite multipole truncation without justification and residual diagnostics.
 
-Extend the **exact dilution reference**, not the nonnegative tetrahedron, to signed curvature near the flat Planck-projected model. Use illustrative offsets $\Omega_{k0}=\pm0.002$ by adjusting $\Omega_{\Lambda0}$ at fixed matter and radiation densities; do not label these posterior samples. Establish $E^2(N)>0$ on the chosen expanding interval before normalising and check signed curvature and deceleration histories, their maxima, acceleration crossings and numerical constraint residual. Repeat at smaller offsets to verify leading sensitivity where valid. Record the boundary of the denominator-positive domain. No silent clipping, logarithm of a negative component, extrapolation across $H=0$, or interpretation as an almost-EGS perturbation. See Sec. 4.6 of the supplement.
-
-## Future situation
-
-Stage D: specify the physical dust frame, exact transverse state, constraints and conditional almost-EGS margins, distinguishing geometric controls from propagated bounds. Stage E: separate scale flow and covariant coarse-graining from exact classical UV to a candidate FLRW IR limit. Both remain future scientific work.
+Deliver a separately reviewable mathematical contract, source crosswalk and initial consistency checks before extending the simulations. Stage E (resolved nonlinear classical UV, intermediate covariant coarse-graining, FLRW IR) remains a separate scale-flow and closure problem.
 
 ## Decision required
 
-The maintainer accepted v0.4.0 and authorised the signed near-flatness experiment. The latter remains a separately reviewable candidate. The stable tag, release, licence and public distribution require separate approval. The APS preprint remains an earlier P1 working template; local REVTeX compilation remains unavailable. This is the sole live handoff.
+v0.5.0 accepted by the maintainer; integrate on main and consolidate the late-time research direction before Stage D. A stable tag, release, licence or public distribution requires separate approval. The APS preprint remains the earlier P1 working template; REVTeX is not locally available. This is the sole live handoff.

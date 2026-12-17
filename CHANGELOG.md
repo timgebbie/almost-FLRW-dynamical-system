@@ -1,5 +1,12 @@
 # Change log
 
+## v0.5.0 — 17 December 2026 (signed near-flatness accepted checkpoint)
+- Integrate accepted v0.4.0 on main at 35c1ed2b28b91acf399896a6da3b9871b2d5a519; preserve its nonnegative kernels and earlier evidence.
+- Add signed curvature control at fixed Planck-projected dust, photon and H0 with compensating Lambda, finite expanding-domain certificate, 72 directional cases with two independent ODE systems each, and F3.
+- Report signed curvature extrema, acceleration epochs, exact first-order sensitivity and centred-difference convergence. Do not impose nonnegative-sector q monotonicity, log negative components, or extrapolate through H=0.
+- Consolidate the independent FL near-flatness budget and prepare Stage D exact transverse state and constraint work. No transverse stability, posterior inference or general closed-branch claim.
+- Maintainer accepted v0.5.0 and authorised the next planning refinement; no tag or release.
+
 ## v0.4.0 — 17 December 2026 (P2 accepted development checkpoint)
 - Continue from accepted v0.3.3, commit ffcddf583b693a101008f30d5e99bbd5b5a804d0; preserve earlier outputs and sources.
 - Introduce independent exponentially scaled physical Raychaudhuri integration, logarithmic Hubble evolution in the four raw normalised densities, explicit P2 solver/tolerance settings and verification gates.

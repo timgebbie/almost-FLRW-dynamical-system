@@ -1,0 +1,24 @@
+{
+  "N_min": -12,
+  "N_max": 6,
+  "samples_per_e_fold": 40,
+  "curvature_offsets": [-0.002, -0.001, -0.0005, -0.00025, 0.0, 0.00025, 0.0005, 0.001, 0.002],
+  "interpretation": "Illustrative signed Omega_k0 offsets, not posterior draws. Hold Planck-projected matter and photon densities, H0, N0 fixed; adjust Omega_Lambda0 for closure. Positive Omega_k is negative spatial curvature; negative Omega_k is positive spatial curvature.",
+  "solvers": ["DOP853-standard", "DOP853-tight", "RK45-tight", "DOP853-roundoff"],
+  "reference_solver": "DOP853-tight",
+  "gates": {
+    "fraction_abs": 1e-7,
+    "constraint_abs": 1e-7,
+    "occupied_fraction_rel": 1e-6,
+    "normalised_H_rel": 1e-7,
+    "physical_H2_rel": 1e-8,
+    "physical_Friedmann_rel": 1e-8,
+    "physical_fraction_abs": 1e-7,
+    "q_abs": 2e-7,
+    "acceleration_root_N_abs": 1e-6,
+    "curvature_peak_abs": 1e-7,
+    "flat_reference_abs": 1e-12,
+    "sensitivity_min_error_ratio": 3.8,
+    "sensitivity_max_error_ratio": 4.2
+  }
+}
