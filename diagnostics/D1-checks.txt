@@ -1,0 +1,30 @@
+AlmostFLRW-DS — D1 local and initial-data consistency checks
+PASS: 12 positive manufactured angular jets; direct primitive brightness vs monopole, dipole, quadrupole and momentum laws.
+PASS: 21 exact rational zonal shear coefficient checks, output ranks 2–8.
+PASS: signed rotation/flux component of Paper 5 Appendix C, FL density restriction, sourced irrotational curvature identity, symbolic Bianchi I Hamiltonian propagation and electric Weyl residual.
+PASS: 15 homogeneous axisymmetric Bianchi I initial states, including exact flat FL control.
+Manufactured jets are pointwise identities, NOT evolved Einstein-Liouville solutions. No general constraint propagation or transverse stability proved.
+Maximum absolute numerical residuals:
+Bianchi Hamiltonian: 1.74800495e-16
+Bianchi angular pressure: 3.40266010e-15
+Bianchi odd dipole: 4.12132351e-17
+Bianchi odd octopole: 2.48439846e-17
+Bianchi q identity: 2.22044605e-16
+Bianchi shear law: 2.31978501e-18
+Bianchi spatial tracefree Gauss: 3.04931861e-19
+FL flat H recovery: 0.00000000e+00
+FL flat q recovery: 0.00000000e+00
+FL shear and Weyl recovery: 0.00000000e+00
+M symmetry: 3.17129135e-17
+P trace: 7.21644966e-16
+R trace: 6.14200531e-16
+U trace: 6.93889390e-16
+dipole: 2.15105711e-16
+gradient mean: 2.40455713e-17
+isotropic angular shear generation: 1.30104261e-17
+monopole: 4.44089210e-16
+normalisation: 0.00000000e+00
+normalised monopole: 5.09236208e-16
+photon momentum: 2.15756232e-16
+quadrupole: 2.77555756e-16
+weak shear bilinear: 1.94289029e-16

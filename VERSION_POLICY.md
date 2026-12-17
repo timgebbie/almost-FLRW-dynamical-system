@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v0.5.1 documentation patch on accepted v0.5.0 checkpoint; policy retained; not a stable release
+**Status:** v0.6.0 accepted Stage D1 checkpoint; policy retained; not a stable release
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almostFLRW-dynamical-system`)
-**Version identifier:** `0.5.1`
+**Version identifier:** `0.6.0`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -174,7 +174,8 @@ Populate the following table only with project-supported evidence.
 | 0.3.3 | P1 panel and repository template | Local v0.3.3 archive and remote main | Accepted development checkpoint | ffcddf583b693a101008f30d5e99bbd5b5a804d0; no tag | P1 rerun; P2 pilot |
 | 0.4.0 | P2 scale-aware reconstruction and histories | Accepted v0.4.0 evidence and main integration | Accepted development checkpoint | 35c1ed2b28b91acf399896a6da3b9871b2d5a519; no tag | 120 directional cases and P1 regression |
 | 0.5.0 | Signed near-flatness | Certified finite domain and sensitivity, F3 | Accepted development checkpoint | f5b55af11db3a227b2be776304c531902a86e010; no tag | 72 directional cases, two systems each, P1/P2 regressions |
-| 0.5.1 | Deceleration definition; late-time TFG research direction | Maintainer-requested README and plan amendment | Documentation patch | No tag | Numerical kernel, outputs and figures unchanged |
+| 0.5.1 | Deceleration definition; late-time TFG research direction | Maintainer-requested README and plan amendment | Accepted documentation patch | ea0ef2d5752d23b9b964134c9d721835219b9024; no tag | Numerical kernel, outputs and figures unchanged |
+| 0.6.0 | D1 transverse state and constraint contract | Sourced curvature identity, angular and homogeneous data checks | Accepted development checkpoint | Accepted for main; no tag | 12 angular jets, 21 exact zonal coefficients, symbolic residual identities, 15 initial states, FL regressions |
 
 For every established historical milestone, record:
 
@@ -585,15 +586,15 @@ Each milestone or development gate should conclude with the following record.
 
 ### Current situation
 
-Accepted v0.5.0 numerical checkpoint is on main. v0.5.1 implements the maintainer-requested late-time planning amendment.
+v0.6.0 D1 is accepted for main integration; no new transverse trajectory.
 
 ### Future situation
 
-Stage D exact transverse state, constraints and conditional margin propagation; Stage E scale closure; Stage F late-time acceleration via a physically identified trace-free effective branch.
+Stage D2 homogeneous exact transverse trajectories, D3 regional hypothesis propagation; Stage E scale closure; Stage F late-time acceleration via an identifiable trace-free effective branch.
 
 ### Evidence accepted
 
-Accepted v0.3.0 plan, v0.3.3 development baseline and v0.4.0 P2 numerical checkpoint. v0.5.0 results accepted; no stable release evidence.
+Accepted v0.3.0 plan, v0.3.3 development baseline and v0.4.0 P2 numerical checkpoint. v0.5.0 results and v0.5.1 documentation accepted; v0.6.0 D1 accepted. No stable release evidence.
 
 ### Unresolved issues
 
@@ -601,11 +602,11 @@ General closed/contracting-sector dynamics, licensing and public distribution; t
 
 ### Decision required
 
-Review the Stage D state/constraint contract as the next numerical and mathematical milestone. Late-time non-null source implementation requires a separate scientific decision. Approve any stable tag or release separately.
+Integrate accepted D1 and open D2. Late-time non-null source implementation requires a separate scientific decision. Approve any stable tag or release separately.
 
 ### Next gate
 
-Deliver the Stage D state/constraint contract; stable release separately gated.
+Integrate accepted D1; deliver D2 restricted homogeneous dynamics and verification; stable release separately gated.
 
 No stage is considered complete merely because a planned version identifier appears in a file.
 

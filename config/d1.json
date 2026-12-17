@@ -1,0 +1,16 @@
+{
+  "angular_seed": 5146,
+  "angular_cases": 12,
+  "gauss_legendre_nodes": 16,
+  "azimuth_nodes": 40,
+  "maximum_shear_rank_checked": 8,
+  "angular_polynomial_scale": 0.035,
+  "gradient_polynomial_scale": 0.08,
+  "jet_scale": 0.12,
+  "absolute_residual_gate": 2e-12,
+  "initial_shear_over_reference_H": [-0.01, -0.001, 0.0, 0.001, 0.01],
+  "initial_quadrupole_legendre_amplitude": [-0.02, 0.0, 0.02],
+  "kappa": 1.0,
+  "reference_H": 1.0,
+  "interpretation": "Deterministic manufactured angular jets test local identities, not Einstein-Liouville solutions. Bianchi I initial data are homogeneous, reflection-symmetric and constraint-compatible. No time integration or observational fit."
+}

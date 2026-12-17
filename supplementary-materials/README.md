@@ -1,6 +1,6 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.5.1 · 17 December 2026 · late-time acceleration planning amendment. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. Transverse and scale dynamics remain research directions.
+**Edition:** v0.6.0 · 17 December 2026 · Stage D1 accepted checkpoint. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; transverse evolution and scale dynamics remain open.
 
 ## 1. Scope
 
@@ -22,7 +22,7 @@ Three frozen source PDFs are supplied in the private archive’s `source/`; thei
 
 The preprint is included unchanged as a working research source, not treated as independently certified. Its conditional results are to be used with their hypotheses and checked at the relevant future stage. In particular, its App. C identifies a signed Weyl-divergence correction to MGE Eq. (16), and App. A identifies radiation shear-coefficient corrections; do not silently copy the older printed expressions into a new exact implementation or describe these as published errata. Audit the convention translation and derivations before using them. This is not a revision of the preprint itself.
 
-Use the physical dust congruence in the conserved dust–photon branch, signature $(-+++)$, $H=\Theta/3$, $c=1$, and $\kappa=8\pi G$. The FLRW baseline sets $\kappa=1$; restore it explicitly in density-gradient diagnostics in Stage D. Distinguish MGE's expansion, shear, rotation, Weyl and projected-derivative conventions, GE's curvature sign and normalisation, and the preprint's physical brightness moments. Record a short equation/convention crosswalk during Stage A, not a separate governance exercise.
+Use the physical dust congruence in the conserved dust–photon branch, signature $(-+++)$, $H=\Theta/3$, $c=1$, and $\kappa=8\pi G$. The FLRW baseline sets $\kappa=1$; restore it explicitly in density-gradient diagnostics in Stage D. Distinguish MGE's expansion, shear, rotation, Weyl and projected-derivative conventions, GE's curvature sign and normalisation, and the preprint's physical brightness moments. The [D1 crosswalk](STAGE-D-CONTRACT.md#3-constraints-and-source-crosswalk) records the source signs, projection coefficients and verification limits.
 
 The three supplied scientific source versions remain frozen. Dunsby et al. is a visual reference only.
 
@@ -293,6 +293,18 @@ $$
 $$
 The signed expression is valid only where the Friedmann denominator is positive. The v0.5.0 signed reference and numerical validation certify this domain over the finite interval; see Sec. 6.5. Negative $\Omega_k$ denotes positively curved geometry. The nonnegative P1/P2 simplex remains unchanged. The signed companion figure isolates curvature sensitivity before Stage D attempts coupled geometric smallness.
 
+### 4.7 Stage D1: exact transverse state and consistency contract
+
+The [Stage D1 contract](STAGE-D-CONTRACT.md) specifies the geodesic dust-frame Einstein–Liouville variables, evolution and constraints with the Paper 5 source corrections; its exact curvature equation supplies the irrotational extension of Sec. 4.6,
+
+$$
+\mathcal K'=2q\mathcal K+\frac{\sigma^{ab} S_{ab}^{(3)}+\kappa\,D^a q_a}{3H^3}.
+$$
+
+The additional terms couple the scalar-curvature budget to transverse geometry and flux gradients. With the Paper 5 hypotheses already controlled, the shear source is second order and the flux divergence can be first order; their propagation cannot be inferred from the FL curvature equation. The contract also states fractional gradient propagation, independent redshift and inverse/absorption budgets, and their limitations.
+
+The first exact invariant test proposed is spatially flat homogeneous axisymmetric Bianchi I, with reflection-symmetric free photons represented by the conserved Killing momenta rather than a finite multipole truncation. Twelve manufactured angular jets, 21 rational zonal shear tests, symbolic curvature and Hamiltonian/electric-Weyl identities and fifteen homogeneous initial states pass. See [D1 report](../diagnostics/D1-checks.txt). No transverse integration is claimed. D2 will check the exact kinetic quadrature and constrained evolution; D3 retains the general regional problem.
+
 ## 5. P1 first-principles figure
 
 ![F1: exact FLRW invariant geometry and trajectories](../figures/FLRW-baseline-panel.png)
@@ -461,6 +473,7 @@ Run from the extracted project root with Python 3.12 (tested 3.12.16):
     python tests/check_flrw.py
     python tests/check_p2.py
     python tests/check_near_flat.py
+    python tests/check_transverse.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -471,4 +484,4 @@ Tested NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0, Matplotlib 3.10.8. The scripts f
 
 ## 8. Continuity
 
-The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and GE Eq. (2.2) for the Gauss constraint; the GE single-fluid equations (2.7), (2.10)–(2.13) are checked under the stated sign translation. The analytic trajectories do not demonstrate stability of the full system. P2 finite-interval validation and dimensional reconstruction are accepted. The signed near-flatness control is accepted. Exact transverse dynamics, the covariant scale-flow problem and an independently motivated late-time trace-free source remain future work. See [NEXT.md](../NEXT.md).
+The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and GE Eq. (2.2) for the Gauss constraint; the GE single-fluid equations (2.7), (2.10)–(2.13) are checked under the stated sign translation. The analytic trajectories do not demonstrate stability of the full system. P2 finite-interval validation and dimensional reconstruction are accepted. The signed near-flatness control is accepted. D1 exact transverse formulation and initial consistency checks are accepted. Restricted transverse trajectories, regional propagation, scale-flow and an independently motivated late-time trace-free source remain future work. See [NEXT.md](../NEXT.md).

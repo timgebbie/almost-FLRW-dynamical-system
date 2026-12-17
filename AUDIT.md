@@ -1,3 +1,24 @@
+# Stage D1 audit — v0.6.0 accepted checkpoint
+
+**Date:** 17 December 2026. Accepted baseline: private main v0.5.1, commit `ea0ef2d5752d23b9b964134c9d721835219b9024`. The maintainer accepted the late-time acceleration planning patch and requested continuation. The maintainer accepted v0.6.0 D1 and authorised main integration and D2 continuation.
+
+| Area | Finding |
+|---|---|
+| Scope | Exact geodesic physical dust-frame Einstein–Liouville state/constraint contract; fixed constant Lambda (matched GR/conserved TFG). Distinguish geometrical and angular-distribution targets, local and fitted q. No general PDE solver. |
+| Sources | All three frozen source fingerprints pass. MGE printed Eq. (89) quadrupole shear coefficient and Eq. (90) lower-rank sign inspected, compared with Paper 5 App. A; rotation/flux sign component of App. C checked. General Weyl terms transcribed from MGE in stated convention, not all independently rederived. |
+| Regional geometry | Derived and symbolically checked exact sourced irrotational scalar-curvature law, reducing to previous signed FL control when sources vanish. Conditional order estimates require Paper 5 budgets; no proof those budgets propagate. |
+| Angular consistency | 12 positive manufactured nonaxisymmetric jets; primitive brightness differentiation versus normalised moments and conservation. Maximum monopole 4.45e-16, dipole 2.16e-16, quadrupole 2.78e-16. Weak shear bilinear and matrix/Schur checks pass. Min m=0.329533, c0=0.329473, delta=0.329448, measured min singular M=0.530323. No spatial regional or time evolution inferred from constructed jets. |
+| Coefficients | 21 exact rational zonal shear projections for output ranks 2–8 and three input ranks. Agreement with App. A, not a full independent proof at arbitrary tensor rank. |
+| Restricted transverse sector | Axisymmetric Bianchi I with positive even photons and exact proposed angular closure from spatial Killing momenta. Hamiltonian derivative and electric-Weyl residual symbolically verified on the constraint; 15 initial states with max Hamiltonian residual 1.75e-16, trace-free Gauss residual 3.05e-19 and direct angular pressure error 3.41e-15. No time integration or kinetic closure convergence tested yet. |
+| Previous baseline | All accepted P1/P2/signed code, configurations, histories, data, figures and preprint source unchanged. P1 check header updated; numerical values unchanged. |
+| Reproduction | Independent fresh copy, pinned environment: reran P1, P2, near-flat, D1 and all figure scripts. All reports, CSVs, PNGs, F2/F3 PDFs reproduced byte-for-byte. Prior P1 PDFs preserved rather than regenerate timestamp metadata. Relative Markdown links checked and ZIP hashes independently verified. |
+| Configuration | Deterministic seed, angular quadrature, amplitudes, rational rank range and absolute gate in config/d1.json; no tuning to observational data. Curated snapshot excludes frozen source PDFs; private bundle includes them. |
+| Status | D1 accepted for main integration. D2 exact restricted transverse integration next; D3 regional derivative and constraint propagation; Stage E scale flow and Stage F late-time trace-free branch remain future. No tag or stable release. Earlier APS P1 preprint retained; REVTeX not locally available. |
+
+[D1 contract](supplementary-materials/STAGE-D-CONTRACT.md) · [D1 report](diagnostics/D1-checks.txt) · [Angular cases](diagnostics/D1-angular.csv) · [Initial states](diagnostics/D1-initial-states.csv) · [NEXT](NEXT.md).
+
+---
+
 # Documentation amendment audit — v0.5.1
 
 **Date:** 17 December 2026. Accepted v0.5.0 integrated on private main at `f5b55af11db3a227b2be776304c531902a86e010`. This patch implements the maintainer's explicit requests to define q under F2 and incorporate late-time acceleration via the trace-free research programme. It does not advance the numerical model.

@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v0.5.1 · late-time acceleration planning amendment · 17 December 2026**
+**Tim Gebbie · University of Cape Town · v0.6.0 · Stage D1 accepted checkpoint · 17 December 2026**
 
 Exact $1+3$ covariant Einstein–matter dynamics, the FLRW invariant subset and the problem of nonlinear departures from FLRW.
 
@@ -18,7 +18,7 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 ## Current situation
 
-P1 establishes the exact expanding flat/open FLRW density flow for separately conserved pressureless matter, isotropic radiation and a constant cosmological constant. The mathematical kernel, symbolic checks, short numerical comparison and visual panel are implemented. P2 now verifies the expanding flat/open sector over $-12\le N\le6$ using two independent ODE systems, fifteen histories and four solver/tolerance configurations. All 120 directional cases meet the declared numerical gates. P2 was accepted and integrated on main at [35c1ed2](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/35c1ed2b28b91acf399896a6da3b9871b2d5a519). The accepted [v0.5.0 checkpoint](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/f5b55af11db3a227b2be776304c531902a86e010) extends this baseline to a signed near-flat family on the same finite interval. v0.5.1 clarifies the deceleration diagnostic and identifies late-time acceleration as a future trace-free-gravity research direction. No stable release or transverse stability claim is implied. The [audit](AUDIT.md) retains the earlier pilot and records the improved scale-relative reconstruction.
+P1 establishes the exact expanding flat/open FLRW density flow for separately conserved pressureless matter, isotropic radiation and a constant cosmological constant. The mathematical kernel, symbolic checks, short numerical comparison and visual panel are implemented. P2 now verifies the expanding flat/open sector over $-12\le N\le6$ using two independent ODE systems, fifteen histories and four solver/tolerance configurations. All 120 directional cases meet the declared numerical gates. P2 was accepted and integrated on main at [35c1ed2](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/35c1ed2b28b91acf399896a6da3b9871b2d5a519). The accepted [v0.5.0 checkpoint](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/f5b55af11db3a227b2be776304c531902a86e010) extends this baseline to a signed near-flat family on the same finite interval. v0.5.1 clarifies the deceleration diagnostic and identifies the future trace-free-gravity direction. It is accepted at [ea0ef2d](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/ea0ef2d5752d23b9b964134c9d721835219b9024). The accepted Stage D1 checkpoint establishes the exact transverse equation and constraint contract with initial consistency checks. No stable release or transverse stability claim is implied. The [audit](AUDIT.md) retains the earlier pilot and records the improved scale-relative reconstruction.
 
 ## F1 — FLRW from first principles
 
@@ -72,9 +72,24 @@ At $\delta=\pm0.002$ the peak $|\Omega_k|$ is approximately $0.0026$, about 30% 
 
 The exact equations are the starting point. The equilibrium spectra describe dynamics **within** the FLRW invariant subset; they establish no stability result for the transverse, inhomogeneous problem. The conditional nonlinear almost-EGS results of Paper 5 motivate geometric control through the radiation hierarchy, subject to regional derivative, redshift and regularity conditions. Their propagation is an open problem. Spatial near-flatness is a separate empirical condition within FLRW: the exact curvature flow is normal to the flat face, while the almost-EGS bounds concern departures from FLRW geometry. The supplement distinguishes these two smallness budgets.
 
+## Stage D1 — Beyond the FL invariant subset
+
+The [exact transverse contract](supplementary-materials/STAGE-D-CONTRACT.md) specifies the physical dust congruence, full collisionless angular state, exact evolution and constraints, Paper 5 derivative/inverse budgets and the distinction between geometric and distribution isotropy. It records the source sign and shear coefficient corrections, with direct angular and symbolic checks. A homogeneous, axisymmetric Bianchi I sector is proposed as the first exact dynamical test; no multipole truncation is needed.
+
+For geodesic irrotational dust, let $R^{(3)}$ and $S_{ab}^{(3)}$ be the scalar and trace-free intrinsic spatial Ricci curvature, and $\mathcal K=-R^{(3)}/(6H^2)$. The local exact evolution is
+
+$$
+\mathcal K'=2q\mathcal K+
+\frac{\sigma^{ab}S_{ab}^{(3)}+\kappa\,D^a q_a}{3H^3}.
+$$
+
+Here prime denotes expansion time along a dust worldline and $q_a$ is the radiation flux, distinct from scalar deceleration $q$. The FL equation is recovered when the two sources vanish. This exhibits the coupling of the independent scalar-curvature budget to shear and radiation transport beyond FLRW; it is not a general smallness propagation theorem.
+
+Twelve manufactured angular jets, 21 rational shear coefficient projections, symbolic curvature and restricted Gauss/Weyl identities, and 15 constraint-compatible homogeneous initial states pass. The maximum direct angular pressure check error is $3.41\times10^{-15}$. [Check report](diagnostics/D1-checks.txt) · [Angular evidence](diagnostics/D1-angular.csv) · [Initial states](diagnostics/D1-initial-states.csv). No new trajectory figure is claimed until time evolution is performed.
+
 ## Future situation
 
-The signed near-flatness control is complete for the stated family and accepted in v0.5.0. Stage D formulates exact transverse dynamics; the first deliverable is a convention-audited state and constraint contract, not an arbitrary finite-dimensional closure. No transverse stability result has yet been obtained. A longer-term question is whether a coarse-grained almost-FLRW theory can be derived between the resolved nonlinear classical equations (UV) and an effective FLRW limit (IR). This is a separate scale-flow and closure problem, not a consequence of the FLRW phase portrait.
+The signed near-flatness control is complete for the stated family and accepted in v0.5.0. D1 formulates the exact transverse state and constraints. D2 will integrate a restricted homogeneous, irrotational Bianchi I system with direct collisionless brightness quadrature and raw constraint diagnostics. This will be an exact invariant-sector benchmark, not a proof of inhomogeneous transverse stability. A longer-term question is whether a coarse-grained almost-FLRW theory can be derived between the resolved nonlinear classical equations (UV) and an effective FLRW limit (IR). This is a separate scale-flow and closure problem, not a consequence of the FLRW phase portrait.
 
 ### Late-time acceleration and trace-free gravity
 
@@ -103,6 +118,7 @@ From the extracted root, Python 3.12:
     python tests/check_flrw.py
     python tests/check_p2.py
     python tests/check_near_flat.py
+    python tests/check_transverse.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -120,6 +136,7 @@ See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 | v0.3.3 | Combined F1, consolidated supplement and repository structure | Accepted development baseline; no Git tag or release |
 | v0.4.0 | P2 long-interval validation, scale-aware reconstruction and F2 | Accepted development checkpoint on main |
 | v0.5.0 | Signed near-flatness, certified domain, sensitivity and F3 | Accepted development checkpoint on main |
-| v0.5.1 | Clarify q and plan late-time trace-free-gravity investigation | Documentation patch; numerical baseline unchanged |
+| v0.5.1 | Clarify q and plan late-time trace-free-gravity investigation | Accepted documentation patch on main |
+| v0.6.0 | D1 exact transverse contract, sourced curvature law, initial checks | Accepted development checkpoint; no tag |
 
 [Change log](CHANGELOG.md) · [Version policy](VERSION_POLICY.md). The maintainer authorised initial private repository population after the final project audit. No stable tag, release, licence or public distribution is implied.

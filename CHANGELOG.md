@@ -1,5 +1,12 @@
 # Change log
 
+## v0.6.0 — 17 December 2026 (Stage D1 accepted checkpoint)
+- Open D1 on accepted v0.5.1 main (ea0ef2d5752d23b9b964134c9d721835219b9024). Retain all FL equations, configurations, figures and numerical evidence.
+- Add exact covariant transverse state/constraint contract, audit MGE and Paper 5 sign/coefficient conventions, document ordered gradient and redshift dependencies.
+- Derive and symbolically verify the sourced irrotational spatial-curvature law reducing to the FL signed control.
+- Check 12 manufactured angular jets, 21 exact zonal shear coefficients, rotation-flux component and restricted Hamiltonian/electric-Weyl identities. Select exact axisymmetric Bianchi I photon sector; verify 15 homogeneous initial conditions.
+- D2 time integration with exact full angular quadrature remains next. No general transverse stability, regional absorption propagation, or non-null trace-free result. Maintainer accepted D1; integrate on main; no tag.
+
 ## v0.5.1 — 17 December 2026 (documentation patch)
 - Add the definition and interpretation of the deceleration parameter below F2, including the present value and future limit of the Planck-projected reference.
 - Integrate accepted v0.5.0 at f5b55af11db3a227b2be776304c531902a86e010.

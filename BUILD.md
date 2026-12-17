@@ -6,12 +6,14 @@ Tested using Python 3.12.16 with pinned direct dependencies.
     python tests/check_flrw.py
     python tests/check_p2.py
     python tests/check_near_flat.py
+    python tests/check_transverse.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
     python scripts/make_near_flat.py
 
 Expected outputs:
+- diagnostics/D1-{checks.txt,angular.csv,initial-states.csv}: equation projection, symbolic consistency and homogeneous initial-data checks (no trajectory integration).
 - diagnostics/near-flat-{checks.txt,cases.csv,summary.csv,models.csv,sensitivity.csv}: signed-domain, independent ODE and sensitivity evidence.
 - outputs/near-flat-histories.csv; figures/FLRW-near-flat-panel.{png,pdf}: nine signed/flat histories and F3.
 - diagnostics/P2-pilot.csv: frozen v0.3.3 exploratory comparison, not overwritten by P2.
