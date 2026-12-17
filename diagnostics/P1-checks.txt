@@ -1,0 +1,56 @@
+AlmostFLRW-DS v0.3.3 — P1 verification
+Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0; SymPy 1.14.0; Matplotlib 3.10.8
+PASS  Planck CMBR model: stamped density projection and photon-only equality z=5756.03.
+PASS  Constraint propagation: sum F = bar_n (sum x-1).
+PASS  Reduced 3-coordinate ODE agrees with four-component ODE.
+PASS  Curvature evolution Omega_k'=2q Omega_k.
+PASS  Face Omega_M=0 is invariant.
+PASS  Face Omega_R=0 is invariant.
+PASS  Face Omega_K=0 is invariant.
+PASS  Face Omega_D=0 is invariant.
+PASS  GE deceleration, gamma=1.
+PASS  GE fluid equation, gamma=1, Eq. (2.13).
+PASS  GE K' equation, gamma=1, K_GE=-Omega_k.
+PASS  GE Lambda equation, gamma=1.
+PASS  GE deceleration, gamma=4/3.
+PASS  GE fluid equation, gamma=4/3, Eq. (2.13).
+PASS  GE K' equation, gamma=4/3, K_GE=-Omega_k.
+PASS  GE Lambda equation, gamma=4/3.
+PASS  M equilibrium: reduced Jacobian eigenvalues [-1, 1, 3].
+PASS  R equilibrium: reduced Jacobian eigenvalues [1, 2, 4].
+PASS  K equilibrium: reduced Jacobian eigenvalues [-2, -1, 2].
+PASS  D equilibrium: reduced Jacobian eigenvalues [-4, -3, -2].
+PASS  q'=-Var_x(n)/2 on simplex.
+PASS  Directed edge M -> K: endpoints and support.
+PASS  Directed edge M -> D: endpoints and support.
+PASS  Directed edge R -> M: endpoints and support.
+PASS  Directed edge R -> K: endpoints and support.
+PASS  Directed edge R -> D: endpoints and support.
+PASS  Directed edge K -> D: endpoints and support.
+PASS  Exact solution: support, simplex nonnegativity and monotonic q.
+PASS  Exact solution: support, simplex nonnegativity and monotonic q.
+PASS  Exact solution: support, simplex nonnegativity and monotonic q.
+PASS  Exact solution: support, simplex nonnegativity and monotonic q.
+PASS  Exact solution: support, simplex nonnegativity and monotonic q.
+PASS  Exact solution: support, simplex nonnegativity and monotonic q.
+PASS  Exact solution: support, simplex nonnegativity and monotonic q.
+PASS  Exact solution: support, simplex nonnegativity and monotonic q.
+PASS  Exact solution: support, simplex nonnegativity and monotonic q.
+PASS  Exact solution: support, simplex nonnegativity and monotonic q.
+PASS  Exact solution: support, simplex nonnegativity and monotonic q.
+PASS  Exact solution: support, simplex nonnegativity and monotonic q.
+PASS  Exact solution: support, simplex nonnegativity and monotonic q.
+PASS  Exact solution: support, simplex nonnegativity and monotonic q.
+PASS  Exact solution: support, simplex nonnegativity and monotonic q.
+PASS  Exact reference error: simplex 3.66e-15, RHS cross-check 7.33e-15, FD derivative 3.25e-10.
+PASS  Log-sum-exp remains finite and preserves zero curvature over extreme N.
+PASS  Reject invalid initial states rather than silently renormalising.
+PASS  q at the four equilibria.
+PASS  flat      N=0->-3: raw solver max |dx|=2.17e-11, constraint=6.66e-16, relative H=9.34e-12.
+PASS  flat      N=0->+3: raw solver max |dx|=1.85e-11, constraint=2.22e-16, relative H=1.32e-11.
+PASS  open      N=0->-3: raw solver max |dx|=2.18e-11, constraint=8.88e-16, relative H=8.01e-12.
+PASS  open      N=0->+3: raw solver max |dx|=2.13e-11, constraint=4.44e-16, relative H=1.08e-11.
+PASS  curvature N=0->-3: raw solver max |dx|=2.33e-12, constraint=6.66e-16, relative H=1.74e-11.
+PASS  curvature N=0->+3: raw solver max |dx|=9.29e-12, constraint=6.66e-16, relative H=6.05e-12.
+SUMMARY: max density error 2.184e-11; max constraint drift 8.882e-16; max relative H error 1.739e-11.
+P1 checks passed. Full interval, solver/tolerance convergence and dimensional Friedmann reconstruction remain P2.

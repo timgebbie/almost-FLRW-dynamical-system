@@ -1,0 +1,22 @@
+# Configuration policy — v0.3.3
+
+Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
+
+| Controlled item | Authoritative path |
+|---|---|
+| Version and scientific scope | VERSION; PROJECT-PLAN.md |
+| Exact equations, order, domain | functions/flrw.py; supplementary-materials/README.md |
+| Illustrative initial states, sampled N range, solver settings | config/p1.json |
+| Runtime dependencies | requirements.txt; diagnostics/P1-checks.txt |
+| Verification and outputs | tests/check_flrw.py; diagnostics/; outputs/ |
+| Camera, colours, arrows and layout | scripts/explore_flrw.py; scripts/make_panel.py |
+| Reproduced scientific figure | figures/FLRW-baseline-panel.{png,pdf} |
+| Preprint source and artefact provenance | preprint/ |
+| Frozen source fingerprints | source/SHA256SUMS |
+| Snapshot integrity | FILE-MANIFEST-SHA256.txt |
+
+The density order is always m,r,k,Lambda; N=ln(a/a0), with N0=0. The dilution exponents are a mathematical constant, not a tunable parameter. The flat setting agrees with the CMBR repository’s stamped Planck-normalised photon-only model; open settings are illustrative. The background is not a new cosmological fit. The portrait and smoke-test inputs are now read from config/p1.json. The camera and figure text remain in the plotting scripts; captions must be checked whenever these inputs change. Do not clip or project numerical densities to conceal drift.
+
+Changes to equations, conventions, parameter defaults or solver tolerances require a comparison with the preceding result and an explicit record in the changelog. Preserve prior accepted snapshots. Run the checks and regenerate designated figures/data after each affected change; mathematical failures are recorded, not suppressed. Numerical comparisons are tolerance based; byte-level figure equality across renderers/platforms is not guaranteed. Manifest fingerprints identify the delivered files, not universal reproducibility of binary renderings.
+
+The repository template excludes frozen PDFs; the private archive retains and verifies them. Do not change repository visibility, licence, tags or distribute source PDFs without authorisation. See VERSION_POLICY.md.

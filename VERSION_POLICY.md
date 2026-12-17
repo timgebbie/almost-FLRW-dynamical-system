@@ -1,0 +1,631 @@
+# Version and Release Policy
+
+**Status:** Initial v0.3.3 development policy; not a stable release
+**Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
+**Release tags:** `vMAJOR.MINOR.PATCH`  
+**Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
+**Project:** AlmostFLRW-DS (`timgebbie/almostFLRW-dynamical-system`)
+**Version identifier:** `0.3.3`
+**Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
+
+---
+
+## 1. Purpose and scope
+
+This document establishes a consistent policy for managing the development, validation, versioning, and release of a research or software repository.
+
+Its objectives are to:
+
+1. Maintain a verifiable history of repository development.
+2. Distinguish development snapshots, release candidates, and accepted releases.
+3. Preserve the provenance of source code, data, computational outputs, and associated documentation.
+4. Govern development branches, integration, and release approval.
+5. Establish explicit validation and reproducibility requirements.
+6. Prevent unsupported claims about historical versions, numerical results, or scientific conclusions.
+7. Maintain traceability between repository releases and associated external deliverables.
+
+**Core principle:** A version identifier does not establish that a release exists, that validation has been completed, or that its contents have been accepted.
+
+The existence of a version string, directory, commit message, or release plan must never be treated as sufficient evidence of an accepted release.
+
+This policy does not itself authorise repository modifications, merges, tagging, publication, or changes to established results.
+
+### 1.1 Project-specific application
+
+The root `VERSION` tracks both the local project bundle and the proposed repository baseline. Source papers and eventual supplementary or manuscript revisions retain independent identities. The maintainer authorised initial population following the final project audit; use `main` and short-lived topic branches as needed. Apply gates proportionately to the declared scientific milestone: the first repository checkpoint preserves the P1 baseline, not a completed almost-FLRW stability proof. The local ZIP is not an accepted Git tag or release. Initial population was authorised for the development checkpoint; licensing, public dissemination and tagging require separate approval.
+
+## 2. Version conventions
+
+The repository follows Semantic Versioning using the form:
+
+`MAJOR.MINOR.PATCH`
+
+Accepted Git release tags use the prefix `v`.
+
+Where applicable, a `VERSION` file and machine-readable release metadata may use the same version without the leading `v`.
+
+### 2.1 Major versions
+
+Increment `MAJOR` when a change establishes a materially different accepted baseline.
+
+Examples include:
+
+- Fundamental changes in scientific or functional scope.
+- Incompatible interfaces, architectures, or data contracts.
+- Replacement of core assumptions or modelling frameworks.
+- Substantial restructuring that requires a new reproducibility baseline.
+- Integration of independently developed components where the combined release establishes a new accepted baseline.
+
+A major version requires explicit acceptance and sufficient evidence to reconstruct both the previous and new baselines.
+
+### 2.2 Minor versions
+
+Increment `MINOR` for separately reviewable extensions that remain compatible with the established major-version baseline.
+
+Examples include:
+
+- New validated features or capabilities.
+- Additional computational methods or experiments.
+- New analysis or reporting workflows.
+- Compatible interfaces or documented functionality.
+- Substantial validation or integration improvements that warrant a distinct release.
+
+A minor version must have a clearly defined scope, reproducible evidence where applicable, and acceptance criteria.
+
+### 2.3 Patch versions
+
+Increment `PATCH` for corrections that do not intentionally introduce a new scientific claim, materially change an established design, or break supported interfaces.
+
+Examples include:
+
+- Bug fixes.
+- Documentation corrections.
+- Numerical stability improvements.
+- Compatibility repairs.
+- Minor refactoring.
+- Corrections to packaging or release metadata.
+
+**A patch is not automatically scientifically or computationally insignificant.**
+
+Where a patch changes numerical outputs, reported evidence, or observable behaviour, those changes must be explicitly identified and validated.
+
+A correction that materially changes the accepted scientific or functional baseline may require a minor or major release instead.
+
+### 2.4 Release candidates
+
+Pre-release identifiers use the form:
+
+`MAJOR.MINOR.PATCH-rc.N`
+
+A release candidate represents a version submitted for evaluation.
+
+It does not imply that:
+
+- All tests have passed.
+- Scientific or computational results have been accepted.
+- Source provenance has been verified.
+- Integration is complete.
+- A stable release tag exists.
+
+Release candidates may be superseded without being promoted to stable releases.
+
+### 2.5 Documentation-only amendments
+
+Documentation and planning changes may be committed independently of a scientific or functional release.
+
+Such amendments must:
+
+- Be recorded in the commit history.
+- Preserve existing accepted results and artifacts.
+- Update affected integrity metadata where applicable.
+- Avoid changing scientific or functional version identifiers without justification.
+- Avoid creating unnecessary or retrospective release tags.
+
+Documentation updates do not automatically promote development work to accepted release status.
+
+## 3. Distinct version identities
+
+The following identifiers must be distinguished wherever they exist:
+
+| Identifier | Meaning |
+|---|---|
+| Repository version | Version of the accepted repository package |
+| Component version | Version of an individual module or workflow |
+| Development snapshot | Identifiable work-in-progress source state |
+| Release candidate | Candidate submitted for validation |
+| Git commit SHA | Exact source revision |
+| Git release tag | Named reference to an accepted or explicitly designated version |
+| Data version or fingerprint | Identity of the input dataset or source |
+| Experiment or report identifier | Identity of a particular computational result |
+| Documentation version | Revision of associated documents |
+| Manuscript or external deliverable version | Independent version of a related publication or artifact |
+
+These identifiers are not interchangeable.
+
+A component version, manuscript revision, file name, or commit message is not evidence that a corresponding repository release exists.
+
+Existing identifiers must be preserved in historical records unless a separately approved migration establishes a replacement.
+
+## 4. Historical version ledger
+
+A historical ledger must distinguish verified releases from reconstructed milestones, development candidates, and future proposals.
+
+### 4.1 Evidence status definitions
+
+- **Verified release:** An actual release or tag supported by repository history and its acceptance evidence.
+- **Source-evidenced:** A version or milestone recorded in available source files or release metadata but not yet independently verified.
+- **Commit-message-evidenced:** A milestone named by a commit message without sufficient evidence to establish its contents or release status.
+- **Candidate:** A development or release-candidate milestone pending acceptance.
+- **Historical placeholder:** A possible milestone requiring reconstruction; no release is asserted.
+- **Proposed:** A planned future milestone not yet implemented or accepted.
+- **Unverified:** An assertion for which the available evidence remains insufficient.
+
+### 4.2 Version ledger template
+
+Populate the following table only with project-supported evidence.
+
+| Version / stage | Scope or milestone | Evidence source | Status | Commit / tag | Verification |
+|---|---|---|---|---|---|
+| 0.1.0 | Initial proposal and two references | Local v0.1.0 archive | Source-evidenced | None asserted | Planning |
+| 0.2.0 | Refined plan, Paper 5 added | Local v0.2.0 archive | Source-evidenced | None asserted | Planning |
+| 0.3.0 | Python-first plan and draft policy | Local v0.3.0 archive | Accepted planning baseline | None asserted | Planning review |
+| 0.3.1 | UV/IR future direction | Local v0.3.1 archive | Source-evidenced | None asserted | Documentation |
+| 0.3.2 | P1 first working portrait | Local v0.3.2 archive | Delivered; positively reviewed | None asserted | P1 checks |
+| 0.3.3 | P1 panel and repository template | Local v0.3.3 archive | Initial development checkpoint | None asserted | P1 rerun; P2 pilot and open limitations |
+
+For every established historical milestone, record:
+
+1. Exact version identifier.
+2. Date, where independently established.
+3. Full Git commit SHA, where available.
+4. Source of evidence.
+5. Functional or scientific contents.
+6. Validation and reproducibility evidence.
+7. Actual tag and release status.
+8. Known uncertainties or unresolved provenance issues.
+
+**Do not invent historical versions, release dates, or tags.**
+
+An uncertain milestone remains unverified until sufficient evidence exists.
+
+Do not rewrite repository history, move existing release tags, or create backdated releases to reconcile documentation with an assumed development history.
+
+## 5. Repository-history reconciliation
+
+Before accepting a reconstructed version history, examine the authenticated repository history and relevant historical artifacts.
+
+Recommended read-only Git inspection commands:
+
+    git status --short
+    git branch --show-current
+    git rev-parse HEAD
+    git log --all --date=short --format="%H %ad %d %s" --reverse
+    git tag --list --sort=version:refname
+    git log --all -- VERSION CHANGELOG.md README.md
+
+Where applicable, inspect relevant development branches without modifying them:
+
+    git rev-parse <branch-ref>
+    git merge-base <base-ref> <branch-ref>
+    git diff --name-status <base-ref>...<branch-ref>
+    git show <branch-ref>:VERSION
+
+Replace placeholders with actual branch references.
+
+A source archive without a `.git` directory provides evidence of the archived file tree but does not independently establish historical commits, branches, or tags.
+
+Historical reconstruction should reconcile, where available:
+
+- Git history and tag references.
+- Version files.
+- Changelogs and release notes.
+- Release metadata.
+- Archived distributions.
+- Integrity manifests.
+- Associated reports or publications.
+
+Read-only inspection must not silently become repository modification. Fetches, checkouts, rebases, merges, resets, tag creation, and other state-changing operations require the appropriate authorisation.
+
+**Acceptance:** A reconciled ledger with verified source identities, explicitly identified uncertainties, and no invented historical release claims.
+
+## 6. Branch governance and integration
+
+### 6.1 Branch responsibilities
+
+The default branch contains accepted repository content according to the project's governance rules.
+
+Development branches may contain:
+
+- Unfinished implementation.
+- Experimental methods.
+- Candidate functionality.
+- Unvalidated results.
+- Documentation under review.
+
+The existence of code on a branch does not mean it has been accepted into the repository baseline.
+
+Branch ownership and review responsibilities must be respected.
+
+### 6.2 Fixed-commit audits
+
+Technical audits must identify the exact source revision being reviewed.
+
+For each audit:
+
+1. Record the full commit SHA.
+2. Identify the comparison baseline.
+3. Inspect the relevant source changes.
+4. Examine the tests and validation evidence.
+5. Identify dependencies and input requirements.
+6. Separate implemented functionality from proposed work.
+7. Record missing evidence and unresolved issues.
+8. Preserve the audit findings.
+
+Where appropriate, read-only inspection may use Git object inspection or archives rather than a branch checkout or merge.
+
+### 6.3 Moving-branch rule
+
+If a development branch advances after an audit, the later revision must be compared against the audited SHA.
+
+Material changes require additional review.
+
+Validation of an earlier revision does not automatically apply to a later revision.
+
+### 6.4 Merge authorisation
+
+Integration requires:
+
+- Explicit approval from the relevant repository authority.
+- Review of the base-versus-feature changes.
+- Resolution of relevant conflicts.
+- Confirmation of dependencies and source identities.
+- Validation of the resulting integrated revision.
+- Alignment of applicable release metadata.
+
+A merge is not authorised merely because a branch contains apparently complete code or satisfactory documentation.
+
+### 6.5 No silent promotion
+
+Development candidates, experimental branches, and documentation commits must not silently become stable scientific or functional releases.
+
+An accepted release must refer to its validated integrated commit, not an unreviewed or superseded development revision.
+
+## 7. Development and release gates
+
+Projects may adopt an appropriate sequence of release stages. The following gates provide a general framework; they do not prescribe a particular version sequence.
+
+### Gate A — Baseline establishment
+
+Identify the current accepted reference baseline.
+
+Verify:
+
+- Source identity and commit SHA.
+- Available release metadata.
+- Input-data provenance.
+- Existing tests and validation records.
+- Reference outputs and artifacts.
+- Known limitations and unresolved issues.
+
+**Acceptance:** A documented, identifiable reference baseline.
+
+### Gate B — Scoped implementation
+
+Define and implement the proposed change.
+
+Record:
+
+- Scope and motivation.
+- Requirements and assumptions.
+- Changed methods or interfaces.
+- Affected components.
+- Compatibility requirements.
+- Expected and observed behaviour.
+- Required tests.
+- Known limitations.
+
+Preserve the existing accepted baseline as a comparator where relevant.
+
+**Acceptance:** A separately reviewable implementation with traceable source changes and tests.
+
+### Gate C — Independent validation
+
+Perform validation appropriate to the project, including as applicable:
+
+- Unit tests and integration tests.
+- Regression testing.
+- Numerical or mathematical correctness checks.
+- Verification of algorithms and assumptions.
+- Edge-case and failure-path testing.
+- Input and output consistency checks.
+- Sensitivity and robustness analysis.
+- Comparison against previous accepted results.
+- Independent review of consequential claims.
+
+Do not assume that a proposed correction achieves its intended result.
+
+Report observed outcomes, including negative results, failures, and limitations.
+
+**Acceptance:** Reviewable evidence that the implementation satisfies its declared criteria.
+
+### Gate D — Integration and reproducibility
+
+Validate the combined repository after approved integration.
+
+Include as applicable:
+
+- Cross-component consistency.
+- Fresh-clone or clean-environment execution.
+- Dependency and environment verification.
+- Data-access and provenance checks.
+- Build and distribution checks.
+- Integrity-manifest verification.
+- Reproduction of designated reference outputs.
+- Documentation and version alignment.
+- Security and disclosure review.
+- Removal of unnecessary duplication without altering accepted results silently.
+
+**Acceptance:** A reproducible, internally consistent package without unresolved release-blocking defects.
+
+### Gate E — Stable release
+
+Freeze the accepted source and evidence.
+
+Prepare:
+
+- Accepted source commit.
+- Final version identifier.
+- Versioned release metadata.
+- Release notes.
+- Verified integrity records.
+- Distribution package.
+- Reproduction instructions.
+- Accepted validation results.
+- Declared limitations.
+
+Create the stable release tag only after the required acceptance decision.
+
+**Acceptance:** An immutable, verifiable release corresponding to the accepted source revision.
+
+### Gate F — Downstream conformity
+
+Where the repository supports publications, reports, deployed systems, or other external deliverables, confirm that their claims and artifacts correspond to the accepted release.
+
+Downstream revisions may occur after the repository release, provided that their status is recorded accurately.
+
+Do not claim that an associated publication, report, or deployment has been updated before that update exists.
+
+**Acceptance:** Traceable alignment between accepted repository evidence and associated deliverables, or an explicitly recorded pending status.
+
+## 8. Reproducibility and evidence requirements
+
+Each accepted release must provide sufficient information to reconstruct its declared results or functionality, subject to documented access restrictions.
+
+### 8.1 Source provenance
+
+Record:
+
+- Full Git commit SHA.
+- Repository version and tag.
+- Source selection.
+- Relevant component versions.
+- Dependencies and environment.
+- Build or execution commands.
+
+### 8.2 Data and input provenance
+
+Where applicable, identify:
+
+- Data sources.
+- Data versions or cryptographic fingerprints.
+- Required configuration files.
+- Input selection and preprocessing.
+- Access restrictions.
+- Missing or unavailable inputs.
+
+Do not fabricate missing data, derived configurations, experiments, or validation outcomes.
+
+### 8.3 Computational evidence
+
+Where applicable, preserve:
+
+- Experiment configurations.
+- Random seeds and numerical settings.
+- Test commands and outcomes.
+- Reference results.
+- Failure accounting.
+- Output identifiers or hashes.
+- Known numerical limitations.
+
+Accepted historical results must not be silently overwritten.
+
+When a change affects established results, produce a documented comparison stating what changed, what did not change, and why.
+
+### 8.4 Distribution boundaries
+
+Distinguish, where relevant:
+
+- Source-only distributions.
+- Comprehensive local archives.
+- Private research data or restricted assets.
+- Public reproducibility packages.
+
+A private repository release does not by itself authorise public dissemination of restricted code, data, results, or third-party material.
+
+Distribution requires the appropriate permissions.
+
+## 9. Release metadata and integrity
+
+Where these files or their equivalents exist, maintain consistency among:
+
+- `VERSION`
+- `README.md`
+- `CHANGELOG.md`
+- `VERSION_POLICY.md`
+- Project and release metadata
+- Dependency and environment specifications
+- Integrity manifests
+- Reproduction instructions
+- Citation or publication metadata
+
+This list is illustrative, not a requirement to introduce unused files.
+
+### 9.1 Integrity manifests
+
+When integrity manifests are used:
+
+1. Generate fingerprints from the intended release source.
+2. Verify fingerprints against the corresponding artifacts.
+3. Preserve previous accepted manifests.
+4. Investigate unexpected mismatches.
+5. Avoid indiscriminate checksum replacement.
+6. Record intentional changes and their justification.
+
+### 9.2 Cross-platform integrity
+
+Where relevant, distinguish differences arising from:
+
+- Line-ending conventions.
+- File encoding.
+- Operating-system behaviour.
+- Executable permissions.
+- Dependency versions.
+- Build environments.
+
+A difference caused by platform representation should not automatically be classified as a scientific or functional source change.
+
+Conversely, unexpected integrity failures must not be suppressed merely to complete a release.
+
+Define a canonical hashing and checkout policy where cross-platform reproducibility is required.
+
+### 9.3 Immutable release records
+
+Once accepted, release tags and published artifacts must remain immutable.
+
+A later correction requires a new appropriately versioned release or a clearly identified correction mechanism.
+
+Do not silently replace artifacts associated with an accepted version.
+
+## 10. Tagging and release acceptance
+
+At each proposed stable milestone:
+
+1. Confirm the scope and version increment.
+2. Freeze the intended source revision.
+3. Record its full commit SHA.
+4. Verify all required development and validation gates.
+5. Confirm the evidence and provenance records.
+6. Verify the source distribution and integrity manifest.
+7. Align the applicable version and documentation files.
+8. Prepare release notes and a versioned archive.
+9. Obtain explicit release approval.
+10. Create the release tag and verify that it references the accepted commit.
+
+The release record must distinguish:
+
+- Proposed release.
+- Release candidate.
+- Accepted stable release.
+- Published or distributed release.
+
+These are separate statuses.
+
+An accepted tag must not be inferred solely from a version string or commit message.
+
+## 11. Associated documents and external deliverables
+
+Repository versions and external deliverable revisions remain independent.
+
+Where applicable, an accepted release record should identify:
+
+| Field | Required record |
+|---|---|
+| Repository version | Accepted version |
+| Git tag | Actual release tag |
+| Commit SHA | Full immutable source identifier |
+| Reference baseline | Previous accepted baseline |
+| Scope of change | Functional or scientific changes |
+| Verification evidence | Tests, audits, and reproduction records |
+| Output identity | Report, artifact, or result identifiers |
+| External deliverable | Publication, documentation, or deployment revision |
+| Conformity status | Verified, pending, or not applicable |
+| Limitations | Outstanding qualifications |
+
+Changes to external deliverables that reveal a defect in accepted source or computational evidence must trigger an appropriate correction process.
+
+Do not modify the evidence underlying an immutable release without creating a new traceable version.
+
+### 11.1 Scientific sources and supplementary materials
+
+The supplied fixed source papers and preprint retain their original identifiers; see [source provenance](source/README.md). The [supplement](supplementary-materials/README.md) begins as an aligned v0.3.3 edition. A future independent supplement or manuscript version must state the computational checkpoint it documents. The private working archive retains the supplied PDFs; the repository template holds citations and fingerprints only, pending distribution review. No unpublished source or external manuscript is altered.
+
+## 12. Change control and authority
+
+The repository's designated maintainers or authors retain responsibility for approving:
+
+- Changes to accepted scope.
+- Version promotions.
+- Branch integration.
+- Historical release classifications.
+- Replacement of accepted results.
+- Creation of release tags.
+- Public distribution.
+- Changes to provenance or integrity policies.
+
+An audit, development plan, or automated workflow does not independently authorise these actions.
+
+Any exception to this policy must be explicitly documented, justified, and approved.
+
+## 13. Standard milestone record
+
+Each milestone or development gate should conclude with the following record.
+
+### Current situation
+
+P1 exact FLRW model, analytic portrait, short numerical check; v0.3.3 repository development layout. The initial private placeholder was empty before authorised population on 17 December 2026.
+
+### Future situation
+
+P2 closure: scale-aware dimensional reconstruction, solver sensitivity and diagnostic histories.
+
+### Evidence accepted
+
+Accepted v0.3.0 plan; P1 figures positively reviewed. v0.3.3 files and rerun evidence submitted for review, not accepted release evidence.
+
+### Unresolved issues
+
+P2, licensing, eventual repository population and public source distribution; transverse stability and scale closure are future research.
+
+### Decision required
+
+The maintainer authorised initial population following the final audit; approve any stable tag or release separately.
+
+### Next gate
+
+P2 numerical validation; subsequent fresh-checkout verification before any stable release.
+
+No stage is considered complete merely because a planned version identifier appears in a file.
+
+## 14. Adoption and maintenance
+
+This policy adapts the maintainer's standard general Version and Release Policy as used in `spectral-reconstruction-of-financial-market`. It governs the initial development checkpoint; this does not constitute acceptance of a stable release, scientific result or external deliverable.
+
+At adoption:
+
+1. Confirm the versioning convention.
+2. Identify the repository's actual baseline.
+3. Reconstruct and verify historical releases.
+4. Define branch responsibilities and approval authority.
+5. Specify project-appropriate validation requirements.
+6. Identify the actual release metadata and integrity mechanisms in use.
+7. Record any deviations from this template.
+8. Commit the adopted policy without retrospectively inventing releases.
+
+Future revisions to this policy must be traceable, reviewed, and consistent with existing accepted release records.
+
+---
+
+**Governing rule:** Historical provenance must be verified, development must be distinguishable from acceptance, and every accepted release must have an identifiable source, documented evidence, and explicit authorisation.
+
+**A release is an evidenced and accepted state of the project, not merely a version number.**
+

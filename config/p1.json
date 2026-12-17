@@ -1,0 +1,55 @@
+{
+  "history_order": [
+    "matter",
+    "radiation",
+    "curvature",
+    "Lambda"
+  ],
+  "reference_N": 0,
+  "histories": {
+    "flat": [
+      0.3137721026737606,
+      5.4502399994782306e-05,
+      0,
+      0.6861733949262446
+    ],
+    "open": [
+      0.2,
+      0.0001,
+      0.5,
+      0.2999
+    ],
+    "curvature": [
+      0.1,
+      0.0001,
+      0.8,
+      0.0999
+    ]
+  },
+  "portrait": {
+    "N_min": -12,
+    "N_max": 6,
+    "samples": 721
+  },
+  "smoke_test": {
+    "endpoints": [
+      -3,
+      3
+    ],
+    "samples": 301,
+    "method": "DOP853",
+    "rtol": 1e-11,
+    "atol": 1e-13
+  },
+  "Planck_2018_reference": {
+    "h": 0.6736,
+    "H0_km_s_Mpc": 67.36,
+    "Omega_b_h2": 0.02237,
+    "Omega_c_h2": 0.12,
+    "T_CMB_K": 2.7255,
+    "Omega_gamma_h2": 2.4729753286336536e-05,
+    "source": "timgebbie/frame-covariant-cmb-reproducibility/functions/background/flrw.py: PLANCK_MODEL, blob b844e8d1668eb08112f51e6688e46aeb4621375f; reference/REFERENCE-STAMP-v1.2.0.md",
+    "z_eq": 5756.032767434077,
+    "interpretation": "Exactly the related CMBR repository's neutrino-free Planck-normalised dust-photon-Lambda comparison model. H/H0 used dimensionlessly. Flat N=0 is today; open states illustrative."
+  }
+}

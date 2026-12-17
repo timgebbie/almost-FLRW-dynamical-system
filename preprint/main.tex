@@ -1,0 +1,132 @@
+% !TEX TS-program = pdflatex
+% !TEX encoding = UTF-8 Unicode
+% AlmostFLRW-DS v0.3.3 — internal working template, not a submission.
+% Preamble adapted from FrameCovariantCMBR-v1.tex, v1.2.5-arxiv (REVTeX 4.2, APS PRD).
+\documentclass[aps,prd,twocolumn,floatfix,10pt,superscriptaddress,longbibliography,nofootinbib]{revtex4-2}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}   % scalable fonts; without this microtype's font expansion errors
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsfonts,bm,mathtools}
+\usepackage{graphicx}
+% Figure F1 uses the reproduced PDF generated in the repository.
+\usepackage{array}[=2016-10-06]    % p-columns with \raggedright in the conventions table (TeX Live 2025 compatibility)
+
+% Float placement: with this many table* floats the default counters deadlock
+% the output routine ("100 consecutive dead cycles").  These are the standard
+% loosened values; they change placement only, never content.
+\setcounter{topnumber}{3}        \setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{6}      \setcounter{dbltopnumber}{3}
+\renewcommand{\topfraction}{0.9}        \renewcommand{\bottomfraction}{0.7}
+\renewcommand{\textfraction}{0.07}      \renewcommand{\floatpagefraction}{0.32}
+\renewcommand{\dbltopfraction}{0.9}     \renewcommand{\dblfloatpagefraction}{0.5}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+
+%------------------------------------------------------------------------------
+% 1+3 CGI notation. These follow Gebbie (PhD 1999), Maartens-Gebbie-Ellis
+% (1999) and Gebbie-Dunsby-Ellis (1999).  DO NOT redefine silently: the whole
+% point of this manuscript is notational discipline.
+%------------------------------------------------------------------------------
+\def\D{\mathrm{D}}                  % spatially projected covariant derivative
+\def\dd{\mathrm{d}}
+\def\la{\langle}                    % PSTF brackets
+\def\ra{\rangle}
+\def\ep{\varepsilon}
+\def\ts{\textstyle}
+\def\st{\sigma_{\!_T}}              % Thomson cross-section  (NOT the shear)
+\def\ne{n_{\!_E}}
+\def\vb{v_{\!_B}}
+\def\p{\partial}
+
+\begin{document}
+\lefthyphenmin=2\relax
+\righthyphenmin=3\relax
+\title[Almost-FLRW dynamical systems]{Almost-FLRW dynamical systems in the exact
+\texorpdfstring{$1+3$}{1+3} covariant framework}
+\author{Tim Gebbie}
+\email{tim.gebbie@uct.ac.za}
+\affiliation{Department of Statistical Sciences, University of Cape Town,
+Rondebosch 7701, South Africa}
+\date{17 December 2026}
+\begin{abstract}
+The exact covariant Einstein--matter equations provide the starting point for
+investigating departures from Friedmann--Lema\^{i}tre--Robertson--Walker
+(FLRW) geometry. As an initial reference, we construct the autonomous
+expansion-normalised density flow of separately conserved dust, isotropic
+radiation, nonpositive spatial curvature and a cosmological constant.
+The flow has an exact solution on a constrained tetrahedron; its invariant
+sets and equilibrium spectra delimit the tangential dynamics. This is a
+working baseline, not a nonlinear stability theorem for the full system.
+\end{abstract}
+\keywords{Relativistic cosmology, $1+3$ covariant formalism, dynamical systems, almost-FLRW}
+\maketitle
+
+\section{Exact FLRW baseline}
+\label{sec:baseline}
+
+Robertson--Walker (RW) denotes the geometric symmetry class; Friedmann--Lema\^{i}tre (FL) adds the Einstein--matter field equations. The exact EGS geometric conclusion does not assert spatial flatness. In the common FLRW rest frame, let $H=\Theta/3>0$ and use units
+$c=\kappa=1$. The exact covariant conservation and expansion equations
+\cite{MaartensGebbieEllis1999}, together with the Friedmann constraint
+\cite{GoliathEllis1999}, give
+\begin{align}
+3H^2&=\rho_m+\rho_r+\Lambda-3k/a^2,\label{eq:friedmann}\\
+\dot\rho_m&=-3H\rho_m,\quad
+\dot\rho_r=-4H\rho_r .
+\end{align}
+Define $\Omega_m=\rho_m/(3H^2)$, $\Omega_r=\rho_r/(3H^2)$,
+$\Omega_k=-k/(a^2H^2)$, and $\Omega_\Lambda=\Lambda/(3H^2)$.
+The order of the components is $x=(\Omega_m,\Omega_r,\Omega_k,\Omega_\Lambda)$.
+For $N=\ln(a/a_0)$ and $n=(3,4,2,0)$,
+\begin{equation}
+x'_i=(\bar n-n_i)x_i,\qquad \bar n=\sum_i n_i x_i.
+\label{eq:flow}
+\end{equation}
+The constraint $\sum_i x_i=1$ and the nonnegative faces are invariant.
+The analytic solution is
+\begin{equation}
+x_i(N)=\frac{x_i(N_0)e^{-n_i(N-N_0)}}
+{\sum_j x_j(N_0)e^{-n_j(N-N_0)}}.
+\label{eq:exact}
+\end{equation}
+On the reduced three-dimensional constraint surface the radiation,
+matter, Milne and de Sitter vertices have spectra $(1,2,4)$,
+$(-1,1,3)$, $(-2,-1,2)$ and $(-4,-3,-2)$, respectively.
+These are tangential spectra. They do not address transverse stability.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.98\textwidth]{../figures/FLRW-baseline-panel.pdf}
+\caption{\label{fig:baseline} Exact FLRW density geometry (left) and selected
+analytic trajectories (right). The dashed curve uses the neutrino-free
+Planck 2018-normalised comparison model shared with the CMBR reproducibility
+project \cite{Planck2018VI}; the open trajectories are illustrative.
+The expansion arrow points towards increasing $N$.}
+\end{figure*}
+
+\section{Reference trajectory and verification}
+\label{sec:reference}
+The flat reference uses $h=0.6736$, $\Omega_bh^2=0.02237$,
+$\Omega_ch^2=0.1200$ and $T_0=2.7255\,\mathrm{K}$.
+For the photon-only radiation component, $\Omega_{\gamma}h^2
+=2.472975\times10^{-5}$. Combining baryons and CDM as a single dust
+source, the reference densities are
+$(0.31377210,0.00005450,0,0.68617339)$.
+This is the related CMBR project's matched neutrino-free comparison
+background, not the full Planck Einstein--Boltzmann cosmology.
+Fig.~\ref{fig:baseline} uses Eq.~\eqref{eq:exact}; a separate short numerical
+integration verifies the flow. Long-interval convergence and dimensional
+reconstruction are outstanding.
+
+\section{Future work}
+The next investigation concerns geometric departures from the invariant
+FLRW subset, including propagation of the regional conditions of Paper 5.
+A distinct future question concerns covariant coarse-graining of the
+resolved nonlinear equations, an intermediate almost-FLRW description
+and a candidate effective FLRW infrared limit. Neither result follows
+from the tangential phase portrait.
+
+\bibliographystyle{apsrev4-2}
+\bibliography{references}
+\end{document}
