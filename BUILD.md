@@ -4,17 +4,21 @@ Tested using Python 3.12.16 with pinned direct dependencies.
 
     python -m pip install -r requirements.txt
     python tests/check_flrw.py
-    python tests/audit_long_interval.py
+    python tests/check_p2.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
+    python scripts/make_histories.py
 
 Expected outputs:
-- diagnostics/P2-pilot.csv: exploratory long-interval comparison and documented relative precision limitation.
+- diagnostics/P2-pilot.csv: frozen v0.3.3 exploratory comparison, not overwritten by P2.
+- diagnostics/P2-checks.txt, P2-cases.csv, P2-summary.csv: complete P2 verification and solver sensitivity.
+- outputs/P2-histories.csv: all 15 raw/physical/analytic histories for the tight DOP853 setting.
+- figures/FLRW-history-panel.{png,pdf}: F2 density and deceleration histories.
 - diagnostics/P1-checks.txt: symbolic checks, exact-reference tests and short numerical integration.
 - outputs/P1-trajectories.csv: analytic sampled density histories.
 - figures/P1-geometry.{png,pdf}, P1-flow.{png,pdf}, FLRW-baseline-panel.{png,pdf}.
 
-No source PDFs are needed by the scripts. In the private archive verify source bytes using `cd source && sha256sum -c SHA256SUMS`. Verify the snapshot manifest before rebuilding (regenerated file timestamps/metadata may differ). P2 remains outstanding.
+No source PDFs are needed by the scripts. In the private archive verify source bytes using `cd source && sha256sum -c SHA256SUMS`. Verify the snapshot manifest before rebuilding (regenerated file timestamps/metadata may differ). P2 passes the declared numerical gates. The optional historical pilot can be reproduced with python tests/audit_long_interval.py; it regenerates the earlier pilot record and is not required for P2.
 
 For the preprint, use a TeX installation including REVTeX 4.2, APS bibliography styles and latexmk. From the preprint directory:
 

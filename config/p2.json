@@ -1,0 +1,37 @@
+{
+  "N_min": -12,
+  "N_max": 6,
+  "samples_per_e_fold": 40,
+  "additional_histories": {
+    "dust_boundary": [0.30, 0, 0.20, 0.50],
+    "radiation_lambda": [0, 0.5, 0, 0.5]
+  },
+  "solvers": [
+    {"name": "DOP853-standard", "method": "DOP853", "rtol": 1e-10, "density_atol": 1e-28},
+    {"name": "DOP853-tight", "method": "DOP853", "rtol": 1e-12, "density_atol": 1e-30},
+    {"name": "RK45-tight", "method": "RK45", "rtol": 1e-12, "density_atol": 1e-30},
+    {"name": "DOP853-roundoff", "method": "DOP853", "rtol": 2.5e-14, "density_atol": 1e-32}
+  ],
+  "reference_solver": "DOP853-tight",
+  "log_hubble_atol_fraction": 0.01,
+  "scaled_hubble2_atol_fraction": 0.001,
+  "physical_units": {
+    "H0_km_s_Mpc": 67.36,
+    "Mpc_m": 3.0856775814913673e22,
+    "G_m3_kg_s2": 6.67430e-11,
+    "interpretation": "Stamped Planck H0 for flat case; identical illustrative unit choice for other cases, not fits."
+  },
+  "acceptance": {
+    "density_abs": 1e-7,
+    "constraint_abs": 1e-7,
+    "active_density_rel": 1e-6,
+    "normalised_H_rel": 1e-7,
+    "physical_density_rel": 1e-6,
+    "physical_H2_rel": 1e-8,
+    "physical_Friedmann_rel": 1e-8,
+    "physical_vs_normalised_density_abs": 1e-7,
+    "q_abs": 2e-7,
+    "q_positive_increment": 2e-7,
+    "q_zero_N_abs": 1e-6
+  }
+}

@@ -1,0 +1,10 @@
+AlmostFLRW-DS — P2 verification
+Python 3.12.16; numpy 2.3.5; scipy 1.17.0
+PASS: 120 directional cases (15 histories × 2 directions × 4 solver settings)
+PASS: raw support and nonnegativity; exact reference; independent scaled Raychaudhuri/Friedmann
+PASS: q evolution and bracketed acceleration transitions; all configured error gates
+Unit scale H0=2.182988929369724e-18 s^-1; rho_crit0=8.522730151087401e-27 kg m^-3
+Per-case errors and crossing classification: P2-cases.csv
+Worst errors and locations: P2-summary.csv
+Unprojected numerical convergence is bounded, not necessarily monotone (constraint mode amplifies roundoff).
+This is a finite-interval FL-sector validation, not a transverse stability result.

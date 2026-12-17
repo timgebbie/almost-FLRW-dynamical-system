@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** Initial v0.3.3 development policy; not a stable release
+**Status:** v0.4.0 accepted development checkpoint; policy retained; not a stable release
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almostFLRW-dynamical-system`)
-**Version identifier:** `0.3.3`
+**Version identifier:** `0.4.0`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -171,7 +171,8 @@ Populate the following table only with project-supported evidence.
 | 0.3.0 | Python-first plan and draft policy | Local v0.3.0 archive | Accepted planning baseline | None asserted | Planning review |
 | 0.3.1 | UV/IR future direction | Local v0.3.1 archive | Source-evidenced | None asserted | Documentation |
 | 0.3.2 | P1 first working portrait | Local v0.3.2 archive | Delivered; positively reviewed | None asserted | P1 checks |
-| 0.3.3 | P1 panel and repository template | Local v0.3.3 archive | Initial development checkpoint | None asserted | P1 rerun; P2 pilot and open limitations |
+| 0.3.3 | P1 panel and repository template | Local v0.3.3 archive and remote main | Accepted development checkpoint | ffcddf583b693a101008f30d5e99bbd5b5a804d0; no tag | P1 rerun; P2 pilot |
+| 0.4.0 | P2 scale-aware reconstruction and histories | Accepted v0.4.0 evidence and main integration | Accepted development checkpoint | Commit recorded in repository history; no tag | 120 directional integrations and P1 regression |
 
 For every established historical milestone, record:
 
@@ -582,27 +583,27 @@ Each milestone or development gate should conclude with the following record.
 
 ### Current situation
 
-P1 exact FLRW model, analytic portrait, short numerical check; v0.3.3 repository development layout. The initial private placeholder was empty before authorised population on 17 December 2026.
+Accepted v0.4.0 P2 follows v0.3.3; finite-interval verification and F2 approved by the maintainer.
 
 ### Future situation
 
-P2 closure: scale-aware dimensional reconstruction, solver sensitivity and diagnostic histories.
+Signed near-flatness control, followed by Stage D scope and constraints.
 
 ### Evidence accepted
 
-Accepted v0.3.0 plan; P1 figures positively reviewed. v0.3.3 files and rerun evidence submitted for review, not accepted release evidence.
+Accepted v0.3.0 plan and v0.3.3 development baseline; v0.4.0 P2 numerical results submitted for review, not accepted release evidence.
 
 ### Unresolved issues
 
-P2, licensing, eventual repository population and public source distribution; transverse stability and scale closure are future research.
+Signed curvature control, licensing and public distribution; transverse stability and scale closure remain future research.
 
 ### Decision required
 
-The maintainer authorised initial population following the final audit; approve any stable tag or release separately.
+The maintainer approved v0.4.0 and asked to proceed; integrate this development checkpoint on main. Approve any stable tag or release separately.
 
 ### Next gate
 
-P2 numerical validation; subsequent fresh-checkout verification before any stable release.
+Review P2 evidence, integrate after approval, then signed near-flat control; stable release separately gated.
 
 No stage is considered complete merely because a planned version identifier appears in a file.
 

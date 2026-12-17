@@ -1,6 +1,6 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.3.3 · 17 December 2026 · P1 baseline. This consolidates the attached P1 notes and scientific plan; the subsequent parts are research directions, not completed results.
+**Edition:** v0.4.0 · 17 December 2026 · P1 and P2 numerical baseline. The earlier P1 derivation and scope are retained; Sec. 6 records the P2 evidence. Signed curvature and transverse/scale dynamics remain research directions.
 
 ## 1. Scope
 
@@ -269,8 +269,8 @@ The two panels share the same camera, axes and equilibrium labels. The visual gr
 
 [Geometry (PNG)](../figures/P1-geometry.png) and [flow (PNG)](../figures/P1-flow.png) also have one-page PDF counterparts.
 
-- Fig. 1: the fourth vertex K is the origin in density coordinates $(\Omega_m,\Omega_r,\Omega_\Lambda)$. The blue face is flat ($\Omega_k=0$); grey edges are exact invariant connections. Arrows point towards increasing $N$.
-- Fig. 2: dashed blue Planck-normalised flat trajectory, teal open trajectory, ochre more curvature-dominated trajectory. Squares mark $N=0$; this is today for the Planck-normalised curve only. All three histories start close to R and approach D over the displayed interval. They do not pass through intermediate equilibria.
+- Fig. 1(a): the fourth vertex K is the origin in density coordinates $(\Omega_m,\Omega_r,\Omega_\Lambda)$. The blue face is flat ($\Omega_k=0$); grey edges are exact invariant connections. Arrows point towards increasing $N$.
+- Fig. 1(b): dashed blue Planck-normalised flat trajectory, teal open trajectory, ochre more curvature-dominated trajectory. Squares mark $N=0$; this is today for the Planck-normalised curve only. All three histories start close to R and approach D over the displayed interval. They do not pass through intermediate equilibria.
 
 For these histories, sampled on $-12\le N\le6$, maximum matter fractions are approximately 0.997, 0.934 and 0.848, and maximum curvature fractions 0, 0.536 and 0.809. The saddle-to-saddle edge skeleton is not a generic interior orbit. The plots are orthographic projections; projected near-coincidences do not imply intersections. The camera and translucent faces are provisional; a barycentric embedding or interactive camera may help later.
 
@@ -291,7 +291,65 @@ The file [diagnostics/P1-checks.txt](../diagnostics/P1-checks.txt) records the a
 | Short numerical constraint drift | 8.882e−16 |
 | Short numerical relative H/H0 error | 1.739e−11 |
 
-The smoke test independently evolves all four raw density components plus $H/H_0$ using DOP853, tolerances 1e−11 and 1e−13 over $N=0\to\pm3$ for each selected history. No projection onto the simplex. Full P2 integration/convergence, independent dimensional Friedmann reconstruction and solver sensitivity remain to be completed. The plots use analytic, not numerical, trajectories.
+The smoke test independently evolves all four raw density components plus $H/H_0$ using DOP853, tolerances 1e−11 and 1e−13 over $N=0\to\pm3$ for each selected history. No projection onto the simplex. F1 uses analytic trajectories. P2 extends this evidence below.
+
+### 6.1 P2: independent dimensional evolution
+
+Set $E=H/H_0$ on the expanding branch, and introduce dimensionless **unnormalised** contributions $u_i$ with $u_i(0)=x_i(0)$, namely
+$$
+u_m=\frac{\rho_m}{\rho_{\rm crit,0}},\quad
+u_r=\frac{\rho_r}{\rho_{\rm crit,0}},\quad
+u_k=\frac{-Kc^2/a^2}{H_0^2},\quad
+u_\Lambda=\frac{\Lambda c^2}{3H_0^2},
+\quad
+\rho_{\rm crit,0}=\frac{3H_0^2}{8\pi G}.
+$$
+Here $\rho_m,\rho_r$ are mass-equivalent densities in SI, $K/a^2$ is the spatial-curvature scale, and $u_k,u_\Lambda$ are effective density contributions, not material fluids. The equations follow from separate conservation, the curvature law, constant $\Lambda$, and Raychaudhuri:
+$$
+u'_i=-n_i u_i,\qquad
+(E^2)'=-2E^2-u_m-2u_r+2u_\Lambda.
+$$
+The Friedmann relation is a separate constraint $E^2=\sum_i u_i$; it is not used to derive the numerically advanced $E^2$. Its defect $D=E^2-\sum_i u_i$ satisfies $D'=-2D$.
+
+During the P2 pilot a single absolute tolerance for an unscaled $E^2$ caused an ill-resolved relative error, particularly as $E^2=e^{-4N}$ approaches zero in the radiation-only solution. For each initial support and each integration direction, select a constant $b=\max(n_i:x_{i0}>0)$ for $N<0$ and $b=\min(n_i:x_{i0}>0)$ for $N>0$. Evolve
+$$
+w_i=e^{bN}u_i,\qquad Y=e^{bN}E^2,\qquad
+w_i'=(b-n_i)w_i,
+$$
+$$
+Y'=(b-2)Y-w_m-2w_r+2w_\Lambda.
+$$
+The scale is selected from support and the integration direction, not from the exact trajectory or the Friedmann sum. All five variables evolve, and the scaled constraint defect obeys $(Y-\sum_i w_i)'=(b-2)(Y-\sum_i w_i)$. On the finite prescribed interval the inverse scaling reconstructs SI densities and $H^2$: $H^2=H_0^2 e^{-bN}Y$ and $\rho_i^{\rm eff}=\rho_{\rm crit,0}e^{-bN}w_i$. Compute the independent dimensionless constraint residual
+$$
+\mathcal R_F=\frac{H^2-(8\pi G/3)\sum_i\rho_i^{\rm eff}}
+{H_{\rm exact}^2}.
+$$
+The input unit scale is $H_0=67.36\,{\rm km\,s^{-1}\,Mpc^{-1}}$ (or $2.18298892937\times10^{-18}\,{\rm s^{-1}}$), giving $\rho_{\rm crit,0}=8.52273015109\times10^{-27}\,{\rm kg\,m^{-3}}$. For nonflat illustrations this is a common arbitrary unit scale only.
+
+### 6.2 P2: unconstrained normalised evolution and error interpretation
+
+Independently evolve all four raw fractions $x'_i=(\bar n-n_i)x_i$ and $\ell'=-\bar n/2$ with $\ell=\ln(H/H_0)$. This is identical to the accepted density dynamics on the constraint surface; no fraction is derived from the other three, clipped or renormalised at any step. The logarithmic Hubble variable avoids testing tiny absolute $H$ values directly. The component absolute tolerances are deliberately small on the finite interval to permit comparisons of occupied components even when their fractions are very small. Zero-support faces are checked for exact numerical preservation.
+
+For the unconstrained extension $C=\sum_i x_i-1$ satisfies $C'=\bar n C$. Along an exact expanding trajectory the normal amplification factor between epochs is $\exp(\int\bar n\,{\rm d}N)=H(N_0)^2/H(N)^2$. For matter/radiation edges evolving towards small $H$ in positive $N$, roundoff defects may therefore be amplified. This is a real numerical conditioning issue for the chosen off-constraint extension, not a physical transverse instability or evidence of constraint violation by the exact solution. The P2 calculation deliberately keeps this diagnostic visible. Tighter solver tolerances reduce the physical reconstruction errors substantially, but raw normalisation errors are not monotonically ordered once roundoff dominates.
+
+### 6.3 P2: results
+
+Test five initial histories, all four vertices and six edge midpoints; each is integrated from $N=0$ to $-12$ and $+6$ in four solver settings. Each solver result is independently checked against the exact analytic orbit, including the small nonzero components, positive domain, constraint defect, deceleration monotonicity and bracketed acceleration transitions. All 120 directional runs pass the declared gates in [config/p2.json](../config/p2.json).
+
+| Solver | Maximum raw density error | Maximum raw drift | Maximum relative physical $H^2$ error | Maximum $|\mathcal R_F|$ |
+|---|---:|---:|---:|---:|
+| DOP853 standard | $9.3794\times10^{-8}$ | $9.4026\times10^{-8}$ | $1.2204\times10^{-10}$ | $6.8288\times10^{-14}$ |
+| DOP853 tight | $5.7857\times10^{-8}$ | $5.8001\times10^{-8}$ | $1.4080\times10^{-12}$ | $1.3370\times10^{-13}$ |
+| RK45 tight | $1.5882\times10^{-8}$ | $1.5922\times10^{-8}$ | $3.0065\times10^{-13}$ | $3.0736\times10^{-13}$ |
+| DOP853 roundoff stress | $7.0783\times10^{-8}$ | $7.0958\times10^{-8}$ | $6.6058\times10^{-14}$ | $6.6235\times10^{-14}$ |
+
+The largest raw drift occurs on the matter/radiation edge towards positive $N$. The largest relative physical density error for occupied components is $8.20\times10^{-8}$; no originally zero component becomes nonzero and no active component loses positivity. The former pilot had a worst physical $H^2$ relative error $3.9376\times10^{-4}$, now reduced to $1.2204\times10^{-10}$ across the P2 sweep. The original pilot remains [recorded](../diagnostics/P2-pilot.csv). The [case table](../diagnostics/P2-cases.csv), [worst-case locations and sensitivity](../diagnostics/P2-summary.csv) and [raw/physical histories in SI](../outputs/P2-histories.csv) give the evidence and should be consulted instead of inferring convergence from plots. This is bounded finite-interval verification against the exact reference, not a uniform convergence theorem.
+
+### 6.4 F2 — density and deceleration histories
+
+![F2: density and deceleration histories](../figures/FLRW-history-panel.png)
+
+Fig. 2 displays exact density and $q$ curves with raw DOP853-tight numerical samples. Since $q'=-\mathrm{Var}_x(n)/2$ on the nonnegative simplex, $q$ decreases along a nontrivial trajectory. The open and curvature-dominated illustrative models show a finite curvature peak at the acceleration transition, as expected from $\Omega_k'=2q\Omega_k$. The exact transition epochs are $N_{\rm acc}=-0.491681$, $-0.365613$, and $-0.229878$ respectively for the three main cases. The first translates to $z_{\rm acc}=0.635062$ relative to the Planck-projected present epoch. The other reference epochs are arbitrary and their transitions are not observational determinations. The signed near-flatness experiment in Sec. 4.6 remains an independent follow-on; the current P2 calculations stay within the expanding flat/open sector.
 
 ## 7. Reproduction
 
@@ -299,12 +357,14 @@ Run from the extracted project root with Python 3.12 (tested 3.12.16):
 
     python -m pip install -r requirements.txt
     python tests/check_flrw.py
+    python tests/check_p2.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
+    python scripts/make_histories.py
 
 Tested NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0, Matplotlib 3.10.8. The scripts flrw.py, check_flrw.py and explore_flrw.py respectively provide the kernel, verification and renderer/CSV exporter. The renderer regenerates the individual figures and CSV; the final command produces the combined panel.
 
 
 ## 8. Continuity
 
-The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and GE Eq. (2.2) for the Gauss constraint; the GE single-fluid equations (2.7), (2.10)–(2.13) are checked under the stated sign translation. The analytic trajectories do not demonstrate stability of the full system. P2 convergence and dimensional reconstruction remain outstanding. See [NEXT.md](../NEXT.md).
+The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and GE Eq. (2.2) for the Gauss constraint; the GE single-fluid equations (2.7), (2.10)–(2.13) are checked under the stated sign translation. The analytic trajectories do not demonstrate stability of the full system. P2 finite-interval validation and dimensional reconstruction are delivered for review. The signed near-flatness control and the exact transverse dynamics remain future work. See [NEXT.md](../NEXT.md).

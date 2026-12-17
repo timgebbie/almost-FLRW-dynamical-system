@@ -1,5 +1,13 @@
 # Change log
 
+## v0.4.0 — 17 December 2026 (P2 accepted development checkpoint)
+- Continue from accepted v0.3.3, commit ffcddf583b693a101008f30d5e99bbd5b5a804d0; preserve earlier outputs and sources.
+- Introduce independent exponentially scaled physical Raychaudhuri integration, logarithmic Hubble evolution in the four raw normalised densities, explicit P2 solver/tolerance settings and verification gates.
+- Verify 120 directional cases over N=-12 to 6, including all vertices/edges and boundary cases; retain raw constraint drift, tiny supported components and scale-relative physical errors.
+- Add F2 density and deceleration panel; record acceleration transitions, solver sensitivity and reproducible SI histories.
+- Retain previous pilot and initial audit; distinguish bounded numerical convergence from monotone error reduction. Signed near-flatness remains the next experiment; no transverse stability or release claim.
+- P1 exact equations, initial conditions and F1 unchanged. Maintainer accepted v0.4.0 and authorised integration on main; no tag or release.
+
 ## v0.3.3 — 17 December 2026 (initial development checkpoint)
 - Refactor to established repository conventions: standard VERSION_POLICY.md, figure-led README, single NEXT.md handoff, functions/scripts/tests/config/outputs/diagnostics.
 - Consolidate P1 notes and scientific derivation/future physics into supplementary-materials/README.md.

@@ -1,6 +1,6 @@
 # Project plan — Almost-FLRW dynamical systems
 
-**Version:** v0.3.3 · 17 December 2026 · initial repository development checkpoint
+**Version:** v0.4.0 · 17 December 2026 · P2 accepted development checkpoint
 
 ## Scientific objective
 
@@ -10,20 +10,20 @@ RW denotes geometrical symmetry; FL adds the field equations and dynamics. The a
 
 ## Current situation
 
-P1 provides an analytic four-component density flow, its invariant geometry, six directed edges and reduced spectra. The two GE reference reductions, symbolic checks and short numerical comparisons pass. F1 consolidates the geometry and trajectories with a common camera and coordinate system. See the [supplement](supplementary-materials/README.md) for derivations, source conventions and actual evidence. The initial private repository is populated from this audited P1 checkpoint. The P2 pilot exposes a numerical accuracy issue, recorded in AUDIT.md.
+P1 provides an analytic four-component density flow, its invariant geometry, six directed edges and reduced spectra. The two GE reference reductions, symbolic checks and short numerical comparisons pass. F1 consolidates the geometry and trajectories with a common camera and coordinate system. See the [supplement](supplementary-materials/README.md) for derivations, source conventions and actual evidence. The initial private repository is populated from this audited P1 checkpoint. The P2 pilot exposed a numerical accuracy issue. P2 now passes the declared finite-interval numerical gates using an independently integrated, rescaled physical system; see AUDIT.md and Sec. 6 of the supplement.
 
 ## Programme
 
 | Stage | Scope | Evidence or next deliverable |
 |---|---|---|
 | A / P1 | Exact FLRW mathematics | Implemented, P1 evidence recorded; review the v0.3.3 consolidation |
-| B / P3 | Visual grammar | F1 paired geometry and flow; later 2D diagnostics, optional alternative projection |
-| C / P2 | Verified trajectories | Full interval, convergence, independent dimensional Friedmann reconstruction |
-| P4 | Repository migration | Maintainer authorised migration following final audit; P2 closure remains repository work |
+| B / P3 | Visual grammar | F1 paired geometry and flow; F2 density/deceleration histories delivered; optional alternative projection deferred |
+| C / P2 | Verified trajectories | Accepted in v0.4.0: full interval, solver sensitivity, independent dimensional reconstruction |
+| P4 | Repository migration | v0.4.0 accepted for integration on main |
 | D | Exact almost-FLRW transverse dynamics | Specify state space, physical congruence, target, constraints, diagnostic functionals and propagation of Paper 5 hypotheses |
 | E | Covariant coarse-graining | Derive an intermediate scale-dependent model, effective constraints and closure residuals; investigate FLRW as an IR limit |
 
-## Next experiment: P2 — numerical cross-check and diagnostic histories
+## P2 — numerical cross-check and diagnostic histories (accepted)
 
 Integrate all four variables independently with SciPy; retain raw values so constraint drift cannot be hidden by deriving or projecting the fourth density. Compare with the analytic solution on a finite specified interval in $N$, including backward and forward integration where appropriate. Reconstruct $H(N)$ from the dilution laws and compare with $H'=-(1+q)H$.
 
@@ -49,10 +49,10 @@ Proposed starting interval $-12\le N-N_0\le 6$; adjust if the relevant transitio
 
 Use scale-aware errors where a component is tiny, and report numerical failures rather than clipping them or silently shortening intervals. Boundary points belonging to $\Lambda=0$ or other absent-species families require appropriate reconstruction; a fixed positive $\Lambda$ is not reconstructed on its zero-density face.
 
-**Deliverable:** reproducible data and diagnostic plots of $\Omega_i(N)$ and $q(N)$, with concise verification output.
+**Delivered:** [F2](figures/FLRW-history-panel.png), [configuration](config/p2.json), [per-case evidence](diagnostics/P2-cases.csv), [solver summary](diagnostics/P2-summary.csv) and raw numerical/physical [histories](outputs/P2-histories.csv). Four DOP853/RK45 settings, 15 histories, two integration directions; all 120 tests pass. The original pilot remains immutable evidence. Raw constraint drift is not monotone under tighter tolerances; no projection is used.
 
 
-### Curvature sensitivity (follow-on control)
+## Next experiment — signed near-flatness control
 
 Separate near-flatness from almost-EGS proximity to FLRW. Use the exact curvature flow and the Planck-normalised flat reference to investigate a signed near-flat family, initially with illustrative offsets ±0.002 rather than posterior draws. Verify the positive-denominator domain for the closed side before extending the numerical kernel. Compare the curvature budget over epochs, not only at today; later use the scalar Gauss constraint in the irrotational dust frame to define an independent regional almost-flatness diagnostic. The present nonnegative simplex is unchanged. See Sec. 4.6 of the supplement.
 
@@ -70,4 +70,4 @@ Retain the tested scientific kernel, explicit model inputs, actual evidence, F1,
 
 ## Immediate decision
 
-P2 closure is the substantive scientific next step on main. The final audit supports initial private repository population at v0.3.3, explicitly as a development checkpoint, not a stable release. [NEXT.md](NEXT.md) is the sole live handoff.
+The maintainer accepted v0.4.0. Implement the signed near-flatness control before Stage D. The current simplex explicitly excludes the closed side; no new curvature or transverse dynamics are claimed. [NEXT.md](NEXT.md) is the sole live handoff.
