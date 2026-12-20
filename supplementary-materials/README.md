@@ -1,6 +1,6 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.8.0 · 20 December 2026 · Stage D3 candidate. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
+**Edition:** v0.8.0 · 20 December 2026 · Stage D3 accepted. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
 
 ## 1. Scope
 

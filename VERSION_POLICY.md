@@ -1,6 +1,6 @@
 # Version and Release Policy
 
-**Status:** v0.8.0 D3 candidate on accepted v0.7.0 baseline; policy retained; not a stable release
+**Status:** v0.8.0 D3 accepted on main · development checkpoint
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
@@ -177,7 +177,7 @@ Populate the following table only with project-supported evidence.
 | 0.5.1 | Deceleration definition; late-time TFG research direction | Maintainer-requested README and plan amendment | Accepted documentation patch | ea0ef2d5752d23b9b964134c9d721835219b9024; no tag | Numerical kernel, outputs and figures unchanged |
 | 0.6.0 | D1 transverse state and constraint contract | Sourced curvature identity, angular and homogeneous data checks | Accepted development checkpoint | a6bd91019637c30847404e73cd736426c4379a93; no tag | 12 angular jets, 21 exact zonal coefficients, symbolic residual identities, 15 initial states, FL regressions |
 | 0.7.0 | D2 restricted homogeneous transverse trajectories | Two independent kinetic and ODE forms, tangent and F4 | Accepted checkpoint | Main, no tag | 180 paired directional cases, 360 ODE integrations, FL regression |
-| 0.8.0 | Regional derivative obstruction | Conditional estimates and F5 | Candidate | dev/v0.8.0, no tag | Rational moments, Taylor bound, quadrature, D2 checks |
+| 0.8.0 | Regional derivative obstruction | Conditional estimates and F5 | Accepted checkpoint | Main, no tag | Rational moments, Taylor bound, quadrature, D2 checks |
 
 For every established historical milestone, record:
 
@@ -588,7 +588,7 @@ Each milestone or development gate should conclude with the following record.
 
 ### Current situation
 
-v0.7.0 D2 integrated on main at 392f3ac61ef29924c88b559e4ee1bf73724a00df.
+v0.8.0 D3 integrated on main from 40df0fdeeb6395f7ba00cf92d5d1a77a3c66ec12.
 
 ### Future situation
 
@@ -596,7 +596,7 @@ Coupled spatial test following the D3 exact streaming obstruction; Stage E scale
 
 ### Evidence accepted
 
-Accepted v0.3.0 plan, v0.3.3 development baseline and v0.4.0 P2 numerical checkpoint. v0.5.0 results and v0.5.1 documentation accepted; v0.6.0 D1 accepted. v0.7.0 D2 accepted; no stable release evidence.
+Accepted v0.3.0 plan, v0.3.3 development baseline and v0.4.0 P2 numerical checkpoint. v0.5.0 results and v0.5.1 documentation accepted; v0.6.0 D1 accepted. v0.7.0 D2 and v0.8.0 D3 accepted. No stable release.
 
 ### Unresolved issues
 
@@ -604,11 +604,11 @@ General closed/contracting-sector dynamics, licensing and public distribution; t
 
 ### Decision required
 
-Review v0.8.0 D3. Late-time non-null source implementation requires a separate scientific decision. Approve any stable tag or release separately.
+Late-time non-null source implementation requires a separate scientific decision. Approve any stable tag or release separately.
 
 ### Next gate
 
-Test a stress-coupled spatial mode after D3 review; stable release separately gated.
+Specify the initial data and constraints for the stress-coupled spatial mode.
 
 No stage is considered complete merely because a planned version identifier appears in a file.
 

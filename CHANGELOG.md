@@ -1,6 +1,6 @@
 # Change log
 
-## v0.8.0 — 20 December 2026 (D3 candidate)
+## v0.8.0 — 20 December 2026 (D3 accepted)
 
 - Derive conditional regional bounds and constraint energy for a specified evolution.
 - Construct a free-streaming family with exact FL stress and loss of uniform derivative bounds. Add F5, configuration, tests and diagnostics.

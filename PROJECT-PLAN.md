@@ -1,6 +1,6 @@
 # Project plan — Almost-FLRW dynamical systems
 
-**Version:** v0.8.0 · 20 December 2026 · Stage D3 candidate
+**Version:** v0.8.0 · 20 December 2026 · Stage D3 accepted
 
 ## Scientific objective
 
@@ -16,14 +16,14 @@ P1 provides an analytic four-component density flow, its invariant geometry, six
 
 | Stage | Scope | Evidence or next deliverable |
 |---|---|---|
-| A / P1 | Exact FLRW mathematics | Implemented, P1 evidence recorded; review the v0.3.3 consolidation |
+| A / P1 | Exact FLRW mathematics | Accepted with the v0.3.3 consolidation |
 | B / P3 | Visual grammar | F1 paired geometry and flow; F2 density/deceleration histories; F3 signed curvature response; F4 signed Bianchi trajectories; optional alternative projection deferred |
 | C / P2 | Verified trajectories | Accepted in v0.4.0: full interval, solver sensitivity, independent dimensional reconstruction |
 | C / signed control | Near-flatness within FL | Accepted v0.5.0: signed domain, two-system sweep, analytic sensitivity and F3 |
 | P4 | Repository migration | Accepted v0.5.0 integrated on main |
 | D1 | Exact almost-FLRW transverse contract | Accepted v0.6.0: state, constraints, Paper 5 crosswalk, local projection/curvature and homogeneous initial-data checks |
 | D2 | First exact transverse trajectories | v0.7.0 accepted: axisymmetric Bianchi I, exact brightness characteristics, independent energy/Weyl integration, tangent sensitivities and F4 |
-| D3 | Regional dynamics | v0.8.0 candidate with conditional estimates and exact streaming obstruction. Rotating case open |
+| D3 | Regional dynamics | v0.8.0 accepted with conditional estimates and exact streaming obstruction. Rotating case open |
 | E | Covariant coarse-graining | Derive an intermediate scale-dependent model, effective constraints and closure residuals; investigate FLRW as an IR limit |
 | F | Late-time acceleration / trace-free gravity | Compare any independently motivated effective trace-free source or exchange closure with conserved GR/TFG; verify identifiability, consistency and observable differences |
 
@@ -95,4 +95,4 @@ Stages E and F may inform one another, but the closure and physical source ident
 
 ## Immediate decision
 
-v0.6.0 D1 is accepted on main at a6bd91019637c30847404e73cd736426c4379a93. v0.7.0 D2 accepted. Review the v0.8.0 D3 obstruction and its hypotheses before the coupled spatial benchmark. The nonnegative simplex remains unchanged, the signed control is finite-interval and no general closed-sector or transverse dynamics are claimed. [NEXT.md](NEXT.md) is the sole live handoff.
+v0.6.0 D1 is accepted on main at a6bd91019637c30847404e73cd736426c4379a93. v0.7.0 D2 accepted. v0.8.0 D3 accepted. The coupled spatial benchmark follows. The nonnegative simplex remains unchanged, the signed control is finite-interval and no general closed-sector or transverse dynamics are claimed. [NEXT.md](NEXT.md) is the sole live handoff.

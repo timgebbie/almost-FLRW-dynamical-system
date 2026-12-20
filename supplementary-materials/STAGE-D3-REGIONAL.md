@@ -1,6 +1,6 @@
 # D3 — Regional propagation and an exact free-streaming obstruction
 
-**v0.8.0 · 20 December 2026 · development candidate**
+**v0.8.0 · 20 December 2026 · accepted checkpoint**
 
 ## 1. Initial versus regional hypotheses
 

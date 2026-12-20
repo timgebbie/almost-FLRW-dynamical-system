@@ -1,7 +1,7 @@
 # NEXT — Almost-FLRW dynamical systems
 
-**Development** v0.8.0 · D3 · dev/v0.8.0 · 20 December 2026  
-**Accepted main** [v0.7.0](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/c36233e6c44ccddd154edc8387a9162307a8a64c) · no release or tag
+**Accepted on main** v0.8.0 · D3 · 20 December 2026  
+**Scientific source** [v0.8.0](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/40df0fdeeb6395f7ba00cf92d5d1a77a3c66ec12) · no release or tag
 
 ## Cold start
 
@@ -13,4 +13,4 @@ Review the distinction between initial and regional hypotheses. Exact FL stress 
 
 ## Next work
 
-After D3 review, specify constraint-compatible periodic data with stress feedback. Begin with a scalar mode and explicit regularity assumptions. Derive the constraint and gauge conditions before numerical evolution. Recover the D3 order-three control and D2 homogeneous limit where applicable. Compare convergence of angular and spatial derivatives separately. Rotating absorption, Stage E scale closure and Stage F trace-free reacceleration remain open.
+Specify constraint-compatible periodic data with stress feedback. Begin with a scalar mode and explicit regularity assumptions. Derive the constraint and gauge conditions before numerical evolution. Recover the D3 order-three control and D2 homogeneous limit where applicable. Compare convergence of angular and spatial derivatives separately. Rotating absorption, Stage E scale closure and Stage F trace-free reacceleration remain open.

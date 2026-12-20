@@ -1,6 +1,6 @@
-# Stage D3 audit — v0.8.0 candidate
+# Stage D3 audit — v0.8.0 accepted
 
-20 December 2026 · Accepted D2 commit 392f3ac61ef29924c88b559e4ee1bf73724a00df. Handoff corrected on main at c36233e6c44ccddd154edc8387a9162307a8a64c. D3 is on the development branch pending review.
+20 December 2026 · Accepted D2 commit 392f3ac61ef29924c88b559e4ee1bf73724a00df. Handoff corrected on main at c36233e6c44ccddd154edc8387a9162307a8a64c. D3 accepted on 20 December 2026. Scientific source commit 40df0fdeeb6395f7ba00cf92d5d1a77a3c66ec12.
 
 - [D3](supplementary-materials/STAGE-D3-REGIONAL.md) uses the frozen Paper 5 derivative orders, irrotational dust and a fixed positive reference scale. The degree-seven construction is a new project calculation requiring scientific review. It addresses initial sufficiency. The regional theorem is unaffected.
 - Exact polynomial moments and Taylor remainder give a strictly positive streaming coefficient. An independent associated Legendre quadrature gives the same value to within 1e-13. The maximum sampled stress perturbation residual is below 5e-18. [Report](diagnostics/D3-checks.txt) and [table](diagnostics/D3-streaming.csv).
