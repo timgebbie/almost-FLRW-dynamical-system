@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v0.6.0 · Stage D1 accepted checkpoint · 17 December 2026**
+**Tim Gebbie · University of Cape Town · v0.7.0 · Stage D2 accepted · 20 December 2026**
 
 Exact $1+3$ covariant Einstein–matter dynamics, the FLRW invariant subset and the problem of nonlinear departures from FLRW.
 
@@ -18,7 +18,7 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 ## Current situation
 
-P1 establishes the exact expanding flat/open FLRW density flow for separately conserved pressureless matter, isotropic radiation and a constant cosmological constant. The mathematical kernel, symbolic checks, short numerical comparison and visual panel are implemented. P2 now verifies the expanding flat/open sector over $-12\le N\le6$ using two independent ODE systems, fifteen histories and four solver/tolerance configurations. All 120 directional cases meet the declared numerical gates. P2 was accepted and integrated on main at [35c1ed2](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/35c1ed2b28b91acf399896a6da3b9871b2d5a519). The accepted [v0.5.0 checkpoint](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/f5b55af11db3a227b2be776304c531902a86e010) extends this baseline to a signed near-flat family on the same finite interval. v0.5.1 clarifies the deceleration diagnostic and identifies the future trace-free-gravity direction. It is accepted at [ea0ef2d](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/ea0ef2d5752d23b9b964134c9d721835219b9024). The accepted Stage D1 checkpoint establishes the exact transverse equation and constraint contract with initial consistency checks. No stable release or transverse stability claim is implied. The [audit](AUDIT.md) retains the earlier pilot and records the improved scale-relative reconstruction.
+P1 establishes the exact expanding flat/open FLRW density flow for separately conserved pressureless matter, isotropic radiation and a constant cosmological constant. The mathematical kernel, symbolic checks, short numerical comparison and visual panel are implemented. P2 now verifies the expanding flat/open sector over $-12\le N\le6$ using two independent ODE systems, fifteen histories and four solver/tolerance configurations. All 120 directional cases meet the declared numerical gates. P2 was accepted and integrated on main at [35c1ed2](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/35c1ed2b28b91acf399896a6da3b9871b2d5a519). The accepted [v0.5.0 checkpoint](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/f5b55af11db3a227b2be776304c531902a86e010) extends this baseline to a signed near-flat family on the same finite interval. v0.5.1 clarifies the deceleration diagnostic and identifies the future trace-free-gravity direction. It is accepted at [ea0ef2d](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/ea0ef2d5752d23b9b964134c9d721835219b9024). The accepted [Stage D1 checkpoint](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/a6bd91019637c30847404e73cd736426c4379a93) establishes the exact transverse equation and constraint contract with initial consistency checks. D2 now executes the restricted exact Bianchi I dynamics in two independent formulations. No stable release or transverse stability claim is implied. The [audit](AUDIT.md) retains the earlier pilot and records the improved scale-relative reconstruction.
 
 ## F1 — FLRW from first principles
 
@@ -74,7 +74,7 @@ The exact equations are the starting point. The equilibrium spectra describe dyn
 
 ## Stage D1 — Beyond the FL invariant subset
 
-The [exact transverse contract](supplementary-materials/STAGE-D-CONTRACT.md) specifies the physical dust congruence, full collisionless angular state, exact evolution and constraints, Paper 5 derivative/inverse budgets and the distinction between geometric and distribution isotropy. It records the source sign and shear coefficient corrections, with direct angular and symbolic checks. A homogeneous, axisymmetric Bianchi I sector is proposed as the first exact dynamical test; no multipole truncation is needed.
+The [exact transverse contract](supplementary-materials/STAGE-D-CONTRACT.md) specifies the physical dust congruence, full collisionless angular state, exact evolution and constraints, Paper 5 derivative/inverse budgets and the distinction between geometric and distribution isotropy. It records the source sign and shear coefficient corrections, with direct angular and symbolic checks. A homogeneous, axisymmetric Bianchi I sector is the first exact dynamical test; no multipole truncation is needed.
 
 For geodesic irrotational dust, let $R^{(3)}$ and $S_{ab}^{(3)}$ be the scalar and trace-free intrinsic spatial Ricci curvature, and $\mathcal K=-R^{(3)}/(6H^2)$. The local exact evolution is
 
@@ -85,11 +85,28 @@ $$
 
 Here prime denotes expansion time along a dust worldline and $q_a$ is the radiation flux, distinct from scalar deceleration $q$. The FL equation is recovered when the two sources vanish. This exhibits the coupling of the independent scalar-curvature budget to shear and radiation transport beyond FLRW; it is not a general smallness propagation theorem.
 
-Twelve manufactured angular jets, 21 rational shear coefficient projections, symbolic curvature and restricted Gauss/Weyl identities, and 15 constraint-compatible homogeneous initial states pass. The maximum direct angular pressure check error is $3.41\times10^{-15}$. [Check report](diagnostics/D1-checks.txt) · [Angular evidence](diagnostics/D1-angular.csv) · [Initial states](diagnostics/D1-initial-states.csv). No new trajectory figure is claimed until time evolution is performed.
+Twelve manufactured angular jets, 21 rational shear coefficient projections, symbolic curvature and restricted Gauss/Weyl identities, and 15 constraint-compatible homogeneous initial states pass. The maximum direct angular pressure check error is $3.41\times10^{-15}$. [Check report](diagnostics/D1-checks.txt) · [Angular evidence](diagnostics/D1-angular.csv) · [Initial states](diagnostics/D1-initial-states.csv). The D1 contract remains the baseline for the first transverse integration below.
+
+## F4 — Exact axisymmetric Bianchi I trajectories
+
+![F4 — signed transverse trajectories](figures/Bianchi-I-transverse-panel.png)
+
+**Fig. 4.** Signed shear eigenvalue $s/H$, physical photon quadrupole $P_{zz}$, and local deceleration response $q-q_{\rm FL}$ for exact homogeneous spatially flat data. Solid curves start with $s_0/H_{\rm ref}=\pm0.01$ and isotropic photons; dashed start with zero shear and signed angular amplitude $\eta=\pm0.02$. Grey is the exact flat isotropic null; open markers check independent system B. The present reference is integrated over $-2\le N\le3$ (symlog axes); the second, independently initialised **early collisionless toy** spans $-10\le N\le-6$ (linear axes). Dotted verticals: present anchor and photon-only equality for the toy. The latter is a kinetic mathematical test, not a prediction before photon decoupling.
+
+The exact reduction retains the full angular distribution via conserved Killing momenta. With $S=s/H$, $P=P_{zz}$, $U=U_{zzzz}$ and $\Omega_r=\kappa\mu/(3H^2)$,
+
+$$
+S'=(q-2)S+3\Omega_r P,\qquad
+P'=-S\left(\frac8{15}+\frac57P-\frac32 U-\frac32P^2\right).
+$$
+
+Angular moments follow directly from characteristics, not a truncated hierarchy. The present backward family reaches $|S|\simeq0.352$ despite small present values; the forward geometry approaches the flat null while photon anisotropy can persist. In the radiation-rich toy, the photon stress can reverse the shear; at the formal radiation vertex the homogeneous transverse tangent eigenvalues are $(-1\pm i\sqrt{27/5})/2$. This is not a general inhomogeneous stability result.
+
+All 180 directional cases (45 at each of four solver/quadrature settings, two independent integrations each) pass. Raw Hamiltonian residual $\le2.13\times10^{-8}$ and independent normalised electric Weyl discrepancy $\le3.81\times10^{-9}$ across all settings. The high-accuracy reference yields $6.82\times10^{-12}$ and $8.03\times10^{-13}$ respectively. Centred shear-sensitivity errors decrease by approximately a factor of 100 with tenfold step reduction. [D2 derivation](supplementary-materials/STAGE-D2-BIANCHI-I.md) · [Verification](diagnostics/D2-checks.txt) · [Per-case evidence](diagnostics/D2-cases.csv) · [Tangent checks](diagnostics/D2-tangent.csv) · [PDF](figures/Bianchi-I-transverse-panel.pdf).
 
 ## Future situation
 
-The signed near-flatness control is complete for the stated family and accepted in v0.5.0. D1 formulates the exact transverse state and constraints. D2 will integrate a restricted homogeneous, irrotational Bianchi I system with direct collisionless brightness quadrature and raw constraint diagnostics. This will be an exact invariant-sector benchmark, not a proof of inhomogeneous transverse stability. A longer-term question is whether a coarse-grained almost-FLRW theory can be derived between the resolved nonlinear classical equations (UV) and an effective FLRW limit (IR). This is a separate scale-flow and closure problem, not a consequence of the FLRW phase portrait.
+The signed near-flatness control is complete for the stated family and accepted in v0.5.0. D1 formulates the exact transverse state and constraints. D2 integrates a restricted homogeneous, irrotational Bianchi I system with two independent ODE formulations. D3 addresses regional propagation or loss of the Paper 5 derivative, redshift, inverse and absorption budgets; the homogeneous benchmark does not settle this question. A longer-term question is whether a coarse-grained almost-FLRW theory can be derived between the resolved nonlinear classical equations (UV) and an effective FLRW limit (IR). This is a separate scale-flow and closure problem, not a consequence of the FLRW phase portrait.
 
 ### Late-time acceleration and trace-free gravity
 
@@ -119,10 +136,12 @@ From the extracted root, Python 3.12:
     python tests/check_p2.py
     python tests/check_near_flat.py
     python tests/check_transverse.py
+    python tests/check_bianchi.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
     python scripts/make_near_flat.py
+    python scripts/make_bianchi.py
 
 See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 
@@ -137,6 +156,7 @@ See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 | v0.4.0 | P2 long-interval validation, scale-aware reconstruction and F2 | Accepted development checkpoint on main |
 | v0.5.0 | Signed near-flatness, certified domain, sensitivity and F3 | Accepted development checkpoint on main |
 | v0.5.1 | Clarify q and plan late-time trace-free-gravity investigation | Accepted documentation patch on main |
-| v0.6.0 | D1 exact transverse contract, sourced curvature law, initial checks | Accepted development checkpoint; no tag |
+| v0.6.0 | D1 exact transverse contract, sourced curvature law, initial checks | Accepted development checkpoint on main |
+| v0.7.0 | D2 exact Bianchi I trajectories, independent kinetic and Weyl checks, F4 | Accepted on main |
 
 [Change log](CHANGELOG.md) · [Version policy](VERSION_POLICY.md). The maintainer authorised initial private repository population after the final project audit. No stable tag, release, licence or public distribution is implied.

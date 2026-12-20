@@ -1,16 +1,16 @@
-# Configuration policy — v0.6.0
+# Configuration policy — v0.7.0
 
 Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
 
 | Controlled item | Authoritative path |
 |---|---|
 | Version and scientific scope | VERSION; PROJECT-PLAN.md |
-| Exact equations, order, domain | functions/flrw.py; functions/p2.py; functions/near_flat.py; functions/transverse.py; supplementary-materials/README.md; supplementary-materials/STAGE-D-CONTRACT.md |
-| Illustrative initial states, sampled N range, solver settings | config/p1.json; config/p2.json; config/near-flat.json; config/d1.json |
+| Exact equations, order, domain | functions/flrw.py; functions/p2.py; functions/near_flat.py; functions/transverse.py; functions/bianchi.py; supplementary-materials/README.md; supplementary-materials/STAGE-D-CONTRACT.md; supplementary-materials/STAGE-D2-BIANCHI-I.md |
+| Illustrative initial states, sampled N range, solver settings | config/p1.json; config/p2.json; config/near-flat.json; config/d1.json; config/d2.json |
 | Runtime dependencies | requirements.txt; diagnostics/P1-checks.txt |
-| Verification and outputs | tests/check_flrw.py; tests/check_p2.py; tests/check_near_flat.py; tests/check_transverse.py; diagnostics/; outputs/ |
-| Camera, colours, arrows and layout | scripts/explore_flrw.py; scripts/make_panel.py; scripts/make_histories.py; scripts/make_near_flat.py |
-| Reproduced scientific figure | figures/FLRW-baseline-panel.{png,pdf}; figures/FLRW-history-panel.{png,pdf}; figures/FLRW-near-flat-panel.{png,pdf} |
+| Verification and outputs | tests/check_flrw.py; tests/check_p2.py; tests/check_near_flat.py; tests/check_transverse.py; tests/check_bianchi.py; diagnostics/; outputs/ |
+| Camera, colours, arrows and layout | scripts/explore_flrw.py; scripts/make_panel.py; scripts/make_histories.py; scripts/make_near_flat.py; scripts/make_bianchi.py |
+| Reproduced scientific figure | figures/FLRW-baseline-panel.{png,pdf}; figures/FLRW-history-panel.{png,pdf}; figures/FLRW-near-flat-panel.{png,pdf}; figures/Bianchi-I-transverse-panel.{png,pdf} |
 | Preprint source and artefact provenance | preprint/ |
 | Frozen source fingerprints | source/SHA256SUMS |
 | Snapshot integrity | FILE-MANIFEST-SHA256.txt |
@@ -20,6 +20,8 @@ The density order is always m,r,k,Lambda; N=ln(a/a0), with N0=0. The dilution ex
 The signed control fixes matter, photon and H0 reference values from P1, reads offsets, solver settings and numerical gates from config/near-flat.json, and compensates each offset with Lambda. It certifies the expanding positive-denominator interval before integrating; the nonnegative P1/P2 domain is not broadened. Offsets are illustrative, not observational posterior draws. Do not use logarithms of negative curvature contributions or integrate across a zero of H.
 
 D1 uses config/d1.json to specify manufactured-jet seed and amplitudes, quadrature, rational test rank range, initial shear/quadrupole amplitudes and residual tolerance. The manufactured angular tests are local analytic consistency checks, not evolved Einstein–Liouville solutions, and the separate Bianchi data use the fixed physical Planck-projected FL densities and Lambda in reference Hubble units. No finite angular hierarchy truncation is proposed.
+
+D2 uses config/d2.json for anchored cohorts, signed initial data, solver settings, angular quadrature, independent error budgets, tangent comparison and finite-domain guards. Href is the FL reference at each anchor; actual H follows the constraint. The early cohort is a collisionless toy, not real pre-decoupling dynamics. No projection or finite angular-rank truncation.
 
 Changes to equations, conventions, parameter defaults or solver tolerances require a comparison with the preceding result and an explicit record in the changelog. Preserve prior accepted snapshots. Run the checks and regenerate designated figures/data after each affected change; mathematical failures are recorded, not suppressed. Numerical comparisons are tolerance based; byte-level figure equality across renderers/platforms is not guaranteed. Manifest fingerprints identify the delivered files, not universal reproducibility of binary renderings.
 

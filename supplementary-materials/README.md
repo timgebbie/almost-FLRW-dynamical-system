@@ -1,6 +1,6 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.6.0 · 17 December 2026 · Stage D1 accepted checkpoint. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; transverse evolution and scale dynamics remain open.
+**Edition:** v0.7.0 · 20 December 2026 · Stage D2 accepted. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. Regional propagation and scale dynamics remain open.
 
 ## 1. Scope
 
@@ -303,7 +303,15 @@ $$
 
 The additional terms couple the scalar-curvature budget to transverse geometry and flux gradients. With the Paper 5 hypotheses already controlled, the shear source is second order and the flux divergence can be first order; their propagation cannot be inferred from the FL curvature equation. The contract also states fractional gradient propagation, independent redshift and inverse/absorption budgets, and their limitations.
 
-The first exact invariant test proposed is spatially flat homogeneous axisymmetric Bianchi I, with reflection-symmetric free photons represented by the conserved Killing momenta rather than a finite multipole truncation. Twelve manufactured angular jets, 21 rational zonal shear tests, symbolic curvature and Hamiltonian/electric-Weyl identities and fifteen homogeneous initial states pass. See [D1 report](../diagnostics/D1-checks.txt). No transverse integration is claimed. D2 will check the exact kinetic quadrature and constrained evolution; D3 retains the general regional problem.
+The first exact invariant test proposed is spatially flat homogeneous axisymmetric Bianchi I, with reflection-symmetric free photons represented by the conserved Killing momenta rather than a finite multipole truncation. Twelve manufactured angular jets, 21 rational zonal shear tests, symbolic curvature and Hamiltonian/electric-Weyl identities and fifteen homogeneous initial states pass. See [D1 report](../diagnostics/D1-checks.txt). D1 is accepted; D2 performs the restricted exact kinetic quadrature and constrained evolution below. D3 retains the general regional problem.
+
+### 4.8 Stage D2: exact transverse trajectories
+
+The [D2 supplement](STAGE-D2-BIANCHI-I.md) gives the exact collisionless characteristic integrals in both initial Killing-momentum and current angular coordinates, two independently evolved ODE forms and the full verification. F4 displays the present reference and a radiation-rich early collisionless **toy**, not real pre-decoupling dynamics. For the normalised shear eigenvalue $S=s/H$ and axial brightness moment $P=P_{zz}$, the exact local flow is $S'=(q-2)S+3\Omega_rP$, $P'=-M_0 S$ with the full fourth moment in $M_0$. The homogeneous tangent on FL has matrix with rows $(q_{\rm FL}-2,3\Omega_r)$ and $(-8/15,0)$, checked independently by centred sensitivities. This connects the radiation/shear dynamics to the FL vertices without taking the linearisation as a closure.
+
+![F4 — signed transverse histories](../figures/Bianchi-I-transverse-panel.png)
+
+Fig. 4. Signed inputs and two separately anchored ensembles; the finite model is spatially flat and homogeneous. The present backward sample can leave the smallness region while the forward geometry decays and photon anisotropy persists. The toy clarifies stronger radiation coupling without implying pre-decoupling physics. [D2 report](../diagnostics/D2-checks.txt). No regional almost-EGS propagation theorem claimed.
 
 ## 5. P1 first-principles figure
 
@@ -474,14 +482,16 @@ Run from the extracted project root with Python 3.12 (tested 3.12.16):
     python tests/check_p2.py
     python tests/check_near_flat.py
     python tests/check_transverse.py
+    python tests/check_bianchi.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
     python scripts/make_near_flat.py
+    python scripts/make_bianchi.py
 
 Tested NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0, Matplotlib 3.10.8. The scripts flrw.py, check_flrw.py and explore_flrw.py respectively provide the kernel, verification and renderer/CSV exporter. The renderer regenerates the individual figures and CSV; the final command produces the combined panel.
 
 
 ## 8. Continuity
 
-The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and GE Eq. (2.2) for the Gauss constraint; the GE single-fluid equations (2.7), (2.10)–(2.13) are checked under the stated sign translation. The analytic trajectories do not demonstrate stability of the full system. P2 finite-interval validation and dimensional reconstruction are accepted. The signed near-flatness control is accepted. D1 exact transverse formulation and initial consistency checks are accepted. Restricted transverse trajectories, regional propagation, scale-flow and an independently motivated late-time trace-free source remain future work. See [NEXT.md](../NEXT.md).
+The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and GE Eq. (2.2) for the Gauss constraint; the GE single-fluid equations (2.7), (2.10)–(2.13) are checked under the stated sign translation. The analytic trajectories do not demonstrate stability of the full system. P2 finite-interval validation and dimensional reconstruction are accepted. The signed near-flatness control is accepted. D1 exact transverse formulation and initial consistency checks are accepted. D2 restricted transverse trajectories are accepted. General regional propagation, scale-flow and an independently motivated late-time trace-free source remain future work. See [NEXT.md](../NEXT.md).

@@ -1,29 +1,29 @@
 # NEXT — Almost-FLRW dynamical systems
 
-**Current checkpoint:** v0.6.0 · 17 December 2026 · Stage D1 exact transverse contract.  
-**Accepted baseline:** [v0.5.1 on private main](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/ea0ef2d5752d23b9b964134c9d721835219b9024). No tag or release.
+**Current checkpoint:** v0.7.0 · 20 December 2026 · Stage D2 restricted transverse trajectories.  
+**Accepted baseline:** [v0.6.0 on private main](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/a6bd91019637c30847404e73cd736426c4379a93). No tag or release.
 
 ## Cold start
 
-1. Read [README](README.md), [plan](PROJECT-PLAN.md), [supplement](supplementary-materials/README.md), [D1 contract](supplementary-materials/STAGE-D-CONTRACT.md) and [audit](AUDIT.md).
-2. Inspect F1–F3 in the README, [D1 checks](diagnostics/D1-checks.txt), [angular](diagnostics/D1-angular.csv) and [initial-state](diagnostics/D1-initial-states.csv) tables. Execute [BUILD.md](BUILD.md); D1 settings are in config/d1.json and diagnostics in functions/transverse.py.
-3. The private source PDFs are fingerprinted and preserved separately. Paper 5 conventions and MGE signed Weyl/divergence and shear coefficients are recorded in the D1 contract.
+1. Read [README](README.md), [plan](PROJECT-PLAN.md), [supplement](supplementary-materials/README.md), [D1 contract](supplementary-materials/STAGE-D-CONTRACT.md), [D2 supplement](supplementary-materials/STAGE-D2-BIANCHI-I.md) and [audit](AUDIT.md).
+2. Inspect F1–F4, [D2 checks](diagnostics/D2-checks.txt), [solver summary](diagnostics/D2-summary.csv), [tangent](diagnostics/D2-tangent.csv) and [model table](diagnostics/D2-models.csv). Execute [BUILD.md](BUILD.md). D2 settings are in config/d2.json and equations in functions/bianchi.py.
+3. The private frozen sources remain separately fingerprinted. Paper 5 convention and MGE coefficient/sign provenance are in D1. Do not amend the sources or older accepted benchmarks.
 
 ## Current situation
 
-The accepted FL exact and signed numerical benchmarks are unchanged. The D1 contract identifies the exact physical dust state, evolution and constraints with full photon brightness, regional almost-EGS hypotheses and separate near-flatness. An exact irrotational sourced scalar curvature law extends $\Omega_k'=2q\Omega_k$. Twelve positive angular jets, 21 rational zonal shear coefficient checks, symbolic curvature and restricted Hamiltonian/Weyl propagation identities, and fifteen homogeneous constraint-compatible initial data pass. The Bianchi I initial tests are not evolved solutions; there is no general constraint propagation or almost-EGS stability result.
+D1 accepted and integrated. D2 accepted: 15 signed shear/quadrupole pairs, two present-reference directions from N=0 and one independent early collisionless toy direction from N=-10. Full angular brightness via exact Killing characteristics, two independent angular coordinates and ODE systems (raw normalised vs independently evolved scaled physical energy and electric Weyl). All 180 directional cases (360 integrations) pass the stated finite-interval gates. The present backward shear grows, forward shear decays while photon anisotropy can remain; toy radiation coupling can reverse shear. Independent homogeneous FL tangent matches centred sensitivity. No multipole truncation, Friedmann projection or new gravity. Early toy is not a pre-decoupling prediction. No general regional propagation or stability follows from homogeneous evidence.
 
-## Next task — D2 homogeneous transverse trajectories
+## Next task — D3 regional propagation formulation
 
-1. Implement the exact axisymmetric Bianchi I kinetic closure of D1 Sec. 5 using conserved spatial momenta and the $W^{-4}$ bolometric brightness relation. Compute physical $\mu$ and $\pi$ by quadrature from initial brightness, without finite multipole truncation.
-2. Derive and test independent characteristic-moment and radiation energy evolution; compare the direct curvature/Einstein constraint and electric-Weyl residual without projection. Use the constrained positive expanding branch only, declared finite intervals and report failed gates.
-3. Recover the accepted stamped flat FL model at zero initial shear and quadrupole. Vary signed shear and quadrupole independently with fixed physical reference densities/Lambda, solving for actual initial H. Check quadrature and solver convergence, preserve positivity and inspect $q,\sigma/H,E/H^2,P,U,d/H$ and inverse margins. Design an F4 panel only from validated trajectories.
-4. Explicitly delimit D2 from D3: homogeneous data test expansion and angular couplings, not general inhomogeneous derivative or absorption controls. D3 requires a separate mathematical propagation analysis.
+1. Revisit the exact D1 Einstein–Liouville contract, Paper 5's hypothesised ordered derivative and inverse/absorption bounds. Define domain, regularity, physical congruence and fixed reference scale. Start irrotational; separate the fully general rotating case.
+2. Formulate differential or integral propagation controls for low-rank amplitudes, spatial and temporal derivative budgets, redshift, curvature, shear and Weyl constraints. Identify explicitly where unresolved higher angular moments, connection, commutators or spatial derivative bounds enter; do not close the hierarchy by assumption.
+3. Use the D1 sourced scalar-curvature identity and the D2 exact homogeneous reference as consistency checks; distinguish the local scalar q and observed expansion fits. Establish conditional estimates only under stated hypotheses; a finite homogeneous numerical sweep does not certify them. Choose the next explicit restricted inhomogeneous benchmark only after the closure and admissibility analysis.
+4. Deliver a mathematical propagation and obstruction contract, relevant symbolic checks and a plan for a genuinely inhomogeneous test if warranted. Do not jump directly to a general discretised PDE.
 
 ## Future situation
 
-Stage E resolved classical UV / intermediate covariant coarse-graining / FLRW IR remains a distinct scale-flow problem. Stage F investigates late-time acceleration in the preferred trace-free-gravity formulation, with conserved GR/TFG as null, independently motivated integrable exchange or stress and identifiable source split. Do not prescribe varying Lambda or infer new gravity from the null curvature controls.
+Stage E is covariant coarse-graining, resolved classical UV / intermediate almost-FLRW / FLRW IR; distinguish scale flow from cosmological time. Stage F is physical late-time reacceleration in the preferred trace-free formulation with matched conserved GR as the null, motivated integrable current or identifiable effective stress and separately validated constraints. No non-null source yet.
 
 ## Decision required
 
-v0.6.0 D1 accepted for main integration; open D2 next. Stable tag, release, licence and public distribution require separate approval. The APS preprint remains the earlier P1 working template; local REVTeX unavailable. This is the sole live handoff.
+D2 accepted. Proceed to D3. Stable tag, release, licence and public distribution require separate approval. Earlier APS P1 preprint remains; local REVTeX unavailable. This is the sole live handoff.

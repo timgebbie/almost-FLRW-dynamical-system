@@ -1,0 +1,31 @@
+AlmostFLRW-DS — D2 exact axisymmetric Einstein-Liouville trajectories
+Python 3.12.16; numpy 2.3.5
+PASS: 180 directional cases at four settings; 360 integrations (A and B)
+PASS: independent D1 tensor margin cross-check (15 grids), max residual 7.77156117e-15
+PASS: positive expanding branch, angular lower bound, redshift and inverse margins on sampled histories; no clipping or projection
+PASS: two angular coordinate charts, kinetic energy and corrected quadrupole derivatives, raw Hamiltonian and independently evolved electric Weyl checks
+PASS: flat reference in both systems, signed shear and independently signed quadrupole
+PASS: homogeneous FL tangent check; centred shear-step errors reduce by ~100 on a tenfold step reduction (three directional windows). Eta secants reported at one step.
+Present N=0 reference: -2 to 3. Early N=-10 to -6 forward toy only; no pre-decoupling physical inference.
+Global maxima across every setting/case:
+quadrature_moment_abs: 5.10702591e-15
+moment_chart_abs: 7.43849426e-15
+kinetic_derivative_abs: 4.44089210e-16
+H2_relative: 2.01256416e-08
+radiation_relative: 2.78123746e-10
+constraint_relative: 2.12307754e-08
+shear_abs: 2.88240437e-09
+beta_abs: 1.59726718e-09
+q_abs: 1.07218018e-08
+Weyl_abs_normalised: 3.80077336e-09
+moment_abs: 9.33120303e-10
+flat_control: 1.13105544e-08
+reference_setting_difference: 3.80470228e-09
+Reference-setting sample extrema:
+max_abs_s_H: 3.51558978e-01
+max_abs_beta: 2.17056113e-01
+max_abs_Pzz: 1.25591300e-01
+min_margin: 2.25875249e-01
+min_smin_M: 4.29111550e-01
+min_d_H: 3.99995948e+00
+min_F_lower_bound: 4.11302157e-01

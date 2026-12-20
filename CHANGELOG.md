@@ -1,5 +1,11 @@
 # Change log
 
+## v0.7.0 — 20 December 2026 (Stage D2 accepted)
+- Integrate accepted v0.6.0 D1 at a6bd91019637c30847404e73cd736426c4379a93; retain all earlier kernels, config, data and figures.
+- Implement exact homogeneous axisymmetric Bianchi I trajectories with full collisionless brightness in two angular direction charts and independently evolved normalised and scaled physical states including radiation and electric Weyl.
+- Verify 180 paired directional cases, raw constraints, angular/solver agreement and FL reference including a centred homogeneous tangent control. No projection, finite multipole closure or observational fit.
+- Add F4, present-reference and independently anchored early collisionless toy; document departures, sign response and limits. D3 regional propagation formulation next; E and F unchanged. Accepted for main.
+
 ## v0.6.0 — 17 December 2026 (Stage D1 accepted checkpoint)
 - Open D1 on accepted v0.5.1 main (ea0ef2d5752d23b9b964134c9d721835219b9024). Retain all FL equations, configurations, figures and numerical evidence.
 - Add exact covariant transverse state/constraint contract, audit MGE and Paper 5 sign/coefficient conventions, document ordered gradient and redshift dependencies.

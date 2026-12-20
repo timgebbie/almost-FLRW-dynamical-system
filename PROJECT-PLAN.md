@@ -1,6 +1,6 @@
 # Project plan — Almost-FLRW dynamical systems
 
-**Version:** v0.6.0 · 17 December 2026 · Stage D1 accepted checkpoint
+**Version:** v0.7.0 · 20 December 2026 · Stage D2 accepted
 
 ## Scientific objective
 
@@ -17,12 +17,12 @@ P1 provides an analytic four-component density flow, its invariant geometry, six
 | Stage | Scope | Evidence or next deliverable |
 |---|---|---|
 | A / P1 | Exact FLRW mathematics | Implemented, P1 evidence recorded; review the v0.3.3 consolidation |
-| B / P3 | Visual grammar | F1 paired geometry and flow; F2 density/deceleration histories; F3 signed curvature response; optional alternative projection deferred |
+| B / P3 | Visual grammar | F1 paired geometry and flow; F2 density/deceleration histories; F3 signed curvature response; F4 signed Bianchi trajectories; optional alternative projection deferred |
 | C / P2 | Verified trajectories | Accepted in v0.4.0: full interval, solver sensitivity, independent dimensional reconstruction |
 | C / signed control | Near-flatness within FL | Accepted v0.5.0: signed domain, two-system sweep, analytic sensitivity and F3 |
 | P4 | Repository migration | Accepted v0.5.0 integrated on main |
 | D1 | Exact almost-FLRW transverse contract | Accepted v0.6.0: state, constraints, Paper 5 crosswalk, local projection/curvature and homogeneous initial-data checks |
-| D2 | First exact transverse trajectories | Axisymmetric Bianchi I with full collisionless brightness via Killing momenta; raw constraint and angular/solver convergence |
+| D2 | First exact transverse trajectories | v0.7.0 accepted: axisymmetric Bianchi I, exact brightness characteristics, independent energy/Weyl integration, tangent sensitivities and F4 |
 | D3 | Regional dynamics | Investigate propagation or loss of almost-EGS derivative, redshift, inverse and absorption budgets; no inference from homogeneous test |
 | E | Covariant coarse-graining | Derive an intermediate scale-dependent model, effective constraints and closure residuals; investigate FLRW as an IR limit |
 | F | Late-time acceleration / trace-free gravity | Compare any independently motivated effective trace-free source or exchange closure with conserved GR/TFG; verify identifiability, consistency and observable differences |
@@ -64,13 +64,17 @@ Separate near-flatness from almost-EGS proximity to FLRW. Use the exact curvatur
 
 The [D1 contract](supplementary-materials/STAGE-D-CONTRACT.md) is accepted. Direct angular differentiation, 21 exact rational zonal shear coefficients, symbolic sourced curvature evolution and restricted Hamiltonian/electric-Weyl identities pass. Fifteen Bianchi I initial states are constraint-compatible in the homogeneous reflection-symmetric class; no evolution of them is implied. The scalar spatial curvature away from FL is sourced by shear contracted with trace-free spatial Ricci curvature and radiation-flux divergence. This establishes a precise link to the independent near-flatness budget but is conditional on the irrotational class.
 
+## D2 — exact transverse trajectories
+
+The [D2 contract and evidence](supplementary-materials/STAGE-D2-BIANCHI-I.md) execute the accepted D1 homogeneous invariant sector. Two independent angular-coordinate charts and independently evolved physical energy and electric Weyl variables reduce the risk of a common constraint reconstruction. The 15 signed initial pairs are tested in both present-anchor directions and a separately anchored early collisionless toy forward window. The latter tests radiation–shear coupling, not actual pre-decoupling physics. All 180 paired cases pass; [F4](figures/Bianchi-I-transverse-panel.png) displays the coupled shear, quadrupole and deceleration histories. Centred sensitivities agree with the independent FL homogeneous tangent system, without substituting that tangent system for the nonlinear equations. The result does not imply regional almost-EGS stability.
+
 ## First repository checkpoint
 
 Retain the tested scientific kernel, explicit model inputs, actual evidence, F1, the consolidated supplementary material, preprint template and standard configuration/version control. No production package, CI, release tag or publication is required. See [configuration policy](config/CONFIGURATION-POLICY.md) and [version policy](VERSION_POLICY.md). The proposed preprint is a working internal draft, not an accepted source or arXiv submission.
 
 ## Future situation
 
-**Stage D.** D1 proposes the constraint-compatible axisymmetric Bianchi I sector with even collisionless photons; the conserved Killing-momentum distribution yields the exact bolometric angular closure. D2 will integrate that system, check raw Hamiltonian and independent radiation/Weyl residuals, compare with FL and test angular/solver convergence. D3 will revisit the regional derivative and constraint propagation questions outside the homogeneous model. It would not establish inhomogeneous propagation to pass D2 alone. Paper 5 supplies conditional regional almost-EGS geometric bounds, not a time-evolution theorem. Distinguish isotropic-distribution FLRW from geometrically FLRW states. Establish how redshift, derivatives, inverse and absorption margins propagate, or fail to propagate, under exact constraints and evolution. Tangential fixed-point spectra are not transverse spectra. Treat conserved trace-free gravity and GR as a matched null comparison. Derive the local expansion deceleration from exact Raychaudhuri and track how shear, vorticity and total active gravitational mass enter it; distinguish it from a fitted observational deceleration. Establish the conserved null before investigating an effective branch.
+**Stage D.** D1 specifies the constraint-compatible axisymmetric Bianchi I sector with even collisionless photons. D2 integrates it and checks raw Hamiltonian, independently evolved radiation and electric Weyl variables, two angular coordinate charts and FL tangent sensitivity. D3 must formulate a regional derivative and constraint propagation problem outside the homogeneous model, with precise regularity, domains and ordered derivative budgets. Start with the irrotational class and the D1 scalar-curvature source identity, derive differential inequalities or identify unclosed terms, and separately test whether adding rotating-region absorption conditions is mathematically justified. It would not establish inhomogeneous propagation to pass D2 alone. Paper 5 supplies conditional regional almost-EGS geometric bounds, not a time-evolution theorem. Distinguish isotropic-distribution FLRW from geometrically FLRW states. Establish how redshift, derivatives, inverse and absorption margins propagate, or fail to propagate, under exact constraints and evolution. Tangential fixed-point spectra are not transverse spectra. Treat conserved trace-free gravity and GR as a matched null comparison. Derive the local expansion deceleration from exact Raychaudhuri and track how shear, vorticity and total active gravitational mass enter it; distinguish it from a fitted observational deceleration. Establish the conserved null before investigating an effective branch.
 
 **Stage E.** Interpret exact nonlinear 1+3 dynamics as the resolved classical UV description; almost-FLRW as a candidate intermediate coarse-grained description; FLRW as a candidate IR effective limit. Time evolution at fixed resolution and scale evolution are distinct. A covariant coarse-graining must address tensor transport, frame, domain, nonlinear residuals and constraint compatibility; no claim of emergent FLRW has yet been established. See the supplement for the mathematical formulation.
 
@@ -87,4 +91,4 @@ Stages E and F may inform one another, but the closure and physical source ident
 
 ## Immediate decision
 
-v0.6.0 D1 is accepted for integration. Open D2 as the next scientific milestone. The next scientific deliverable is a finite-interval homogeneous transverse integration without multipole truncation, not a general almost-EGS propagation result. The nonnegative simplex remains unchanged, the signed control is finite-interval and no general closed-sector or transverse dynamics are claimed. [NEXT.md](NEXT.md) is the sole live handoff.
+v0.6.0 D1 is accepted on main at a6bd91019637c30847404e73cd736426c4379a93. v0.7.0 D2 accepted. The next scientific deliverable is D3 formulation of regional almost-EGS propagation or explicit obstructions, not a general inhomogeneous PDE simulation. The nonnegative simplex remains unchanged, the signed control is finite-interval and no general closed-sector or transverse dynamics are claimed. [NEXT.md](NEXT.md) is the sole live handoff.

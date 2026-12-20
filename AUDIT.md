@@ -1,3 +1,29 @@
+# Stage D2 audit — v0.7.0 accepted
+
+**Date:** 20 December 2026. Accepted v0.6.0 D1 was integrated on private main at `a6bd91019637c30847404e73cd736426c4379a93` (tree `7dd9dc236183dd3e7fc282f22cc4ec72b1a67091`). The maintainer accepted D1 and authorised continuation. D2 accepted for integration.
+
+| Area | Finding |
+|---|---|
+| Scope | Exact spatially flat axisymmetric Bianchi I Einstein–Liouville trajectories with geodesic dust, even collisionless photons and constant positive Lambda. Full angular characteristic, not a finite-rank truncation. Expanding branch and fixed physical reference densities; actual initial H follows the Hamiltonian. |
+| Independent formulations | A evolves beta, log H and normalised shear using initial momentum angular coordinates. B evolves scaled physical H², shear, photon energy and electric Weyl independently using current angular directions. Neither uses a constraint reset or projection. B electric Gauss residual is measured, as are both raw Hamiltonian residuals. |
+| Evidence | 15 signed initial pairs, three directional windows, four solver/quadrature settings; 180 paired directional cases, 360 ODE integrations, all gates pass. 256-node diagnostic; angular chart agreement 7.44e-15, kinetic derivative residual 4.45e-16. Independent D1 tensor margin/eigenvalue check on 15 grids, max residual 7.78e-15. |
+| Constraint and flow errors | All settings: max relative H² difference 2.013e-8, radiation 2.782e-10, Hamiltonian relative residual 2.124e-8, signed shear absolute 2.883e-9, deceleration absolute 1.073e-8, normalised electric Weyl (including Gauss) 3.801e-9. Reference-setting Hamiltonian residual 6.815e-12, Weyl 8.027e-13. Flat-control errors 1.132e-8 and 3.631e-12 respectively. |
+| Guards and angular inverse | Reference histories max abs(s/H)=0.351559, max abs(beta)=0.217056; min conservative margin=0.225875, min measured singular value=0.429112, min d/H=3.9999595, min comoving angular brightness lower bound=0.411302. These are finite-window sample extrema, not regional absorption or all-time certificates. |
+| Transverse tangent | Independent FL tangent equation with radiation-limit damped complex pair. Centred shear sensitivity error declines by a factor 97.4–100 for tenfold step reduction; eta sensitivity at a single step. No inference of general transverse stability. |
+| Physical interpretation | Present backward evolution can amplify shear despite exactly zero spatial curvature. Forward shear can decay while the photon quadrupole persists. An independently anchored early radiation-rich toy shows shear reversal from photon stress; the toy excludes collisions, baryon–photon physics and neutrinos. It is not an observational fit or physical pre-decoupling prediction. |
+| Visual evidence | F4 inspected: three observables by two independent ensembles, explicit signed amplitudes and exact isotropic null, open independent-system markers, labelled different axis scalings and explicit toy warning. Existing F1–F3 remain unchanged. |
+| Sources and configuration | No new source or input parameter fit. D1 contract and frozen fingerprints retained; explicit amplitudes, domains, solver gates and tangent test in config/d2.json. Early cohort is an illustrative modelling decision for testing stronger radiation backreaction. |
+| Previous evidence | All accepted P1/P2/near-flat/D1 kernels, inputs, histories, prior figures and preprint source unchanged; P1 report differs only by version header. |
+| Status | D2 accepted. D3 regional propagation/obstruction formulation next; Stage E scale flow and Stage F trace-free late-time branch remain future. Earlier APS P1 preprint retained; local REVTeX unavailable. No stable tag or release. |
+
+[D2 derivation](supplementary-materials/STAGE-D2-BIANCHI-I.md) · [D2 checks](diagnostics/D2-checks.txt) · [Case evidence](diagnostics/D2-cases.csv) · [Solver summary](diagnostics/D2-summary.csv) · [Tangent checks](diagnostics/D2-tangent.csv) · [F4](figures/Bianchi-I-transverse-panel.png) · [NEXT](NEXT.md).
+
+## Reproduction and packaging
+
+From a fresh copy with caches removed, reran P1, P2, signed near-flatness, D1 and D2 checks and all five figure scripts with the pinned Python environment. All 18 diagnostics, four history CSVs, six PNGs and F2–F4 PDFs reproduced byte-for-byte. The three legacy P1 PDFs differ in timestamp metadata; their accepted bytes are retained. Relative Markdown file links checked; archives carry independently verified SHA-256 manifests. Frozen source PDFs are included only in the private project bundle and checked against the original SHA-256 records.
+
+---
+
 # Stage D1 audit — v0.6.0 accepted checkpoint
 
 **Date:** 17 December 2026. Accepted baseline: private main v0.5.1, commit `ea0ef2d5752d23b9b964134c9d721835219b9024`. The maintainer accepted the late-time acceleration planning patch and requested continuation. The maintainer accepted v0.6.0 D1 and authorised main integration and D2 continuation.

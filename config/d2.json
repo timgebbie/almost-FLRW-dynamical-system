@@ -1,0 +1,33 @@
+{
+  "cohorts": [
+    {"name": "present", "N_anchor": 0, "offset_endpoints": [-2, 3], "interpretation": "Planck-projected present reference; dust and free photons"},
+    {"name": "early_toy", "N_anchor": -10, "offset_endpoints": [4], "interpretation": "Early extrapolated photon-dust reference; collisionless toy, not pre-decoupling physics"}
+  ],
+  "shear_over_Href": [-0.01, -0.001, 0.0, 0.001, 0.01],
+  "initial_quadrupole_legendre_amplitude": [-0.02, 0.0, 0.02],
+  "samples_per_efold": 40,
+  "settings": [
+    {"name": "DOP853-standard", "method": "DOP853", "rtol": 1e-9, "atol": 1e-11, "angular_nodes": 32},
+    {"name": "DOP853-tight", "method": "DOP853", "rtol": 1e-11, "atol": 1e-13, "angular_nodes": 64},
+    {"name": "RK45-tight", "method": "RK45", "rtol": 1e-11, "atol": 1e-13, "angular_nodes": 64},
+    {"name": "DOP853-reference", "method": "DOP853", "rtol": 3e-13, "atol": 3e-15, "angular_nodes": 128}
+  ],
+  "gates": {
+    "quadrature_moment_abs": 2e-10,
+    "moment_chart_abs": 2e-10,
+    "kinetic_derivative_abs": 2e-10,
+    "H2_relative": 2e-7,
+    "radiation_relative": 2e-7,
+    "constraint_relative": 2e-7,
+    "shear_abs": 2e-7,
+    "beta_abs": 2e-7,
+    "q_abs": 2e-7,
+    "Weyl_abs_normalised": 2e-7,
+    "moment_abs": 2e-7,
+    "flat_control": 2e-7,
+    "reference_setting_difference": 2e-7
+  },
+  "tangent_check": {"shear_steps": [0.01, 0.001], "quadrupole_step": 0.02, "min_shear_error_ratio": 80.0, "max_shear_error_ratio": 120.0},
+  "guard": {"maximum_abs_beta": 2.0, "minimum_H_over_Href": 1e-5},
+  "interpretation": "Constant Lambda and matched GR/conserved TFG. Illustrative homogeneous data, no parameter inference or regional stability. Href is the FL Hubble rate at each anchor, actual initial H follows Hamiltonian."
+}
