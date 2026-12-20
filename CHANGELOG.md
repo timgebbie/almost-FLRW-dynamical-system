@@ -1,5 +1,10 @@
 # Change log
 
+## v0.8.0 — 20 December 2026 (D3 candidate)
+
+- Derive conditional regional bounds and constraint energy for a specified evolution.
+- Construct a free-streaming family with exact FL stress and loss of uniform derivative bounds. Add F5, configuration, tests and diagnostics.
+
 ## v0.7.0 — 20 December 2026 (Stage D2 accepted)
 - Integrate accepted v0.6.0 D1 at a6bd91019637c30847404e73cd736426c4379a93; retain all earlier kernels, config, data and figures.
 - Implement exact homogeneous axisymmetric Bianchi I trajectories with full collisionless brightness in two angular direction charts and independently evolved normalised and scaled physical states including radiation and electric Weyl.

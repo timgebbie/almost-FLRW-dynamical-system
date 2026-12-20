@@ -1,3 +1,15 @@
+# Stage D3 audit — v0.8.0 candidate
+
+20 December 2026 · Accepted D2 commit 392f3ac61ef29924c88b559e4ee1bf73724a00df. Handoff corrected on main at c36233e6c44ccddd154edc8387a9162307a8a64c. D3 is on the development branch pending review.
+
+- [D3](supplementary-materials/STAGE-D3-REGIONAL.md) uses the frozen Paper 5 derivative orders, irrotational dust and a fixed positive reference scale. The degree-seven construction is a new project calculation requiring scientific review. It addresses initial sufficiency. The regional theorem is unaffected.
+- Exact polynomial moments and Taylor remainder give a strictly positive streaming coefficient. An independent associated Legendre quadrature gives the same value to within 1e-13. The maximum sampled stress perturbation residual is below 5e-18. [Report](diagnostics/D3-checks.txt) and [table](diagnostics/D3-streaming.csv).
+- Symbolic checks cover the energy algebra and integrating factor. The covariant projections and ordered derivative argument are analytic, without formal certification. The ADM residual estimate assumes periodic slices, conserved matter and the spatial trace-reversed equations.
+- All six test scripts pass. The D2 comparison covers 5,445 samples. Prior numerical evidence was preserved apart from the P1 version heading. F5 inspected with comoving derivatives explicitly labelled.
+- No gravitational feedback from this mode. General inhomogeneous stability, rotating absorption, scale closure and a new late-time source remain open. Earlier APS preprint unchanged.
+
+---
+
 # Stage D2 audit — v0.7.0 accepted
 
 **Date:** 20 December 2026. Accepted v0.6.0 D1 was integrated on private main at `a6bd91019637c30847404e73cd736426c4379a93` (tree `7dd9dc236183dd3e7fc282f22cc4ec72b1a67091`). The maintainer accepted D1 and authorised continuation. D2 accepted for integration.

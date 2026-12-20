@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v0.7.0 Stage D2 accepted on accepted v0.6.0 baseline; policy retained; not a stable release
+**Status:** v0.8.0 D3 candidate on accepted v0.7.0 baseline; policy retained; not a stable release
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almostFLRW-dynamical-system`)
-**Version identifier:** `0.7.0`
+**Version identifier:** `0.8.0`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -177,6 +177,7 @@ Populate the following table only with project-supported evidence.
 | 0.5.1 | Deceleration definition; late-time TFG research direction | Maintainer-requested README and plan amendment | Accepted documentation patch | ea0ef2d5752d23b9b964134c9d721835219b9024; no tag | Numerical kernel, outputs and figures unchanged |
 | 0.6.0 | D1 transverse state and constraint contract | Sourced curvature identity, angular and homogeneous data checks | Accepted development checkpoint | a6bd91019637c30847404e73cd736426c4379a93; no tag | 12 angular jets, 21 exact zonal coefficients, symbolic residual identities, 15 initial states, FL regressions |
 | 0.7.0 | D2 restricted homogeneous transverse trajectories | Two independent kinetic and ODE forms, tangent and F4 | Accepted checkpoint | Main, no tag | 180 paired directional cases, 360 ODE integrations, FL regression |
+| 0.8.0 | Regional derivative obstruction | Conditional estimates and F5 | Candidate | dev/v0.8.0, no tag | Rational moments, Taylor bound, quadrature, D2 checks |
 
 For every established historical milestone, record:
 
@@ -591,7 +592,7 @@ v0.7.0 D2 integrated on main at 392f3ac61ef29924c88b559e4ee1bf73724a00df.
 
 ### Future situation
 
-D3 regional hypothesis propagation formulation following D2 exact homogeneous trajectories; Stage E scale closure; Stage F late-time acceleration via an identifiable trace-free effective branch.
+Coupled spatial test following the D3 exact streaming obstruction; Stage E scale closure; Stage F late-time acceleration via an identifiable trace-free effective branch.
 
 ### Evidence accepted
 
@@ -603,11 +604,11 @@ General closed/contracting-sector dynamics, licensing and public distribution; t
 
 ### Decision required
 
-Proceed to D3. Late-time non-null source implementation requires a separate scientific decision. Approve any stable tag or release separately.
+Review v0.8.0 D3. Late-time non-null source implementation requires a separate scientific decision. Approve any stable tag or release separately.
 
 ### Next gate
 
-Deliver D3 regional propagation/obstruction contract; stable release separately gated.
+Test a stress-coupled spatial mode after D3 review; stable release separately gated.
 
 No stage is considered complete merely because a planned version identifier appears in a file.
 

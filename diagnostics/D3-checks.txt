@@ -1,0 +1,8 @@
+D3 regional checks | v0.8.0
+PASS exact initial moments 0,0,0,0,64/225225 and angular polynomial equation
+PASS K(1) Taylor centre 1.1496322076975e-05, analytic remainder <= 2.055e-19
+PASS sphere quadrature K(1) 1.1496322076979e-05, maximum stress residual 4.471e-18
+PASS conditional energy algebra and curvature integrating factor
+PASS D2 redshift and margin identities across 5445 rows, max error 5.551e-17
+Comoving derivatives require (a H_*)^-3 for physical normalisation.
+Scope: FL geometry, inhomogeneous photons, exact azimuthal cancellation. No general stability claim.

@@ -1,10 +1,10 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v0.7.0 · Stage D2 accepted · 20 December 2026**
+**Tim Gebbie · University of Cape Town · v0.8.0 · Stage D3 candidate · 20 December 2026**
 
 Exact $1+3$ covariant Einstein–matter dynamics, the FLRW invariant subset and the problem of nonlinear departures from FLRW.
 
-[Resume on main](NEXT.md) · [Project plan](PROJECT-PLAN.md) · [Supplementary materials](supplementary-materials/README.md) · [Preprint](preprint/README.md) · [Audit](AUDIT.md) · [Configuration policy](config/CONFIGURATION-POLICY.md) · [Version policy](VERSION_POLICY.md) · [Reproduce](#reproduce)
+[Resume work](NEXT.md) · [Project plan](PROJECT-PLAN.md) · [Supplementary materials](supplementary-materials/README.md) · [Preprint](preprint/README.md) · [Audit](AUDIT.md) · [Configuration policy](config/CONFIGURATION-POLICY.md) · [Version policy](VERSION_POLICY.md) · [Reproduce](#reproduce)
 
 ## Robertson–Walker geometry and Friedmann–Lemaître dynamics
 
@@ -104,9 +104,22 @@ Angular moments follow directly from characteristics, not a truncated hierarchy.
 
 All 180 directional cases (45 at each of four solver/quadrature settings, two independent integrations each) pass. Raw Hamiltonian residual $\le2.13\times10^{-8}$ and independent normalised electric Weyl discrepancy $\le3.81\times10^{-9}$ across all settings. The high-accuracy reference yields $6.82\times10^{-12}$ and $8.03\times10^{-13}$ respectively. Centred shear-sensitivity errors decrease by approximately a factor of 100 with tenfold step reduction. [D2 derivation](supplementary-materials/STAGE-D2-BIANCHI-I.md) · [Verification](diagnostics/D2-checks.txt) · [Per-case evidence](diagnostics/D2-cases.csv) · [Tangent checks](diagnostics/D2-tangent.csv) · [PDF](figures/Bianchi-I-transverse-panel.pdf).
 
+## F5 — Can initial almost-EGS bounds propagate?
+
+![F5 — Free streaming and the octupole derivative](figures/FL-streaming-panel.png)
+
+**Fig. 5.** An exact collisionless photon distribution with angular degree seven and azimuthal order three initially leaves all the low moments and ordered derivatives specified in Paper 5 at their FL values. The stress tensor stays exactly isotropic. Free streaming generates a spatially varying octupole. At fixed phase $k\Delta\eta=1$ its amplitude falls with increasing wavenumber while its third spatial derivative grows.
+
+$$
+\max |R_T|=K(1)/k,\qquad
+\max |D_{\hat Z}^3R_T|/H_*^3=k^2K(1)/(aH_*)^3.
+$$
+
+The initial low-moment bounds alone cannot ensure uniform regional bounds. Paper 5 assumes those bounds throughout the region. The geometry in this example remains exactly FL. [Derivation and conditional estimates](supplementary-materials/STAGE-D3-REGIONAL.md) · [Checks](diagnostics/D3-checks.txt) · [Data](diagnostics/D3-streaming.csv).
+
 ## Future situation
 
-The signed near-flatness control is complete for the stated family and accepted in v0.5.0. D1 formulates the exact transverse state and constraints. D2 integrates a restricted homogeneous, irrotational Bianchi I system with two independent ODE formulations. D3 addresses regional propagation or loss of the Paper 5 derivative, redshift, inverse and absorption budgets; the homogeneous benchmark does not settle this question. A longer-term question is whether a coarse-grained almost-FLRW theory can be derived between the resolved nonlinear classical equations (UV) and an effective FLRW limit (IR). This is a separate scale-flow and closure problem, not a consequence of the FLRW phase portrait.
+The signed near-flatness control is complete for the stated family and accepted in v0.5.0. D1 formulates the exact transverse state and constraints. D2 integrates a restricted homogeneous, irrotational Bianchi I system with two independent ODE formulations. D3 identifies a derivative obstruction. The next benchmark will couple an inhomogeneous photon mode to the geometry and test additional regularity assumptions. A longer-term question is whether a coarse-grained almost-FLRW theory can be derived between the resolved nonlinear classical equations (UV) and an effective FLRW limit (IR). This is a separate scale-flow and closure problem, not a consequence of the FLRW phase portrait.
 
 ### Late-time acceleration and trace-free gravity
 
@@ -137,11 +150,13 @@ From the extracted root, Python 3.12:
     python tests/check_near_flat.py
     python tests/check_transverse.py
     python tests/check_bianchi.py
+    python tests/check_regional.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
     python scripts/make_near_flat.py
     python scripts/make_bianchi.py
+    python scripts/make_regional.py
 
 See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 
@@ -158,5 +173,6 @@ See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 | v0.5.1 | Clarify q and plan late-time trace-free-gravity investigation | Accepted documentation patch on main |
 | v0.6.0 | D1 exact transverse contract, sourced curvature law, initial checks | Accepted development checkpoint on main |
 | v0.7.0 | D2 exact Bianchi I trajectories, independent kinetic and Weyl checks, F4 | Accepted on main |
+| v0.8.0 | D3 regional estimates and exact free-streaming obstruction, F5 | Development branch, awaiting review |
 
 [Change log](CHANGELOG.md) · [Version policy](VERSION_POLICY.md). The maintainer authorised initial private repository population after the final project audit. No stable tag, release, licence or public distribution is implied.

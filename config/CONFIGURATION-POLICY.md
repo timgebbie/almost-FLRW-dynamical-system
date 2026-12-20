@@ -1,4 +1,4 @@
-# Configuration policy — v0.7.0
+# Configuration policy — v0.8.0
 
 Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
 
@@ -26,3 +26,5 @@ D2 uses config/d2.json for anchored cohorts, signed initial data, solver setting
 Changes to equations, conventions, parameter defaults or solver tolerances require a comparison with the preceding result and an explicit record in the changelog. Preserve prior accepted snapshots. Run the checks and regenerate designated figures/data after each affected change; mathematical failures are recorded, not suppressed. Numerical comparisons are tolerance based; byte-level figure equality across renderers/platforms is not guaranteed. Manifest fingerprints identify the delivered files, not universal reproducibility of binary renderings.
 
 The repository template excludes frozen PDFs; the private archive retains and verifies them. Do not change repository visibility, licence, tags or distribute source PDFs without authorisation. See VERSION_POLICY.md.
+
+D3 uses config/d3.json for integer modes, phase, angular quadrature, Taylor truncation and tolerance. The degree-seven mode and epsilon=1/k define this analytic family. Changes to the family require rederivation. F5 shows comoving derivatives.

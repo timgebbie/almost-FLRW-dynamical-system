@@ -8,13 +8,16 @@ Tested using Python 3.12.16 with pinned direct dependencies.
     python tests/check_near_flat.py
     python tests/check_transverse.py
     python tests/check_bianchi.py
+    python tests/check_regional.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
     python scripts/make_near_flat.py
     python scripts/make_bianchi.py
+    python scripts/make_regional.py
 
 Expected outputs:
+- diagnostics/D3-checks.txt, diagnostics/D3-streaming.csv and figures/FL-streaming-panel.{png,pdf} cover the regional obstruction and F5.
 - diagnostics/D2-{checks.txt,cases.csv,summary.csv,models.csv,tangent.csv}: full restricted trajectory verification and tangent comparison.
 - outputs/D2-histories.csv; figures/Bianchi-I-transverse-panel.{png,pdf}: F4 exact Bianchi I trajectory study.
 - diagnostics/D1-{checks.txt,angular.csv,initial-states.csv}: equation projection, symbolic consistency and homogeneous initial-data checks (no trajectory integration).
