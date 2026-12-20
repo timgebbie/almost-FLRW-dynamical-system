@@ -587,7 +587,7 @@ Each milestone or development gate should conclude with the following record.
 
 ### Current situation
 
-v0.6.0 D1 integrated on main; v0.7.0 D2 accepted.
+v0.7.0 D2 integrated on main at 392f3ac61ef29924c88b559e4ee1bf73724a00df.
 
 ### Future situation
 
@@ -607,7 +607,7 @@ Proceed to D3. Late-time non-null source implementation requires a separate scie
 
 ### Next gate
 
-Accept and integrate D2; deliver D3 regional propagation/obstruction contract; stable release separately gated.
+Deliver D3 regional propagation/obstruction contract; stable release separately gated.
 
 No stage is considered complete merely because a planned version identifier appears in a file.
 

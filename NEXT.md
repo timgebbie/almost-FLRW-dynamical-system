@@ -1,7 +1,7 @@
 # NEXT — Almost-FLRW dynamical systems
 
 **Current checkpoint:** v0.7.0 · 20 December 2026 · Stage D2 restricted transverse trajectories.  
-**Accepted baseline:** [v0.6.0 on private main](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/a6bd91019637c30847404e73cd736426c4379a93). No tag or release.
+**Accepted baseline:** [v0.7.0 on private main](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/392f3ac61ef29924c88b559e4ee1bf73724a00df). No tag or release.
 
 ## Cold start
 
@@ -24,6 +24,6 @@ D1 accepted and integrated. D2 accepted: 15 signed shear/quadrupole pairs, two p
 
 Stage E is covariant coarse-graining, resolved classical UV / intermediate almost-FLRW / FLRW IR; distinguish scale flow from cosmological time. Stage F is physical late-time reacceleration in the preferred trace-free formulation with matched conserved GR as the null, motivated integrable current or identifiable effective stress and separately validated constraints. No non-null source yet.
 
-## Decision required
+## Integration status
 
 D2 accepted. Proceed to D3. Stable tag, release, licence and public distribution require separate approval. Earlier APS P1 preprint remains; local REVTeX unavailable. This is the sole live handoff.
