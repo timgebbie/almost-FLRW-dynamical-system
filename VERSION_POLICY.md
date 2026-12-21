@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v0.8.0 D3 accepted on main · development checkpoint
+**Status:** v0.9.0 D4 candidate on accepted v0.8.0
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almostFLRW-dynamical-system`)
-**Version identifier:** `0.8.0`
+**Version identifier:** `0.9.0`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -178,6 +178,7 @@ Populate the following table only with project-supported evidence.
 | 0.6.0 | D1 transverse state and constraint contract | Sourced curvature identity, angular and homogeneous data checks | Accepted development checkpoint | a6bd91019637c30847404e73cd736426c4379a93; no tag | 12 angular jets, 21 exact zonal coefficients, symbolic residual identities, 15 initial states, FL regressions |
 | 0.7.0 | D2 restricted homogeneous transverse trajectories | Two independent kinetic and ODE forms, tangent and F4 | Accepted checkpoint | Main, no tag | 180 paired directional cases, 360 ODE integrations, FL regression |
 | 0.8.0 | Regional derivative obstruction | Conditional estimates and F5 | Accepted checkpoint | Main, no tag | Rational moments, Taylor bound, quadrature, D2 checks |
+| 0.9.0 | Plane symmetry | Stress feedback and F6 | Candidate | dev/v0.9.0 | Two anchors, independent resolution changes, FL and D2 controls |
 
 For every established historical milestone, record:
 
@@ -588,11 +589,11 @@ Each milestone or development gate should conclude with the following record.
 
 ### Current situation
 
-v0.8.0 D3 integrated on main from 40df0fdeeb6395f7ba00cf92d5d1a77a3c66ec12.
+v0.9.0 D4 is under review. Accepted main is v0.8.0 at a2fd1c2f2ea024c9f07b63832ee82eb59002d1df.
 
 ### Future situation
 
-Coupled spatial test following the D3 exact streaming obstruction; Stage E scale closure; Stage F late-time acceleration via an identifiable trace-free effective branch.
+D5 regional regularity following the coupled spatial test; Stage E scale closure; Stage F late-time acceleration via an identifiable trace-free effective branch.
 
 ### Evidence accepted
 
@@ -608,7 +609,7 @@ Late-time non-null source implementation requires a separate scientific decision
 
 ### Next gate
 
-Specify the initial data and constraints for the stress-coupled spatial mode.
+Review D4 before D5 wavelength tests.
 
 No stage is considered complete merely because a planned version identifier appears in a file.
 

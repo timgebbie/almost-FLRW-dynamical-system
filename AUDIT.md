@@ -1,3 +1,16 @@
+# Stage D4 audit — v0.9.0 candidate
+
+21 December 2026 · Accepted baseline [v0.8.0](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/a2fd1c2f2ea024c9f07b63832ee82eb59002d1df).
+
+[Equations](supplementary-materials/STAGE-D4-PLANE.md) · [Results](diagnostics/D4-checks.txt) · [Resolution](diagnostics/D4-resolution.csv) · [F6](figures/Plane-response-panel.png)
+
+- Selected periodic plane symmetry, a spatial quadrupole, two independent epochs and finite proper time to isolate the pressure source. The initial FL constraints permit nonzero electric Weyl. Exact symmetry reduction and numerical collocation are distinct.
+- All six earlier test scripts passed. D4 covers 18 resolution runs plus six controls. The exploratory 16-point early grid exceeds the working Hamiltonian limit. Retain this failure as resolution evidence. Base and reference grids pass. The maximum reference momentum residual is below 2.7e-12. Both projected photon balances are below 8e-15 and the scalar curvature identity below 4.5e-11 in the recorded units.
+- FL, homogeneous D2 and signed spatial translation checks pass. D3 has a separate azimuthal dependence and is tested separately. Fig. 6 inspected. There is no second independent spatial solver or proof of uniform propagation. The analytic reduction requires independent scientific review.
+- No new source papers, changes to the APS P1 preprint, release or tag. Next work concerns a family of wavelengths and regularity bounds. No effective acceleration source has been introduced.
+
+---
+
 # Stage D3 audit — v0.8.0 accepted
 
 20 December 2026 · Accepted D2 commit 392f3ac61ef29924c88b559e4ee1bf73724a00df. Handoff corrected on main at c36233e6c44ccddd154edc8387a9162307a8a64c. D3 accepted on 20 December 2026. Scientific source commit 40df0fdeeb6395f7ba00cf92d5d1a77a3c66ec12.

@@ -1,5 +1,9 @@
 # Change log
 
+## v0.9.0 — 21 December 2026 (D4 candidate)
+
+- Add the plane-symmetric nonlinear dust and photon system, quadrupole data, independent resolution checks, F6 and D5 regularity plan. Preserve the accepted numerical baselines.
+
 ## v0.8.0 — 20 December 2026 (D3 accepted)
 
 - Derive conditional regional bounds and constraint energy for a specified evolution.

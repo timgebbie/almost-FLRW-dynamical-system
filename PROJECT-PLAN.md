@@ -1,6 +1,6 @@
 # Project plan — Almost-FLRW dynamical systems
 
-**Version:** v0.8.0 · 20 December 2026 · Stage D3 accepted
+**Version:** v0.9.0 · 21 December 2026 · Stage D4 candidate
 
 ## Scientific objective
 
@@ -17,13 +17,15 @@ P1 provides an analytic four-component density flow, its invariant geometry, six
 | Stage | Scope | Evidence or next deliverable |
 |---|---|---|
 | A / P1 | Exact FLRW mathematics | Accepted with the v0.3.3 consolidation |
-| B / P3 | Visual grammar | F1 paired geometry and flow; F2 density/deceleration histories; F3 signed curvature response; F4 signed Bianchi trajectories; optional alternative projection deferred |
+| B / P3 | Visual grammar | F1 paired geometry and flow; F2 density/deceleration histories; F3 signed curvature response; F4 signed Bianchi trajectories, F5 free streaming and F6 spatial response; optional alternative projection deferred |
 | C / P2 | Verified trajectories | Accepted in v0.4.0: full interval, solver sensitivity, independent dimensional reconstruction |
 | C / signed control | Near-flatness within FL | Accepted v0.5.0: signed domain, two-system sweep, analytic sensitivity and F3 |
 | P4 | Repository migration | Accepted v0.5.0 integrated on main |
 | D1 | Exact almost-FLRW transverse contract | Accepted v0.6.0: state, constraints, Paper 5 crosswalk, local projection/curvature and homogeneous initial-data checks |
 | D2 | First exact transverse trajectories | v0.7.0 accepted: axisymmetric Bianchi I, exact brightness characteristics, independent energy/Weyl integration, tangent sensitivities and F4 |
 | D3 | Regional dynamics | v0.8.0 accepted with conditional estimates and exact streaming obstruction. Rotating case open |
+| D4 | Plane-symmetric photon stress | v0.9.0 candidate, 18 resolution runs and six controls |
+| D5 | Regional regularity | Wavelength and amplitude families, ordered derivative estimates |
 | E | Covariant coarse-graining | Derive an intermediate scale-dependent model, effective constraints and closure residuals; investigate FLRW as an IR limit |
 | F | Late-time acceleration / trace-free gravity | Compare any independently motivated effective trace-free source or exchange closure with conserved GR/TFG; verify identifiability, consistency and observable differences |
 
@@ -70,7 +72,11 @@ The [D2 contract and evidence](supplementary-materials/STAGE-D2-BIANCHI-I.md) ex
 
 ## D3 — regional propagation
 
-The [regional analysis](supplementary-materials/STAGE-D3-REGIONAL.md) distinguishes constraint preservation from uniform low-moment derivative control. F5 gives a spatially varying exact radiation solution on FL geometry. The next controlled experiment adds stress feedback, with the azimuthal-order-three solution as a control. See Sec. 5 of the analysis for the initial data and convergence requirements.
+The [regional analysis](supplementary-materials/STAGE-D3-REGIONAL.md) distinguishes constraint preservation from uniform low-moment derivative control. F5 gives a spatially varying exact radiation solution on FL geometry. D4 adds stress feedback. The D3 order-three solution remains a separate control. See Sec. 5 of the analysis for the initial data and convergence requirements.
+
+## D4 and D5 — stress feedback and regularity
+
+The [D4 study](supplementary-materials/STAGE-D4-PLANE.md) evolves a spatially varying axisymmetric quadrupole using the D3 trace-reversed evolution. The initial data satisfy the Einstein constraints. The comparison across two anchors measures local shear, curvature and deceleration. D5 should test sufficient regularity by varying amplitude and frequency independently with controlled initial norms, common physical time domain and numerical resolution per wavelength.
 
 ## First repository checkpoint
 
@@ -95,4 +101,4 @@ Stages E and F may inform one another, but the closure and physical source ident
 
 ## Immediate decision
 
-v0.6.0 D1 is accepted on main at a6bd91019637c30847404e73cd736426c4379a93. v0.7.0 D2 accepted. v0.8.0 D3 accepted. The coupled spatial benchmark follows. The nonnegative simplex remains unchanged, the signed control is finite-interval and no general closed-sector or transverse dynamics are claimed. [NEXT.md](NEXT.md) is the sole live handoff.
+v0.6.0 D1 is accepted on main at a6bd91019637c30847404e73cd736426c4379a93. v0.7.0 D2 accepted. v0.8.0 D3 accepted. D4 awaits review before D5. The nonnegative simplex remains unchanged, the signed control is finite-interval and no general closed-sector or transverse dynamics are claimed. [NEXT.md](NEXT.md) is the sole live handoff.

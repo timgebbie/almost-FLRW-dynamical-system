@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v0.8.0 · Stage D3 accepted · 20 December 2026**
+**Tim Gebbie · University of Cape Town · v0.9.0 · Stage D4 candidate · 21 December 2026**
 
 Exact $1+3$ covariant Einstein–matter dynamics, the FLRW invariant subset and the problem of nonlinear departures from FLRW.
 
@@ -117,9 +117,24 @@ $$
 
 The initial low-moment bounds alone cannot ensure uniform regional bounds. Paper 5 assumes those bounds throughout the region. The geometry in this example remains exactly FL. [Derivation and conditional estimates](supplementary-materials/STAGE-D3-REGIONAL.md) · [Checks](diagnostics/D3-checks.txt) · [Data](diagnostics/D3-streaming.csv).
 
+## F6 — Spatial photon stress and the local geometry
+
+![F6 — Plane-symmetric response](figures/Plane-response-panel.png)
+
+**Fig. 6.** An initially flat dust slice has homogeneous energy density, zero photon flux and a spatial quadrupole $P=2\eta\cos(kx)/15$. The initial shear rate and curvature response in anchor Hubble units are
+
+$$
+\dot s(0)=r_0P,\qquad \ddot{\mathcal K}(0)=k^2r_0P/3,
+\qquad r_0=\kappa\mu_0/H_{\rm ref}^2 .
+$$
+
+The pressure gradient generates a photon flux whose divergence sources intrinsic curvature. The left panels follow the initial pressure crest. The right panels show one wavelength at the final time. Each row uses its own scale. The early collisionless toy and the present anchor are independent experiments. The change in local deceleration has no direct interpretation as a fitted or averaged acceleration.
+
+[Equations and limits](supplementary-materials/STAGE-D4-PLANE.md) · [Checks](diagnostics/D4-checks.txt) · [Resolution study](diagnostics/D4-resolution.csv) · [F6 PDF](figures/Plane-response-panel.pdf).
+
 ## Future situation
 
-The signed near-flatness control is complete for the stated family and accepted in v0.5.0. D1 formulates the exact transverse state and constraints. D2 integrates a restricted homogeneous, irrotational Bianchi I system with two independent ODE formulations. D3 identifies a derivative obstruction. The next benchmark will couple an inhomogeneous photon mode to the geometry and test additional regularity assumptions. A longer-term question is whether a coarse-grained almost-FLRW theory can be derived between the resolved nonlinear classical equations (UV) and an effective FLRW limit (IR). This is a separate scale-flow and closure problem, not a consequence of the FLRW phase portrait.
+The signed near-flatness control is complete for the stated family and accepted in v0.5.0. D1 formulates the exact transverse state and constraints. D2 integrates a restricted homogeneous, irrotational Bianchi I system with two independent ODE formulations. D3 identifies a derivative obstruction. D4 follows one coupled spatial mode. D5 will examine regularity across wavelengths. A longer-term question is whether a coarse-grained almost-FLRW theory can be derived between the resolved nonlinear classical equations (UV) and an effective FLRW limit (IR). This is a separate scale-flow and closure problem, not a consequence of the FLRW phase portrait.
 
 ### Late-time acceleration and trace-free gravity
 
@@ -151,12 +166,14 @@ From the extracted root, Python 3.12:
     python tests/check_transverse.py
     python tests/check_bianchi.py
     python tests/check_regional.py
+    python tests/check_plane.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
     python scripts/make_near_flat.py
     python scripts/make_bianchi.py
     python scripts/make_regional.py
+    python scripts/make_plane.py
 
 See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 
@@ -174,5 +191,6 @@ See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 | v0.6.0 | D1 exact transverse contract, sourced curvature law, initial checks | Accepted development checkpoint on main |
 | v0.7.0 | D2 exact Bianchi I trajectories, independent kinetic and Weyl checks, F4 | Accepted on main |
 | v0.8.0 | D3 regional estimates and exact free-streaming obstruction, F5 | Accepted on main |
+| v0.9.0 | D4 spatial photon stress, curvature and F6 | Candidate on dev/v0.9.0 |
 
 [Change log](CHANGELOG.md) · [Version policy](VERSION_POLICY.md). The maintainer authorised initial private repository population after the final project audit. No stable tag, release, licence or public distribution is implied.

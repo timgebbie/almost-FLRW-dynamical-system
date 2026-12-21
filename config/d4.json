@@ -1,0 +1,5 @@
+{
+ "k":4, "amplitude":0.02, "anchors":[-8,0], "duration":0.6,
+ "samples":31, "runs":{"space16":[16,24,240],"space32":[32,24,240],"angle6":[64,6,240],"angle10":[64,10,240],"angle16":[64,16,240],"time60":[64,24,60],"time120":[64,24,120],"base":[64,24,240],"reference":[128,32,480]},
+ "constraint_limit":1e-8, "control_limit":1e-8, "refinement_limit":1e-7
+}

@@ -1,16 +1,16 @@
 # NEXT — Almost-FLRW dynamical systems
 
-**Accepted on main** v0.8.0 · D3 · 20 December 2026  
-**Scientific source** [v0.8.0](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/40df0fdeeb6395f7ba00cf92d5d1a77a3c66ec12) · no release or tag
+**Development** v0.9.0 · D4 · dev/v0.9.0 · 21 December 2026  
+**Accepted main** [v0.8.0](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/a2fd1c2f2ea024c9f07b63832ee82eb59002d1df) · no tag or release
 
 ## Cold start
 
-Read [README](README.md), [plan](PROJECT-PLAN.md), [D1](supplementary-materials/STAGE-D-CONTRACT.md), [D2](supplementary-materials/STAGE-D2-BIANCHI-I.md) and [D3](supplementary-materials/STAGE-D3-REGIONAL.md). Follow [BUILD](BUILD.md). Check [evidence](diagnostics/D3-checks.txt) and [audit](AUDIT.md).
+Read [README](README.md), [plan](PROJECT-PLAN.md), [D1](supplementary-materials/STAGE-D-CONTRACT.md), [D2](supplementary-materials/STAGE-D2-BIANCHI-I.md), [D3](supplementary-materials/STAGE-D3-REGIONAL.md) and [D4](supplementary-materials/STAGE-D4-PLANE.md). Follow [BUILD](BUILD.md). Check [results](diagnostics/D4-checks.txt), [resolution](diagnostics/D4-resolution.csv) and [audit](AUDIT.md).
 
 ## Current situation
 
-Review the distinction between initial and regional hypotheses. Exact FL stress coexists with a spatially varying octupole whose third derivatives lack uniform control. The constraint estimate assumes spatial trace-reversed evolution and periodic slices. Preserve F1–F5, the private source fingerprints and the P1 preprint baseline.
+D4 couples a plane-symmetric photon quadrupole to dust and geometry. Review the pressure source, constraints, angular drift and curvature balance. The early coarse spatial grid exceeds the working tolerance. The finer grids pass. Preserve prior evidence, source fingerprints and APS P1 baseline.
 
 ## Next work
 
-Specify constraint-compatible periodic data with stress feedback. Begin with a scalar mode and explicit regularity assumptions. Derive the constraint and gauge conditions before numerical evolution. Recover the D3 order-three control and D2 homogeneous limit where applicable. Compare convergence of angular and spatial derivatives separately. Rotating absorption, Stage E scale closure and Stage F trace-free reacceleration remain open.
+After D4 acceptance, D5 should vary frequency and amplitude separately on a common physical slab. Specify full angular regularity and derivative norms. Test resolution per wavelength, derivative convergence, dust regularity, redshift and inverse margins. Separate geometric response from averaged acceleration. Rotation, Stage E coarse-graining and Stage F trace-free sources remain open.

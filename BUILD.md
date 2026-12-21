@@ -9,14 +9,19 @@ Tested using Python 3.12.16 with pinned direct dependencies.
     python tests/check_transverse.py
     python tests/check_bianchi.py
     python tests/check_regional.py
+    python tests/check_plane.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
     python scripts/make_near_flat.py
     python scripts/make_bianchi.py
     python scripts/make_regional.py
+    python scripts/make_plane.py
+
+For the D4 reference files set OPENBLAS_NUM_THREADS=1 before running Python. The plane test uses the existing P1 and D2 modules.
 
 Expected outputs:
+- diagnostics/D4-checks.txt, diagnostics/D4-resolution.csv, outputs/D4-plane.csv and figures/Plane-response-panel.{png,pdf} contain the plane benchmark and F6.
 - diagnostics/D3-checks.txt, diagnostics/D3-streaming.csv and figures/FL-streaming-panel.{png,pdf} cover the regional obstruction and F5.
 - diagnostics/D2-{checks.txt,cases.csv,summary.csv,models.csv,tangent.csv}: full restricted trajectory verification and tangent comparison.
 - outputs/D2-histories.csv; figures/Bianchi-I-transverse-panel.{png,pdf}: F4 exact Bianchi I trajectory study.

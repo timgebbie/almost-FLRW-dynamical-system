@@ -1,6 +1,6 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.8.0 · 20 December 2026 · Stage D3 accepted. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
+**Edition:** v0.9.0 · 21 December 2026 · Stage D4 candidate. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
 
 ## 1. Scope
 
@@ -492,6 +492,10 @@ Run from the extracted project root with Python 3.12 (tested 3.12.16):
 Tested NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0, Matplotlib 3.10.8. The scripts flrw.py, check_flrw.py and explore_flrw.py respectively provide the kernel, verification and renderer/CSV exporter. The renderer regenerates the individual figures and CSV; the final command produces the combined panel.
 
 
-## 8. Continuity
+## 8. Spatial radiation and geometry
+
+[D3](STAGE-D3-REGIONAL.md) preserves FL stress by azimuthal cancellation. [D4](STAGE-D4-PLANE.md) instead initialises a quadrupole with nonzero pressure gradient and traces its geometric response through the sourced curvature identity.
+
+## 9. Continuity
 
 The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and GE Eq. (2.2) for the Gauss constraint; the GE single-fluid equations (2.7), (2.10)–(2.13) are checked under the stated sign translation. The analytic trajectories do not demonstrate stability of the full system. P2 finite-interval validation and dimensional reconstruction are accepted. The signed near-flatness control is accepted. D1 exact transverse formulation and initial consistency checks are accepted. D2 restricted transverse trajectories are accepted. General regional propagation, scale-flow and an independently motivated late-time trace-free source remain future work. See [NEXT.md](../NEXT.md).
