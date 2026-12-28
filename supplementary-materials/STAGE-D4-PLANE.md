@@ -1,6 +1,6 @@
 # D4 — Spatial photon stress and the local geometry
 
-**v0.9.0 · 21 December 2026 · development candidate**
+**v0.9.0 · 21 December 2026 · accepted checkpoint**
 
 ## 1. Physical question and constraints
 

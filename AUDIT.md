@@ -1,6 +1,6 @@
-# Stage D4 audit — v0.9.0 candidate
+# Stage D4 audit — v0.9.0 accepted
 
-21 December 2026 · Accepted baseline [v0.8.0](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/a2fd1c2f2ea024c9f07b63832ee82eb59002d1df).
+21 December 2026 · Accepted baseline [v0.8.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a2fd1c2f2ea024c9f07b63832ee82eb59002d1df).
 
 [Equations](supplementary-materials/STAGE-D4-PLANE.md) · [Results](diagnostics/D4-checks.txt) · [Resolution](diagnostics/D4-resolution.csv) · [F6](figures/Plane-response-panel.png)
 

@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v0.9.0 · Stage D4 candidate · 21 December 2026**
+**Tim Gebbie · University of Cape Town · v0.9.0 · Stage D4 accepted · 21 December 2026**
 
 Exact $1+3$ covariant Einstein–matter dynamics, the FLRW invariant subset and the problem of nonlinear departures from FLRW.
 
@@ -18,7 +18,7 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 ## Current situation
 
-P1 establishes the exact expanding flat/open FLRW density flow for separately conserved pressureless matter, isotropic radiation and a constant cosmological constant. The mathematical kernel, symbolic checks, short numerical comparison and visual panel are implemented. P2 now verifies the expanding flat/open sector over $-12\le N\le6$ using two independent ODE systems, fifteen histories and four solver/tolerance configurations. All 120 directional cases meet the declared numerical gates. P2 was accepted and integrated on main at [35c1ed2](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/35c1ed2b28b91acf399896a6da3b9871b2d5a519). The accepted [v0.5.0 checkpoint](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/f5b55af11db3a227b2be776304c531902a86e010) extends this baseline to a signed near-flat family on the same finite interval. v0.5.1 clarifies the deceleration diagnostic and identifies the future trace-free-gravity direction. It is accepted at [ea0ef2d](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/ea0ef2d5752d23b9b964134c9d721835219b9024). The accepted [Stage D1 checkpoint](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/a6bd91019637c30847404e73cd736426c4379a93) establishes the exact transverse equation and constraint contract with initial consistency checks. The accepted [D2 checkpoint](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/392f3ac61ef29924c88b559e4ee1bf73724a00df) executes the restricted exact Bianchi I dynamics in two independent formulations. No stable release or transverse stability claim is implied. The [audit](AUDIT.md) retains the earlier pilot and records the improved scale-relative reconstruction.
+P1 establishes the exact expanding flat/open FLRW density flow for separately conserved pressureless matter, isotropic radiation and a constant cosmological constant. The mathematical kernel, symbolic checks, short numerical comparison and visual panel are implemented. P2 now verifies the expanding flat/open sector over $-12\le N\le6$ using two independent ODE systems, fifteen histories and four solver/tolerance configurations. All 120 directional cases meet the declared numerical gates. P2 was accepted and integrated on main at [35c1ed2](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/35c1ed2b28b91acf399896a6da3b9871b2d5a519). The accepted [v0.5.0 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/f5b55af11db3a227b2be776304c531902a86e010) extends this baseline to a signed near-flat family on the same finite interval. v0.5.1 clarifies the deceleration diagnostic and identifies the future trace-free-gravity direction. It is accepted at [ea0ef2d](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ea0ef2d5752d23b9b964134c9d721835219b9024). The accepted [Stage D1 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a6bd91019637c30847404e73cd736426c4379a93) establishes the exact transverse equation and constraint contract with initial consistency checks. The accepted [D2 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/392f3ac61ef29924c88b559e4ee1bf73724a00df) executes the restricted exact Bianchi I dynamics in two independent formulations. No stable release or transverse stability claim is implied. The [audit](AUDIT.md) retains the earlier pilot and records the improved scale-relative reconstruction.
 
 ## F1 — FLRW from first principles
 
@@ -191,6 +191,6 @@ See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 | v0.6.0 | D1 exact transverse contract, sourced curvature law, initial checks | Accepted development checkpoint on main |
 | v0.7.0 | D2 exact Bianchi I trajectories, independent kinetic and Weyl checks, F4 | Accepted on main |
 | v0.8.0 | D3 regional estimates and exact free-streaming obstruction, F5 | Accepted on main |
-| v0.9.0 | D4 spatial photon stress, curvature and F6 | Candidate on dev/v0.9.0 |
+| v0.9.0 | D4 spatial photon stress, curvature and F6 | Accepted on main |
 
 [Change log](CHANGELOG.md) · [Version policy](VERSION_POLICY.md). The maintainer authorised initial private repository population after the final project audit. No stable tag, release, licence or public distribution is implied.

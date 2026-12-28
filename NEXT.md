@@ -1,7 +1,7 @@
 # NEXT — Almost-FLRW dynamical systems
 
-**Development** v0.9.0 · D4 · dev/v0.9.0 · 21 December 2026  
-**Accepted main** [v0.8.0](https://github.com/timgebbie/almostFLRW-dynamical-system/commit/a2fd1c2f2ea024c9f07b63832ee82eb59002d1df) · no tag or release
+**Accepted on main** v0.9.0 · D4 · 28 December 2026  
+**D4 source** [v0.9.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/36adb4e64acf857ca99f14c953607d840cbe9626) · no tag or release
 
 ## Cold start
 
@@ -13,4 +13,4 @@ D4 couples a plane-symmetric photon quadrupole to dust and geometry. Review the 
 
 ## Next work
 
-After D4 acceptance, D5 should vary frequency and amplitude separately on a common physical slab. Specify full angular regularity and derivative norms. Test resolution per wavelength, derivative convergence, dust regularity, redshift and inverse margins. Separate geometric response from averaged acceleration. Rotation, Stage E coarse-graining and Stage F trace-free sources remain open.
+D5 should vary frequency and amplitude separately on a common physical slab. Specify full angular regularity and derivative norms. Test resolution per wavelength, derivative convergence, dust regularity, redshift and inverse margins. Separate geometric response from averaged acceleration. Rotation, Stage E coarse-graining and Stage F trace-free sources remain open.

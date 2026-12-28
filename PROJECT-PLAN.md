@@ -1,6 +1,6 @@
 # Project plan — Almost-FLRW dynamical systems
 
-**Version:** v0.9.0 · 21 December 2026 · Stage D4 candidate
+**Version:** v0.9.0 · 21 December 2026 · Stage D4 accepted
 
 ## Scientific objective
 
@@ -24,7 +24,7 @@ P1 provides an analytic four-component density flow, its invariant geometry, six
 | D1 | Exact almost-FLRW transverse contract | Accepted v0.6.0: state, constraints, Paper 5 crosswalk, local projection/curvature and homogeneous initial-data checks |
 | D2 | First exact transverse trajectories | v0.7.0 accepted: axisymmetric Bianchi I, exact brightness characteristics, independent energy/Weyl integration, tangent sensitivities and F4 |
 | D3 | Regional dynamics | v0.8.0 accepted with conditional estimates and exact streaming obstruction. Rotating case open |
-| D4 | Plane-symmetric photon stress | v0.9.0 candidate, 18 resolution runs and six controls |
+| D4 | Plane-symmetric photon stress | v0.9.0 accepted, 18 resolution runs and six controls |
 | D5 | Regional regularity | Wavelength and amplitude families, ordered derivative estimates |
 | E | Covariant coarse-graining | Derive an intermediate scale-dependent model, effective constraints and closure residuals; investigate FLRW as an IR limit |
 | F | Late-time acceleration / trace-free gravity | Compare any independently motivated effective trace-free source or exchange closure with conserved GR/TFG; verify identifiability, consistency and observable differences |
@@ -101,4 +101,4 @@ Stages E and F may inform one another, but the closure and physical source ident
 
 ## Immediate decision
 
-v0.6.0 D1 is accepted on main at a6bd91019637c30847404e73cd736426c4379a93. v0.7.0 D2 accepted. v0.8.0 D3 accepted. D4 awaits review before D5. The nonnegative simplex remains unchanged, the signed control is finite-interval and no general closed-sector or transverse dynamics are claimed. [NEXT.md](NEXT.md) is the sole live handoff.
+v0.6.0 D1 is accepted on main at a6bd91019637c30847404e73cd736426c4379a93. v0.7.0 D2 accepted. v0.8.0 D3 accepted. D4 accepted on 28 December 2026. The nonnegative simplex remains unchanged, the signed control is finite-interval and no general closed-sector or transverse dynamics are claimed. [NEXT.md](NEXT.md) is the sole live handoff.

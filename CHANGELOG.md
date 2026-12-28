@@ -1,6 +1,6 @@
 # Change log
 
-## v0.9.0 — 21 December 2026 (D4 candidate)
+## v0.9.0 — 21 December 2026 (D4 accepted)
 
 - Add the plane-symmetric nonlinear dust and photon system, quadrupole data, independent resolution checks, F6 and D5 regularity plan. Preserve the accepted numerical baselines.
 
