@@ -1,7 +1,7 @@
 # NEXT — Almost-FLRW dynamical systems
 
-**Development** v0.10.0 · D5 · dev/v0.10.0 · 28 December 2026  
-**Accepted main** [v0.9.0 D4](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/c3f9bb2b3796d82c608a2fc800b6e4ac7d30e1d3). No release or tag.
+**Accepted on main** v0.10.0 · D5 · 28 December 2026  
+**D5 source** [v0.10.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/7dff78d0d4dbd164d41dcecf9adfa4e425668a40). No release or tag.
 
 ## Cold start
 
@@ -13,4 +13,4 @@ The paired grids show damping of passive rotation on irrotational histories. A p
 
 ## Next work
 
-After D5 review, complete the ordered derivative audit in the irrotational sector and formulate the constrained vector problem on a tilted slice. Follow the missing-input list in the gate audit. Preserve the P1 preprint and distinguish time evolution from Stage E scale flow and Stage F effective sources.
+Complete the ordered derivative audit in the irrotational sector and formulate the constrained vector problem on a tilted slice. Follow the missing-input list in the gate audit. Preserve the P1 preprint and distinguish time evolution from Stage E scale flow and Stage F effective sources.

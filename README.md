@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v0.10.0 · Stage D5 candidate · 28 December 2026**
+**Tim Gebbie · University of Cape Town · v0.10.0 · Stage D5 accepted · 28 December 2026**
 
 Exact $1+3$ covariant Einstein–matter dynamics, the FLRW invariant subset and the problem of nonlinear departures from FLRW.
 
@@ -220,6 +220,6 @@ See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 | v0.7.0 | D2 exact Bianchi I trajectories, independent kinetic and Weyl checks, F4 | Accepted on main |
 | v0.8.0 | D3 regional estimates and exact free-streaming obstruction, F5 | Accepted on main |
 | v0.9.0 | D4 spatial photon stress, curvature and F6 | Accepted on main |
-| v0.10.0 | D5 regularity, passive vorticity, F1b and F7 | Candidate on dev/v0.10.0 |
+| v0.10.0 | D5 regularity, passive vorticity, F1b and F7 | Accepted on main |
 
 [Change log](CHANGELOG.md) · [Version policy](VERSION_POLICY.md). The maintainer authorised initial private repository population after the final project audit. No stable tag, release, licence or public distribution is implied.

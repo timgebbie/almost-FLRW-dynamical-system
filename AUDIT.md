@@ -1,6 +1,6 @@
 # Project audit — v0.10.0 · D5 · 28 December 2026
 
-**Decision.** D5 is ready for review as a finite, plane-symmetric regularity study. The evidence supports passive rotational damping on these backgrounds. Nonlinear almost-EGS stability for general rotating solutions remains open. Retain the baseline [D4 on main](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/c3f9bb2b3796d82c608a2fc800b6e4ac7d30e1d3).
+**Decision.** D5 is accepted as a finite, plane-symmetric regularity study. The evidence supports passive rotational damping on these backgrounds. Nonlinear almost-EGS stability for general rotating solutions remains open. Retain the baseline [D4 on main](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/c3f9bb2b3796d82c608a2fc800b6e4ac7d30e1d3).
 
 ## What the figures establish
 

@@ -1,6 +1,6 @@
 # D5 — Vorticity, wavelength and nonlinear almost-EGS bounds
 
-**v0.10.0 · 28 December 2026 · candidate**
+**v0.10.0 · 28 December 2026 · accepted**
 
 ## 1. What can grow?
 

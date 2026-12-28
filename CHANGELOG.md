@@ -1,6 +1,6 @@
 # Change log
 
-## v0.10.0 — 28 December 2026 · D5 candidate
+## v0.10.0 — 28 December 2026 · D5 accepted
 
 - Add the Ehlers–Rindler four-face companion to F1 and a projected transverse phase plot in F7.
 - Compare longitudinal regularity and passive vorticity gains on two grids. Add a read-only diagnostic callback to the D4 solver.
