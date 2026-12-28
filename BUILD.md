@@ -14,7 +14,7 @@ python scripts/reproduce.py
 sha256sum -c FILE-MANIFEST-SHA256.txt
 ```
 
-The verifier checks file digests and package versions before copying code and inputs into temporary storage. It runs eleven check scripts, twelve data and plotting scripts, the historical accuracy pilot and the separate tilted embedding audit. Assertions must be enabled. It sets one OpenBLAS thread and uses a fresh Matplotlib cache. The final line should read `65 outputs matched byte for byte`. These comprise 26 figure files, 30 diagnostic files and nine output tables.
+The verifier checks file digests and package versions before copying code and inputs into temporary storage. It runs twelve check scripts, thirteen data and plotting scripts, the historical accuracy pilot and the separate tilted embedding audit. Assertions must be enabled. It sets one OpenBLAS thread and uses a fresh Matplotlib cache. The final line should read `70 outputs matched byte for byte`. These comprise 28 figure files, 31 diagnostic files and eleven output tables.
 
 No source-paper PDFs are needed. Internet access is needed only to obtain the software and its dependencies. A different Python patch level changes the P1 report. System fonts and numerical libraries can also affect file identity. Inspect any differences before interpreting them scientifically. The manifest verifies the supplied snapshot. It does not authenticate the origin of a download.
 
@@ -33,6 +33,7 @@ These commands regenerate files in place. Use a disposable copy and set `OPENBLA
     python tests/check_vector.py
     python tests/check_stretch.py
     python tests/check_absorption.py
+    python tests/check_octopole.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -45,6 +46,7 @@ These commands regenerate files in place. Use a disposable copy and set `OPENBLA
     python scripts/make_vector.py
     python scripts/make_stretch.py
     python scripts/make_margin.py
+    python scripts/make_octopole.py
 
 For the D4 reference files set OPENBLAS_NUM_THREADS=1 before running Python. The plane test uses the existing P1 and D2 modules.
 
@@ -52,6 +54,7 @@ D7 uses the D6 source histories generated in memory. The additional command `pyt
 
 Expected outputs:
 
+- diagnostics/D9-checks.txt, outputs/D9-transport.csv, outputs/D9-scaling.csv and figures/Octopole-panel.{png,pdf}. F11 uses both D9 tables.
 - diagnostics/D8-checks.txt, outputs/D8-margin.csv and figures/Absorption-panel.{png,pdf}. F10 reads the D3 Taylor centre and D8 comparison grid.
 - diagnostics/D7-checks.txt, outputs/D7-response.csv and figures/Stretch-panel.{png,pdf}.
 - diagnostics/D6-checks.txt, diagnostics/D6-{cases,ordered,words}.csv, outputs/D6-history.csv and figures/Tilted-vector-panel.{png,pdf}. Use OPENBLAS_NUM_THREADS=1 before launching Python for the reference build.

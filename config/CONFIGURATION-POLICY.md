@@ -1,4 +1,4 @@
-# Configuration policy — v1.0.0
+# Configuration policy — v1.1.0-dev.1
 
 Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
 
@@ -38,3 +38,5 @@ D6 uses config/d6.json, functions/vector.py, tests/check_vector.py and scripts/m
 D7 uses config/d7.json with the D6 photon solver settings, functions/stretch.py, tests/check_stretch.py and scripts/make_stretch.py. The fixed mode pair, polarisation and tilt are source choices. Preserve the distinction between these and regional almost-EGS bounds.
 
 D8 uses config/d8.json, functions/absorption.py, tests/check_absorption.py and scripts/make_margin.py. Keep the synthetic matrix grid separate from the D3 control. The plotted boundary is analytic.
+
+D9 uses [d9.json](d9.json) for the local angular tests, the independent flux projection, phase quadrature and mode sample. [Fig. 11](../scripts/make_octopole.py) reads both D9 tables. Fix the comparison parameter at 1/k for all three families. Changing the sky profile or its scaling requires a new analysis. The additional test has no effect on the D3 inputs.

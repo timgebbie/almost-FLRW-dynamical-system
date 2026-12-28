@@ -1,6 +1,6 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.13.0 · 28 December 2026 · D8 accepted · included in v1.0.0. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
+**Edition:** v0.14.0 · 28 December 2026 · D9 under review with v1.1.0-dev.1. Edition v0.13.0 remains with the v1.0.0 release. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
 
 ## 1. Scope
 
@@ -507,3 +507,5 @@ The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and G
 [D7](STAGE-D7-STRETCH.md) separates exact propagation, regional bounds and the two-mode response along dust worldlines.
 
 [D8](STAGE-D8-ABSORPTION.md) gives the exact dust-frame constraint transport, an ordered second derivative estimate and the scope of the Paper 5 comparison test.
+
+[D9](STAGE-D9-OCTOPOLE.md) derives the exact octopole equation and a conditional estimate for ordered derivatives. The [free-streaming test](../figures/Octopole-panel.png) distinguishes boundedness from smallness.

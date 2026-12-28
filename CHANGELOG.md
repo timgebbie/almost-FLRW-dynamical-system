@@ -1,5 +1,11 @@
 # Change log
 
+## v1.1.0-dev.1 — 28 December 2026 · D9 under review
+
+- Derive the normalised rank-three equation in the geodesic dust frame and give conditional estimates for ordered derivatives.
+- Compare direct sky integration with the projected equation. Test the rank-four flux and three amplitude scalings of the D3 sky in Fig. 11.
+- Add five outputs. Of the original 65 files, only the P1 report version heading changes. Preserve the v1.0.0 tag, release notes, preprint and source papers.
+
 ## v1.0.0 — 28 December 2026 · first software baseline
 
 - Retain the calculations, figures and numerical checks of the accepted candidate.

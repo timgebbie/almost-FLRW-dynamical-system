@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v1.0.0 approved for release on 28 December 2026.
+**Status:** v1.1.0-dev.1 under review on main · v1.0.0 released on 28 December 2026.
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `1.0.0`
+**Version identifier:** `1.1.0-dev.1`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -91,9 +91,12 @@ Where a patch changes numerical outputs, reported evidence, or observable behavi
 
 A correction that materially changes the accepted scientific or functional baseline may require a minor or major release instead.
 
-### 2.4 Release candidates
+### 2.4 Development snapshots and release candidates
 
-Pre-release identifiers use the form:
+Use `MAJOR.MINOR.PATCH-dev.N` for a numbered development snapshot on main before candidate review. The suffix identifies unaccepted work. Increment it for a new checkpoint on the same line. A development identifier confers no tag or release status.
+
+
+Release candidate identifiers use the form:
 
 `MAJOR.MINOR.PATCH-rc.N`
 
@@ -184,7 +187,8 @@ Populate the following table only with project-supported evidence.
 | 0.12.0 | Covariant rotation response | Quadratic source and F9 | Accepted checkpoint | main | Worldline tests and optional embedding |
 | 0.13.0 | Constraint transport | Conditional regional comparison and F10 | Accepted checkpoint | 23e277d1aac00bbfefb1dbc019d3c997bdeba64c | Two identities, comparison tests, D3 |
 | 1.0.0-rc.1 | Study through D8 | [Candidate review](AUDIT.md#candidate-review) | Accepted candidate | 64fbc0771ec70ffb99814097df9852fe260b6c66 | Isolated rebuild and metadata validation |
-| 1.0.0 | First software baseline | [Release review](AUDIT.md#release-review) | Approved for release | v1.0.0 | Reproduction and distribution checks |
+| 1.0.0 | First software baseline | [Release review](AUDIT.md#release-review) | Verified release | [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd) | Reproduction and distribution checks |
+| 1.1.0-dev.1 | D9 octopole transport | [D9 review](AUDIT.md#d9-review) | Under review | main, no tag | Local projection, transport and full reconstruction |
 
 For every established historical milestone, record:
 
@@ -595,15 +599,15 @@ Any exception to this policy must be explicitly documented, justified, and appro
 
 ### Current situation
 
-The maintainer accepted [v1.0.0-rc.1](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/64fbc0771ec70ffb99814097df9852fe260b6c66) and authorised the v1.0.0 tag and release. The [release record](RELEASE-READINESS.md) identifies the scientific scope and the independent manuscript edition. The maintainer retains control of repository visibility.
+The first software baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). GitHub published the release on 28 December 2026. The compatible v1.1.0 line opens on main with a separate [D9 review](AUDIT.md#d9-review). The [first release record](RELEASE-READINESS.md) remains historical.
 
 ### Evidence accepted
 
-The [audit](AUDIT.md#release-review) covers the eleven checks, two additional audits and 65 reference files. Python verification is numerical and symbolic. Record the final commit, tag target and archive hashes outside the tree. Only a verified tag and publication establish the corresponding GitHub release.
+The [release audit](AUDIT.md#release-review) covers eleven checks, two additional audits and 65 outputs. The current development tree adds one test script, one figure script and five outputs. Its scientific interpretation awaits acceptance.
 
 ### Future situation
 
-The next investigation concerns the ordered radiation derivatives. Record any new sufficient hypotheses, counterexamples and unresolved constraints in the [audit](AUDIT.md). The eventual scale and late-time studies require separate physical assumptions. Preserve the earlier tag and identify development commits independently.
+Review the transport estimate and the D3 amplitude comparison before extending them to photon characteristics. Maintain the distinction between a sufficient regularity assumption and its propagation. No new release or public distribution has been authorised.
 
 ### Decision required
 
@@ -615,7 +619,7 @@ Keep [NEXT.md](NEXT.md) as the sole live handoff. Its current situation records 
 
 ## 14. Adoption and maintenance
 
-The maintainer retains authority over scientific acceptance, stable tags, licensing and public distribution. [Section 13](#13-current-and-future-situation) records the present position. The version ledger in Sec. 5 and [audit](AUDIT.md) preserve earlier classifications and qualifications.
+The maintainer retains authority over scientific acceptance, stable tags, licensing and public distribution. [Section 13](#13-current-and-future-situation) records the present position. The version ledger in Sec. 4 and [audit](AUDIT.md) preserve earlier classifications and qualifications.
 
 Future revisions to this policy must be traceable, reviewed, and consistent with existing accepted release records.
 

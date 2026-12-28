@@ -1,0 +1,9 @@
+D9 | v1.1.0-dev.1 | conditional octopole transport
+PASS 24 local angular tests, maximum rank-three residual 1.561e-15
+PASS fifth moment traces and skew action on six slots
+PASS exact K'(u)/u^3 lower bound 17/675675 on 0 < u <= 1
+PASS independent rank-four sky projection, maximum residual 2.439e-19
+PASS 201 phases, maximum integrated source residual 2.514e-18
+PASS 12 modes and three amplitudes, fixed epsilon = 1/k
+D3 derivatives are comoving. The common physical conversion is (a H_*)^-3.
+Local identities and the exact FL family do not close the rotating hierarchy.

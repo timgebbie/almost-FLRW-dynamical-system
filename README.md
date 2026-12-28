@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v1.0.0 · 28 December 2026**
+**Tim Gebbie · University of Cape Town · v1.1.0-dev.1 · 28 December 2026 · under review**
 
 **Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
 
@@ -18,7 +18,7 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 ## Current situation
 
-**v1.0.0** covers the calculations through D8. The [reference build](BUILD.md#reference-build) reproduces 65 files, including the figures, numerical histories and verification records. The [audit](AUDIT.md#claim-status) distinguishes the exact results from the restricted models.
+[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the accepted software baseline through D8. **D9 is under review on main.** It identifies the radiation flux that drives the third octopole derivative. The [reference build](BUILD.md#reference-build) reproduces 70 files, including the figures, numerical histories and verification records. The [audit](AUDIT.md#claim-status) distinguishes the exact results from the restricted models.
 
 | Calculation | Result | Evidence |
 |---|---|---|
@@ -26,8 +26,9 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 | Shear and radiation | Two formulations of the axisymmetric Bianchi I model agree. A plane-symmetric calculation follows the response to photon stress. | [D2](diagnostics/D2-checks.txt) · [D4](diagnostics/D4-checks.txt) |
 | Dust rotation | The linear vector mode decays. Two non-collinear modes give a quadratic correction of either sign to the magnitude of the rotation. | [D6](diagnostics/D6-checks.txt) · [D7](diagnostics/D7-checks.txt) |
 | Almost-EGS regularity | In an exact FL example the rotation comparison matrix vanishes while third spatial derivatives of the octopole have no uniform bound across the family. | [D3](diagnostics/D3-checks.txt) · [D8](diagnostics/D8-checks.txt) |
+| Octopole transport | Even a bounded third derivative can fail the almost-EGS smallness requirement. | [D9](diagnostics/D9-checks.txt) · [Fig. 11](#f11--when-is-a-bounded-derivative-small) |
 
-The [supplement](supplementary-materials/README.md) retains its own edition, v0.13.0. The [historical APS draft](preprint/README.md) covers Fig. 1. Its account of outstanding verification predates P2.
+The [supplement](supplementary-materials/README.md) has its own edition, v0.14.0 for D9. The [historical APS draft](preprint/README.md) covers Fig. 1. Its account of outstanding verification predates P2.
 
 ## Physical frame and almost-EGS smallness
 
@@ -215,9 +216,26 @@ In the exact D3 family the dipole and quadrupole vanish throughout, so the rotat
 
 [D8 derivation](supplementary-materials/STAGE-D8-ABSORPTION.md) · [Test results](diagnostics/D8-checks.txt) · [Figure PDF](figures/Absorption-panel.pdf) · [Claim status](AUDIT.md#claim-status)
 
+## F11 — When is a bounded derivative small?
+
+![Octopole response to free streaming and the third derivative relative to the smallness parameter](figures/Octopole-panel.png)
+
+**Fig. 11.** Left, the rank-four photon flux generates the octopole by free streaming. Integrating the source gives the circles on the response curve. Right, the same angular profile is assigned three amplitudes $`A_k`$. All three use $`\epsilon=1/k`$ as the comparison parameter. At streaming phase one,
+
+```math
+\frac{\max_Z|\partial_Z^3 R_T|}{\epsilon K(1)}
+=\frac{A_k k^3}{\epsilon}.
+```
+
+The orange curve is the D3 family. On the blue curve the third derivative has a fixed nonzero peak, so it stays bounded as the required smallness tends to zero. The green curve meets the required order. These are comoving derivatives on the exact FL example. Physical normalisation adds $`(aH_*)^{-3}`$ on the common regular interval.
+
+In the general dust frame the direct rotation terms preserve the norm. Spatial derivatives of rotation, shear coupling to the fifth moment and projected curvature still enter the estimate. The threshold in Fig. 11 is specific to this family.
+
+[D9 derivation](supplementary-materials/STAGE-D9-OCTOPOLE.md) · [Test results](diagnostics/D9-checks.txt) · [Mode table](outputs/D9-scaling.csv) · [Figure PDF](figures/Octopole-panel.pdf)
+
 ## Future situation
 
-The next calculation starts with the rank-three radiation equation. Which assumptions on the next angular moment and on the projected connection control three ordered derivatives of the octopole? The [free-streaming family](supplementary-materials/STAGE-D3-REGIONAL.md) provides a test of any proposed bound. The remaining Ricci and Bianchi constraints also require a propagation argument.
+Can regularity of the full brightness along photon characteristics supply the ordered estimates without truncating the angular hierarchy? The next calculation must isolate the angular and spatial derivatives of the photon flow that would be needed. The remaining Ricci and Bianchi constraints also require a propagation argument.
 
 A separate problem is to derive an intermediate almost-FLRW description by coarse-graining the resolved nonlinear equations. The [project plan](PROJECT-PLAN.md#future-situation) distinguishes evolution along the flow from a change of resolution and asks when FLRW follows as an infrared limit.
 
@@ -258,7 +276,7 @@ The FL equilibrium spectra describe the invariant subset. The rotating calculati
 
 ## Reproduce
 
-From the repository root, use Python 3.12.16 in a fresh virtual environment. The complete run checks the snapshot and compares 65 regenerated files byte for byte. See [BUILD](BUILD.md) for the reference environment and the separate manuscript build.
+From the repository root, use Python 3.12.16 in a fresh virtual environment. The complete run checks the snapshot and compares 70 regenerated files byte for byte. See [BUILD](BUILD.md) for the reference environment and the separate manuscript build.
 
 ```sh
 python -m pip install -r requirements-lock.txt
@@ -281,6 +299,7 @@ Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
     python tests/check_vector.py
     python tests/check_stretch.py
     python tests/check_absorption.py
+    python tests/check_octopole.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -293,12 +312,13 @@ Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
     python scripts/make_vector.py
     python scripts/make_stretch.py
     python scripts/make_margin.py
+    python scripts/make_octopole.py
 
 </details>
 
 ## Verification status
 
-The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, the prior accuracy failure and the scope of the checks. The [current and future work](VERSION_POLICY.md#13-current-and-future-situation) follows the same scientific boundary as the [handoff](NEXT.md).
+The [D9 review](AUDIT.md#d9-review) records the transport tests and outstanding assumptions. The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, the prior accuracy failure and the scope of the checks. The [current and future work](VERSION_POLICY.md#13-current-and-future-situation) follows the same scientific boundary as the [handoff](NEXT.md).
 
 ## Version-control policy
 
@@ -322,11 +342,12 @@ The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, t
 | v0.12.0 | D7 dust-frame stretching and F9 | Accepted on main |
 | v0.13.0 | D8 constraint propagation, regional comparison and F10 | Accepted on main |
 | v1.0.0-rc.1 | Reproducible study through D8 | [Accepted candidate](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/64fbc0771ec70ffb99814097df9852fe260b6c66) |
-| v1.0.0 | First software baseline through D8 | Accepted for release |
+| v1.0.0 | First software baseline through D8 | Published as [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) |
+| v1.1.0-dev.1 | D9 octopole transport and F11 | Under review on main, untagged |
 
 ## Citation and licence
 
-Tim Gebbie (2026), *Almost-FLRW dynamical systems*, v1.0.0. [Citation metadata](CITATION.cff) · [Release notes](RELEASE-NOTES.md).
+Tim Gebbie (2026), *Almost-FLRW dynamical systems*, [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0). [Stable citation](https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/v1.0.0/CITATION.cff) · [Release notes](RELEASE-NOTES.md). For the [development snapshot](CITATION.cff) identify the exact commit.
 
 The [MIT licence](LICENSE.md) covers original Python source code only. Text and figures are reserved.
 

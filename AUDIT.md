@@ -1,6 +1,24 @@
-# Almost-FLRW dynamical systems · v1.0.0
+# Almost-FLRW dynamical systems · v1.1.0-dev.1
 
-[Latest review](#release-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#d9-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## D9 review
+
+**v1.1.0-dev.1 · 28 December 2026 · under review.** The published baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The stable tag and main agreed before this extension. The stable README rendered all 102 expressions on GitHub.
+
+### Current situation
+
+The [derivation](supplementary-materials/STAGE-D9-OCTOPOLE.md) starts from Paper 5 Eq. (21). The rank-four flux, shear coupling to rank five and projected curvature prevent closure at the octopole. Direct skew actions preserve the norm. Spatial derivatives of the rotation tensor remain. The sufficient estimate for ordered words requires independent source and coefficient bounds.
+
+[Fig. 11](figures/Octopole-panel.png) uses the exact D3 sky and a common smallness parameter. The intermediate amplitude gives bounded third derivatives that fail the required order despite small rank-four derivatives through degree two. The sharp amplitude threshold applies to this family alone. The stress and geometry remain FL.
+
+**Evidence.** The [test](tests/check_octopole.py) checks 24 manufactured local skies, including pure rotation and shear. The largest component residual was 1.561 × 10⁻¹⁵. It verifies a positive analytic lower bound for the kernel derivative divided by phase cubed. A separate rank-four projection checks the sign. Integrated flux agrees with the kernel at 201 phases. [Twelve modes](outputs/D9-scaling.csv) compare three amplitudes. The [diagnostics](diagnostics/D9-checks.txt) report the residuals. These checks do not evolve an arbitrary rotating region.
+
+**Reproduction.** Twelve check scripts, thirteen generation scripts and two additional audits reproduce 70 reference files. The only change to a previous output is the P1 version heading. The v1.0.0 release documents, all earlier figures, the historical TeX draft and frozen sources are retained. Local MathJax rendered 106 README and 102 D9 expressions. Record live rendering separately. No hosted CI or formal proof is claimed.
+
+### Future situation
+
+Test a sufficient characteristic estimate against each D9 family. Track angular and horizontal derivatives of the photon flow and redshift. Retain the open constraint propagation and nonlinear stability questions.
 
 ## Release review
 
@@ -48,6 +66,8 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
+| Rank-three brightness equation | Derived, under review | [Independent projection](diagnostics/D9-checks.txt) and [derivation](supplementary-materials/STAGE-D9-OCTOPOLE.md) |
+| Third octopole derivatives | Conditional | [Sharp scaling in the D3 family](figures/Octopole-panel.png). Full brightness and geometry estimates remain open. |
 | Curl and divergence transport | Derived under stated hypotheses | [Sec. 1](supplementary-materials/STAGE-D8-ABSORPTION.md#1-the-dust-frame) and [algebra checks](tests/check_absorption.py) |
 | Uniform rotation regularity | Conditional | Sec. 2 requires bounds on derivatives of the expansion tensor and connection curvature |
 | Comparison threshold | Algebra checked | [Eq. (14) calculator](functions/absorption.py) requires independent inverse and redshift controls |
@@ -56,7 +76,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 
