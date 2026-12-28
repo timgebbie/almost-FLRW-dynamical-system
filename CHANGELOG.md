@@ -1,6 +1,12 @@
 # Change log
 
-## v1.1.0-dev.2 — 28 December 2026 · D10 under review
+## v1.1.0-dev.3 — 28 December 2026 · D11 under review
+
+- Record D10 acceptance. Derive the first projected ray variation and a conditional bound in the physical geodesic dust frame.
+- Check the D10 entry derivative, the changing rest spaces of a rotating frame and the redshift boundary term. Compare rigid and direction-dependent sky rotations.
+- Add Fig. 13, three tables and the D11 verification record. Of the earlier 76 outputs only the P1 version heading changes.
+
+## v1.1.0-dev.2 — 28 December 2026 · D10 accepted
 
 - Record the accepted D9 checkpoint and derive sufficient full-sky bounds along characteristics through three ordered derivatives.
 - Retain a finite fourth moment, test the curved entry section and recover all three D9 scalings. Add separate angular and redshift controls.

@@ -1,0 +1,18 @@
+{
+  "entry_nodes": 121,
+  "maximum_cosine": 0.98,
+  "sky_samples": 81,
+  "maximum_angle": 0.75,
+  "finite_step": 0.0001,
+  "second_step": 0.0003,
+  "velocity_gradient": [[0.21,-0.19,0.07],[0.13,0.12,-0.05],[-0.02,0.11,0.16]],
+  "inlet_offset": 0.65,
+  "inlet_tilt": [0.24,-0.11,0.16],
+  "ray_count": 8,
+  "seed": 1137,
+  "algebra_cases": 128,
+  "rtol": 2e-12, "atol": 2e-14,
+  "projection_gate": 2e-10,
+  "difference_gate": 2e-9,
+  "negative_control_minimum": 0.0001
+}

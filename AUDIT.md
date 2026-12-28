@@ -1,10 +1,28 @@
-# Almost-FLRW dynamical systems · v1.1.0-dev.2
+# Almost-FLRW dynamical systems · v1.1.0-dev.3
 
-[Latest review](#d10-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#d11-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## D11 review
+
+**v1.1.0-dev.3 · 28 December 2026 · under review.** Comparison with the accepted [D10 at d22a3e17ea86a2a7ff1abfd433207db14232022e](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/d22a3e17ea86a2a7ff1abfd433207db14232022e). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 110 README and 109 supplementary expressions at D10.
+
+### Current situation
+
+The [first variation](supplementary-materials/STAGE-D11-VARIATION.md) follows neighbouring photons in one geodesic dust frame. It retains the time component of separation, the projected curvature and the variation of the entry parameter. The positive comparison bounds a first derivative given independent geometric and transverse margins. It does not supply the third derivative or the small directional redshift required in D10.
+
+**Tests.** [Fig. 13](figures/Variation-panel.png) includes the D10 crossing derivative. Three variations at each of 121 direction cosines agreed with independent intersections to 2.622 × 10⁻¹². In the flat kinematic control, [24 variations](outputs/D11-rays.csv) of receiving direction, position and time agreed with directly intersected null lines to 2.093 × 10⁻¹² across two difference steps. The largest tangency, projection or null pairing residual was 5.196 × 10⁻¹⁴. The 128 local comparison tests sample the norm algebra.
+
+**Negative controls.** Suppressing the projected curvature raised the peak error to 0.03165. The largest absolute redshift endpoint correction was 0.3885 in the chosen units. Neither number is an observational estimate. In the independent [angular test](outputs/D11-sky.csv), a common rotation preserved rank while the direction-dependent map generated an octopole. Doubling both sky resolutions changed that projection by less than 3 × 10⁻¹⁶. The manufactured map does not follow from dust vorticity alone.
+
+**Reproduction.** The [reference build](BUILD.md) ran fourteen checks, fifteen generation scripts and two additional audits. All 82 outputs matched byte for byte. The D10 comparison changed only the P1 version heading among the earlier 76 outputs. The release notes, manuscript, frozen sources and earlier figures remain unchanged. No hosted CI or formal proof claim.
+
+### Future situation
+
+D12 should differentiate the ray equations and the entry condition again. Test independent second variations and track curvature gradients. General nonlinear stability and the remaining constraints require further work.
 
 ## D10 review
 
-**v1.1.0-dev.2 · 28 December 2026 · under review.** Comparison with the accepted [D9 at 97e52efbe4dd2a46ac3a2931ebaded8b6c124811](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/97e52efbe4dd2a46ac3a2931ebaded8b6c124811). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 106 README and 102 supplementary expressions on the accepted D9 revision.
+**v1.1.0-dev.2 · 28 December 2026 · accepted.** Comparison with the accepted [D9 at 97e52efbe4dd2a46ac3a2931ebaded8b6c124811](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/97e52efbe4dd2a46ac3a2931ebaded8b6c124811). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 106 README and 102 supplementary expressions on the accepted D9 revision.
 
 ### Current situation
 
@@ -84,7 +102,8 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
-| Transported brightness | Conditional, under review | [D10](supplementary-materials/STAGE-D10-CHARACTERISTICS.md) and [sky projection](outputs/D10-sky.csv) |
+| Projected first variation | Conditional, under review | [D11](supplementary-materials/STAGE-D11-VARIATION.md) and [checks](diagnostics/D11-checks.txt) |
+| Transported brightness | Accepted conditional estimate | [D10](supplementary-materials/STAGE-D10-CHARACTERISTICS.md) and [sky projection](outputs/D10-sky.csv) |
 | Rank-three brightness equation | Accepted checkpoint | [Independent projection](diagnostics/D9-checks.txt) and [derivation](supplementary-materials/STAGE-D9-OCTOPOLE.md) |
 | Third octopole derivatives | Conditional | [Sharp scaling in the D3 family](figures/Octopole-panel.png). Full brightness and geometry estimates remain open. |
 | Curl and divergence transport | Derived under stated hypotheses | [Sec. 1](supplementary-materials/STAGE-D8-ABSORPTION.md#1-the-dust-frame) and [algebra checks](tests/check_absorption.py) |
@@ -95,7 +114,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.1.0-dev.2](#d10-review) · [v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.1.0-dev.3](#d11-review) · [v1.1.0-dev.2](#d10-review) · [v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

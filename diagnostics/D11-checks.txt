@@ -1,0 +1,12 @@
+D11 | v1.1.0-dev.3 | projected first variations
+PASS 121 D10 directions, 3 inlet derivatives each, maximum error 2.6217e-12
+PASS 128 local comparison and energy variations
+PASS three invalid transverse margins rejected
+PASS 24 rotating geodesic frame variations, maximum errors 2.0925e-12, 9.3381e-13
+PASS projection, tangency and null pairing residual 5.1958e-14
+CONTROL maximum error without projected curvature 0.031649
+CONTROL maximum omitted redshift endpoint term 0.38847, time shift change 0.11873
+PASS 81 sky parameters, rigid leakage 9.3675e-17, directional slope -0.1015873016
+PASS doubled angular resolution, maximum directional change 2.949e-16
+The flat rotating frame is kinematic. The sky maps are manufactured tests.
+No self-gravitating rotating solution or uniform higher derivative bound is inferred.

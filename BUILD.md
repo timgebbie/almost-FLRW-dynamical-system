@@ -14,7 +14,7 @@ python scripts/reproduce.py
 sha256sum -c FILE-MANIFEST-SHA256.txt
 ```
 
-The verifier checks file digests and package versions before copying code and inputs into temporary storage. It runs thirteen check scripts, fourteen data and plotting scripts, the historical accuracy pilot and the separate tilted embedding audit. Assertions must be enabled. It sets one OpenBLAS thread and uses a fresh Matplotlib cache. The final line should read `76 outputs matched byte for byte`. These comprise 30 figure files, 32 diagnostic files and fourteen output tables.
+The verifier checks file digests and package versions before copying code and inputs into temporary storage. It runs fourteen check scripts, fifteen data and plotting scripts, the historical accuracy pilot and the separate tilted embedding audit. Assertions must be enabled. It sets one OpenBLAS thread and uses a fresh Matplotlib cache. The final line should read `82 outputs matched byte for byte`. These comprise 32 figure files, 33 diagnostic files and seventeen output tables.
 
 No source-paper PDFs are needed. Internet access is needed only to obtain the software and its dependencies. A different Python patch level changes the P1 report. System fonts and numerical libraries can also affect file identity. Inspect any differences before interpreting them scientifically. The manifest verifies the supplied snapshot. It does not authenticate the origin of a download.
 
@@ -35,6 +35,7 @@ These commands regenerate files in place. Use a disposable copy and set `OPENBLA
     python tests/check_absorption.py
     python tests/check_octopole.py
     python tests/check_characteristics.py
+    python tests/check_variation.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -49,6 +50,7 @@ These commands regenerate files in place. Use a disposable copy and set `OPENBLA
     python scripts/make_margin.py
     python scripts/make_octopole.py
     python scripts/make_characteristics.py
+    python scripts/make_variation.py
 
 For the D4 reference files set OPENBLAS_NUM_THREADS=1 before running Python. The plane test uses the existing P1 and D2 modules.
 
@@ -56,6 +58,7 @@ D7 uses the D6 source histories generated in memory. The additional command `pyt
 
 Expected outputs:
 
+- diagnostics/D11-checks.txt, outputs/D11-{entry,rays,sky}.csv and figures/Variation-panel.{png,pdf}. F13 uses the entry and sky tables. The rotating-frame test is recorded separately in the ray table.
 - diagnostics/D10-checks.txt, outputs/D10-{rays,sky,ordered}.csv and figures/Characteristics-panel.{png,pdf}. F12 uses the rays and sky tables. D10 uses the P1 flat history and the D9 mode list directly.
 - diagnostics/D9-checks.txt, outputs/D9-transport.csv, outputs/D9-scaling.csv and figures/Octopole-panel.{png,pdf}. F11 uses both D9 tables.
 - diagnostics/D8-checks.txt, outputs/D8-margin.csv and figures/Absorption-panel.{png,pdf}. F10 reads the D3 Taylor centre and D8 comparison grid.

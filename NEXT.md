@@ -2,7 +2,7 @@
 
 ## Current situation
 
-**v1.1.0-dev.2 · D10 under review.** The last accepted development checkpoint is [D9 at 97e52efbe4dd2a46ac3a2931ebaded8b6c124811](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/97e52efbe4dd2a46ac3a2931ebaded8b6c124811). The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [latest audit](AUDIT.md#d10-review), [D10 calculation](supplementary-materials/STAGE-D10-CHARACTERISTICS.md), [Fig. 12](figures/Characteristics-panel.png), [checks](diagnostics/D10-checks.txt) and [version policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 76 outputs on main and 65 at the tag. Keep the private research archive separate.
+**v1.1.0-dev.3 · D11 under review.** The last accepted development checkpoint is [D10 at d22a3e17ea86a2a7ff1abfd433207db14232022e](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/d22a3e17ea86a2a7ff1abfd433207db14232022e). The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [latest audit](AUDIT.md#d11-review), [D11 calculation](supplementary-materials/STAGE-D11-VARIATION.md), [Fig. 13](figures/Variation-panel.png), [checks](diagnostics/D11-checks.txt) and [version policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 82 outputs on main and 65 at the tag. Keep the private research archive separate.
 
 ### Resume from a fresh checkout
 
@@ -28,8 +28,8 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 ## Future situation
 
-Review D10. The entry map includes angular deflection and the change of crossing time. The estimate permits a finite fourth moment only with an appropriate transported cancellation or independent control of its contribution. Check that no geometric conclusion has been used as its own hypothesis.
+Review D11. Keep the time component of the connecting field separate from the shift of the entry point along the ray. The projected connection can have nonzero curvature even in flat spacetime. The rotating frame and the angular maps are controls with different purposes.
 
-D11 should derive the first projected variation of the photon path, direction and accumulated redshift. Show where the projected connection curvature, shear and vorticity enter. Recover the tilted FL intersection derivative and distinguish rigid sky rotation from angular mixing. Identify which higher derivatives still require independent estimates. The remaining Ricci and Bianchi constraints and general nonlinear almost-EGS stability are open.
+D12 should derive two ordered variations of the position, direction and redshift, including the differentiated transverse crossing condition. Check the curved FL section and direct ray differences in the rotating frame at independent step sizes. Identify which derivatives of curvature and kinematics are external inputs. The third derivative needed by D10, the remaining Ricci and Bianchi constraints and nonlinear almost-EGS stability are open.
 
 Prepend new reviews and update the index in [AUDIT](AUDIT.md). Keep earlier evidence, failures and qualifications. Track local and live rendering separately. Use main, preserve frozen sources and reserve tags for explicit approval. This is the sole live handoff.

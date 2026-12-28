@@ -1,6 +1,6 @@
 # D10 — Radiation regularity along photon characteristics
 
-**v1.1.0-dev.2 · 28 December 2026 · under review**
+**v1.1.0-dev.2 · 28 December 2026 · accepted checkpoint**
 
 [D9](STAGE-D9-OCTOPOLE.md) exposed the fourth spatial derivative of the rank-four flux in the differentiated moment equation. Can one instead control three derivatives directly on the sky? This calculation gives sufficient conditions on a regular family of photon paths. It leaves the geometry of those paths as an independent input.
 

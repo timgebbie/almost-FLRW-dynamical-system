@@ -1,4 +1,4 @@
-# Configuration policy — v1.1.0-dev.2
+# Configuration policy — v1.1.0-dev.3
 
 Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
 
@@ -42,3 +42,5 @@ D8 uses config/d8.json, functions/absorption.py, tests/check_absorption.py and s
 D9 uses [d9.json](d9.json) for the local angular tests, the independent flux projection, phase quadrature and mode sample. [Fig. 11](../scripts/make_octopole.py) reads both D9 tables. Fix the comparison parameter at 1/k for all three families. Changing the sky profile or its scaling requires a new analysis. The additional test has no effect on the D3 inputs.
 
 D10 uses [d10.json](d10.json) for the incoming section, finite fourth moment, sky quadrature, sampling, angular tests and tolerances. The ordered comparison inherits the [D9 modes](d9.json) and [P1 flat history](p1.json). The section depth must be below unity. The [test](../tests/check_characteristics.py) evaluates all 15 words using the longitudinal projected derivative and the dust proper-time derivative. Separate the exact FL control from the manufactured deflection and redshift tests.
+
+D11 uses [d11.json](d11.json) for the ray family, tilted plane, differentiation steps, angular range, seed and gates. The curved section, fourth moment and sky grid come from [D10](d10.json). The [test](../tests/check_variation.py) doubles both angular resolutions and compares two difference steps against projected propagation. Preserve the separate status of the FL calculation, the flat kinematic check and the prescribed angular maps.
