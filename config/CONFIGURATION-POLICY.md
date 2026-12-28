@@ -1,4 +1,4 @@
-# Configuration policy — v1.1.0-dev.3
+# Configuration policy — v1.1.0-dev.4
 
 Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
 
@@ -44,3 +44,5 @@ D9 uses [d9.json](d9.json) for the local angular tests, the independent flux pro
 D10 uses [d10.json](d10.json) for the incoming section, finite fourth moment, sky quadrature, sampling, angular tests and tolerances. The ordered comparison inherits the [D9 modes](d9.json) and [P1 flat history](p1.json). The section depth must be below unity. The [test](../tests/check_characteristics.py) evaluates all 15 words using the longitudinal projected derivative and the dust proper-time derivative. Separate the exact FL control from the manufactured deflection and redshift tests.
 
 D11 uses [d11.json](d11.json) for the ray family, tilted plane, differentiation steps, angular range, seed and gates. The curved section, fourth moment and sky grid come from [D10](d10.json). The [test](../tests/check_variation.py) doubles both angular resolutions and compares two difference steps against projected propagation. Preserve the separate status of the FL calculation, the flat kinematic check and the prescribed angular maps.
+
+D12 uses [d12.json](d12.json) for the independent seed, difference steps, numerical tolerances and minimum response to omitted terms. It reuses the [P1 flat history](p1.json), [D10 section](d10.json) and [D11 frame, sampling and solver tolerances](d11.json). The [test](../tests/check_second.py) compares both derivative orders. Report component errors separately from rest-space norms. Keep the FL and flat kinematic controls distinct.

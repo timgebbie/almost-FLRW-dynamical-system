@@ -1,6 +1,12 @@
 # Change log
 
-## v1.1.0-dev.3 — 28 December 2026 · D11 under review
+## v1.1.0-dev.4 — 28 December 2026 · D12 under review
+
+- Record D11 acceptance. Derive the ordered second variations of the photon path, local direction and log redshift, including the variation of the crossing.
+- Compare both derivative orders against ray intersections. Test the projected curvature gradient and the redshift boundary terms separately.
+- Add Fig. 14, two tables and the D12 verification record. Of the earlier 82 outputs only the P1 version heading changes.
+
+## v1.1.0-dev.3 — 28 December 2026 · D11 accepted
 
 - Record D10 acceptance. Derive the first projected ray variation and a conditional bound in the physical geodesic dust frame.
 - Check the D10 entry derivative, the changing rest spaces of a rotating frame and the redshift boundary term. Compare rigid and direction-dependent sky rotations.

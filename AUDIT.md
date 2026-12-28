@@ -1,10 +1,28 @@
-# Almost-FLRW dynamical systems · v1.1.0-dev.3
+# Almost-FLRW dynamical systems · v1.1.0-dev.4
 
-[Latest review](#d11-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#d12-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## D12 review
+
+**v1.1.0-dev.4 · 28 December 2026 · under review.** Comparison with the accepted [D11 at 9c45dcaa0215a5123ac486454e618bad7bb13465](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/9c45dcaa0215a5123ac486454e618bad7bb13465). The v1.0.0 tag remains at da8a99e.
+
+### Current situation
+
+The [second variation](supplementary-materials/STAGE-D12-SECOND.md) retains the projected curvature gradient, spacetime curvature and the changing flight length. At entry the direction commutator acts on the actual displacements along the section. The scalar log redshift is symmetric under exchange of the parameters. Symmetry alone would miss a common boundary error.
+
+**Tests.** The tests behind [Fig. 14](figures/Second-panel.png) compare independent intersections at two difference steps. The circles show the finer step. The [FL control](outputs/D12-entry.csv) checks nine ordered pairs at 121 direction cosines. The maximum absolute error across position, time and logarithmic redshift was 2.767 × 10⁻⁸ or less. In the [rotating frame](outputs/D12-rays.csv) the largest component error over 24 pairs tested in both orders fell from 5.579 × 10⁻⁹ to 3.239 × 10⁻¹⁰. The symmetry, crossing and commutator residuals were below 1.627 × 10⁻¹⁴. The [checks](diagnostics/D12-checks.txt) also test the twice differentiated unit direction constraint.
+
+**Sensitivity and scope.** The largest change from suppressing the curvature gradient was 0.01182. The largest redshift boundary correction was 0.05672. These figures depend on the test frame and units. The flat kinematic test exercises changing rest spaces with zero spacetime curvature. The curved FL section tests the reduced endpoint formula. A general self-gravitating rotating solution remains outside these controls.
+
+**Reproduction.** The [reference build](BUILD.md) ran fifteen check scripts, sixteen generation scripts and two additional audits. All 87 outputs matched byte for byte. Among the earlier 82 outputs only the P1 version heading changed. The release, manuscript and frozen sources are unchanged.
+
+### Future situation
+
+D13 should track the third variation and compare permutations. The conditional second derivative estimate assumes bounds on the kinematics through order two and on projected curvature through order one. It does not establish the independent smallness of the brightness residual, propagate all remaining constraints or prove nonlinear almost-EGS stability.
 
 ## D11 review
 
-**v1.1.0-dev.3 · 28 December 2026 · under review.** Comparison with the accepted [D10 at d22a3e17ea86a2a7ff1abfd433207db14232022e](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/d22a3e17ea86a2a7ff1abfd433207db14232022e). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 110 README and 109 supplementary expressions at D10.
+**v1.1.0-dev.3 · 28 December 2026 · accepted.** Comparison with the accepted [D10 at d22a3e17ea86a2a7ff1abfd433207db14232022e](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/d22a3e17ea86a2a7ff1abfd433207db14232022e). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 110 README and 109 supplementary expressions at D10.
 
 ### Current situation
 
@@ -102,7 +120,8 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
-| Projected first variation | Conditional, under review | [D11](supplementary-materials/STAGE-D11-VARIATION.md) and [checks](diagnostics/D11-checks.txt) |
+| Ordered second variations | Conditional, under review | [D12](supplementary-materials/STAGE-D12-SECOND.md) and [checks](diagnostics/D12-checks.txt) |
+| Projected first variation | Accepted conditional estimate | [D11](supplementary-materials/STAGE-D11-VARIATION.md) and [checks](diagnostics/D11-checks.txt) |
 | Transported brightness | Accepted conditional estimate | [D10](supplementary-materials/STAGE-D10-CHARACTERISTICS.md) and [sky projection](outputs/D10-sky.csv) |
 | Rank-three brightness equation | Accepted checkpoint | [Independent projection](diagnostics/D9-checks.txt) and [derivation](supplementary-materials/STAGE-D9-OCTOPOLE.md) |
 | Third octopole derivatives | Conditional | [Sharp scaling in the D3 family](figures/Octopole-panel.png). Full brightness and geometry estimates remain open. |
@@ -114,7 +133,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.1.0-dev.3](#d11-review) · [v1.1.0-dev.2](#d10-review) · [v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.1.0-dev.4](#d12-review) · [v1.1.0-dev.3](#d11-review) · [v1.1.0-dev.2](#d10-review) · [v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 
