@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v0.11.0 D6 accepted on main
+**Status:** v0.12.0 D7 under review on main, D6 accepted
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `0.11.0`
+**Version identifier:** `0.12.0`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -181,6 +181,7 @@ Populate the following table only with project-supported evidence.
 | 0.9.0 | Plane symmetry | Stress feedback and F6 | Accepted checkpoint | main | Two anchors, independent resolution changes, FL and D2 controls |
 | 0.10.0 | Regional regularity | F1b and F7 | Accepted checkpoint | main | Paired grids, margins, passive gains and source audit |
 | 0.11.0 | Tilted vector sector | Exact initial data and first variation | Accepted checkpoint | main | D6 constraints, ordered derivatives, F8 |
+| 0.12.0 | Covariant rotation response | Quadratic source and F9 | Under review | main | Worldline tests and optional embedding |
 
 For every established historical milestone, record:
 
@@ -241,7 +242,7 @@ Read-only inspection must not silently become repository modification. Fetches, 
 
 ### 6.1 Branch responsibilities
 
-The default branch contains accepted repository content according to the project's governance rules.
+The maintainer permits work directly on main. Mark work under review explicitly and record the last accepted commit in NEXT.md. Main may contain a tested development checkpoint awaiting scientific acceptance. After integration, verify that each old project branch tip is an ancestor of main and remove the merged branch. Retain any independent work. The merge rules below apply when a separate branch is used.
 
 Development branches may contain:
 
@@ -591,7 +592,7 @@ Each milestone or development gate should conclude with the following record.
 
 ### Current situation
 
-D6 accepted. D5 integrated at ebd17860141206591f516aaa8eef5840f71be70b.
+D7 under review on main. D6 accepted. D5 integrated at ebd17860141206591f516aaa8eef5840f71be70b.
 
 ### Future situation
 
@@ -611,7 +612,7 @@ Late-time non-null source implementation requires a separate scientific decision
 
 ### Next gate
 
-Test the second-order rotation source.
+Review the covariant stretching response and the missing regional estimates.
 
 No stage is considered complete merely because a planned version identifier appears in a file.
 

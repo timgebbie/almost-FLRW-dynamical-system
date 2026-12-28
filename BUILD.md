@@ -12,6 +12,7 @@ Tested using Python 3.12.16 with pinned direct dependencies.
     python tests/check_plane.py
     python tests/check_regular.py
     python tests/check_vector.py
+    python tests/check_stretch.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -22,10 +23,15 @@ Tested using Python 3.12.16 with pinned direct dependencies.
     python scripts/make_faces.py
     python scripts/make_regular.py
     python scripts/make_vector.py
+    python scripts/make_stretch.py
 
 For the D4 reference files set OPENBLAS_NUM_THREADS=1 before running Python. The plane test uses the existing P1 and D2 modules.
 
+D7 uses the D6 source histories generated in memory. The optional command `python tests/audit_embedding.py` checks an example spacelike embedding independently of the response.
+
 Expected outputs:
+
+- diagnostics/D7-checks.txt, outputs/D7-response.csv and figures/Stretch-panel.{png,pdf}.
 - diagnostics/D6-checks.txt, diagnostics/D6-{cases,ordered,words}.csv, outputs/D6-history.csv and figures/Tilted-vector-panel.{png,pdf}. Use OPENBLAS_NUM_THREADS=1 before launching Python for the reference build.
 - diagnostics/D5-checks.txt, diagnostics/D5-cases.csv, outputs/D5-history.csv, figures/Regularity-panel.{png,pdf} and figures/FL-invariant-faces.{png,pdf}. Set OPENBLAS_NUM_THREADS=1 for D4 and D5.
 - diagnostics/D4-checks.txt, diagnostics/D4-resolution.csv, outputs/D4-plane.csv and figures/Plane-response-panel.{png,pdf} contain the plane benchmark and F6.

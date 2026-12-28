@@ -1,4 +1,4 @@
-# Configuration policy — v0.11.0
+# Configuration policy — v0.12.0
 
 Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
 
@@ -34,3 +34,5 @@ D4 uses config/d4.json for the two anchor epochs, mode, amplitude, sampling and 
 D5 uses config/d5.json and tests/check_regular.py. The optional observer in functions/plane.py records additional diagnostics. F1b uses the exact P1 kernel and illustrative seeds in scripts/make_faces.py. F7 uses scripts/make_regular.py. No new observational parameter fit.
 
 D6 uses config/d6.json, functions/vector.py, tests/check_vector.py and scripts/make_vector.py. Keep nonzero integer modes, the two D2 anchors and the three listed angular orders for these reference tables. The figure uses positive tilt 0.01. Distinguish finite initial data from linear trajectories.
+
+D7 uses config/d7.json with the D6 photon solver settings, functions/stretch.py, tests/check_stretch.py and scripts/make_stretch.py. The fixed mode pair, polarisation and tilt are source choices. Preserve the distinction between these and regional almost-EGS bounds.

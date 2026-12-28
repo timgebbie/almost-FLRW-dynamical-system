@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v0.11.0 · Stage D6 accepted · 28 December 2026**
+**Tim Gebbie · University of Cape Town · v0.12.0 · Stage D7 under review · 28 December 2026**
 
 Exact $`1+3`$ covariant Einstein–matter dynamics, the FLRW invariant subset and the problem of nonlinear departures from FLRW.
 
@@ -19,6 +19,14 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 ## Current situation
 
 P1 establishes the exact expanding flat/open FLRW density flow for separately conserved pressureless matter, isotropic radiation and a constant cosmological constant. The mathematical kernel, symbolic checks, short numerical comparison and visual panel are implemented. P2 now verifies the expanding flat/open sector over $`-12\le N\le6`$ using two independent ODE systems, fifteen histories and four solver/tolerance configurations. All 120 directional cases meet the declared numerical gates. P2 was accepted and integrated on main at [35c1ed2](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/35c1ed2b28b91acf399896a6da3b9871b2d5a519). The accepted [v0.5.0 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/f5b55af11db3a227b2be776304c531902a86e010) extends this baseline to a signed near-flat family on the same finite interval. v0.5.1 clarifies the deceleration diagnostic and identifies the future trace-free-gravity direction. It is accepted at [ea0ef2d](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ea0ef2d5752d23b9b964134c9d721835219b9024). The accepted [Stage D1 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a6bd91019637c30847404e73cd736426c4379a93) establishes the exact transverse equation and constraint contract with initial consistency checks. The accepted [D2 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/392f3ac61ef29924c88b559e4ee1bf73724a00df) executes the restricted exact Bianchi I dynamics in two independent formulations. No stable release or transverse stability claim is implied. The [audit](AUDIT.md) retains the earlier pilot and records the improved scale-relative reconstruction.
+
+## Physical frame and almost-EGS smallness
+
+Start with the exact projected equations and constraints in the specified physical congruence. Carry the local rest spaces and projected derivatives along the flow. An event on each worldline can set its proper-time origin. Equal readings need not define a global simultaneity surface. Vorticity obstructs hypersurfaces orthogonal to the flow. A frame specifies how to resolve fields at events. A well-posed spacetime evolution also needs compatible data, including spatial information and constraints.
+
+Use the almost-EGS hypotheses of Paper 5 when an estimate requires smallness. Bound the normalised photon dipole, quadrupole and octopole and their ordered derivatives through degree three uniformly over a region. Bound the rank-four moment and its derivatives through degree two separately. Keep redshift, rotation regularity, inversion and absorption margins explicit. Geometrical bounds must be derived. Neither near-flatness nor a small input tilt supplies these hypotheses.
+
+A metric may represent a solution or check an embedding. Avoid assuming a metric solution, a global time foliation or a gauge-invariant perturbation scheme as the starting point. Declare every restricted model and the terms it omits.
 
 ## F1 — FLRW from first principles
 
@@ -170,9 +178,23 @@ With $`a=1`$ initially, wave number $`k`$ and tilt amplitude $`V`$, the dust rot
 
 Damping of rotation leaves a separate sensitivity to wavelength. The shear–vorticity product enters beyond first order. [D6 derivation](supplementary-materials/STAGE-D6-VECTOR.md) · [Checks](diagnostics/D6-checks.txt) · [Derivative inventory](diagnostics/D6-words.csv) · [PDF](figures/Tilted-vector-panel.pdf).
 
+## F9 — Vorticity along dust worldlines
+
+![F9 shear and rotation](figures/Stretch-panel.png)
+
+**Fig. 9.** In the geodesic dust frame the exact propagation equation is
+
+```math
+\dot{\omega}_{\langle a\rangle}=-2H\omega_a+\sigma_{ab}\omega^b .
+```
+
+For one transverse mode the quadratic stretching vanishes. Two non-collinear modes give both signs of the correction to the magnitude and also change the direction. The maps show material phase labels at the present anchor after one background e-fold. The circles select the worldline used below for both anchors. The response factors out linear dilution. A positive correction can accompany continued decay.
+
+[D7 derivation and assumptions](supplementary-materials/STAGE-D7-STRETCH.md) · [Checks](diagnostics/D7-checks.txt) · [PDF](figures/Stretch-panel.pdf)
+
 ## Future situation
 
-The signed near-flatness control is complete for the stated family and accepted in v0.5.0. D1 formulates the exact transverse state and constraints. D2 integrates a restricted homogeneous, irrotational Bianchi I system with two independent ODE formulations. D3 identifies a derivative obstruction. D4 follows one coupled spatial mode. D5 compares selected derivative norms across wavelengths. D6 supplies tilted initial data and the linear vector response. Finite-amplitude rotating evolution remains open. A longer-term question is whether a coarse-grained almost-FLRW theory can be derived between the resolved nonlinear classical equations (UV) and an effective FLRW limit (IR). This is a separate scale-flow and closure problem, not a consequence of the FLRW phase portrait.
+The signed near-flatness control is complete for the stated family and accepted in v0.5.0. D1 formulates the exact transverse state and constraints. D2 integrates a restricted homogeneous, irrotational Bianchi I system with two independent ODE formulations. D3 identifies a derivative obstruction. D4 follows one coupled spatial mode. D5 compares selected derivative norms across wavelengths. D6 supplies tilted initial data and the linear vector response. D7 isolates the quadratic stretching response. Full finite-amplitude rotating evolution remains open. A longer-term question is whether a coarse-grained almost-FLRW theory can be derived between the resolved nonlinear classical equations (UV) and an effective FLRW limit (IR). This is a separate scale-flow and closure problem, not a consequence of the FLRW phase portrait.
 
 ### Late-time acceleration and trace-free gravity
 
@@ -209,6 +231,7 @@ From the extracted root, Python 3.12:
     python tests/check_plane.py
     python tests/check_regular.py
     python tests/check_vector.py
+    python tests/check_stretch.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -219,6 +242,7 @@ From the extracted root, Python 3.12:
     python scripts/make_faces.py
     python scripts/make_regular.py
     python scripts/make_vector.py
+    python scripts/make_stretch.py
 
 See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 
@@ -239,5 +263,6 @@ See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 | v0.9.0 | D4 spatial photon stress, curvature and F6 | Accepted on main |
 | v0.10.0 | D5 regularity, passive vorticity, F1b and F7 | Accepted on main |
 | v0.11.0 | D6 tilted initial data, linear vector dynamics and F8 | Accepted on main |
+| v0.12.0 | D7 dust-frame stretching and F9 | Under review on main |
 
 [Change log](CHANGELOG.md) · [Version policy](VERSION_POLICY.md). The maintainer authorised initial private repository population after the final project audit. No stable tag, release, licence or public distribution is implied.

@@ -1,3 +1,13 @@
+# D7 audit — v0.12.0 under review · 28 December 2026
+
+Accepted [D6 integration](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da449f327d2655c178febe9130e4ffdaaa0ad41d). The [exact estimate](supplementary-materials/STAGE-D7-STRETCH.md) uses geodesic dust. A shear bound is sufficient for physical dilution. Paper 5 regional assumptions remain conditional.
+
+- [Checks](diagnostics/D7-checks.txt) verify zero self-stretching and the signed mixed contraction. Dust shear reconstructed from the D6 electric Weyl and radiation histories agrees within 5.5e-14. This is a shared-source check. [Fig. 9](figures/Stretch-panel.png) uses phase labels and no global time foliation.
+- The two-mode response omits full induced matter, Weyl and radiation evolution. Scalar and PSTF sources have been checked only at the origin. The separate embedding audit found initial Hamiltonian and momentum residuals below 4.5e-15 and 2.7e-16 respectively.
+- All ten check scripts passed. D1–D6 numerical records are retained. The P1 heading follows VERSION. No stable release or tag.
+
+---
+
 # D6 audit — v0.11.0 accepted · 28 December 2026
 
 Accepted [D5 on main](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ebd17860141206591f516aaa8eef5840f71be70b). The exact initial-data calculation and the linear evolution have different scopes.

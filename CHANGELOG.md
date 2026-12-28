@@ -1,5 +1,10 @@
 # Change log
 
+## v0.12.0 — 28 December 2026 · D7 under review
+
+- Derive a dust-frame stretching bound, isolate the mixed response and add F9.
+- Record the almost-EGS smallness criteria and main-branch workflow.
+
 ## v0.11.0 — 28 December 2026 · D6 accepted
 
 - Construct finite tilted initial data and evolve the linear vector response using two treatments of the momentum constraint.

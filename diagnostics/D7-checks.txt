@@ -1,0 +1,10 @@
+D7 dust-frame response. Absolute residuals in anchor units.
+anchor -8
+shear 5.47e-14, integrated shear 1.88e-14, mesh differences 9.29e-12, 5.68e-13
+final parallel [-0.0001284843, 0.0001284843], peak transverse 9.32129e-05
+initial kinematic Raychaudhuri mean -0.0002945518, peak quadratic PSTF 0.0003922209
+anchor 0
+shear 1.52e-14, integrated shear 3.69e-15, mesh differences 2.83e-11, 1.77e-12
+final parallel [-5.032734e-05, 5.032734e-05], peak transverse 4.065541e-05
+initial kinematic Raychaudhuri mean -9.967427e-05, peak quadratic PSTF 0.0001852396
+PASS single-mode null, cross modes, signed projection, scalar and PSTF sources. No complete second-order spacetime.
