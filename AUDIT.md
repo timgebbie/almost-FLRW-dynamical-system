@@ -1,10 +1,28 @@
-# Almost-FLRW dynamical systems · v1.1.0-dev.1
+# Almost-FLRW dynamical systems · v1.1.0-dev.2
 
-[Latest review](#d9-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#d10-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## D10 review
+
+**v1.1.0-dev.2 · 28 December 2026 · under review.** Comparison with the accepted [D9 at 97e52efbe4dd2a46ac3a2931ebaded8b6c124811](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/97e52efbe4dd2a46ac3a2931ebaded8b6c124811). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 106 README and 102 supplementary expressions on the accepted D9 revision.
+
+### Current situation
+
+The [full-sky estimate](supplementary-materials/STAGE-D10-CHARACTERISTICS.md) uses the projected geodesic dust equations. It requires regular transverse entry, bounded derivatives of the entry map, a controlled directional redshift residual and a positive received mean. A nonconstant reference sky must retain its low-rank cancellation along the flow. The conditional argument avoids differentiating the moment flux four times. It leaves geometric regularity and constraint propagation open.
+
+**Exact control.** [Fig. 12](figures/Characteristics-panel.png) shows the curved incoming section and the transported octopole. A finite fourth moment leaves the lower projections unchanged in this family. At 121 phases the largest absolute difference from the Bessel kernel was 3.233 × 10⁻¹⁵. The [ordered comparison](outputs/D10-ordered.csv) covers twelve modes and all fifteen words through degree three in the longitudinal and time operators. The largest error after division by mode to the derivative order was 2.343 × 10⁻¹⁸ per unit input amplitude. Both calculations use the same Planck-projected scale factor. This is a test of differentiation and projection, not a second integration of the background.
+
+**Failures and limits.** The first angular slope prediction omitted the direct derivative of the fourth-degree harmonic. It predicted −0.101587 instead of +0.126984. Including the tangential derivative gives the two exact averages in Sec. 5 and agrees with the numerical test at the original tolerance. The angular map and redshift weighting are manufactured controls. The [128 scalar tests](diagnostics/D10-checks.txt) check the derivative arithmetic on two rays. They do not certify a general flow.
+
+**Configuration.** The first rebuild compared the original legend with a shortened legend introduced during the run. Only the two Fig. 12 files differed. The fixed tree reproduced all 76 outputs byte for byte with thirteen check scripts, fourteen generation scripts and two further audits. Of the 70 D9 files, only the P1 version heading changes. The [build](BUILD.md) uses the existing fourteen pins. Hosted CI and formal certification are outside this check.
+
+### Future situation
+
+Derive a first projected variation in the physical frame and check it on the curved entry geometry. Bounds on the variation and directional redshift must be established independently of the desired almost-EGS conclusion. Preserve the distinction between a rotation of the sky and genuine transfer across ranks.
 
 ## D9 review
 
-**v1.1.0-dev.1 · 28 December 2026 · under review.** The published baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The stable tag and main agreed before this extension. The stable README rendered all 102 expressions on GitHub.
+**v1.1.0-dev.1 · 28 December 2026 · accepted.** The published baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The stable tag and main agreed before this extension. The stable README rendered all 102 expressions on GitHub.
 
 ### Current situation
 
@@ -66,7 +84,8 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
-| Rank-three brightness equation | Derived, under review | [Independent projection](diagnostics/D9-checks.txt) and [derivation](supplementary-materials/STAGE-D9-OCTOPOLE.md) |
+| Transported brightness | Conditional, under review | [D10](supplementary-materials/STAGE-D10-CHARACTERISTICS.md) and [sky projection](outputs/D10-sky.csv) |
+| Rank-three brightness equation | Accepted checkpoint | [Independent projection](diagnostics/D9-checks.txt) and [derivation](supplementary-materials/STAGE-D9-OCTOPOLE.md) |
 | Third octopole derivatives | Conditional | [Sharp scaling in the D3 family](figures/Octopole-panel.png). Full brightness and geometry estimates remain open. |
 | Curl and divergence transport | Derived under stated hypotheses | [Sec. 1](supplementary-materials/STAGE-D8-ABSORPTION.md#1-the-dust-frame) and [algebra checks](tests/check_absorption.py) |
 | Uniform rotation regularity | Conditional | Sec. 2 requires bounds on derivatives of the expansion tensor and connection curvature |
@@ -76,7 +95,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.1.0-dev.2](#d10-review) · [v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

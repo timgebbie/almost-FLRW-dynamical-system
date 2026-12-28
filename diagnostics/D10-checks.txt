@@ -1,0 +1,9 @@
+D10 | v1.1.0-dev.2 | photon characteristics
+PASS 128 scalar Taylor tests and three invalid monopole floors
+PASS finite fourth moment, contraction 0.05079365079, lower moments vanish
+PASS 121 phases, inlet phase error 1.066e-14, kernel error 3.233e-15
+PASS angular and redshift mixing slopes 0.126984125, 0.0253968255
+PASS 180 mode/word pairs, three amplitudes, largest scaled residual 2.343e-18
+D = longitudinal projected derivative. T = dust proper-time derivative. Outermost first.
+Numerical peaks in H0 units. The angular mixing tests are manufactured maps.
+The rotating geometry and the characteristic derivative bounds remain conditional.

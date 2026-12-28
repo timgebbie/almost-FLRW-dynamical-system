@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v1.1.0-dev.1 under review on main · v1.0.0 released on 28 December 2026.
+**Status:** v1.1.0-dev.2 under review on main · v1.0.0 released on 28 December 2026.
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `1.1.0-dev.1`
+**Version identifier:** `1.1.0-dev.2`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -188,7 +188,8 @@ Populate the following table only with project-supported evidence.
 | 0.13.0 | Constraint transport | Conditional regional comparison and F10 | Accepted checkpoint | 23e277d1aac00bbfefb1dbc019d3c997bdeba64c | Two identities, comparison tests, D3 |
 | 1.0.0-rc.1 | Study through D8 | [Candidate review](AUDIT.md#candidate-review) | Accepted candidate | 64fbc0771ec70ffb99814097df9852fe260b6c66 | Isolated rebuild and metadata validation |
 | 1.0.0 | First software baseline | [Release review](AUDIT.md#release-review) | Verified release | [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd) | Reproduction and distribution checks |
-| 1.1.0-dev.1 | D9 octopole transport | [D9 review](AUDIT.md#d9-review) | Under review | main, no tag | Local projection, transport and full reconstruction |
+| 1.1.0-dev.1 | D9 octopole transport | [D9 review](AUDIT.md#d9-review) | Accepted checkpoint | 97e52efbe4dd2a46ac3a2931ebaded8b6c124811 | Local projection, transport and full reconstruction |
+| 1.1.0-dev.2 | D10 photon characteristics | [D10 review](AUDIT.md#d10-review) | Under review | main, no tag | Angular projection, ordered words and reconstruction |
 
 For every established historical milestone, record:
 
@@ -599,15 +600,15 @@ Any exception to this policy must be explicitly documented, justified, and appro
 
 ### Current situation
 
-The first software baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). GitHub published the release on 28 December 2026. The compatible v1.1.0 line opens on main with a separate [D9 review](AUDIT.md#d9-review). The [first release record](RELEASE-READINESS.md) remains historical.
+The first software baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). GitHub published the release on 28 December 2026. The maintainer accepted [D9 at 97e52efbe4dd2a46ac3a2931ebaded8b6c124811](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/97e52efbe4dd2a46ac3a2931ebaded8b6c124811). The compatible v1.1.0 line continues on main with [D10](AUDIT.md#d10-review) under review. The [first release record](RELEASE-READINESS.md) remains historical.
 
 ### Evidence accepted
 
-The [release audit](AUDIT.md#release-review) covers eleven checks, two additional audits and 65 outputs. The current development tree adds one test script, one figure script and five outputs. Its scientific interpretation awaits acceptance.
+The [release audit](AUDIT.md#release-review) covers eleven checks, two additional audits and 65 outputs. D9 passed twelve check scripts, two additional audits and a 70-output reconstruction. D10 adds one test script, one figure script and six outputs. Its scientific interpretation awaits acceptance.
 
 ### Future situation
 
-Review the transport estimate and the D3 amplitude comparison before extending them to photon characteristics. Maintain the distinction between a sufficient regularity assumption and its propagation. The D9 checkpoint remains untagged.
+Review the hypotheses on the incoming sky and the characteristic map. The next study concerns the independent geometric estimates required along each ray. Both development checkpoints are untagged.
 
 ### Decision required
 

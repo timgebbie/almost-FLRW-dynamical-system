@@ -1,0 +1,17 @@
+{
+  "section_depth": 0.45,
+  "event_eta": 0.5,
+  "event_Z": 0.0,
+  "ray_cosines": [-0.95,-0.6,-0.25,0.1,0.45,0.8,0.98],
+  "reference_mode": 32,
+  "phase_end": 12,
+  "phase_intervals": 120,
+  "sky_nodes": 48,
+  "azimuths": 32,
+  "fourth_amplitude": 0.25,
+  "mixing_step": 0.0001,
+  "test_seed": 1061,
+  "envelope_cases": 128,
+  "absolute_tolerance": 2e-12,
+  "mixing_tolerance": 1e-8
+}

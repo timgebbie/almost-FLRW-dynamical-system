@@ -2,7 +2,7 @@
 
 ## Current situation
 
-**v1.1.0-dev.1 · D9 under review.** The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. The development tree adds the [octopole calculation](supplementary-materials/STAGE-D9-OCTOPOLE.md), [Fig. 11](figures/Octopole-panel.png) and [test record](diagnostics/D9-checks.txt). Read the [latest audit](AUDIT.md#d9-review) and [version policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 70 outputs on main and 65 at the tag. Keep the private research archive separate.
+**v1.1.0-dev.2 · D10 under review.** The last accepted development checkpoint is [D9 at 97e52efbe4dd2a46ac3a2931ebaded8b6c124811](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/97e52efbe4dd2a46ac3a2931ebaded8b6c124811). The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [latest audit](AUDIT.md#d10-review), [D10 calculation](supplementary-materials/STAGE-D10-CHARACTERISTICS.md), [Fig. 12](figures/Characteristics-panel.png), [checks](diagnostics/D10-checks.txt) and [version policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 76 outputs on main and 65 at the tag. Keep the private research archive separate.
 
 ### Resume from a fresh checkout
 
@@ -28,8 +28,8 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 ## Future situation
 
-Review D9 before extending it. Verify the coefficients, the projected commutators, the distinction between bounded and small derivatives and the role of the fixed comparison parameter. The estimate requires external regularity. Direct rotation drops out of the norm, while its derivatives remain.
+Review D10. The entry map includes angular deflection and the change of crossing time. The estimate permits a finite fourth moment only with an appropriate transported cancellation or independent control of its contribution. Check that no geometric conclusion has been used as its own hypothesis.
 
-D10 should derive a sufficient characteristic estimate for the full brightness with three ordered derivatives. Identify the data, angular deflection, redshift and geometry bounds separately. Recover all three D9 scalings and expose any loss of derivatives or circular assumption. Do not infer the remaining Ricci and Bianchi constraints or nonlinear almost-EGS stability from this calculation.
+D11 should derive the first projected variation of the photon path, direction and accumulated redshift. Show where the projected connection curvature, shear and vorticity enter. Recover the tilted FL intersection derivative and distinguish rigid sky rotation from angular mixing. Identify which higher derivatives still require independent estimates. The remaining Ricci and Bianchi constraints and general nonlinear almost-EGS stability are open.
 
 Prepend new reviews and update the index in [AUDIT](AUDIT.md). Keep earlier evidence, failures and qualifications. Track local and live rendering separately. Use main, preserve frozen sources and reserve tags for explicit approval. This is the sole live handoff.

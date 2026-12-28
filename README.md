@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v1.1.0-dev.1 · 28 December 2026 · under review**
+**Tim Gebbie · University of Cape Town · v1.1.0-dev.2 · 28 December 2026 · under review**
 
 **Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
 
@@ -18,7 +18,7 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 ## Current situation
 
-[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the accepted software baseline through D8. **D9 is under review on main.** It identifies the radiation flux that drives the third octopole derivative. The [reference build](BUILD.md#reference-build) reproduces 70 files, including the figures, numerical histories and verification records. The [audit](AUDIT.md#claim-status) distinguishes the exact results from the restricted models.
+[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the accepted software baseline through D8. The maintainer accepted [D9](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/97e52efbe4dd2a46ac3a2931ebaded8b6c124811). **D10 is under review on main.** It gives sufficient conditions for the ordered radiation bounds along photon paths. The [reference build](BUILD.md#reference-build) reproduces 76 files, including the figures, numerical histories and verification records. The [audit](AUDIT.md#claim-status) distinguishes the exact results from the restricted models.
 
 | Calculation | Result | Evidence |
 |---|---|---|
@@ -27,8 +27,9 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 | Dust rotation | The linear vector mode decays. Two non-collinear modes give a quadratic correction of either sign to the magnitude of the rotation. | [D6](diagnostics/D6-checks.txt) · [D7](diagnostics/D7-checks.txt) |
 | Almost-EGS regularity | In an exact FL example the rotation comparison matrix vanishes while third spatial derivatives of the octopole have no uniform bound across the family. | [D3](diagnostics/D3-checks.txt) · [D8](diagnostics/D8-checks.txt) |
 | Octopole transport | Even a bounded third derivative can fail the almost-EGS smallness requirement. | [D9](diagnostics/D9-checks.txt) · [Fig. 11](#f11--when-is-a-bounded-derivative-small) |
+| Photon characteristics | A finite fourth moment can coexist with small lower moments. Deflection and redshift can upset that cancellation. | [D10](diagnostics/D10-checks.txt) · [Fig. 12](#f12--what-does-the-received-sky-retain) |
 
-The [supplement](supplementary-materials/README.md) has its own edition, v0.14.0 for D9. The [historical APS draft](preprint/README.md) covers Fig. 1. Its account of outstanding verification predates P2.
+The [supplement](supplementary-materials/README.md) has its own edition, v0.15.0 for D10. The [historical APS draft](preprint/README.md) covers Fig. 1. Its account of outstanding verification predates P2.
 
 ## Physical frame and almost-EGS smallness
 
@@ -233,9 +234,26 @@ In the general dust frame the direct rotation terms preserve the norm. Spatial d
 
 [D9 derivation](supplementary-materials/STAGE-D9-OCTOPOLE.md) · [Test results](diagnostics/D9-checks.txt) · [Mode table](outputs/D9-scaling.csv) · [Figure PDF](figures/Octopole-panel.pdf)
 
+## F12 — What does the received sky retain?
+
+![Photon paths from a curved entry section and a comparison of the received octopole with the analytic solution](figures/Characteristics-panel.png)
+
+**Fig. 12.** Left, photons reaching one event cross the entry surface at different times. Right, the octopole obtained by transporting the full brightness agrees with the analytic solution at successive receiving events. The fourth moment has a fixed nonzero component throughout. It cancels from the first three moments by azimuthal symmetry in this exact FL example.
+
+The geodesic dust frame gives the exact transport law along each photon path. With $`s`$ the path length measured by the dust and $`e`$ the local photon direction,
+
+```math
+I(x,e)=I_{\rm in}(\Phi(x,e))
+\exp\left[-4\int_{\rm in}^x(H+\sigma_{ab}e^ae^b)\,ds\right].
+```
+
+The entry map $`\Phi`$ returns both position and direction. Rotation changes the path on the sky. The redshift integral weights the brightness received along it. The D10 estimate keeps these two effects separate. It bounds three ordered derivatives under explicit conditions on the data, the map, the redshift and the received mean. A cancellation present on entry needs independent justification throughout the region.
+
+[D10 derivation](supplementary-materials/STAGE-D10-CHARACTERISTICS.md) · [Checks](diagnostics/D10-checks.txt) · [Ordered derivatives](outputs/D10-ordered.csv) · [Figure PDF](figures/Characteristics-panel.pdf)
+
 ## Future situation
 
-Can regularity of the full brightness along photon characteristics supply the ordered estimates without truncating the angular hierarchy? The next calculation must isolate the angular and spatial derivatives of the photon flow that would be needed. The remaining Ricci and Bianchi constraints also require a propagation argument.
+Which independent bounds on the geometry control angular deflection and the directional part of the integrated redshift? The next calculation will examine projected curvature in the variation of neighbouring photon paths. The remaining Ricci and Bianchi constraints also require propagation.
 
 A separate problem is to derive an intermediate almost-FLRW description by coarse-graining the resolved nonlinear equations. The [project plan](PROJECT-PLAN.md#future-situation) distinguishes evolution along the flow from a change of resolution and asks when FLRW follows as an infrared limit.
 
@@ -276,7 +294,7 @@ The FL equilibrium spectra describe the invariant subset. The rotating calculati
 
 ## Reproduce
 
-From the repository root, use Python 3.12.16 in a fresh virtual environment. The complete run checks the snapshot and compares 70 regenerated files byte for byte. See [BUILD](BUILD.md) for the reference environment and the separate manuscript build.
+From the repository root, use Python 3.12.16 in a fresh virtual environment. The complete run checks the snapshot and compares 76 regenerated files byte for byte. See [BUILD](BUILD.md) for the reference environment and the separate manuscript build.
 
 ```sh
 python -m pip install -r requirements-lock.txt
@@ -300,6 +318,7 @@ Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
     python tests/check_stretch.py
     python tests/check_absorption.py
     python tests/check_octopole.py
+    python tests/check_characteristics.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -313,12 +332,13 @@ Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
     python scripts/make_stretch.py
     python scripts/make_margin.py
     python scripts/make_octopole.py
+    python scripts/make_characteristics.py
 
 </details>
 
 ## Verification status
 
-The [D9 review](AUDIT.md#d9-review) records the transport tests and outstanding assumptions. The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, the prior accuracy failure and the scope of the checks. The [current and future work](VERSION_POLICY.md#13-current-and-future-situation) follows the same scientific boundary as the [handoff](NEXT.md).
+The [D10 review](AUDIT.md#d10-review) records the characteristic tests and outstanding assumptions. The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, the prior accuracy failure and the scope of the checks. The [current and future work](VERSION_POLICY.md#13-current-and-future-situation) follows the same scientific boundary as the [handoff](NEXT.md).
 
 ## Version-control policy
 
@@ -343,7 +363,8 @@ The [D9 review](AUDIT.md#d9-review) records the transport tests and outstanding 
 | v0.13.0 | D8 constraint propagation, regional comparison and F10 | Accepted on main |
 | v1.0.0-rc.1 | Reproducible study through D8 | [Accepted candidate](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/64fbc0771ec70ffb99814097df9852fe260b6c66) |
 | v1.0.0 | First software baseline through D8 | Published as [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) |
-| v1.1.0-dev.1 | D9 octopole transport and F11 | Under review on main, untagged |
+| v1.1.0-dev.1 | D9 octopole transport and F11 | Accepted on main |
+| v1.1.0-dev.2 | D10 photon characteristics and F12 | Under review on main, untagged |
 
 ## Citation and licence
 

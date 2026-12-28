@@ -1,6 +1,12 @@
 # Change log
 
-## v1.1.0-dev.1 — 28 December 2026 · D9 under review
+## v1.1.0-dev.2 — 28 December 2026 · D10 under review
+
+- Record the accepted D9 checkpoint and derive sufficient full-sky bounds along characteristics through three ordered derivatives.
+- Retain a finite fourth moment, test the curved entry section and recover all three D9 scalings. Add separate angular and redshift controls.
+- Add Fig. 12, three tables and the verification record. Of the 70 prior outputs only the P1 version heading changes.
+
+## v1.1.0-dev.1 — 28 December 2026 · D9 accepted
 
 - Derive the normalised rank-three equation in the geodesic dust frame and give conditional estimates for ordered derivatives.
 - Compare direct sky integration with the projected equation. Test the rank-four flux and three amplitude scalings of the D3 sky in Fig. 11.

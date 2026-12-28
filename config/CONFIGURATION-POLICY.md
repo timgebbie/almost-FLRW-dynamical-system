@@ -1,4 +1,4 @@
-# Configuration policy — v1.1.0-dev.1
+# Configuration policy — v1.1.0-dev.2
 
 Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
 
@@ -40,3 +40,5 @@ D7 uses config/d7.json with the D6 photon solver settings, functions/stretch.py,
 D8 uses config/d8.json, functions/absorption.py, tests/check_absorption.py and scripts/make_margin.py. Keep the synthetic matrix grid separate from the D3 control. The plotted boundary is analytic.
 
 D9 uses [d9.json](d9.json) for the local angular tests, the independent flux projection, phase quadrature and mode sample. [Fig. 11](../scripts/make_octopole.py) reads both D9 tables. Fix the comparison parameter at 1/k for all three families. Changing the sky profile or its scaling requires a new analysis. The additional test has no effect on the D3 inputs.
+
+D10 uses [d10.json](d10.json) for the incoming section, finite fourth moment, sky quadrature, sampling, angular tests and tolerances. The ordered comparison inherits the [D9 modes](d9.json) and [P1 flat history](p1.json). The section depth must be below unity. The [test](../tests/check_characteristics.py) evaluates all 15 words using the longitudinal projected derivative and the dust proper-time derivative. Separate the exact FL control from the manufactured deflection and redshift tests.
