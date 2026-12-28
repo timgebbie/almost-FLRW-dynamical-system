@@ -1,6 +1,6 @@
 # D7 — Shear acting on rotation along dust worldlines
 
-**v0.12.0 · 28 December 2026 · under review**
+**v0.12.0 · 28 December 2026 · accepted**
 
 ## Exact statement
 

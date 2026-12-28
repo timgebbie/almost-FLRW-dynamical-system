@@ -1,4 +1,38 @@
-# D7 audit — v0.12.0 under review · 28 December 2026
+# Almost-FLRW dynamical systems · v0.13.0
+
+[Latest review](#d8-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## D8 review
+
+**v0.13.0 · development · 28 December 2026.** [D7 accepted baseline](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/6d8fac2a5d33b4af0444b15059ecee688d72fb1e). The physical question is whether controlling rotation suffices to propagate almost-EGS regularity.
+
+**Derivation.** [D8 Secs. 1–2](supplementary-materials/STAGE-D8-ABSORPTION.md) use geodesic dust and smooth fields. Lie transport of a horizontal two-form propagates the curl residual. The spatial volume equation gives the divergence law. The second ordered derivative estimate still requires independent curvature and kinematic bounds.
+
+**Counterexample.** In the [D3 family](supplementary-materials/STAGE-D3-REGIONAL.md) the comparison matrix vanishes. Its third octopole derivative is unbounded across the family. [F10](figures/Absorption-panel.png) separates this exact example from the synthetic comparison grid.
+
+**Checks.** All eleven check scripts passed, including [D8](diagnostics/D8-checks.txt). The optional D7 embedding audit passed separately. The matrix tests cover 8,181 synthetic inputs. The prescribed transport history checks signs and volume factors. It is independent of the algebraic comparison. Neither test solves the full Einstein–radiation problem. Prior live GitHub rendering attempts reached a signed-out 404. Browser review is deferred by the maintainer. No CI or formal proof claim.
+
+**Release checks.** [Proposed scope](RELEASE-READINESS.md). The first isolated regeneration differed in three P1 PDFs solely in creation times. The exporters now omit those timestamps. The prior and revised pages rasterised identically. A [fresh build from inputs](scripts/reproduce.py) regenerated 65 files byte for byte, including the earlier P2 pilot. Python 3.12.16 and the pinned direct dependencies were used in the same environment. No authenticated network clone was attempted. The unchanged P1 template compiled with Tectonic 0.17.0 and BibTeX. It has underfull lines and a separate figure page. It predates the P2 results. The initial local math check lacked AMS support. Loading that extension allowed all 103 README and 76 D8 expressions to render locally.
+
+## Claim status
+
+| Claim | Status | Evidence and outstanding work |
+|---|---|---|
+| Curl and divergence transport | Derived under stated hypotheses | [Sec. 1](supplementary-materials/STAGE-D8-ABSORPTION.md#1-the-dust-frame) and [algebra checks](tests/check_absorption.py) |
+| Uniform rotation regularity | Conditional | Sec. 2 requires bounds on derivatives of the expansion tensor and connection curvature |
+| Comparison threshold | Algebra checked | [Eq. (14) calculator](functions/absorption.py) requires independent inverse and redshift controls |
+| Propagation of radiation smallness from initial low moments alone | Fails uniformly | [D3 streaming test](diagnostics/D3-checks.txt) |
+| Full rotating almost-EGS stability | Open | Radiation regularity and the other constraint propagation equations remain outstanding |
+
+## Audit index
+
+[v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+
+---
+
+<a id="review-v0-12-0"></a>
+
+# D7 audit — v0.12.0 accepted · 28 December 2026
 
 Accepted [D6 integration](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da449f327d2655c178febe9130e4ffdaaa0ad41d). The [exact estimate](supplementary-materials/STAGE-D7-STRETCH.md) uses geodesic dust. A shear bound is sufficient for physical dilution. Paper 5 regional assumptions remain conditional.
 
@@ -7,6 +41,8 @@ Accepted [D6 integration](https://github.com/timgebbie/almost-FLRW-dynamical-sys
 - All ten check scripts passed. D1–D6 numerical records are retained. The P1 heading follows VERSION. No stable release or tag.
 
 ---
+
+<a id="review-v0-11-0"></a>
 
 # D6 audit — v0.11.0 accepted · 28 December 2026
 
@@ -19,6 +55,8 @@ Accepted [D5 on main](https://github.com/timgebbie/almost-FLRW-dynamical-system/
 - Next derive the nonlinear terms and test for symmetry cancellations before attributing any instability to shear stretching. No release or tag.
 
 ---
+
+<a id="review-v0-10-0"></a>
 
 # Project audit — v0.10.0 · D5 · 28 December 2026
 
@@ -78,6 +116,8 @@ The next stage should complete the irrotational derivative inventory and formula
 
 ---
 
+<a id="review-v0-9-0"></a>
+
 # Stage D4 audit — v0.9.0 accepted
 
 21 December 2026 · Accepted baseline [v0.8.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a2fd1c2f2ea024c9f07b63832ee82eb59002d1df).
@@ -91,6 +131,8 @@ The next stage should complete the irrotational derivative inventory and formula
 
 ---
 
+<a id="review-v0-8-0"></a>
+
 # Stage D3 audit — v0.8.0 accepted
 
 20 December 2026 · Accepted D2 commit 392f3ac61ef29924c88b559e4ee1bf73724a00df. Handoff corrected on main at c36233e6c44ccddd154edc8387a9162307a8a64c. D3 accepted on 20 December 2026. Scientific source commit 40df0fdeeb6395f7ba00cf92d5d1a77a3c66ec12.
@@ -102,6 +144,8 @@ The next stage should complete the irrotational derivative inventory and formula
 - No gravitational feedback from this mode. General inhomogeneous stability, rotating absorption, scale closure and a new late-time source remain open. Earlier APS preprint unchanged.
 
 ---
+
+<a id="review-v0-7-0"></a>
 
 # Stage D2 audit — v0.7.0 accepted
 
@@ -129,6 +173,8 @@ From a fresh copy with caches removed, reran P1, P2, signed near-flatness, D1 an
 
 ---
 
+<a id="review-v0-6-0"></a>
+
 # Stage D1 audit — v0.6.0 accepted checkpoint
 
 **Date:** 17 December 2026. Accepted baseline: private main v0.5.1, commit `ea0ef2d5752d23b9b964134c9d721835219b9024`. The maintainer accepted the late-time acceleration planning patch and requested continuation. The maintainer accepted v0.6.0 D1 and authorised main integration and D2 continuation.
@@ -150,6 +196,8 @@ From a fresh copy with caches removed, reran P1, P2, signed near-flatness, D1 an
 
 ---
 
+<a id="review-v0-5-1"></a>
+
 # Documentation amendment audit — v0.5.1
 
 **Date:** 17 December 2026. Accepted v0.5.0 integrated on private main at `f5b55af11db3a227b2be776304c531902a86e010`. This patch implements the maintainer's explicit requests to define q under F2 and incorporate late-time acceleration via the trace-free research programme. It does not advance the numerical model.
@@ -160,6 +208,8 @@ From a fresh copy with caches removed, reran P1, P2, signed near-flatness, D1 an
 - All simulation kernels, data, figures, input configurations and frozen sources are unchanged. P1 report version heading is refreshed; numerical evidence is unchanged. Relative Markdown links and manifest checked. No stable tag or release.
 
 ---
+
+<a id="review-v0-5-0"></a>
 
 # Project audit — v0.5.0 signed near-flatness accepted checkpoint
 
@@ -189,6 +239,8 @@ In a fresh copy with caches removed, reran P1, P2, the signed checks, and all de
 Integrate accepted v0.5.0 on main. The requested late-time acceleration planning amendment precedes Stage D. Stage D begins with the exact covariant state/constraint contract, sign/coefficients audit and hypothesis-propagation identities under a declared dust congruence. A minimal invariant transverse test is to be proposed only after establishing consistent equations, constraints and radiation closure conditions; the almost-EGS problem is not solved by a homogeneous test. Stage E retains the classical UV / intermediate / IR coarse-graining distinction. No tag or release authorised.
 
 ---
+
+<a id="review-v0-4-0"></a>
 
 # Project audit — v0.4.0 P2 accepted development checkpoint
 
@@ -223,6 +275,8 @@ A separate clean working copy was created from the candidate, Python caches remo
 P2 is numerically complete for its declared nonnegative FLRW domain and error budgets, accepted by the maintainer. The next scientific experiment isolates signed near-flatness within FL before tackling Stage D; it is not an almost-EGS perturbation. The accepted v0.3.3 audit is retained below as historical evidence.
 
 ---
+
+<a id="review-v0-3-3"></a>
 
 # Final project and development-path audit — v0.3.3
 

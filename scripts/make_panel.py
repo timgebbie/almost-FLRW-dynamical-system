@@ -54,7 +54,7 @@ def panel():
     OUT.mkdir(exist_ok=True)
     for ext in ("png","pdf"):
         fig.savefig(OUT/("FLRW-baseline-panel."+ext),dpi=210,facecolor="white",
-                    bbox_inches="tight",pad_inches=.12)
+                    bbox_inches="tight",pad_inches=.12,metadata={"CreationDate":None,"ModDate":None} if ext=="pdf" else {})
     plt.close(fig)
 if __name__=="__main__":
     panel()

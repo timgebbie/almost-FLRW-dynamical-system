@@ -1,6 +1,12 @@
 # Change log
 
-## v0.12.0 — 28 December 2026 · D7 under review
+## v0.13.0 — 28 December 2026 · D8 development
+
+- Derive two constraint transport laws and a conditional bound for second spatial derivatives of rotation.
+- Add the Paper 5 comparison test, D3 control, Fig. 10 and audit index.
+- Remove volatile timestamps from three P1 PDFs, add an isolated rebuild command and document the proposed first public release.
+
+## v0.12.0 — 28 December 2026 · D7 accepted
 
 - Derive a dust-frame stretching bound, isolate the mixed response and add F9.
 - Record the almost-EGS smallness criteria and main-branch workflow.

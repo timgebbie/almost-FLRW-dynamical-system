@@ -87,7 +87,7 @@ def scene(fig=None, ax=None, compact=False):
 def save(fig,stem):
     FIG.mkdir(exist_ok=True)
     fig.savefig(FIG/(stem+".png"),dpi=210,bbox_inches="tight",pad_inches=.14)
-    fig.savefig(FIG/(stem+".pdf"),bbox_inches="tight",pad_inches=.14)
+    fig.savefig(FIG/(stem+".pdf"),metadata={"CreationDate":None,"ModDate":None},bbox_inches="tight",pad_inches=.14)
     plt.close(fig)
 
 def geometry():

@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v0.12.0 · Stage D7 under review · 28 December 2026**
+**Tim Gebbie · University of Cape Town · v0.13.0 · Stage D8 development · 28 December 2026**
 
 Exact $`1+3`$ covariant Einstein–matter dynamics, the FLRW invariant subset and the problem of nonlinear departures from FLRW.
 
@@ -192,9 +192,23 @@ For one transverse mode the quadratic stretching vanishes. Two non-collinear mod
 
 [D7 derivation and assumptions](supplementary-materials/STAGE-D7-STRETCH.md) · [Checks](diagnostics/D7-checks.txt) · [PDF](figures/Stretch-panel.pdf)
 
+## F10 — What does the rotation bound control?
+
+![Comparison margin and streaming control](figures/Absorption-panel.png)
+
+**Fig. 10.** Paper 5 Eq. (14) bounds rotation and its first projected spatial derivative when the required regional estimates hold. The left panel shows the strict comparison boundary for synthetic inputs. With $`x,y`$ as labelled, the spectral radius is
+
+```math
+\rho(A_s)=\frac{3x+\sqrt{x^2+4y}}{2}.
+```
+
+In the exact D3 family the dipole and quadrupole vanish throughout, so the rotation coupling is zero. The right panel shows why this does not settle almost-EGS regularity. As the wavelength decreases, the octopole amplitude falls while its third derivative grows. The geometry remains FL.
+
+[D8 derivation](supplementary-materials/STAGE-D8-ABSORPTION.md) · [Test results](diagnostics/D8-checks.txt) · [Figure PDF](figures/Absorption-panel.pdf) · [Claim status](AUDIT.md#claim-status)
+
 ## Future situation
 
-The signed near-flatness control is complete for the stated family and accepted in v0.5.0. D1 formulates the exact transverse state and constraints. D2 integrates a restricted homogeneous, irrotational Bianchi I system with two independent ODE formulations. D3 identifies a derivative obstruction. D4 follows one coupled spatial mode. D5 compares selected derivative norms across wavelengths. D6 supplies tilted initial data and the linear vector response. D7 isolates the quadratic stretching response. Full finite-amplitude rotating evolution remains open. A longer-term question is whether a coarse-grained almost-FLRW theory can be derived between the resolved nonlinear classical equations (UV) and an effective FLRW limit (IR). This is a separate scale-flow and closure problem, not a consequence of the FLRW phase portrait.
+The signed near-flatness control is complete for the stated family and accepted in v0.5.0. D1 formulates the exact transverse state and constraints. D2 integrates a restricted homogeneous, irrotational Bianchi I system with two independent ODE formulations. D3 identifies a derivative obstruction. D4 follows one coupled spatial mode. D5 compares selected derivative norms across wavelengths. D6 supplies tilted initial data and the linear vector response. D7 isolates the quadratic stretching response. D8 propagates two kinematic constraints and identifies missing derivative bounds. Full finite-amplitude rotating evolution remains open. A longer-term question is whether a coarse-grained almost-FLRW theory can be derived between the resolved nonlinear classical equations (UV) and an effective FLRW limit (IR). This is a separate scale-flow and closure problem, not a consequence of the FLRW phase portrait.
 
 ### Late-time acceleration and trace-free gravity
 
@@ -219,7 +233,7 @@ See [source provenance](source/README.md) for the frozen inputs and distribution
 
 ## Reproduce
 
-From the extracted root, Python 3.12:
+For a complete check with Python 3.12.16 install the pinned requirements, then run `python scripts/reproduce.py`. It rebuilds the 65 reference outputs in an empty workspace and compares their bytes. For individual steps run the following from the extracted root.
 
     python -m pip install -r requirements.txt
     python tests/check_flrw.py
@@ -232,6 +246,7 @@ From the extracted root, Python 3.12:
     python tests/check_regular.py
     python tests/check_vector.py
     python tests/check_stretch.py
+    python tests/check_absorption.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -243,10 +258,13 @@ From the extracted root, Python 3.12:
     python scripts/make_regular.py
     python scripts/make_vector.py
     python scripts/make_stretch.py
+    python scripts/make_margin.py
 
 See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 
 ## Version control and release policy
+
+[Proposed v1.0.0 scope and remaining checks](RELEASE-READINESS.md). The current checkpoint is private development.
 
 | Version | Scope | Status |
 |---|---|---|
@@ -263,6 +281,7 @@ See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 | v0.9.0 | D4 spatial photon stress, curvature and F6 | Accepted on main |
 | v0.10.0 | D5 regularity, passive vorticity, F1b and F7 | Accepted on main |
 | v0.11.0 | D6 tilted initial data, linear vector dynamics and F8 | Accepted on main |
-| v0.12.0 | D7 dust-frame stretching and F9 | Under review on main |
+| v0.12.0 | D7 dust-frame stretching and F9 | Accepted on main |
+| v0.13.0 | D8 constraint propagation, regional comparison and F10 | Development on main |
 
 [Change log](CHANGELOG.md) · [Version policy](VERSION_POLICY.md). The maintainer authorised initial private repository population after the final project audit. No stable tag, release, licence or public distribution is implied.

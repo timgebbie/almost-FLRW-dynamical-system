@@ -11,6 +11,6 @@ The APS PRD REVTeX 4.2 preamble and covariant notation follow Tim Gebbie's actua
 - artifacts/: generated manuscript artefacts; no duplicate independent version of the figures.
 - ../figures/FLRW-baseline-panel.pdf: original reproducible F1, included using a relative path.
 
-Build from preprint/ with `latexmk -pdf -bibtex -outdir=artifacts main.tex`, using REVTeX 4.2 and APS bibliographic styles. The local execution environment lacks the REVTeX class, so the TeX build remains to be validated. An arXiv or Overleaf archive should be self-contained and copy the designated generated figure with an adjusted relative path only at packaging time.
+Build from preprint/ with `latexmk -pdf -bibtex -outdir=artifacts main.tex`, using REVTeX 4.2 and APS bibliographic styles. At D8 the unchanged source compiled to two pages with Tectonic 0.17.0, REVTeX 4.2, BibTeX and the regenerated F1. Run `tectonic --keep-logs main.tex` from a disposable copy of this directory with the adjacent figures directory present. The latexmk route was not tested at D8. The draft predates P2 and retains historical statements about outstanding verification. Refer to the project audit for the current evidence. An arXiv or Overleaf archive should be self-contained and copy the designated generated figure with an adjusted relative path only at packaging time.
 
 The preprint's scientific contents and title are working material for review. Do not submit or create an independent manuscript release until authorised.

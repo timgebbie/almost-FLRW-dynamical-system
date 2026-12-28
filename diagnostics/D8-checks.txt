@@ -1,0 +1,7 @@
+D8 covariant residual transfer and conditional absorption
+PASS symbolic two-form duality for arbitrary B and axial cancellation
+PASS synthetic transport, 301 samples. Two-form error 1.316e-14, volume error 5.995e-13
+PASS 8181 synthetic matrices vs numerical eigenvalues, strict endpoints, invalid redshift
+PASS fixed spectral radius with changed WDD and increased comparison bounds
+PASS D3 angular cancellation and null comparison control. See D3 for derivative failure.
+No rotating regional envelopes measured. No full constraint propagation claim.

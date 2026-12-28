@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v0.12.0 D7 under review on main, D6 accepted
+**Status:** v0.13.0 D8 development on main, D7 accepted
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `0.12.0`
+**Version identifier:** `0.13.0`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -181,7 +181,8 @@ Populate the following table only with project-supported evidence.
 | 0.9.0 | Plane symmetry | Stress feedback and F6 | Accepted checkpoint | main | Two anchors, independent resolution changes, FL and D2 controls |
 | 0.10.0 | Regional regularity | F1b and F7 | Accepted checkpoint | main | Paired grids, margins, passive gains and source audit |
 | 0.11.0 | Tilted vector sector | Exact initial data and first variation | Accepted checkpoint | main | D6 constraints, ordered derivatives, F8 |
-| 0.12.0 | Covariant rotation response | Quadratic source and F9 | Under review | main | Worldline tests and optional embedding |
+| 0.12.0 | Covariant rotation response | Quadratic source and F9 | Accepted checkpoint | main | Worldline tests and optional embedding |
+| 0.13.0 | Constraint transport | Conditional regional comparison and F10 | Development | main | Two identities, comparison tests, D3 |
 
 For every established historical milestone, record:
 
@@ -255,6 +256,8 @@ Development branches may contain:
 The existence of code on a branch does not mean it has been accepted into the repository baseline.
 
 Branch ownership and review responsibilities must be respected.
+
+Keep NEXT.md as the sole live handoff. Prepend the latest derivation and evidence in AUDIT.md, update its descending index, and preserve limitations and failed checks. Link the README to the scientific result and the evidence. Check the isolated snapshot and remote source separately. Distinguish local rendering, browser inspection and remote CI. A Python check does not confer formal certification.
 
 ### 6.2 Fixed-commit audits
 
@@ -592,7 +595,7 @@ Each milestone or development gate should conclude with the following record.
 
 ### Current situation
 
-D7 under review on main. D6 accepted. D5 integrated at ebd17860141206591f516aaa8eef5840f71be70b.
+D8 on main for review. D7 accepted at 6d8fac2a5d33b4af0444b15059ecee688d72fb1e. D5 integrated at ebd17860141206591f516aaa8eef5840f71be70b.
 
 ### Future situation
 
@@ -600,7 +603,7 @@ Second-order rotating dynamics and full regional derivative analysis; Stage E sc
 
 ### Evidence accepted
 
-Accepted v0.3.0 plan, v0.3.3 development baseline and v0.4.0 P2 numerical checkpoint. v0.5.0 results and v0.5.1 documentation accepted; v0.6.0 D1 accepted. v0.7.0 D2 and v0.8.0 D3 accepted. D4, D5 and D6 accepted. No stable release.
+Accepted v0.3.0 plan, v0.3.3 development baseline and v0.4.0 P2 numerical checkpoint. v0.5.0 results and v0.5.1 documentation accepted; v0.6.0 D1 accepted. v0.7.0 D2 and v0.8.0 D3 accepted. D4 through D7 accepted. No stable release.
 
 ### Unresolved issues
 
@@ -612,7 +615,7 @@ Late-time non-null source implementation requires a separate scientific decision
 
 ### Next gate
 
-Review the covariant stretching response and the missing regional estimates.
+Review D8 and the missing derivative estimates in the octopole equation.
 
 No stage is considered complete merely because a planned version identifier appears in a file.
 
