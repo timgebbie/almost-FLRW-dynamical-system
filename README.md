@@ -1,10 +1,10 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v0.13.0 · Stage D8 development · 28 December 2026**
+**Tim Gebbie · University of Cape Town · v1.0.0-rc.1 · Release candidate · 28 December 2026**
 
 Exact $`1+3`$ covariant Einstein–matter dynamics, the FLRW invariant subset and the problem of nonlinear departures from FLRW.
 
-[Resume work](NEXT.md) · [Project plan](PROJECT-PLAN.md) · [Supplementary materials](supplementary-materials/README.md) · [Preprint](preprint/README.md) · [Audit](AUDIT.md) · [Configuration policy](config/CONFIGURATION-POLICY.md) · [Version policy](VERSION_POLICY.md) · [Reproduce](#reproduce)
+[Release notes](RELEASE-NOTES.md) · [Citation](CITATION.cff) · [Licence](LICENSE.md) · [Resume work](NEXT.md) · [Project plan](PROJECT-PLAN.md) · [Supplementary materials](supplementary-materials/README.md) · [Preprint](preprint/README.md) · [Audit](AUDIT.md) · [Configuration policy](config/CONFIGURATION-POLICY.md) · [Version policy](VERSION_POLICY.md) · [Reproduce](#reproduce)
 
 ## Robertson–Walker geometry and Friedmann–Lemaître dynamics
 
@@ -17,6 +17,8 @@ Following the [notation conventions in the CMBR supplementary materials](https:/
 Almost-RW is a question of controlled departures in geometry; almost-FL concerns the additional dynamical and constraint conditions governing their evolution. The almost-EGS argument establishes conditional geometric bounds, not a dynamical stability theorem, and does not imply spatial flatness. The present project uses the exact FL sector as the tangential benchmark and asks whether almost-RW bounds are propagated by the exact dynamics. Near-flatness is a separate smallness requirement.
 
 ## Current situation
+
+This candidate consolidates the accepted calculations through D8. The figures distinguish exact FL evolution, restricted departures from FLRW and conditional bounds on rotation. The [evidence and open questions](AUDIT.md#claim-status) include the obstruction to inferring regional radiation regularity from initial low moments alone.
 
 P1 establishes the exact expanding flat/open FLRW density flow for separately conserved pressureless matter, isotropic radiation and a constant cosmological constant. The mathematical kernel, symbolic checks, short numerical comparison and visual panel are implemented. P2 now verifies the expanding flat/open sector over $`-12\le N\le6`$ using two independent ODE systems, fifteen histories and four solver/tolerance configurations. All 120 directional cases meet the declared numerical gates. P2 was accepted and integrated on main at [35c1ed2](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/35c1ed2b28b91acf399896a6da3b9871b2d5a519). The accepted [v0.5.0 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/f5b55af11db3a227b2be776304c531902a86e010) extends this baseline to a signed near-flat family on the same finite interval. v0.5.1 clarifies the deceleration diagnostic and identifies the future trace-free-gravity direction. It is accepted at [ea0ef2d](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ea0ef2d5752d23b9b964134c9d721835219b9024). The accepted [Stage D1 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a6bd91019637c30847404e73cd736426c4379a93) establishes the exact transverse equation and constraint contract with initial consistency checks. The accepted [D2 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/392f3ac61ef29924c88b559e4ee1bf73724a00df) executes the restricted exact Bianchi I dynamics in two independent formulations. No stable release or transverse stability claim is implied. The [audit](AUDIT.md) retains the earlier pilot and records the improved scale-relative reconstruction.
 
@@ -233,9 +235,18 @@ See [source provenance](source/README.md) for the frozen inputs and distribution
 
 ## Reproduce
 
-For a complete check with Python 3.12.16 install the pinned requirements, then run `python scripts/reproduce.py`. It rebuilds the 65 reference outputs in an empty workspace and compares their bytes. For individual steps run the following from the extracted root.
+From the repository root, use Python 3.12.16 in a fresh virtual environment. The complete run checks the snapshot and compares 65 regenerated files byte for byte. See [BUILD](BUILD.md) for the reference environment and the separate manuscript build.
 
-    python -m pip install -r requirements.txt
+```sh
+python -m pip install -r requirements-lock.txt
+python scripts/reproduce.py
+```
+
+<details>
+<summary>Individual checks and figure commands</summary>
+
+Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
+
     python tests/check_flrw.py
     python tests/check_p2.py
     python tests/check_near_flat.py
@@ -260,11 +271,15 @@ For a complete check with Python 3.12.16 install the pinned requirements, then r
     python scripts/make_stretch.py
     python scripts/make_margin.py
 
-See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
+</details>
+
+## Citation and licence
+
+Cite Tim Gebbie, *Almost-FLRW dynamical systems*, v1.0.0-rc.1 (2026), with the commit used. [Citation metadata](CITATION.cff) is available for reference managers. The [MIT licence covers original Python code only](LICENSE.md). The text and figures are reserved.
 
 ## Version control and release policy
 
-[Proposed v1.0.0 scope and remaining checks](RELEASE-READINESS.md). The current checkpoint is private development.
+[First release review](RELEASE-READINESS.md). The candidate is under private review on main.
 
 | Version | Scope | Status |
 |---|---|---|
@@ -282,6 +297,7 @@ See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 | v0.10.0 | D5 regularity, passive vorticity, F1b and F7 | Accepted on main |
 | v0.11.0 | D6 tilted initial data, linear vector dynamics and F8 | Accepted on main |
 | v0.12.0 | D7 dust-frame stretching and F9 | Accepted on main |
-| v0.13.0 | D8 constraint propagation, regional comparison and F10 | Development on main |
+| v0.13.0 | D8 constraint propagation, regional comparison and F10 | Accepted on main |
+| v1.0.0-rc.1 | Reproducible study through D8 | Candidate on main, untagged |
 
-[Change log](CHANGELOG.md) · [Version policy](VERSION_POLICY.md). The maintainer authorised initial private repository population after the final project audit. No stable tag, release, licence or public distribution is implied.
+[Change log](CHANGELOG.md) · [Version policy](VERSION_POLICY.md). Stable release and public distribution require separate approval.

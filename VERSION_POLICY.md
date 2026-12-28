@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v0.13.0 D8 development on main, D7 accepted
+**Status:** v1.0.0-rc.1 on main for review, D8 accepted
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `0.13.0`
+**Version identifier:** `1.0.0-rc.1`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -182,7 +182,8 @@ Populate the following table only with project-supported evidence.
 | 0.10.0 | Regional regularity | F1b and F7 | Accepted checkpoint | main | Paired grids, margins, passive gains and source audit |
 | 0.11.0 | Tilted vector sector | Exact initial data and first variation | Accepted checkpoint | main | D6 constraints, ordered derivatives, F8 |
 | 0.12.0 | Covariant rotation response | Quadratic source and F9 | Accepted checkpoint | main | Worldline tests and optional embedding |
-| 0.13.0 | Constraint transport | Conditional regional comparison and F10 | Development | main | Two identities, comparison tests, D3 |
+| 0.13.0 | Constraint transport | Conditional regional comparison and F10 | Accepted checkpoint | 23e277d1aac00bbfefb1dbc019d3c997bdeba64c | Two identities, comparison tests, D3 |
+| 1.0.0-rc.1 | Study through D8 | [Release review](RELEASE-READINESS.md) | Candidate | main, no tag | Full isolated rebuild and metadata validation |
 
 For every established historical milestone, record:
 
@@ -595,7 +596,7 @@ Each milestone or development gate should conclude with the following record.
 
 ### Current situation
 
-D8 on main for review. D7 accepted at 6d8fac2a5d33b4af0444b15059ecee688d72fb1e. D5 integrated at ebd17860141206591f516aaa8eef5840f71be70b.
+D8 accepted. The maintainer approved MIT for original code only on 28 December 2026. [Licence scope](LICENSE.md) reserves the text and figures. The first release candidate is on main for review.
 
 ### Future situation
 
@@ -603,11 +604,11 @@ Second-order rotating dynamics and full regional derivative analysis; Stage E sc
 
 ### Evidence accepted
 
-Accepted v0.3.0 plan, v0.3.3 development baseline and v0.4.0 P2 numerical checkpoint. v0.5.0 results and v0.5.1 documentation accepted; v0.6.0 D1 accepted. v0.7.0 D2 and v0.8.0 D3 accepted. D4 through D7 accepted. No stable release.
+Accepted v0.3.0 plan, v0.3.3 development baseline and v0.4.0 P2 numerical checkpoint. v0.5.0 results and v0.5.1 documentation accepted; v0.6.0 D1 accepted. v0.7.0 D2 and v0.8.0 D3 accepted. D4 through D8 accepted. No stable release.
 
 ### Unresolved issues
 
-General closed/contracting-sector dynamics, licensing and public distribution; transverse stability, scale closure and new late-time source physics remain future research.
+Public disclosure and stable tagging require a decision. General closed and contracting dynamics, transverse stability, scale closure and new late-time source physics remain research questions.
 
 ### Decision required
 
@@ -615,7 +616,7 @@ Late-time non-null source implementation requires a separate scientific decision
 
 ### Next gate
 
-Review D8 and the missing derivative estimates in the octopole equation.
+Review v1.0.0-rc.1 against the [release checklist](RELEASE-READINESS.md). Verify the exact stable tree before tagging.
 
 No stage is considered complete merely because a planned version identifier appears in a file.
 

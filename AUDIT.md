@@ -1,10 +1,20 @@
-# Almost-FLRW dynamical systems · v0.13.0
+# Almost-FLRW dynamical systems · v1.0.0-rc.1
 
-[Latest review](#d8-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#candidate-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## Candidate review
+
+**v1.0.0-rc.1 · 28 December 2026 · review pending.** The maintainer accepted [D8](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/23e277d1aac00bbfefb1dbc019d3c997bdeba64c). [Release notes](RELEASE-NOTES.md) delimit the scientific scope. The [claim table](#claim-status) and prior qualifications remain applicable.
+
+**Source and results.** Functions, model parameters, scientific tests, figure scripts and historical TeX sources are unchanged. The complete run rebuilt the 65 reference files in empty output directories. The D8 comparison changed only the P1 version heading. The embedding audit is an additional consistency check. The earlier P2 pilot retains its original numerical shortcomings.
+
+**Environment and checks.** A fresh CPython 3.12.16 virtual environment passed the dependency check and [reconstruction](scripts/reproduce.py) with the [14 package pins](requirements-lock.txt). The verifier now checks both the expected and actual inventories. The [software citation](CITATION.cff) passed CFF 1.2.0 validation. The README was checked with local MathJax. Live rendering and a hosted CI run are unverified.
+
+**Authority.** The maintainer approved MIT for original Python code only. Project text and figures are reserved. The [public disclosure review](RELEASE-READINESS.md) remains separate from scientific acceptance. The candidate is untagged.
 
 ## D8 review
 
-**v0.13.0 · development · 28 December 2026.** [D7 accepted baseline](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/6d8fac2a5d33b4af0444b15059ecee688d72fb1e). The physical question is whether controlling rotation suffices to propagate almost-EGS regularity.
+**v0.13.0 · accepted · 28 December 2026.** [D7 accepted baseline](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/6d8fac2a5d33b4af0444b15059ecee688d72fb1e). The physical question is whether controlling rotation suffices to propagate almost-EGS regularity.
 
 **Derivation.** [D8 Secs. 1–2](supplementary-materials/STAGE-D8-ABSORPTION.md) use geodesic dust and smooth fields. Lie transport of a horizontal two-form propagates the curl residual. The spatial volume equation gives the divergence law. The second ordered derivative estimate still requires independent curvature and kinematic bounds.
 
@@ -26,7 +36,7 @@
 
 ## Audit index
 
-[v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

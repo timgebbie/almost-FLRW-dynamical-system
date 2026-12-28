@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this software and identify the exact commit used.
+  The MIT licence applies only to original Python source code.
+  The project text and figures are reserved. See LICENSE.md.
+type: software
+title: Almost-FLRW dynamical systems
+authors:
+  - family-names: Gebbie
+    given-names: Tim
+    affiliation: University of Cape Town
+version: "1.0.0-rc.1"
+repository-code: "https://github.com/timgebbie/almost-FLRW-dynamical-system"
+license-url: "https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/main/LICENSE.md"
+abstract: >-
+  Reproducible FLRW phase portraits and restricted almost-FLRW calculations
+  in the 1+3 covariant approach. Includes dust vorticity, shear, radiation
+  moments and conditional almost-EGS estimates.
+keywords:
+  - cosmology
+  - dynamical systems
+  - FLRW
+  - covariant radiation transport
+  - vorticity

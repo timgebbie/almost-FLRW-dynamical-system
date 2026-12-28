@@ -1,6 +1,6 @@
 # D8 — Propagation of rotation constraints and the almost-EGS comparison
 
-**v0.13.0 · 28 December 2026 · development**
+**v0.13.0 · 28 December 2026 · accepted**
 
 ## 1. The dust frame
 

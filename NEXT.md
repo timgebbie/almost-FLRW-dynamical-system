@@ -2,7 +2,7 @@
 
 ## Current situation
 
-**D8 · v0.13.0 · development.** [D7 accepted](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/6d8fac2a5d33b4af0444b15059ecee688d72fb1e). No release or tag. Start with the [latest review](AUDIT.md#d8-review), [claim status](AUDIT.md#claim-status), [D1 conventions](supplementary-materials/STAGE-D-CONTRACT.md) and [D8 analysis](supplementary-materials/STAGE-D8-ABSORPTION.md). Inspect F10.
+**v1.0.0-rc.1 · private candidate.** [Accepted D8](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/23e277d1aac00bbfefb1dbc019d3c997bdeba64c) supplies the scientific baseline. Read the [candidate review](AUDIT.md#candidate-review), [release notes](RELEASE-NOTES.md), [licence scope](LICENSE.md) and [remaining decisions](RELEASE-READINESS.md#decision-and-next-gate). No tag or release has been made.
 
 ### Resume from a fresh checkout
 
@@ -11,7 +11,10 @@ git clone --branch main https://github.com/timgebbie/almost-FLRW-dynamical-syste
 cd almost-FLRW-dynamical-system
 git rev-parse HEAD
 sha256sum -c FILE-MANIFEST-SHA256.txt
-python -m pip install -r requirements.txt
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements-lock.txt
+python -m pip check
 export OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 python scripts/reproduce.py
 sha256sum -c FILE-MANIFEST-SHA256.txt
@@ -25,6 +28,6 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 ## Future situation
 
-Review the [proposed v1.0.0 boundary](RELEASE-READINESS.md) before deciding on a release candidate. No tag or public distribution without separate authorisation. For the next scientific extension, start with the rank-three radiation equation and identify what controls three ordered derivatives through the next-rank streaming term. Test a sufficient transport hypothesis against D3 and retain all angular and connection terms. Determine what further estimates are needed for the Ricci and Bianchi residuals. Do not infer regional regularity from the absorption test.
+Review the public disclosure list and candidate evidence before preparing the final stable tree. Verify the candidate commit against the separately recorded SHA before using its build evidence. No tag or public distribution without separate authorisation. For the next scientific extension, start with the rank-three radiation equation and identify what controls three ordered derivatives through the next-rank streaming term. Test a sufficient transport hypothesis against D3 and retain all angular and connection terms. Determine what further estimates are needed for the Ricci and Bianchi residuals. Do not infer regional regularity from the absorption test.
 
 Prepend new reviews and update the index in [AUDIT](AUDIT.md). Keep earlier evidence, failures and qualifications. Track local and live rendering separately. Use main, preserve frozen sources and reserve tags for explicit approval. This is the sole live handoff.

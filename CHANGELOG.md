@@ -1,6 +1,14 @@
 # Change log
 
-## v0.13.0 — 28 December 2026 · D8 development
+## v1.0.0-rc.1 — 28 December 2026 · private release candidate
+
+- Consolidate the accepted D8 scope and record the public disclosure review.
+- Apply MIT to original Python source code only. Reserve text and figures.
+- Add validated software citation metadata and the fully pinned Python environment.
+- Check all 65 outputs from empty directories, including the archived accuracy pilot. Run the tilted embedding check separately within the same command.
+- Preserve the accepted scientific output apart from the P1 verification version heading.
+
+## v0.13.0 — 28 December 2026 · D8 accepted
 
 - Derive two constraint transport laws and a conditional bound for second spatial derivatives of rotation.
 - Add the Paper 5 comparison test, D3 control, Fig. 10 and audit index.

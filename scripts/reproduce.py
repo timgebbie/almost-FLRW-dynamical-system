@@ -1,53 +1,74 @@
-"""Run the reference build in a disposable copy and verify the recorded bytes."""
-from pathlib import Path
-import hashlib, os, shutil, subprocess, sys, tempfile
+"""Verify the snapshot, then regenerate every reference output from inputs alone."""
+import hashlib
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
 from importlib.metadata import version
+from pathlib import Path
 
-ROOT=Path(__file__).resolve().parents[1]
-def verify(base):
-    for line in (ROOT/'FILE-MANIFEST-SHA256.txt').read_text().splitlines():
-        digest,name=line.split('  ',1)
-        if hashlib.sha256((base/name).read_bytes()).hexdigest()!=digest:
-            raise SystemExit(f'Checksum mismatch in {name}')
+ROOT = Path(__file__).resolve().parents[1]
+OUTPUTS = ('diagnostics', 'outputs', 'figures')
+
+
+def verify():
+    entries = set()
+    for line in (ROOT / 'FILE-MANIFEST-SHA256.txt').read_text().splitlines():
+        digest, name = line.split('  ', 1)
+        path = ROOT / name
+        if not path.resolve().is_relative_to(ROOT) or name in entries:
+            raise SystemExit(f'Invalid manifest entry: {name}')
+        if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+            raise SystemExit(f'Checksum mismatch: {name}')
+        entries.add(name)
+    expected = {name for name in entries if name.split('/')[0] in OUTPUTS}
+    if len(expected) != 65:
+        raise SystemExit('This reference set requires 65 outputs')
+    return expected
+
+
+def commands():
+    checks = sorted((ROOT / 'tests').glob('check_*.py'))
+    plots = sorted((ROOT / 'scripts').glob('make_*.py'))
+    if len(checks) != 11 or len(plots) != 11:
+        raise SystemExit('Unexpected check or figure inventory')
+    paths = checks + [ROOT / 'scripts/explore_flrw.py'] + plots
+    paths += [ROOT / 'tests/audit_long_interval.py', ROOT / 'tests/audit_embedding.py']
+    return [path.relative_to(ROOT) for path in paths]
+
 
 def main():
-    verify(ROOT)
-    print('Python',sys.version.split()[0],flush=True)
-    for spec in (ROOT/'requirements.txt').read_text().splitlines():
-        name,pin=spec.split('==')
-        if version(name)!=pin:
+    expected = verify()
+    print('Python', sys.version.split()[0], flush=True)
+    if not __debug__ or os.environ.get('PYTHONOPTIMIZE'):
+        raise SystemExit('The verification scripts require assertions enabled')
+    for spec in (ROOT / 'requirements-lock.txt').read_text().splitlines():
+        name, pin = spec.split('==')
+        if version(name) != pin:
             raise SystemExit(f'Expected {spec}, found {version(name)}')
     with tempfile.TemporaryDirectory() as tmp:
-        base=Path(tmp)/'build'
-        # Copy inputs only, so a skipped output cannot pass by inheritance.
-        for folder in ['tests','functions','scripts','config']:
-            shutil.copytree(ROOT/folder,base/folder)
-        shutil.copyfile(ROOT/'VERSION',base/'VERSION')
-        for folder in ['diagnostics','outputs','figures']:
-            (base/folder).mkdir()
-        commands=[s.split()[-1] for s in (ROOT/'BUILD.md').read_text().splitlines()
-                  if s.startswith(('    python tests/','    python scripts/'))]
-        for folder,pattern in [('tests','check_*.py'),('scripts','make_*.py')]:
-            for p in (ROOT/folder).glob(pattern):
-                if commands.count(str(p.relative_to(ROOT)))!=1:
-                    raise SystemExit(f'Check BUILD.md entry for {p.name}')
-        if 'scripts/explore_flrw.py' not in commands:
-            raise SystemExit('Missing P1 generation step')
-        commands.append('tests/audit_long_interval.py')
-        for path in commands:
-            print(path,flush=True)
-            subprocess.run([sys.executable,path],cwd=base,check=True,
-                           env=dict(os.environ,OPENBLAS_NUM_THREADS='1',PYTHONDONTWRITEBYTECODE='1'))
-        count=0
-        for folder in ['diagnostics','outputs','figures']:
-            for p in (ROOT/folder).rglob('*'):
-                if not p.is_file(): continue
-                rel=p.relative_to(ROOT)
-                if not (base/rel).is_file():
-                    raise SystemExit(f'Missing output: {rel}')
-                if p.read_bytes()!=(base/rel).read_bytes():
-                    raise SystemExit(f'Different output: {rel}')
-                count+=1
-        print(f'{count} outputs matched byte for byte')
-if __name__=='__main__':
+        base = Path(tmp) / 'build'
+        for folder in ['tests', 'functions', 'scripts', 'config']:
+            shutil.copytree(ROOT / folder, base / folder)
+        shutil.copyfile(ROOT / 'VERSION', base / 'VERSION')
+        for folder in OUTPUTS:
+            (base / folder).mkdir()
+        env = dict(os.environ, OPENBLAS_NUM_THREADS='1', PYTHONDONTWRITEBYTECODE='1',
+                   MPLCONFIGDIR=str(Path(tmp) / 'mpl'))
+        for path in commands():
+            print(path, flush=True)
+            subprocess.run([sys.executable, str(path)], cwd=base, check=True, env=env)
+        actual = {p.relative_to(base).as_posix() for folder in OUTPUTS
+                  for p in (base / folder).rglob('*') if p.is_file()}
+        if expected != actual:
+            raise SystemExit(f'Output inventory mismatch: {sorted(expected ^ actual)}')
+        different = [p for p in sorted(expected)
+                     if (ROOT / p).read_bytes() != (base / p).read_bytes()]
+        if different:
+            raise SystemExit(f'Non-identical files: {different}')
+        print(f'{len(expected)} outputs matched byte for byte')
+
+
+if __name__ == '__main__':
     main()
