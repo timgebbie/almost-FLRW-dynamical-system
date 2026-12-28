@@ -1,4 +1,4 @@
-# Configuration policy — v0.10.0
+# Configuration policy — v0.11.0
 
 Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
 
@@ -32,3 +32,5 @@ D3 uses config/d3.json for integer modes, phase, angular quadrature, Taylor trun
 D4 uses config/d4.json for the two anchor epochs, mode, amplitude, sampling and resolution settings. functions/plane.py defines the dust-frame evolution. tests/check_plane.py gates the base and reference grids and records coarse sensitivity. scripts/make_plane.py plots the two configured anchors. Treat the early comparison as a toy.
 
 D5 uses config/d5.json and tests/check_regular.py. The optional observer in functions/plane.py records additional diagnostics. F1b uses the exact P1 kernel and illustrative seeds in scripts/make_faces.py. F7 uses scripts/make_regular.py. No new observational parameter fit.
+
+D6 uses config/d6.json, functions/vector.py, tests/check_vector.py and scripts/make_vector.py. Keep nonzero integer modes, the two D2 anchors and the three listed angular orders for these reference tables. The figure uses positive tilt 0.01. Distinguish finite initial data from linear trajectories.

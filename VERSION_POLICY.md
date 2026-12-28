@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v0.10.0 D5 accepted checkpoint
+**Status:** v0.11.0 D6 candidate on accepted v0.10.0
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `0.10.0`
+**Version identifier:** `0.11.0`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -180,6 +180,7 @@ Populate the following table only with project-supported evidence.
 | 0.8.0 | Regional derivative obstruction | Conditional estimates and F5 | Accepted checkpoint | Main, no tag | Rational moments, Taylor bound, quadrature, D2 checks |
 | 0.9.0 | Plane symmetry | Stress feedback and F6 | Accepted checkpoint | main | Two anchors, independent resolution changes, FL and D2 controls |
 | 0.10.0 | Regional regularity | F1b and F7 | Accepted checkpoint | main | Paired grids, margins, passive gains and source audit |
+| 0.11.0 | Tilted vector sector | Exact initial data and first variation | Candidate | dev/v0.11.0 | D6 constraints, ordered derivatives, F8 |
 
 For every established historical milestone, record:
 
@@ -590,11 +591,11 @@ Each milestone or development gate should conclude with the following record.
 
 ### Current situation
 
-v0.10.0 D5 accepted 28 December 2026 from 7dff78d0d4dbd164d41dcecf9adfa4e425668a40.
+D6 under review. D5 integrated at ebd17860141206591f516aaa8eef5840f71be70b.
 
 ### Future situation
 
-Full ordered derivative and rotating constraint analysis; Stage E scale closure; Stage F late-time acceleration via an identifiable trace-free effective branch.
+Second-order rotating dynamics and full regional derivative analysis; Stage E scale closure; Stage F late-time acceleration via an identifiable trace-free effective branch.
 
 ### Evidence accepted
 
@@ -610,7 +611,7 @@ Late-time non-null source implementation requires a separate scientific decision
 
 ### Next gate
 
-Formulate the constrained tilted vector problem.
+Review the D6 vector solution before the nonlinear extension.
 
 No stage is considered complete merely because a planned version identifier appears in a file.
 

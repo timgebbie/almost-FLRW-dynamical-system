@@ -1,0 +1,11 @@
+D6 tilted initial data and linear vector evolution
+PASS symbolic Hamiltonian, momentum propagation and magnetic propagation
+32 inputs, 144 integrations. Linear residuals per unit tilt.
+peak initial physical vorticity 0.040000124
+initial max Ham, momentum 3.5527e-15, 2.949e-16
+64-node maximum constraint/identity 3.1193e-12
+maximum two formulations 2.8704e-12, 16/64 1.2149e-12, 32/64 1.344e-12
+52 ordered moment words classified. Full rotating regional bounds remain open.
+anchor -8 final normalised gain 0.68485256, peak |B|/H² 0.009882763, peak stress 0.00084620004
+anchor 0 final normalised gain 0.16154947, peak |B|/H² 0.0047065815, peak stress 5.748787e-08
+416 derivative records at positive V=0.01. Max grid discrepancy 4.8036e-14

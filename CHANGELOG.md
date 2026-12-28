@@ -1,5 +1,10 @@
 # Change log
 
+## v0.11.0 — 28 December 2026 · D6 candidate
+
+- Construct finite tilted initial data and evolve the linear vector response using two treatments of the momentum constraint.
+- Check the dust-frame Weyl constraints, inventory 52 derivative orderings and plot F8.
+
 ## v0.10.0 — 28 December 2026 · D5 accepted
 
 - Add the Ehlers–Rindler four-face companion to F1 and a projected transverse phase plot in F7.

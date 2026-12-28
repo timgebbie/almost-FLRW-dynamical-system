@@ -1,3 +1,15 @@
+# D6 audit — v0.11.0 candidate · 28 December 2026
+
+Accepted [D5 on main](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ebd17860141206591f516aaa8eef5840f71be70b). The exact initial-data calculation and the linear evolution have different scopes.
+
+- [Initial data](supplementary-materials/STAGE-D6-VECTOR.md) use a periodic transverse tilt with normal-isotropic photons. The Hamiltonian identity was checked symbolically. Fourier differentiation checks momentum and the initial physical vorticity. Across 32 inputs, maximum initial constraint residuals are below 3.6e-15.
+- [Vector tests](diagnostics/D6-checks.txt) include 128 main integrations and 16 derivative repeats. Both formulations share the angular system. Dust-frame residuals share a constraint identity. These checks do not constitute independent physical validation or a second nonlinear code.
+- [Order inventory](diagnostics/D6-words.csv) includes each temporal and spatial ordering. The [416 measured coefficients](diagnostics/D6-ordered.csv) are linear vector components. Paper 5 rotating absorption remains unmeasured. No finite-amplitude growth inference is possible here.
+- [Fig. 8](figures/Tilted-vector-panel.png) inspected. Projections and signed phase conventions are specified. Early data remain a toy. Existing D1–D5 numerical files preserved apart from the P1 version heading. The APS P1 source is unchanged.
+- Next derive the nonlinear terms and test for symmetry cancellations before attributing any instability to shear stretching. No release or tag.
+
+---
+
 # Project audit — v0.10.0 · D5 · 28 December 2026
 
 **Decision.** D5 is accepted as a finite, plane-symmetric regularity study. The evidence supports passive rotational damping on these backgrounds. Nonlinear almost-EGS stability for general rotating solutions remains open. Retain the baseline [D4 on main](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/c3f9bb2b3796d82c608a2fc800b6e4ac7d30e1d3).

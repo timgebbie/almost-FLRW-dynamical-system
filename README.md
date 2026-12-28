@@ -1,8 +1,8 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v0.10.0 · Stage D5 accepted · 28 December 2026**
+**Tim Gebbie · University of Cape Town · v0.11.0 · Stage D6 candidate · 28 December 2026**
 
-Exact $1+3$ covariant Einstein–matter dynamics, the FLRW invariant subset and the problem of nonlinear departures from FLRW.
+Exact $`1+3`$ covariant Einstein–matter dynamics, the FLRW invariant subset and the problem of nonlinear departures from FLRW.
 
 [Resume work](NEXT.md) · [Project plan](PROJECT-PLAN.md) · [Supplementary materials](supplementary-materials/README.md) · [Preprint](preprint/README.md) · [Audit](AUDIT.md) · [Configuration policy](config/CONFIGURATION-POLICY.md) · [Version policy](VERSION_POLICY.md) · [Reproduce](#reproduce)
 
@@ -18,25 +18,25 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 ## Current situation
 
-P1 establishes the exact expanding flat/open FLRW density flow for separately conserved pressureless matter, isotropic radiation and a constant cosmological constant. The mathematical kernel, symbolic checks, short numerical comparison and visual panel are implemented. P2 now verifies the expanding flat/open sector over $-12\le N\le6$ using two independent ODE systems, fifteen histories and four solver/tolerance configurations. All 120 directional cases meet the declared numerical gates. P2 was accepted and integrated on main at [35c1ed2](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/35c1ed2b28b91acf399896a6da3b9871b2d5a519). The accepted [v0.5.0 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/f5b55af11db3a227b2be776304c531902a86e010) extends this baseline to a signed near-flat family on the same finite interval. v0.5.1 clarifies the deceleration diagnostic and identifies the future trace-free-gravity direction. It is accepted at [ea0ef2d](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ea0ef2d5752d23b9b964134c9d721835219b9024). The accepted [Stage D1 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a6bd91019637c30847404e73cd736426c4379a93) establishes the exact transverse equation and constraint contract with initial consistency checks. The accepted [D2 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/392f3ac61ef29924c88b559e4ee1bf73724a00df) executes the restricted exact Bianchi I dynamics in two independent formulations. No stable release or transverse stability claim is implied. The [audit](AUDIT.md) retains the earlier pilot and records the improved scale-relative reconstruction.
+P1 establishes the exact expanding flat/open FLRW density flow for separately conserved pressureless matter, isotropic radiation and a constant cosmological constant. The mathematical kernel, symbolic checks, short numerical comparison and visual panel are implemented. P2 now verifies the expanding flat/open sector over $`-12\le N\le6`$ using two independent ODE systems, fifteen histories and four solver/tolerance configurations. All 120 directional cases meet the declared numerical gates. P2 was accepted and integrated on main at [35c1ed2](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/35c1ed2b28b91acf399896a6da3b9871b2d5a519). The accepted [v0.5.0 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/f5b55af11db3a227b2be776304c531902a86e010) extends this baseline to a signed near-flat family on the same finite interval. v0.5.1 clarifies the deceleration diagnostic and identifies the future trace-free-gravity direction. It is accepted at [ea0ef2d](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ea0ef2d5752d23b9b964134c9d721835219b9024). The accepted [Stage D1 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a6bd91019637c30847404e73cd736426c4379a93) establishes the exact transverse equation and constraint contract with initial consistency checks. The accepted [D2 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/392f3ac61ef29924c88b559e4ee1bf73724a00df) executes the restricted exact Bianchi I dynamics in two independent formulations. No stable release or transverse stability claim is implied. The [audit](AUDIT.md) retains the earlier pilot and records the improved scale-relative reconstruction.
 
 ## F1 — FLRW from first principles
 
 ![F1 — invariant FLRW geometry and selected exact trajectories](figures/FLRW-baseline-panel.png)
 
-**Fig. 1.** (a) The constrained density tetrahedron in $(\Omega_m,\Omega_r,\Omega_\Lambda)$, with Milne at the origin, the flat face shaded, and the six directed invariant edges. Radiation is a source, matter and Milne are saddles, and de Sitter is a sink in the reduced FLRW system. (b) Selected analytic trajectories on the same geometry; arrows indicate increasing expansion time and squares mark reference states. Dashed blue is the stamped Planck 2018 flat background from the CMBR reproducibility repository; the open cases are illustrative. The visual vocabulary separates the invariant geometry from selected trajectories. The domain is the expanding nonpositive-curvature sector, not the entire FLRW solution family.
+**Fig. 1.** (a) The constrained density tetrahedron in $`(\Omega_m,\Omega_r,\Omega_\Lambda)`$, with Milne at the origin, the flat face shaded, and the six directed invariant edges. Radiation is a source, matter and Milne are saddles, and de Sitter is a sink in the reduced FLRW system. (b) Selected analytic trajectories on the same geometry; arrows indicate increasing expansion time and squares mark reference states. Dashed blue is the stamped Planck 2018 flat background from the CMBR reproducibility repository; the open cases are illustrative. The visual vocabulary separates the invariant geometry from selected trajectories. The domain is the expanding nonpositive-curvature sector, not the entire FLRW solution family.
 
-The exact flow follows from the separately conserved density laws and the Friedmann constraint. With $N=\ln(a/a_0)$, $x=(\Omega_m,\Omega_r,\Omega_k,\Omega_\Lambda)$ and $n=(3,4,2,0)$,
+The exact flow follows from the separately conserved density laws and the Friedmann constraint. With $`N=\ln(a/a_0)`$, $`x=(\Omega_m,\Omega_r,\Omega_k,\Omega_\Lambda)`$ and $`n=(3,4,2,0)`$,
 
-$$
+```math
 x'_i=(\bar n-n_i)x_i,\qquad \bar n=n\cdot x,\qquad \sum_i x_i=1.
-$$
+```
 
-$$
+```math
 x_i(N)=\frac{x_{i0}e^{-n_i(N-N_0)}}{\sum_j x_{j0}e^{-n_j(N-N_0)}}.
-$$
+```
 
-**Planck reference.** The dashed trajectory uses the identical neutrino-free CMBR comparison model: $h=0.6736$, $\Omega_b h^2=0.02237$, $\Omega_c h^2=0.1200$, $T_0=2.7255$ K; $(\Omega_m,\Omega_r,\Omega_k,\Omega_\Lambda)=(0.31377210,0.00005450,0,0.68617339)$. This is the dust–photon projection of Planck 2018, not the full neutrino-inclusive Planck fit. $N=0$ is today for this curve. [Reference stamp](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/main/reference/REFERENCE-STAMP-v1.2.0.md).
+**Planck reference.** The dashed trajectory uses the identical neutrino-free CMBR comparison model: $`h=0.6736`$, $`\Omega_b h^2=0.02237`$, $`\Omega_c h^2=0.1200`$, $`T_0=2.7255`$ K; $`(\Omega_m,\Omega_r,\Omega_k,\Omega_\Lambda)=(0.31377210,0.00005450,0,0.68617339)`$. This is the dust–photon projection of Planck 2018, not the full neutrino-inclusive Planck fit. $`N=0`$ is today for this curve. [Reference stamp](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/main/reference/REFERENCE-STAMP-v1.2.0.md).
 
 Generated by [scripts/make_panel.py](scripts/make_panel.py) from [functions/flrw.py](functions/flrw.py), with inputs in [config/p1.json](config/p1.json) and reproducible [trajectory data](outputs/P1-trajectories.csv). [PDF](figures/FLRW-baseline-panel.pdf) · [Verification](diagnostics/P1-checks.txt).
 
@@ -46,33 +46,33 @@ Generated by [scripts/make_panel.py](scripts/make_panel.py) from [functions/flrw
 
 **Fig. 1b.** Following the arrangement of [Ehlers & Rindler (1989), Fig. 2](https://adsabs.harvard.edu/pdf/1989MNRAS.238..503E), panel (i) projects the expanding nonnegative density tetrahedron. Dashed edges meet the projected Milne vertex K. R is radiation, M dust and D de Sitter. Arrows point towards increasing scale factor. Blue marks the flat Planck projection and its present point. It passes close to M without reaching it. Apparent crossings in projection do not imply intersecting orbits.
 
-Panels (ii)–(v) show the exact radiation-free, dust-free, zero-vacuum and flat faces. In the paper $(\Omega,\omega,\lambda,\kappa)$ correspond to $(\Omega_m,\Omega_r,\Omega_\Lambda,-\Omega_k)$ here. Their $\omega$ denotes radiation density. Our $\omega_a$ is vorticity. Their wider phase space includes families outside this simplex. The closed, bouncing and recollapsing sectors and global dividing surfaces remain outside this figure. [Vector PDF](figures/FL-invariant-faces.pdf).
+Panels (ii)–(v) show the exact radiation-free, dust-free, zero-vacuum and flat faces. In the paper $`(\Omega,\omega,\lambda,\kappa)`$ correspond to $`(\Omega_m,\Omega_r,\Omega_\Lambda,-\Omega_k)`$ here. Their $`\omega`$ denotes radiation density. Our $`\omega_a`$ is vorticity. Their wider phase space includes families outside this simplex. The closed, bouncing and recollapsing sectors and global dividing surfaces remain outside this figure. [Vector PDF](figures/FL-invariant-faces.pdf).
 
 ## F2 — Density and acceleration histories
 
 ![F2 — FLRW exact density histories and raw numerical samples](figures/FLRW-history-panel.png)
 
-**Fig. 2.** The analytic solution (lines) and raw DOP853 integration (open markers) agree over the displayed interval. The flat, open and curvature-dominated examples share the radiation and de Sitter asymptotic vertices but differ in their intermediate matter and curvature fractions. The diamond marks the exact deceleration-to-acceleration transition $q=0$. In the Planck-projected flat model $N_{\rm acc}=-0.49168$, or $z_{\rm acc}\simeq0.635$. The other two $N=0$ states are illustrative, not fits to today's Universe.
+**Fig. 2.** The analytic solution (lines) and raw DOP853 integration (open markers) agree over the displayed interval. The flat, open and curvature-dominated examples share the radiation and de Sitter asymptotic vertices but differ in their intermediate matter and curvature fractions. The diamond marks the exact deceleration-to-acceleration transition $`q=0`$. In the Planck-projected flat model $`N_{\mathrm{acc}}=-0.49168`$, or $`z_{\mathrm{acc}}\simeq0.635`$. The other two $`N=0`$ states are illustrative, not fits to today's Universe.
 
 The deceleration parameter is
 
-$$
+```math
 q=-\frac{a\ddot a}{\dot a^2}=-1-\frac{\dot H}{H^2}
 =-1-\frac{H'}{H}
-=\frac12\Omega_m+\Omega_r-\Omega_\Lambda ,
-$$
+=\frac{1}{2}\Omega_m+\Omega_r-\Omega_\Lambda ,
+```
 
-where $H=\dot a/a$, prime denotes $\mathrm d/\mathrm dN$, and the final equality holds for the present dust–photon–constant-$\Lambda$ FLRW model. Positive $q$ denotes deceleration, negative $q$ acceleration, and $q=-1$ corresponds to $\dot H=0$ (the flat de Sitter limit has $q=-1$ identically). For the Planck-projected reference, $q_0\simeq-0.5292$ and $q\to-1$ in the future. The curves in Fig. 2 model the late-time return to accelerated expansion, not a primordial inflationary epoch, nor do they constitute evidence of an additional gravitational mechanism.
+where $`H=\dot a/a`$, prime denotes $`\mathrm{d}/\mathrm{d}N`$, and the final equality holds for the present dust–photon–constant-$`\Lambda`$ FLRW model. Positive $`q`$ denotes deceleration, negative $`q`$ acceleration, and $`q=-1`$ corresponds to $`\dot H=0`$ (the flat de Sitter limit has $`q=-1`$ identically). For the Planck-projected reference, $`q_0\simeq-0.5292`$ and $`q\to-1`$ in the future. The curves in Fig. 2 model the late-time return to accelerated expansion, not a primordial inflationary epoch, nor do they constitute evidence of an additional gravitational mechanism.
 
-The independent physical integration evolves four density/curvature contributions and $H^2$ via Raychaudhuri, using a common exponential scale to resolve tiny late-time $H^2$. It does not derive $H^2$ from the Friedmann constraint or project the normalised orbit. The worst observed relative $H^2$ error is $1.22\times10^{-10}$, versus $3.94\times10^{-4}$ in the earlier unscaled pilot. The worst raw simplex drift is $9.40\times10^{-8}$; amplification of roundoff is expected in the unconstrained extension and is reported rather than suppressed. [PDF](figures/FLRW-history-panel.pdf) · [Verification](diagnostics/P2-checks.txt) · [Per-case evidence](diagnostics/P2-cases.csv) · [Solver sensitivity](diagnostics/P2-summary.csv).
+The independent physical integration evolves four density/curvature contributions and $`H^2`$ via Raychaudhuri, using a common exponential scale to resolve tiny late-time $`H^2`$. It does not derive $`H^2`$ from the Friedmann constraint or project the normalised orbit. The worst observed relative $`H^2`$ error is $`1.22\times10^{-10}`$, versus $`3.94\times10^{-4}`$ in the earlier unscaled pilot. The worst raw simplex drift is $`9.40\times10^{-8}`$; amplification of roundoff is expected in the unconstrained extension and is reported rather than suppressed. [PDF](figures/FLRW-history-panel.pdf) · [Verification](diagnostics/P2-checks.txt) · [Per-case evidence](diagnostics/P2-cases.csv) · [Solver sensitivity](diagnostics/P2-summary.csv).
 
 ## F3 — Signed near-flatness within FLRW
 
 ![F3 — signed curvature and sensitivity](figures/FLRW-near-flat-panel.png)
 
-**Fig. 3.** Fixed Planck-projected dust, photon and $H_0$ reference; vary $\delta=\Omega_{k0}$ and compensate with $\Omega_{\Lambda0}=\Omega_{\Lambda0}^{\rm flat}-\delta$. Negative $\delta$ means positive spatial curvature. The outer curves have $|\delta|=0.002$ and inner curves $|\delta|=0.001$; these are illustrative offsets, not posterior samples. (a) Signed curvature; diamonds mark its extremal magnitude at $q=0$. (b) Difference in deceleration from the flat solution. (c) Fractional squared expansion-rate difference. (d) Errors of centred difference estimates relative to exact first derivatives. Open circles on (a)–(c) show independent numerical samples.
+**Fig. 3.** Fixed Planck-projected dust, photon and $`H_0`$ reference; vary $`\delta=\Omega_{k0}`$ and compensate with $`\Omega_{\Lambda0}=\Omega_{\Lambda0}^{\mathrm{flat}}-\delta`$. Negative $`\delta`$ means positive spatial curvature. The outer curves have $`|\delta|=0.002`$ and inner curves $`|\delta|=0.001`$; these are illustrative offsets, not posterior samples. (a) Signed curvature; diamonds mark its extremal magnitude at $`q=0`$. (b) Difference in deceleration from the flat solution. (c) Fractional squared expansion-rate difference. (d) Errors of centred difference estimates relative to exact first derivatives. Open circles on (a)–(c) show independent numerical samples.
 
-At $\delta=\pm0.002$ the peak $|\Omega_k|$ is approximately $0.0026$, about 30% above its reference-epoch magnitude; the maximum relative change in $H^2$ across the sweep is $0.2915\%$. The 72 directional cases (nine offsets, two directions, four solver settings) each include both numerical systems. The maximum raw density error is $9.37\times10^{-11}$, constraint drift $1.78\times10^{-15}$ and physical $H^2$ relative error $1.22\times10^{-10}$. The analytic denominator-positive domain is certified before normalisation. The signed extension is separate from the tetrahedron of Fig. 1; evolution across $H=0$ is not attempted.
+At $`\delta=\pm0.002`$ the peak $`|\Omega_k|`$ is approximately $`0.0026`$, about 30% above its reference-epoch magnitude; the maximum relative change in $`H^2`$ across the sweep is $`0.2915\%`$. The 72 directional cases (nine offsets, two directions, four solver settings) each include both numerical systems. The maximum raw density error is $`9.37\times10^{-11}`$, constraint drift $`1.78\times10^{-15}`$ and physical $`H^2`$ relative error $`1.22\times10^{-10}`$. The analytic denominator-positive domain is certified before normalisation. The signed extension is separate from the tetrahedron of Fig. 1; evolution across $`H=0`$ is not attempted.
 
 [PDF](figures/FLRW-near-flat-panel.pdf) · [Verification](diagnostics/near-flat-checks.txt) · [Model summaries](diagnostics/near-flat-models.csv) · [Sensitivity](diagnostics/near-flat-sensitivity.csv) · [Derivation](supplementary-materials/README.md#65-signed-near-flatness-validation).
 
@@ -84,44 +84,44 @@ The exact equations are the starting point. The equilibrium spectra describe dyn
 
 The [exact transverse contract](supplementary-materials/STAGE-D-CONTRACT.md) specifies the physical dust congruence, full collisionless angular state, exact evolution and constraints, Paper 5 derivative/inverse budgets and the distinction between geometric and distribution isotropy. It records the source sign and shear coefficient corrections, with direct angular and symbolic checks. A homogeneous, axisymmetric Bianchi I sector is the first exact dynamical test; no multipole truncation is needed.
 
-For geodesic irrotational dust, let $R^{(3)}$ and $S_{ab}^{(3)}$ be the scalar and trace-free intrinsic spatial Ricci curvature, and $\mathcal K=-R^{(3)}/(6H^2)$. The local exact evolution is
+For geodesic irrotational dust, let $`R^{(3)}`$ and $`S_{ab}^{(3)}`$ be the scalar and trace-free intrinsic spatial Ricci curvature, and $`\mathcal{K}=-R^{(3)}/(6H^2)`$. The local exact evolution is
 
-$$
-\mathcal K'=2q\mathcal K+
+```math
+\mathcal{K}'=2q\mathcal{K}+
 \frac{\sigma^{ab}S_{ab}^{(3)}+\kappa\,D^a q_a}{3H^3}.
-$$
+```
 
-Here prime denotes expansion time along a dust worldline and $q_a$ is the radiation flux, distinct from scalar deceleration $q$. The FL equation is recovered when the two sources vanish. This exhibits the coupling of the independent scalar-curvature budget to shear and radiation transport beyond FLRW; it is not a general smallness propagation theorem.
+Here prime denotes expansion time along a dust worldline and $`q_a`$ is the radiation flux, distinct from scalar deceleration $`q`$. The FL equation is recovered when the two sources vanish. This exhibits the coupling of the independent scalar-curvature budget to shear and radiation transport beyond FLRW; it is not a general smallness propagation theorem.
 
-Twelve manufactured angular jets, 21 rational shear coefficient projections, symbolic curvature and restricted Gauss/Weyl identities, and 15 constraint-compatible homogeneous initial states pass. The maximum direct angular pressure check error is $3.41\times10^{-15}$. [Check report](diagnostics/D1-checks.txt) · [Angular evidence](diagnostics/D1-angular.csv) · [Initial states](diagnostics/D1-initial-states.csv). The D1 contract remains the baseline for the first transverse integration below.
+Twelve manufactured angular jets, 21 rational shear coefficient projections, symbolic curvature and restricted Gauss/Weyl identities, and 15 constraint-compatible homogeneous initial states pass. The maximum direct angular pressure check error is $`3.41\times10^{-15}`$. [Check report](diagnostics/D1-checks.txt) · [Angular evidence](diagnostics/D1-angular.csv) · [Initial states](diagnostics/D1-initial-states.csv). The D1 contract remains the baseline for the first transverse integration below.
 
 ## F4 — Exact axisymmetric Bianchi I trajectories
 
 ![F4 — signed transverse trajectories](figures/Bianchi-I-transverse-panel.png)
 
-**Fig. 4.** Signed shear eigenvalue $s/H$, physical photon quadrupole $P_{zz}$, and local deceleration response $q-q_{\rm FL}$ for exact homogeneous spatially flat data. Solid curves start with $s_0/H_{\rm ref}=\pm0.01$ and isotropic photons; dashed start with zero shear and signed angular amplitude $\eta=\pm0.02$. Grey is the exact flat isotropic null; open markers check independent system B. The present reference is integrated over $-2\le N\le3$ (symlog axes); the second, independently initialised **early collisionless toy** spans $-10\le N\le-6$ (linear axes). Dotted verticals: present anchor and photon-only equality for the toy. The latter is a kinetic mathematical test, not a prediction before photon decoupling.
+**Fig. 4.** Signed shear eigenvalue $`s/H`$, physical photon quadrupole $`P_{zz}`$, and local deceleration response $`q-q_{\mathrm{FL}}`$ for exact homogeneous spatially flat data. Solid curves start with $`s_0/H_{\mathrm{ref}}=\pm0.01`$ and isotropic photons; dashed start with zero shear and signed angular amplitude $`\eta=\pm0.02`$. Grey is the exact flat isotropic null; open markers check independent system B. The present reference is integrated over $`-2\le N\le3`$ (symlog axes); the second, independently initialised **early collisionless toy** spans $`-10\le N\le-6`$ (linear axes). Dotted verticals: present anchor and photon-only equality for the toy. The latter is a kinetic mathematical test, not a prediction before photon decoupling.
 
-The exact reduction retains the full angular distribution via conserved Killing momenta. With $S=s/H$, $P=P_{zz}$, $U=U_{zzzz}$ and $\Omega_r=\kappa\mu/(3H^2)$,
+The exact reduction retains the full angular distribution via conserved Killing momenta. With $`S=s/H`$, $`P=P_{zz}`$, $`U=U_{zzzz}`$ and $`\Omega_r=\kappa\mu/(3H^2)`$,
 
-$$
+```math
 S'=(q-2)S+3\Omega_r P,\qquad
-P'=-S\left(\frac8{15}+\frac57P-\frac32 U-\frac32P^2\right).
-$$
+P'=-S\left(\frac{8}{15}+\frac{5}{7}P-\frac{3}{2} U-\frac{3}{2}P^2\right).
+```
 
-Angular moments follow directly from characteristics, not a truncated hierarchy. The present backward family reaches $|S|\simeq0.352$ despite small present values; the forward geometry approaches the flat null while photon anisotropy can persist. In the radiation-rich toy, the photon stress can reverse the shear; at the formal radiation vertex the homogeneous transverse tangent eigenvalues are $(-1\pm i\sqrt{27/5})/2$. This is not a general inhomogeneous stability result.
+Angular moments follow directly from characteristics, not a truncated hierarchy. The present backward family reaches $`|S|\simeq0.352`$ despite small present values; the forward geometry approaches the flat null while photon anisotropy can persist. In the radiation-rich toy, the photon stress can reverse the shear; at the formal radiation vertex the homogeneous transverse tangent eigenvalues are $`(-1\pm i\sqrt{27/5})/2`$. This is not a general inhomogeneous stability result.
 
-All 180 directional cases (45 at each of four solver/quadrature settings, two independent integrations each) pass. Raw Hamiltonian residual $\le2.13\times10^{-8}$ and independent normalised electric Weyl discrepancy $\le3.81\times10^{-9}$ across all settings. The high-accuracy reference yields $6.82\times10^{-12}$ and $8.03\times10^{-13}$ respectively. Centred shear-sensitivity errors decrease by approximately a factor of 100 with tenfold step reduction. [D2 derivation](supplementary-materials/STAGE-D2-BIANCHI-I.md) · [Verification](diagnostics/D2-checks.txt) · [Per-case evidence](diagnostics/D2-cases.csv) · [Tangent checks](diagnostics/D2-tangent.csv) · [PDF](figures/Bianchi-I-transverse-panel.pdf).
+All 180 directional cases (45 at each of four solver/quadrature settings, two independent integrations each) pass. Raw Hamiltonian residual $`\le2.13\times10^{-8}`$ and independent normalised electric Weyl discrepancy $`\le3.81\times10^{-9}`$ across all settings. The high-accuracy reference yields $`6.82\times10^{-12}`$ and $`8.03\times10^{-13}`$ respectively. Centred shear-sensitivity errors decrease by approximately a factor of 100 with tenfold step reduction. [D2 derivation](supplementary-materials/STAGE-D2-BIANCHI-I.md) · [Verification](diagnostics/D2-checks.txt) · [Per-case evidence](diagnostics/D2-cases.csv) · [Tangent checks](diagnostics/D2-tangent.csv) · [PDF](figures/Bianchi-I-transverse-panel.pdf).
 
 ## F5 — Can initial almost-EGS bounds propagate?
 
 ![F5 — Free streaming and the octupole derivative](figures/FL-streaming-panel.png)
 
-**Fig. 5.** An exact collisionless photon distribution with angular degree seven and azimuthal order three initially leaves all the low moments and ordered derivatives specified in Paper 5 at their FL values. The stress tensor stays exactly isotropic. Free streaming generates a spatially varying octupole. At fixed phase $k\Delta\eta=1$ its amplitude falls with increasing wavenumber while its third spatial derivative grows.
+**Fig. 5.** An exact collisionless photon distribution with angular degree seven and azimuthal order three initially leaves all the low moments and ordered derivatives specified in Paper 5 at their FL values. The stress tensor stays exactly isotropic. Free streaming generates a spatially varying octupole. At fixed phase $`k\Delta\eta=1`$ its amplitude falls with increasing wavenumber while its third spatial derivative grows.
 
-$$
+```math
 \max |R_T|=K(1)/k,\qquad
-\max |D_{\hat Z}^3R_T|/H_*^3=k^2K(1)/(aH_*)^3.
-$$
+\max |D_{\hat{Z}}^3R_T|/H_{\ast}^3=k^2K(1)/(aH_{\ast})^3.
+```
 
 The initial low-moment bounds alone cannot ensure uniform regional bounds. Paper 5 assumes those bounds throughout the region. The geometry in this example remains exactly FL. [Derivation and conditional estimates](supplementary-materials/STAGE-D3-REGIONAL.md) · [Checks](diagnostics/D3-checks.txt) · [Data](diagnostics/D3-streaming.csv).
 
@@ -129,12 +129,12 @@ The initial low-moment bounds alone cannot ensure uniform regional bounds. Paper
 
 ![F6 — Plane-symmetric response](figures/Plane-response-panel.png)
 
-**Fig. 6.** An initially flat dust slice has homogeneous energy density, zero photon flux and a spatial quadrupole $P=2\eta\cos(kx)/15$. The initial shear rate and curvature response in anchor Hubble units are
+**Fig. 6.** An initially flat dust slice has homogeneous energy density, zero photon flux and a spatial quadrupole $`P=2\eta\cos(kx)/15`$. The initial shear rate and curvature response in anchor Hubble units are
 
-$$
-\dot s(0)=r_0P,\qquad \ddot{\mathcal K}(0)=k^2r_0P/3,
-\qquad r_0=\kappa\mu_0/H_{\rm ref}^2 .
-$$
+```math
+\dot s(0)=r_0P,\qquad \ddot{\mathcal{K}}(0)=k^2r_0P/3,
+\qquad r_0=\kappa\mu_0/H_{\mathrm{ref}}^2 .
+```
 
 The pressure gradient generates a photon flux whose divergence sources intrinsic curvature. The left panels follow the initial pressure crest. The right panels show one wavelength at the final time. Each row uses its own scale. The early collisionless toy and the present anchor are independent experiments. The change in local deceleration has no direct interpretation as a fitted or averaged acceleration.
 
@@ -146,22 +146,37 @@ The pressure gradient generates a photon flux whose divergence sources intrinsic
 
 **Fig. 7.** Arrows track projected pressure-crest trajectories. The cross locates the FL projection. A positive shear inversion margin can coexist with rapid growth of derivative norms across wavelengths. At right below, open circles indicate expansion-normalised passive rotation. The D4 dust itself remains irrotational.
 
-For geodesic dust with nonzero vorticity and $n^a=\omega^a/|\omega|$,
+For geodesic dust with nonzero vorticity and $`n^a=\omega^a/|\omega|`$,
 
-$$
+```math
 \frac{d\ln|\omega|}{dN}=-2+\frac{\sigma_{ab}n^an^b}{H},\qquad
 \frac{d\ln(|\omega|/H)}{dN}=q-1+\frac{\sigma_{ab}n^an^b}{H}.
-$$
+```
 
 Both gains decay on the sampled backgrounds. Nonlinear almost-EGS bounds require ordered regional derivatives and, with rotation, a separate absorption estimate. [D5 analysis](supplementary-materials/STAGE-D5-REGULARITY.md) · [Audit](AUDIT.md) · [Checks](diagnostics/D5-checks.txt) · [Cases](diagnostics/D5-cases.csv).
 
+## F8 — Dust tilt, vorticity and magnetic Weyl curvature
+
+![F8 vector trajectories and derivative tests](figures/Tilted-vector-panel.png)
+
+**Fig. 8.** A transverse dust velocity varies along the periodic slice. The initial data satisfy both Einstein constraints at finite amplitude. The curves follow the **linear vector response** about FL. Filled circles mark initial values in the projection. The early collisionless toy appears in (a), (c) and (d). Panel (b) compares the two anchor epochs.
+
+With $`a=1`$ initially, wave number $`k`$ and tilt amplitude $`V`$, the dust rotation and initial radiation dipole derivative obey
+
+```math
+|\widehat{\omega}_z|=\frac{k|V|}{2a^2},\qquad
+|D^3\widehat{v}_y|_{a=1}=\frac{4}{3} k^3|V| .
+```
+
+Damping of rotation leaves a separate sensitivity to wavelength. The shear–vorticity product enters beyond first order. [D6 derivation](supplementary-materials/STAGE-D6-VECTOR.md) · [Checks](diagnostics/D6-checks.txt) · [Derivative inventory](diagnostics/D6-words.csv) · [PDF](figures/Tilted-vector-panel.pdf).
+
 ## Future situation
 
-The signed near-flatness control is complete for the stated family and accepted in v0.5.0. D1 formulates the exact transverse state and constraints. D2 integrates a restricted homogeneous, irrotational Bianchi I system with two independent ODE formulations. D3 identifies a derivative obstruction. D4 follows one coupled spatial mode. D5 compares selected derivative norms across wavelengths. A rotating extension requires constraint-compatible tilted data. A longer-term question is whether a coarse-grained almost-FLRW theory can be derived between the resolved nonlinear classical equations (UV) and an effective FLRW limit (IR). This is a separate scale-flow and closure problem, not a consequence of the FLRW phase portrait.
+The signed near-flatness control is complete for the stated family and accepted in v0.5.0. D1 formulates the exact transverse state and constraints. D2 integrates a restricted homogeneous, irrotational Bianchi I system with two independent ODE formulations. D3 identifies a derivative obstruction. D4 follows one coupled spatial mode. D5 compares selected derivative norms across wavelengths. D6 supplies tilted initial data and the linear vector response. Finite-amplitude rotating evolution remains open. A longer-term question is whether a coarse-grained almost-FLRW theory can be derived between the resolved nonlinear classical equations (UV) and an effective FLRW limit (IR). This is a separate scale-flow and closure problem, not a consequence of the FLRW phase portrait.
 
 ### Late-time acceleration and trace-free gravity
 
-The constant-$\Lambda$ FLRW history in Fig. 2 is the null benchmark. The preferred future investigation of late-time reacceleration is through the trace-free gravitational formulation of Paper 5, Sec. V. With conserved physical sources it is dynamically equivalent to GR with constant $\Lambda$; a distinct effective acceleration mechanism requires independent physics, e.g. an additional stress or a justified integrable effective exchange current $J_b=\nabla^a T_{ab}$ with $\nabla_b\Lambda_{\rm eff}=\kappa J_b$. A time-dependent trace reassignment alone changes neither geometry nor observables. The linked Stage E–F programme will examine whether covariant coarse-graining supplies such a physical closure, holding fixed the null benchmark and the geometric controls. It will compare $H(z)$, $q(z)$, transition epochs and geometric/radiation diagnostics; a successful closure must also propagate constraints. No varying-$\Lambda$ model, new acceleration prediction or observational discrimination is claimed yet. See [project plan](PROJECT-PLAN.md#future-situation) and [supplement](supplementary-materials/README.md#44-trace-free-gravity-and-late-time-acceleration).
+The constant-$`\Lambda`$ FLRW history in Fig. 2 is the null benchmark. The preferred future investigation of late-time reacceleration is through the trace-free gravitational formulation of Paper 5, Sec. V. With conserved physical sources it is dynamically equivalent to GR with constant $`\Lambda`$; a distinct effective acceleration mechanism requires independent physics, e.g. an additional stress or a justified integrable effective exchange current $`J_b=\nabla^a T_{ab}`$ with $`\nabla_b\Lambda_{\mathrm{eff}}=\kappa J_b`$. A time-dependent trace reassignment alone changes neither geometry nor observables. The linked Stage E–F programme will examine whether covariant coarse-graining supplies such a physical closure, holding fixed the null benchmark and the geometric controls. It will compare $`H(z)`$, $`q(z)`$, transition epochs and geometric/radiation diagnostics; a successful closure must also propagate constraints. No varying-$`\Lambda`$ model, new acceleration prediction or observational discrimination is claimed yet. See [project plan](PROJECT-PLAN.md#future-situation) and [supplement](supplementary-materials/README.md#44-trace-free-gravity-and-late-time-acceleration).
 
 ## Related projects
 
@@ -176,7 +191,7 @@ The constant-$\Lambda$ FLRW history in Fig. 2 is the null benchmark. The preferr
 - Maartens, Gebbie and Ellis (1999), [Phys. Rev. D 59, 083506](https://doi.org/10.1103/PhysRevD.59.083506): exact nonlinear radiation and geometric equations.
 - Goliath and Ellis (1999), [Phys. Rev. D 60, 023502](https://doi.org/10.1103/PhysRevD.60.023502): FLRW and homogeneous dynamical-systems reference.
 - Gebbie (2026), *Nonlinear almost-Ehlers–Geren–Sachs limits*, working preprint v1.0.0: conditional transverse geometric bounds.
-- Nauthoo, Dunsby and de la Cruz-Dombriz (2026), [Phys. Rev. D 114, 084011](https://doi.org/10.1103/r2sq-44mh): visual grammar only; no $f(R)$ physics adopted.
+- Nauthoo, Dunsby and de la Cruz-Dombriz (2026), [Phys. Rev. D 114, 084011](https://doi.org/10.1103/r2sq-44mh): visual grammar only; no $`f(R)`$ physics adopted.
 
 See [source provenance](source/README.md) for the frozen inputs and distribution boundary.
 
@@ -193,6 +208,7 @@ From the extracted root, Python 3.12:
     python tests/check_regional.py
     python tests/check_plane.py
     python tests/check_regular.py
+    python tests/check_vector.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -202,6 +218,7 @@ From the extracted root, Python 3.12:
     python scripts/make_plane.py
     python scripts/make_faces.py
     python scripts/make_regular.py
+    python scripts/make_vector.py
 
 See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 
@@ -221,5 +238,6 @@ See [BUILD.md](BUILD.md) for expected outputs and the preprint workflow.
 | v0.8.0 | D3 regional estimates and exact free-streaming obstruction, F5 | Accepted on main |
 | v0.9.0 | D4 spatial photon stress, curvature and F6 | Accepted on main |
 | v0.10.0 | D5 regularity, passive vorticity, F1b and F7 | Accepted on main |
+| v0.11.0 | D6 tilted initial data, linear vector dynamics and F8 | Candidate on dev/v0.11.0 |
 
 [Change log](CHANGELOG.md) · [Version policy](VERSION_POLICY.md). The maintainer authorised initial private repository population after the final project audit. No stable tag, release, licence or public distribution is implied.
