@@ -1,6 +1,6 @@
 # Change log
 
-## v0.11.0 — 28 December 2026 · D6 candidate
+## v0.11.0 — 28 December 2026 · D6 accepted
 
 - Construct finite tilted initial data and evolve the linear vector response using two treatments of the momentum constraint.
 - Check the dust-frame Weyl constraints, inventory 52 derivative orderings and plot F8.

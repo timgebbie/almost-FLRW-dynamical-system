@@ -1,6 +1,6 @@
 # Version and Release Policy
 
-**Status:** v0.11.0 D6 candidate on accepted v0.10.0
+**Status:** v0.11.0 D6 accepted on main
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
@@ -180,7 +180,7 @@ Populate the following table only with project-supported evidence.
 | 0.8.0 | Regional derivative obstruction | Conditional estimates and F5 | Accepted checkpoint | Main, no tag | Rational moments, Taylor bound, quadrature, D2 checks |
 | 0.9.0 | Plane symmetry | Stress feedback and F6 | Accepted checkpoint | main | Two anchors, independent resolution changes, FL and D2 controls |
 | 0.10.0 | Regional regularity | F1b and F7 | Accepted checkpoint | main | Paired grids, margins, passive gains and source audit |
-| 0.11.0 | Tilted vector sector | Exact initial data and first variation | Candidate | dev/v0.11.0 | D6 constraints, ordered derivatives, F8 |
+| 0.11.0 | Tilted vector sector | Exact initial data and first variation | Accepted checkpoint | main | D6 constraints, ordered derivatives, F8 |
 
 For every established historical milestone, record:
 
@@ -591,7 +591,7 @@ Each milestone or development gate should conclude with the following record.
 
 ### Current situation
 
-D6 under review. D5 integrated at ebd17860141206591f516aaa8eef5840f71be70b.
+D6 accepted. D5 integrated at ebd17860141206591f516aaa8eef5840f71be70b.
 
 ### Future situation
 
@@ -599,7 +599,7 @@ Second-order rotating dynamics and full regional derivative analysis; Stage E sc
 
 ### Evidence accepted
 
-Accepted v0.3.0 plan, v0.3.3 development baseline and v0.4.0 P2 numerical checkpoint. v0.5.0 results and v0.5.1 documentation accepted; v0.6.0 D1 accepted. v0.7.0 D2 and v0.8.0 D3 accepted. D4 and D5 accepted. No stable release.
+Accepted v0.3.0 plan, v0.3.3 development baseline and v0.4.0 P2 numerical checkpoint. v0.5.0 results and v0.5.1 documentation accepted; v0.6.0 D1 accepted. v0.7.0 D2 and v0.8.0 D3 accepted. D4, D5 and D6 accepted. No stable release.
 
 ### Unresolved issues
 
@@ -611,7 +611,7 @@ Late-time non-null source implementation requires a separate scientific decision
 
 ### Next gate
 
-Review the D6 vector solution before the nonlinear extension.
+Test the second-order rotation source.
 
 No stage is considered complete merely because a planned version identifier appears in a file.
 

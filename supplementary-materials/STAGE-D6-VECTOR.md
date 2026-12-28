@@ -1,6 +1,6 @@
 # D6 — Rotating dust on a tilted Cauchy slice
 
-**v0.11.0 · 28 December 2026 · candidate**
+**v0.11.0 · 28 December 2026 · accepted**
 
 The [D5](STAGE-D5-REGULARITY.md) normal dust congruence had zero vorticity. Here the dust crosses a Cauchy surface whose normal is a different observer. Sec. 1 gives finite-amplitude initial data. Secs. 2–4 evolve their first variation around flat FL. We retain the [D1](STAGE-D-CONTRACT.md) sign convention for vorticity. The metric supplies a representation of the constraint data. Physical shear, rotation, radiation and Weyl quantities below are referred to dust unless explicitly labelled normal.
 

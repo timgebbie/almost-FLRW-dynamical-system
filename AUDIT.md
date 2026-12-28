@@ -1,4 +1,4 @@
-# D6 audit — v0.11.0 candidate · 28 December 2026
+# D6 audit — v0.11.0 accepted · 28 December 2026
 
 Accepted [D5 on main](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ebd17860141206591f516aaa8eef5840f71be70b). The exact initial-data calculation and the linear evolution have different scopes.
 
