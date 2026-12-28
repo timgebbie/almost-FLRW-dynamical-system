@@ -607,11 +607,11 @@ The [release audit](AUDIT.md#release-review) covers eleven checks, two additiona
 
 ### Future situation
 
-Review the transport estimate and the D3 amplitude comparison before extending them to photon characteristics. Maintain the distinction between a sufficient regularity assumption and its propagation. No new release or public distribution has been authorised.
+Review the transport estimate and the D3 amplitude comparison before extending them to photon characteristics. Maintain the distinction between a sufficient regularity assumption and its propagation. The D9 checkpoint remains untagged.
 
 ### Decision required
 
-The [MIT licence](LICENSE.md) applies to original Python code only. Text and figures are reserved. Public visibility and any new manuscript distribution require separate decisions. Do not attach the private research archive to a release.
+The [MIT licence](LICENSE.md) applies to original Python code only. Text and figures are reserved. GitHub reports the repository as public. The maintainer controls visibility and any new manuscript distribution. Do not attach the private research archive to a release.
 
 ### Next gate
 
