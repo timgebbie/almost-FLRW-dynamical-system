@@ -1,8 +1,8 @@
-# Almost-FLRW dynamical systems · v1.0.0-rc.1
+# Almost-FLRW dynamical systems · v1.0.0
 
-**28 December 2026 · first release candidate · private review**
+**28 December 2026 · first software release**
 
-This candidate consolidates the [accepted v0.13.0 calculations](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/23e277d1aac00bbfefb1dbc019d3c997bdeba64c). The scientific results and all 13 figure pairs are unchanged. The version heading in the P1 verification report is the only change among the 65 reference outputs.
+This version consolidates the [accepted v0.13.0 calculations](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/23e277d1aac00bbfefb1dbc019d3c997bdeba64c). The scientific results and all 13 figure pairs are unchanged. The version heading in the P1 verification report is the only change among the 65 reference outputs.
 
 ## Scientific scope
 
@@ -17,9 +17,9 @@ The exact 1+3 covariant equations specify the physical congruence, kinematic var
 
 In the exact D3 family the comparison matrix vanishes while third octopole derivatives grow without a uniform bound across the family. The initial low-moment assumptions alone therefore cannot establish the regional derivative estimates. General nonlinear stability remains open.
 
-## Reproduce the candidate
+## Reproduce the results
 
-Install Python 3.12.16 and follow the [reference build](BUILD.md#reference-build). No source-paper downloads, account credentials or external simulation data are needed after installing the dependencies. The reconstruction script verifies the snapshot and rebuilds the figures, diagnostics and tables in a temporary directory. Individual tests and the [audit](AUDIT.md#candidate-review) identify which claims each calculation supports.
+Install Python 3.12.16 and follow the [reference build](BUILD.md#reference-build). No source-paper downloads, account credentials or external simulation data are needed after installing the dependencies. The reconstruction script verifies the snapshot and rebuilds the figures, diagnostics and tables in a temporary directory. Individual tests and the [audit](AUDIT.md#release-review) identify which claims each calculation supports.
 
 ## Changes since D8
 
@@ -30,4 +30,4 @@ Install Python 3.12.16 and follow the [reference build](BUILD.md#reference-build
 
 ## Citation and rights
 
-Tim Gebbie (2026), *Almost-FLRW dynamical systems*, software version 1.0.0-rc.1. Record the exact commit used. MIT covers original Python code only. Text and figures are reserved. No stable tag, DOI or manuscript publication is claimed.
+Tim Gebbie (2026), *Almost-FLRW dynamical systems*, software version 1.0.0. Record the exact commit used. MIT covers original Python code only. Text and figures are reserved. The software and manuscript have independent versions.

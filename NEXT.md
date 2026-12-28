@@ -2,7 +2,7 @@
 
 ## Current situation
 
-**v1.0.0-rc.1 · private candidate.** [Accepted D8](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/23e277d1aac00bbfefb1dbc019d3c997bdeba64c) supplies the scientific baseline. Read the [candidate review](AUDIT.md#candidate-review), [release notes](RELEASE-NOTES.md), [licence scope](LICENSE.md) and [remaining decisions](RELEASE-READINESS.md#decision-and-next-gate). No tag or release has been made.
+**v1.0.0 · first software baseline.** [Accepted candidate](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/64fbc0771ec70ffb99814097df9852fe260b6c66) · [Release review](AUDIT.md#release-review) · [Scope](RELEASE-NOTES.md) · [Version policy](VERSION_POLICY.md#13-current-and-future-situation). The full build verifies 65 outputs. Confirm the tag target against the recorded release SHA when resuming from a tagged copy. Keep the private research archive separate.
 
 ### Resume from a fresh checkout
 
@@ -28,6 +28,6 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 ## Future situation
 
-Review the public disclosure list and candidate evidence before preparing the final stable tree. Verify the candidate commit against the separately recorded SHA before using its build evidence. No tag or public distribution without separate authorisation. For the next scientific extension, start with the rank-three radiation equation and identify what controls three ordered derivatives through the next-rank streaming term. Test a sufficient transport hypothesis against D3 and retain all angular and connection terms. Determine what further estimates are needed for the Ricci and Bianchi residuals. Do not infer regional regularity from the absorption test.
+Start with the rank-three radiation equation. Derive a sufficient regional estimate for three ordered derivatives or identify the uncontrolled spatial, angular and connection terms. Test the estimate against D3. The comparison criterion alone cannot establish the required bounds. Keep the remaining Ricci and Bianchi constraint propagation problem open until it is derived.
 
 Prepend new reviews and update the index in [AUDIT](AUDIT.md). Keep earlier evidence, failures and qualifications. Track local and live rendering separately. Use main, preserve frozen sources and reserve tags for explicit approval. This is the sole live handoff.

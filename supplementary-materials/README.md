@@ -1,6 +1,6 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.13.0 · 28 December 2026 · D8 accepted · included in v1.0.0-rc.1. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
+**Edition:** v0.13.0 · 28 December 2026 · D8 accepted · included in v1.0.0. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
 
 ## 1. Scope
 
@@ -24,7 +24,7 @@ The preprint is included unchanged as a working research source, not treated as 
 
 Use the physical dust congruence in the conserved dust–photon branch, signature $(-+++)$, $H=\Theta/3$, $c=1$, and $\kappa=8\pi G$. The FLRW baseline sets $\kappa=1$; restore it explicitly in density-gradient diagnostics in Stage D. Distinguish MGE's expansion, shear, rotation, Weyl and projected-derivative conventions, GE's curvature sign and normalisation, and the preprint's physical brightness moments. The [D1 crosswalk](STAGE-D-CONTRACT.md#3-constraints-and-source-crosswalk) records the source signs, projection coefficients and verification limits.
 
-The three supplied scientific source versions remain frozen. Dunsby et al. is a visual reference only.
+The three supplied scientific source versions remain frozen.
 
 ## 3. Exact FLRW baseline
 
@@ -317,7 +317,7 @@ Fig. 4. Signed inputs and two separately anchored ensembles; the finite model is
 
 ![F1: exact FLRW invariant geometry and trajectories](../figures/FLRW-baseline-panel.png)
 
-The two panels share the same camera, axes and equilibrium labels. The visual grammar separates invariant geometry from selected flows, with muted edges and highlighted trajectories, as in recent dynamical-systems work by Nauthoo, Dunsby and de la Cruz-Dombriz (2026), [Phys. Rev. D 114, 084011](https://doi.org/10.1103/r2sq-44mh), [arXiv:2509.12300v2](https://arxiv.org/abs/2509.12300v2). No modified-gravity equations, claims or graphical assets are imported.
+The two panels share the same camera, axes and equilibrium labels. Muted edges show the invariant geometry. The highlighted trajectories show selected solutions of the FL equations.
 
 [Geometry (PNG)](../figures/P1-geometry.png) and [flow (PNG)](../figures/P1-flow.png) also have one-page PDF counterparts.
 

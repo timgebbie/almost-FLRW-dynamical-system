@@ -1,10 +1,30 @@
-# Almost-FLRW dynamical systems · v1.0.0-rc.1
+# Almost-FLRW dynamical systems · v1.0.0
 
-[Latest review](#candidate-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#release-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## Release review
+
+**v1.0.0 · 28 December 2026.** The maintainer accepted [RC1](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/64fbc0771ec70ffb99814097df9852fe260b6c66) and authorised the tag and release. [Scope](RELEASE-NOTES.md) · [Version policy](VERSION_POLICY.md#13-current-and-future-situation) · [Reproduce](BUILD.md#reference-build).
+
+### Current situation
+
+The accepted science runs through D8. The FL equilibrium results are internal to the invariant subset. The rotation estimates require regional hypotheses, and the D3 example obstructs a uniform estimate from initial low moments alone. The [claim table](#claim-status) identifies the exact and conditional statements.
+
+The code, model inputs, manuscript and figure scripts are unchanged from RC1. Of the 65 reference files, only the P1 version heading changes. The reference build uses Python 3.12.16, fourteen pinned packages, eleven check scripts and two further audits. The [distribution review](RELEASE-READINESS.md) separates the private papers from the curated archive.
+
+### Style and version audit
+
+The [Lean handoff](https://github.com/timgebbie/frame-covariant-cmb-lean/blob/f62ceba4e37bde37087ab92f04a4870dfbd6f35d/NEXT.md) and its [version policy](https://github.com/timgebbie/frame-covariant-cmb-lean/blob/f62ceba4e37bde37087ab92f04a4870dfbd6f35d/VERSION_POLICY.md) provide the reporting convention. The [reproducibility README](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/00a39f8d9fa6c09b483bc428173e7a458942481e/README.md) separates software, supplement and manuscript identities.
+
+Completed D1–D8 results now sit in the current record. The future sections identify the remaining estimates. The version policy records the accepted candidate and the separate authority for public distribution. The README retains the FL and RW distinction, the figure order and the scientific boundary. The unused visual reference was removed from all three current documents. Earlier audit evidence is retained.
+
+### Future situation
+
+The next calculation must derive a sufficient bound for the ordered octopole derivatives or identify the missing terms. Test the proposed conditions against D3 before extending the numerical study. Propagation of the remaining constraints and a general nonlinear almost-EGS stability theorem remain open.
 
 ## Candidate review
 
-**v1.0.0-rc.1 · 28 December 2026 · review pending.** The maintainer accepted [D8](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/23e277d1aac00bbfefb1dbc019d3c997bdeba64c). [Release notes](RELEASE-NOTES.md) delimit the scientific scope. The [claim table](#claim-status) and prior qualifications remain applicable.
+**v1.0.0-rc.1 · 28 December 2026 · accepted.** The maintainer accepted [D8](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/23e277d1aac00bbfefb1dbc019d3c997bdeba64c). [Release notes](RELEASE-NOTES.md) delimit the scientific scope. The [claim table](#claim-status) and prior qualifications remain applicable.
 
 **Source and results.** Functions, model parameters, scientific tests, figure scripts and historical TeX sources are unchanged. The complete run rebuilt the 65 reference files in empty output directories. The D8 comparison changed only the P1 version heading. The embedding audit is an additional consistency check. The earlier P2 pilot retains its original numerical shortcomings.
 
@@ -36,7 +56,7 @@
 
 ## Audit index
 
-[v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

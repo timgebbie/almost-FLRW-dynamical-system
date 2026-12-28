@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v1.0.0-rc.1 on main for review, D8 accepted
+**Status:** v1.0.0 approved for release on 28 December 2026.
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `1.0.0-rc.1`
+**Version identifier:** `1.0.0`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -183,7 +183,8 @@ Populate the following table only with project-supported evidence.
 | 0.11.0 | Tilted vector sector | Exact initial data and first variation | Accepted checkpoint | main | D6 constraints, ordered derivatives, F8 |
 | 0.12.0 | Covariant rotation response | Quadratic source and F9 | Accepted checkpoint | main | Worldline tests and optional embedding |
 | 0.13.0 | Constraint transport | Conditional regional comparison and F10 | Accepted checkpoint | 23e277d1aac00bbfefb1dbc019d3c997bdeba64c | Two identities, comparison tests, D3 |
-| 1.0.0-rc.1 | Study through D8 | [Release review](RELEASE-READINESS.md) | Candidate | main, no tag | Full isolated rebuild and metadata validation |
+| 1.0.0-rc.1 | Study through D8 | [Candidate review](AUDIT.md#candidate-review) | Accepted candidate | 64fbc0771ec70ffb99814097df9852fe260b6c66 | Isolated rebuild and metadata validation |
+| 1.0.0 | First software baseline | [Release review](AUDIT.md#release-review) | Approved for release | v1.0.0 | Reproduction and distribution checks |
 
 For every established historical milestone, record:
 
@@ -590,50 +591,31 @@ An audit, development plan, or automated workflow does not independently authori
 
 Any exception to this policy must be explicitly documented, justified, and approved.
 
-## 13. Standard milestone record
-
-Each milestone or development gate should conclude with the following record.
+## 13. Current and Future situation
 
 ### Current situation
 
-D8 accepted. The maintainer approved MIT for original code only on 28 December 2026. [Licence scope](LICENSE.md) reserves the text and figures. The first release candidate is on main for review.
-
-### Future situation
-
-Second-order rotating dynamics and full regional derivative analysis; Stage E scale closure; Stage F late-time acceleration via an identifiable trace-free effective branch.
+The maintainer accepted [v1.0.0-rc.1](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/64fbc0771ec70ffb99814097df9852fe260b6c66) and authorised the v1.0.0 tag and release. The [release record](RELEASE-READINESS.md) identifies the scientific scope and the independent manuscript edition. The maintainer retains control of repository visibility.
 
 ### Evidence accepted
 
-Accepted v0.3.0 plan, v0.3.3 development baseline and v0.4.0 P2 numerical checkpoint. v0.5.0 results and v0.5.1 documentation accepted; v0.6.0 D1 accepted. v0.7.0 D2 and v0.8.0 D3 accepted. D4 through D8 accepted. No stable release.
+The [audit](AUDIT.md#release-review) covers the eleven checks, two additional audits and 65 reference files. Python verification is numerical and symbolic. Record the final commit, tag target and archive hashes outside the tree. Only a verified tag and publication establish the corresponding GitHub release.
 
-### Unresolved issues
+### Future situation
 
-Public disclosure and stable tagging require a decision. General closed and contracting dynamics, transverse stability, scale closure and new late-time source physics remain research questions.
+The next investigation concerns the ordered radiation derivatives. Record any new sufficient hypotheses, counterexamples and unresolved constraints in the [audit](AUDIT.md). The eventual scale and late-time studies require separate physical assumptions. Preserve the earlier tag and identify development commits independently.
 
 ### Decision required
 
-Late-time non-null source implementation requires a separate scientific decision. Approve any stable tag or release separately.
+The [MIT licence](LICENSE.md) applies to original Python code only. Text and figures are reserved. Public visibility and any new manuscript distribution require separate decisions. Do not attach the private research archive to a release.
 
 ### Next gate
 
-Review v1.0.0-rc.1 against the [release checklist](RELEASE-READINESS.md). Verify the exact stable tree before tagging.
-
-No stage is considered complete merely because a planned version identifier appears in a file.
+Keep [NEXT.md](NEXT.md) as the sole live handoff. Its current situation records the accepted source, evidence and any failed or deferred checks. Its future situation records the next objective and the criterion for accepting it. Prepend the detailed review to [AUDIT.md](AUDIT.md) and update its descending index.
 
 ## 14. Adoption and maintenance
 
-This policy adapts the maintainer's standard general Version and Release Policy as used in `spectral-reconstruction-of-financial-market`. It governs the initial development checkpoint; this does not constitute acceptance of a stable release, scientific result or external deliverable.
-
-At adoption:
-
-1. Confirm the versioning convention.
-2. Identify the repository's actual baseline.
-3. Reconstruct and verify historical releases.
-4. Define branch responsibilities and approval authority.
-5. Specify project-appropriate validation requirements.
-6. Identify the actual release metadata and integrity mechanisms in use.
-7. Record any deviations from this template.
-8. Commit the adopted policy without retrospectively inventing releases.
+The maintainer retains authority over scientific acceptance, stable tags, licensing and public distribution. [Section 13](#13-current-and-future-situation) records the present position. The version ledger in Sec. 5 and [audit](AUDIT.md) preserve earlier classifications and qualifications.
 
 Future revisions to this policy must be traceable, reviewed, and consistent with existing accepted release records.
 

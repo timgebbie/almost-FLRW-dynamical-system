@@ -1,10 +1,10 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v1.0.0-rc.1 · Release candidate · 28 December 2026**
+**Tim Gebbie · University of Cape Town · v1.0.0 · 28 December 2026**
 
-Exact $`1+3`$ covariant Einstein–matter dynamics, the FLRW invariant subset and the problem of nonlinear departures from FLRW.
+**Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
 
-[Release notes](RELEASE-NOTES.md) · [Citation](CITATION.cff) · [Licence](LICENSE.md) · [Resume work](NEXT.md) · [Project plan](PROJECT-PLAN.md) · [Supplementary materials](supplementary-materials/README.md) · [Preprint](preprint/README.md) · [Audit](AUDIT.md) · [Configuration policy](config/CONFIGURATION-POLICY.md) · [Version policy](VERSION_POLICY.md) · [Reproduce](#reproduce)
+[Resume on main](NEXT.md) · [Project plan](PROJECT-PLAN.md) · [Supplementary materials](supplementary-materials/README.md) · [Audit](AUDIT.md) · [Version policy](VERSION_POLICY.md) · [Reproduce](#reproduce) · [Release notes](RELEASE-NOTES.md)
 
 ## Robertson–Walker geometry and Friedmann–Lemaître dynamics
 
@@ -18,9 +18,16 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 ## Current situation
 
-This candidate consolidates the accepted calculations through D8. The figures distinguish exact FL evolution, restricted departures from FLRW and conditional bounds on rotation. The [evidence and open questions](AUDIT.md#claim-status) include the obstruction to inferring regional radiation regularity from initial low moments alone.
+**v1.0.0** covers the calculations through D8. The [reference build](BUILD.md#reference-build) reproduces 65 files, including the figures, numerical histories and verification records. The [audit](AUDIT.md#claim-status) distinguishes the exact results from the restricted models.
 
-P1 establishes the exact expanding flat/open FLRW density flow for separately conserved pressureless matter, isotropic radiation and a constant cosmological constant. The mathematical kernel, symbolic checks, short numerical comparison and visual panel are implemented. P2 now verifies the expanding flat/open sector over $`-12\le N\le6`$ using two independent ODE systems, fifteen histories and four solver/tolerance configurations. All 120 directional cases meet the declared numerical gates. P2 was accepted and integrated on main at [35c1ed2](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/35c1ed2b28b91acf399896a6da3b9871b2d5a519). The accepted [v0.5.0 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/f5b55af11db3a227b2be776304c531902a86e010) extends this baseline to a signed near-flat family on the same finite interval. v0.5.1 clarifies the deceleration diagnostic and identifies the future trace-free-gravity direction. It is accepted at [ea0ef2d](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ea0ef2d5752d23b9b964134c9d721835219b9024). The accepted [Stage D1 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a6bd91019637c30847404e73cd736426c4379a93) establishes the exact transverse equation and constraint contract with initial consistency checks. The accepted [D2 checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/392f3ac61ef29924c88b559e4ee1bf73724a00df) executes the restricted exact Bianchi I dynamics in two independent formulations. No stable release or transverse stability claim is implied. The [audit](AUDIT.md) retains the earlier pilot and records the improved scale-relative reconstruction.
+| Calculation | Result | Evidence |
+|---|---|---|
+| FL density flow | Fifteen histories, four solver settings and both directions give 120 comparisons over $`-12\le N\le 6`$. The signed near-flat study adds 72 cases. | [P2](diagnostics/P2-checks.txt) · [Curvature](diagnostics/near-flat-checks.txt) |
+| Shear and radiation | Two formulations of the axisymmetric Bianchi I model agree. A plane-symmetric calculation follows the response to photon stress. | [D2](diagnostics/D2-checks.txt) · [D4](diagnostics/D4-checks.txt) |
+| Dust rotation | The linear vector mode decays. Two non-collinear modes give a quadratic correction of either sign to the magnitude of the rotation. | [D6](diagnostics/D6-checks.txt) · [D7](diagnostics/D7-checks.txt) |
+| Almost-EGS regularity | In an exact FL example the rotation comparison matrix vanishes while third spatial derivatives of the octopole have no uniform bound across the family. | [D3](diagnostics/D3-checks.txt) · [D8](diagnostics/D8-checks.txt) |
+
+The [supplement](supplementary-materials/README.md) retains its own edition, v0.13.0. The [historical APS draft](preprint/README.md) covers Fig. 1. Its account of outstanding verification predates P2.
 
 ## Physical frame and almost-EGS smallness
 
@@ -210,7 +217,9 @@ In the exact D3 family the dipole and quadrupole vanish throughout, so the rotat
 
 ## Future situation
 
-The signed near-flatness control is complete for the stated family and accepted in v0.5.0. D1 formulates the exact transverse state and constraints. D2 integrates a restricted homogeneous, irrotational Bianchi I system with two independent ODE formulations. D3 identifies a derivative obstruction. D4 follows one coupled spatial mode. D5 compares selected derivative norms across wavelengths. D6 supplies tilted initial data and the linear vector response. D7 isolates the quadratic stretching response. D8 propagates two kinematic constraints and identifies missing derivative bounds. Full finite-amplitude rotating evolution remains open. A longer-term question is whether a coarse-grained almost-FLRW theory can be derived between the resolved nonlinear classical equations (UV) and an effective FLRW limit (IR). This is a separate scale-flow and closure problem, not a consequence of the FLRW phase portrait.
+The next calculation starts with the rank-three radiation equation. Which assumptions on the next angular moment and on the projected connection control three ordered derivatives of the octopole? The [free-streaming family](supplementary-materials/STAGE-D3-REGIONAL.md) provides a test of any proposed bound. The remaining Ricci and Bianchi constraints also require a propagation argument.
+
+A separate problem is to derive an intermediate almost-FLRW description by coarse-graining the resolved nonlinear equations. The [project plan](PROJECT-PLAN.md#future-situation) distinguishes evolution along the flow from a change of resolution and asks when FLRW follows as an infrared limit.
 
 ### Late-time acceleration and trace-free gravity
 
@@ -229,9 +238,23 @@ The constant-$`\Lambda`$ FLRW history in Fig. 2 is the null benchmark. The prefe
 - Maartens, Gebbie and Ellis (1999), [Phys. Rev. D 59, 083506](https://doi.org/10.1103/PhysRevD.59.083506): exact nonlinear radiation and geometric equations.
 - Goliath and Ellis (1999), [Phys. Rev. D 60, 023502](https://doi.org/10.1103/PhysRevD.60.023502): FLRW and homogeneous dynamical-systems reference.
 - Gebbie (2026), *Nonlinear almost-Ehlers–Geren–Sachs limits*, working preprint v1.0.0: conditional transverse geometric bounds.
-- Nauthoo, Dunsby and de la Cruz-Dombriz (2026), [Phys. Rev. D 114, 084011](https://doi.org/10.1103/r2sq-44mh): visual grammar only; no $`f(R)`$ physics adopted.
 
 See [source provenance](source/README.md) for the frozen inputs and distribution boundary.
+
+## Scientific boundary
+
+The FL equilibrium spectra describe the invariant subset. The rotating calculations establish a conditional dilution bound and a restricted response. General nonlinear almost-EGS stability remains open. The Planck trajectory is a dust–photon projection. No new parameters have been fitted to observations.
+
+## Repository structure
+
+| Path | Contents |
+|---|---|
+| [config](config/CONFIGURATION-POLICY.md) | Physical inputs, solver settings and verification criteria |
+| [functions](functions/) · [tests](tests/) | Covariant reductions, analytic checks and numerical comparisons |
+| [scripts](scripts/) | Reproduction commands and figure generation |
+| [diagnostics](diagnostics/) · [outputs](outputs/) · [figures](figures/) | Test records, numerical histories and figures |
+| [supplementary-materials](supplementary-materials/README.md) | Derivations, conventions and limits of the models |
+| [source](source/README.md) · [preprint](preprint/README.md) | Source fingerprints and historical APS template |
 
 ## Reproduce
 
@@ -273,13 +296,13 @@ Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
 
 </details>
 
-## Citation and licence
+## Verification status
 
-Cite Tim Gebbie, *Almost-FLRW dynamical systems*, v1.0.0-rc.1 (2026), with the commit used. [Citation metadata](CITATION.cff) is available for reference managers. The [MIT licence covers original Python code only](LICENSE.md). The text and figures are reserved.
+The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, the prior accuracy failure and the scope of the checks. The [current and future work](VERSION_POLICY.md#13-current-and-future-situation) follows the same scientific boundary as the [handoff](NEXT.md).
 
-## Version control and release policy
+## Version-control policy
 
-[First release review](RELEASE-READINESS.md). The candidate is under private review on main.
+[VERSION](VERSION) identifies the software tree. [CITATION.cff](CITATION.cff) records the version for citation. Release tags are immutable. See the [version policy](VERSION_POLICY.md), [release record](RELEASE-READINESS.md) and [change log](CHANGELOG.md).
 
 | Version | Scope | Status |
 |---|---|---|
@@ -298,6 +321,22 @@ Cite Tim Gebbie, *Almost-FLRW dynamical systems*, v1.0.0-rc.1 (2026), with the c
 | v0.11.0 | D6 tilted initial data, linear vector dynamics and F8 | Accepted on main |
 | v0.12.0 | D7 dust-frame stretching and F9 | Accepted on main |
 | v0.13.0 | D8 constraint propagation, regional comparison and F10 | Accepted on main |
-| v1.0.0-rc.1 | Reproducible study through D8 | Candidate on main, untagged |
+| v1.0.0-rc.1 | Reproducible study through D8 | [Accepted candidate](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/64fbc0771ec70ffb99814097df9852fe260b6c66) |
+| v1.0.0 | First software baseline through D8 | Accepted for release |
 
-[Change log](CHANGELOG.md) · [Version policy](VERSION_POLICY.md). Stable release and public distribution require separate approval.
+## Citation and licence
+
+Tim Gebbie (2026), *Almost-FLRW dynamical systems*, v1.0.0. [Citation metadata](CITATION.cff) · [Release notes](RELEASE-NOTES.md).
+
+The [MIT licence](LICENSE.md) covers original Python source code only. Text and figures are reserved.
+
+## Contributors
+
+| Contributor | Role |
+|---|---|
+| Tim Gebbie | Scientific direction, review and release decisions |
+| OpenAI Codex | Assistance with derivations, Python implementation, tests, figures and documentation |
+
+## AI disclaimer
+
+OpenAI Codex, accessed through ChatGPT, assisted in preparing this repository. Numerical checks apply to the stated models and tolerances. Errors in the derivations or interpretation may remain. Scientific responsibility rests with the human author.

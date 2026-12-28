@@ -1,6 +1,13 @@
 # Change log
 
-## v1.0.0-rc.1 — 28 December 2026 · private release candidate
+## v1.0.0 — 28 December 2026 · first software baseline
+
+- Retain the calculations, figures and numerical checks of the accepted candidate.
+- Remove an obsolete visual reference from the README, supplementary materials and source notes.
+- Separate accepted results from future work and align the version policy, audit, release record and handoff.
+- Update software citation metadata and the P1 verification heading. The historical manuscript is unchanged.
+
+## v1.0.0-rc.1 — 28 December 2026 · accepted candidate
 
 - Consolidate the accepted D8 scope and record the public disclosure review.
 - Apply MIT to original Python source code only. Reserve text and figures.
