@@ -2,7 +2,7 @@
 import numpy as np
 from bianchi import Model
 
-def evolve(anchor, k, eta, duration, samples, resolution):
+def evolve(anchor, k, eta, duration, samples, resolution, observer=None):
     nx,nz,steps=resolution
     assert steps%(samples-1)==0 and nx%2==0
     m0,r0,L=Model(anchor,0,eta).densities
@@ -31,6 +31,8 @@ def evolve(anchor, k, eta, duration, samples, resolution):
         r,j,p,o=r0*(W@F)
         theta=X+2*Y
         if record:
+            if observer is not None:
+                observer(y, D, W, z, r0, eval_state)
             H=theta/3
             s=X-H
             curvature=-4*db-6*b*b

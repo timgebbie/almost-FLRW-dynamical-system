@@ -1,4 +1,4 @@
-# Configuration policy — v0.9.0
+# Configuration policy — v0.10.0
 
 Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
 
@@ -30,3 +30,5 @@ The repository template excludes frozen PDFs; the private archive retains and ve
 D3 uses config/d3.json for integer modes, phase, angular quadrature, Taylor truncation and tolerance. The degree-seven mode and epsilon=1/k define this analytic family. Changes to the family require rederivation. F5 shows comoving derivatives.
 
 D4 uses config/d4.json for the two anchor epochs, mode, amplitude, sampling and resolution settings. functions/plane.py defines the dust-frame evolution. tests/check_plane.py gates the base and reference grids and records coarse sensitivity. scripts/make_plane.py plots the two configured anchors. Treat the early comparison as a toy.
+
+D5 uses config/d5.json and tests/check_regular.py. The optional observer in functions/plane.py records additional diagnostics. F1b uses the exact P1 kernel and illustrative seeds in scripts/make_faces.py. F7 uses scripts/make_regular.py. No new observational parameter fit.

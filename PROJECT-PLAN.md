@@ -1,6 +1,6 @@
 # Project plan — Almost-FLRW dynamical systems
 
-**Version:** v0.9.0 · 21 December 2026 · Stage D4 accepted
+**Version:** v0.10.0 · 28 December 2026 · Stage D5 candidate
 
 ## Scientific objective
 
@@ -25,7 +25,7 @@ P1 provides an analytic four-component density flow, its invariant geometry, six
 | D2 | First exact transverse trajectories | v0.7.0 accepted: axisymmetric Bianchi I, exact brightness characteristics, independent energy/Weyl integration, tangent sensitivities and F4 |
 | D3 | Regional dynamics | v0.8.0 accepted with conditional estimates and exact streaming obstruction. Rotating case open |
 | D4 | Plane-symmetric photon stress | v0.9.0 accepted, 18 resolution runs and six controls |
-| D5 | Regional regularity | Wavelength and amplitude families, ordered derivative estimates |
+| D5 | Regional regularity | v0.10.0 candidate. Longitudinal components, inversion margins, passive rotation, F7 |
 | E | Covariant coarse-graining | Derive an intermediate scale-dependent model, effective constraints and closure residuals; investigate FLRW as an IR limit |
 | F | Late-time acceleration / trace-free gravity | Compare any independently motivated effective trace-free source or exchange closure with conserved GR/TFG; verify identifiability, consistency and observable differences |
 
@@ -76,7 +76,11 @@ The [regional analysis](supplementary-materials/STAGE-D3-REGIONAL.md) distinguis
 
 ## D4 and D5 — stress feedback and regularity
 
-The [D4 study](supplementary-materials/STAGE-D4-PLANE.md) evolves a spatially varying axisymmetric quadrupole using the D3 trace-reversed evolution. The initial data satisfy the Einstein constraints. The comparison across two anchors measures local shear, curvature and deceleration. D5 should test sufficient regularity by varying amplitude and frequency independently with controlled initial norms, common physical time domain and numerical resolution per wavelength.
+The [D4 study](supplementary-materials/STAGE-D4-PLANE.md) evolves a spatially varying axisymmetric quadrupole using the D3 trace-reversed evolution. The initial data satisfy the Einstein constraints. The comparison across two anchors measures local shear, curvature and deceleration. [D5](supplementary-materials/STAGE-D5-REGULARITY.md) tests wavelength and amplitude families on a common slab per anchor. [F1b](figures/FL-invariant-faces.png) adds the four invariant faces to F1. F7 projects the transverse trajectories and displays the conditional diagnostics.
+
+## Next mathematical stage
+
+First audit the complete ordered derivative budget for the irrotational class, checking commutators and the geometric and matter conclusions against independent reconstruction. For rotation, prescribe the dust tilt on a separate Cauchy slice. Enforce the Hamiltonian, momentum, vorticity and magnetic constraints and derive the linearised vector sector before evolving it. Track the Paper 5 Eq. (14) spectral radius only with all required envelopes. Retain separate tests for an exactly isotropic sky and an axisymmetric sky with an invisible axial rotation. Report the unknown inputs explicitly. A global extension of F1b needs additional charts for the closed sector and the turning points at H=0.
 
 ## First repository checkpoint
 
@@ -101,4 +105,4 @@ Stages E and F may inform one another, but the closure and physical source ident
 
 ## Immediate decision
 
-v0.6.0 D1 is accepted on main at a6bd91019637c30847404e73cd736426c4379a93. v0.7.0 D2 accepted. v0.8.0 D3 accepted. D4 accepted on 28 December 2026. The nonnegative simplex remains unchanged, the signed control is finite-interval and no general closed-sector or transverse dynamics are claimed. [NEXT.md](NEXT.md) is the sole live handoff.
+v0.6.0 D1 is accepted on main at a6bd91019637c30847404e73cd736426c4379a93. v0.7.0 D2 accepted. v0.8.0 D3 accepted. D4 accepted on 28 December 2026. Review D5 and the visual audit before the next stage. The nonnegative simplex remains unchanged, the signed control is finite-interval and no general closed-sector or transverse dynamics are claimed. [NEXT.md](NEXT.md) is the sole live handoff.

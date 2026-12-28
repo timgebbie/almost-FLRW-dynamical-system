@@ -1,0 +1,22 @@
+D5 paired runs including k=1 family overlap. Each grid checked. Rates in Href and normalised rates per e-fold.
+-8 grid_diff 1.3174728e-09
+-8 delta_min 0.33066667
+-8 d_H_min 3.9739655
+-8 volume_min 1
+-8 constraint 7.7240408e-12
+-8 max_rate -1.0057586
+-8 max_norm_rate -0.32942543
+-8 final_gain 0.4346284
+-8 final_norm_gain 0.86414377
+-8 integral_error 1.3359318e-09
+0 grid_diff 1.2457071e-09
+0 delta_min 0.33066667
+0 d_H_min 3.9799842
+0 volume_min 1
+0 constraint 2.2568001e-12
+0 max_rate -1.7282506
+0 max_norm_rate -1.5292328
+0 final_gain 0.3338765
+0 final_norm_gain 0.38637509
+0 integral_error 1.5842982e-10
+PASS sampled longitudinal components and passive transport only. No rotating solution.

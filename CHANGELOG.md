@@ -1,5 +1,11 @@
 # Change log
 
+## v0.10.0 — 28 December 2026 · D5 candidate
+
+- Add the Ehlers–Rindler four-face companion to F1 and a projected transverse phase plot in F7.
+- Compare longitudinal regularity and passive vorticity gains on two grids. Add a read-only diagnostic callback to the D4 solver.
+- Audit the limits of nonlinear almost-EGS stability claims against the NonlinearShear manuscripts.
+
 ## v0.9.0 — 21 December 2026 (D4 accepted)
 
 - Add the plane-symmetric nonlinear dust and photon system, quadrupole data, independent resolution checks, F6 and D5 regularity plan. Preserve the accepted numerical baselines.

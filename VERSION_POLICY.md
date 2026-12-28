@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v0.9.0 D4 accepted checkpoint
+**Status:** v0.10.0 D5 candidate on accepted v0.9.0
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `0.9.0`
+**Version identifier:** `0.10.0`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -179,6 +179,7 @@ Populate the following table only with project-supported evidence.
 | 0.7.0 | D2 restricted homogeneous transverse trajectories | Two independent kinetic and ODE forms, tangent and F4 | Accepted checkpoint | Main, no tag | 180 paired directional cases, 360 ODE integrations, FL regression |
 | 0.8.0 | Regional derivative obstruction | Conditional estimates and F5 | Accepted checkpoint | Main, no tag | Rational moments, Taylor bound, quadrature, D2 checks |
 | 0.9.0 | Plane symmetry | Stress feedback and F6 | Accepted checkpoint | main | Two anchors, independent resolution changes, FL and D2 controls |
+| 0.10.0 | Regional regularity | F1b and F7 | Candidate | dev/v0.10.0 | Paired grids, margins, passive gains and source audit |
 
 For every established historical milestone, record:
 
@@ -593,7 +594,7 @@ v0.9.0 D4 accepted 28 December 2026 from 36adb4e64acf857ca99f14c953607d840cbe962
 
 ### Future situation
 
-D5 regional regularity following the coupled spatial test; Stage E scale closure; Stage F late-time acceleration via an identifiable trace-free effective branch.
+Full ordered derivative and rotating constraint analysis; Stage E scale closure; Stage F late-time acceleration via an identifiable trace-free effective branch.
 
 ### Evidence accepted
 
@@ -609,7 +610,7 @@ Late-time non-null source implementation requires a separate scientific decision
 
 ### Next gate
 
-Proceed to D5 wavelength and vorticity checks.
+Review D5 candidate and its scientific limits.
 
 No stage is considered complete merely because a planned version identifier appears in a file.
 

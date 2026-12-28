@@ -1,6 +1,6 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.9.0 · 21 December 2026 · Stage D4 accepted. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
+**Edition:** v0.10.0 · 28 December 2026 · Stage D5 candidate. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
 
 ## 1. Scope
 
@@ -495,6 +495,8 @@ Tested NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0, Matplotlib 3.10.8. The scripts f
 ## 8. Spatial radiation and geometry
 
 [D3](STAGE-D3-REGIONAL.md) preserves FL stress by azimuthal cancellation. [D4](STAGE-D4-PLANE.md) instead initialises a quadrupole with nonzero pressure gradient and traces its geometric response through the sourced curvature identity.
+
+[D5](STAGE-D5-REGULARITY.md) compares selected ordered derivatives and the geodesic vorticity transport law. The [audit](../AUDIT.md) maps these checks to the Paper 5 hypotheses.
 
 ## 9. Continuity
 

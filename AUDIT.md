@@ -1,3 +1,61 @@
+# Project audit — v0.10.0 · D5 · 28 December 2026
+
+**Decision.** D5 is ready for review as a finite, plane-symmetric regularity study. The evidence supports passive rotational damping on these backgrounds. Nonlinear almost-EGS stability for general rotating solutions remains open. Retain the baseline [D4 on main](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/c3f9bb2b3796d82c608a2fc800b6e4ac7d30e1d3).
+
+## What the figures establish
+
+| Figure | Physical question | Audit finding |
+|---|---|---|
+| F1 and [F1b](figures/FL-invariant-faces.png) | How do FL histories fit together? | F1 pairs the constraint geometry with trajectories. F1b now resolves all four invariant faces and direction of increasing scale factor. The three-dimensional projection can obscure crossings. The four faces resolve boundary membership. |
+| F2 and F3 | How do acceleration and signed curvature evolve? | Time histories and independent near-flat sensitivity support the benchmark. Neither establishes transverse stability. |
+| F4 | Does shear decay imply isotropic radiation? | Separate geometry and distribution diagnostics answer this within Bianchi I. Different axis scales require care. |
+| F5 | Can low initial derivatives suffice? | Exact counterexample with isotropic stress. It concerns loss of uniform estimates across a family and leaves the FL geometry intact. |
+| F6 | Does pressure generate spatial geometry? | Local response in two independent domains, with different physical scales. The coarse early grid failure remains recorded. |
+| [F7](figures/Regularity-panel.png) | Can a positive margin coexist with increasing gradients? | Yes. Directed trajectories in the pressure–shear projection accompany a derivative comparison, slice minimum and two measures of rotational gain. These projected orbits cannot define a closed phase flow. |
+
+**Visual requirement.** The supplied photograph reproduces the organisation of [Ehlers & Rindler (1989), Fig. 2](https://adsabs.harvard.edu/pdf/1989MNRAS.238..503E). The new plot evaluates the exact P1 flow independently. Since each density derivative is proportional to that density, zero components remain zero. On each face the largest dilution exponent gives the past vertex and the smallest the future vertex for interior data. Every plotted orbit is checked for unit sum, zero support and non-increasing deceleration. The article uses M for Milne, while here M denotes matter and K denotes Milne. Their radiation variable is unrelated to physical rotation. Our expanding simplex omits negative Lambda, the closed exterior and the global separating surfaces. A faithful global extension needs regular charts across vanishing expansion. The present visual requirement is met for the restricted sector only.
+
+## Nonlinear almost-EGS evidence
+
+Reviewed [NonlinearShear, arxiv directory at 70cee05](https://github.com/timgebbie/NonlinearShear/tree/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv). The following crosswalk uses the manuscript versions stored there. The Paper 5 PDF matches the private frozen source byte-for-byte. These files were read without modifying the source repository.
+
+| Manuscript | Consequence for this project |
+|---|---|
+| [Paper 1 v1.2.5](https://github.com/timgebbie/NonlinearShear/blob/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv/paper1/TG-FrameCovariantCMBR-v1.2.5-arxiv.pdf) | Rank-enhanced angular drift is a transport effect. An angular derivative growing with rank cannot by itself diagnose exponential rotation or geometrical instability. Keep the dust congruence fixed. |
+| [Paper 3 v0.5.1](https://github.com/timgebbie/NonlinearShear/blob/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv/paper3/ETFG-preprint-v0.5.1.pdf) | The minimal conserved trace-free sector supplies the GR control. Local vorticity in Raychaudhuri alone gives no averaging law or independent effective source for Stage F. |
+| [Paper 4 v1.0.0](https://github.com/timgebbie/NonlinearShear/blob/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv/paper4/Paper4-Polarisation-v1.0.0.pdf) | Polarisation involves screen transport, spin mixing and collision data. The present brightness experiments cover scalar intensity only. Screen basis rotation and dust vorticity have distinct meanings. |
+| [Paper 5 v1.0.0](https://github.com/timgebbie/NonlinearShear/blob/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv/paper5/Paper5-Almost-EGS-v1.0.0.pdf) | Eqs. (8)–(14) and the derivative estimates make the hypothesis gap explicit. The theorem uses regional inputs. A time-evolution estimate for those inputs is a different result. |
+
+The [Paper 5 implementation plan](https://github.com/timgebbie/NonlinearShear/blob/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv/paper5/Paper5-Almost-EGS-Stage-C-repository-implementation-plan-v1.0.0.md) assigns its Stage C to the separate reproducibility project. This comparison does not certify or deliver that programme.
+
+```mermaid
+flowchart TD
+    A["D1 angular identities and D5 sampled margins"] --> B["Conditional shear and density-gradient inverse"]
+    C["Full ordered regional bounds missing"] --> B
+    B --> D["Curl commutator and positive redshift"]
+    D --> E["Rotating absorption estimate untested"]
+    E --> F["Conditional nonlinear geometric bounds"]
+    G["D3 initial-data obstruction"] --> C
+    H["D4 and D5 selected spatial derivatives"] --> C
+```
+
+| Paper 5 requirement | Present evidence | Remaining work |
+|---|---|---|
+| C1. Normalised moments and inverse | D1 tensor tests, D2 axial eigenvalues, D5 sampled Schur lower margin | Recover shear against independent geometry on general angular fields with controlled errors. |
+| C2. Ordered derivatives and redshift | D5 follows selected longitudinal components through rank four, volume and redshift ratio | Bound every required projected index and ordering, photon budget, spatial redshift derivative and independent regularity constants over a common region. |
+| C2. Rotation | D5 transports passive seeds. The zero background is invariant. | Supply compatible tilted initial data, second spatial derivatives of rotation, the differentiated inverse envelopes and a uniform absorption gap. No numerical value of the rotating spectral radius is inferred. |
+| C3. Angular tail | Exact restricted D2 and D3 distributions, finitely resolved D4–D5 | Quantify tail and derivative errors and rank conditioning. Test isotropic and axial rotation degeneracies separately. |
+| C4. Observation | Planck-projected FL reference | A single sky cannot supply regional derivative bounds without an additional model. |
+| C5. Visual evidence | Directed plots, conditional dependency map and component diagnostics | A coercivity and rank-conditioning study requires verified angular examples. Keep this separate from dynamical portraits. |
+
+## Execution and next decision
+
+All eight Python tests passed. [D5](supplementary-materials/STAGE-D5-REGULARITY.md) records 48 integrations including the shared unit-wavenumber control. Comparing the two grids checks consistency, with no independent spatial implementation. The smallest sampled inversion margin was 0.330667. A positive margin and damping of passive rotation do not ensure small derivatives. Earlier numerical files are preserved except for the P1 version header. The D4 observer is optional and inactive in the existing regression. The APS preprint remains at its earlier P1 baseline.
+
+The next stage should complete the irrotational derivative inventory and formulate the rotating constraint problem. A claim of nonlinear attraction would further require a norm, admissible data family, time interval and a uniform estimate or failure example for the geometric variables themselves. Stages E and F remain research directions.
+
+---
+
 # Stage D4 audit — v0.9.0 accepted
 
 21 December 2026 · Accepted baseline [v0.8.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a2fd1c2f2ea024c9f07b63832ee82eb59002d1df).
