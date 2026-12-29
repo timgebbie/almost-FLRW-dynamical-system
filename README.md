@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v1.1.7 · 29 December 2026 · under review**
+**Tim Gebbie · University of Cape Town · v1.1.7 · 29 December 2026 · accepted development checkpoint**
 
 **Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
 
@@ -18,9 +18,13 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 ## Current situation
 
-**Central question.** Starting from compatible data close to the FL family, which bounds on shear, vorticity, Weyl curvature and matter gradients persist under the exact evolution? The Planck-normalised FL orbit provides the reference. The recent angular calculations test what the radiation can tell us locally.
+**Central question.** For which constraint-compatible data does an almost-FLRW universe remain close to the geometric FL subset as it expands? The [Planck-normalised orbit](#f1--flrw-from-first-principles) is a reference within that subset. The transverse problem concerns shear, rotation, both Weyl tensors, matter gradients and radiation. A trajectory may move away from the reference orbit while remaining exactly FL.
 
-[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the accepted software baseline through D8. The development line is accepted through [D15](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/be6fec625d25ceefef487317913ef2d98f890fa6). **D16 is under review on main.** The [scope audit](AUDIT.md#scope-review) separates the local calculation from the regional evolution problem. On the cubic sky, adding the fourth angular rank recovers all five shear components for every finite amplitude. Rank six improves the uniform estimate. The [reference build](BUILD.md#reference-build) reproduces 111 files, including the figures, numerical histories and verification records. The [audit](AUDIT.md#claim-status) distinguishes the exact results from the restricted models.
+[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the software release through D8. Development is accepted through [D16 at 016c49d1995c288882a7529c5c2e6e48d594b067](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/016c49d1995c288882a7529c5c2e6e48d594b067). The [reference build](BUILD.md#reference-build) reproduces 111 files.
+
+**What is established?** The exact FL flow and restricted transverse trajectories are available. [D3](supplementary-materials/STAGE-D3-REGIONAL.md) shows why loss of a sufficient radiation bound alone cannot diagnose geometric instability. [D16](AUDIT.md#d16-review) recovers local shear information on a particular sky. Regional stability for the coupled problem remains open.
+
+[Scientific deliverables](PROJECT-PLAN.md#scientific-deliverables) · [Version roadmap](PROJECT-PLAN.md#version-roadmap) · [Future situation](#future-situation) · [Claim status](AUDIT.md#claim-status)
 
 | Calculation | Result | Evidence |
 |---|---|---|
@@ -366,13 +370,17 @@ Cubic symmetry makes the rotation signal orthogonal to the shear response. It re
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D16 under review. The general fourth-harmonic extension is deferred.
+**Review** D16 accepted. The next scientific checkpoint is proposed.
 
-The representation will be workshopped at the [major milestone](PROJECT-PLAN.md#next-release-milestone). Its design remains open.
+The [next proposed comparison](PROJECT-PLAN.md#next-gate) brings the existing FL, Bianchi I, free-streaming and spatial photon-stress solutions into a common description wherever their constraints and clocks permit it. Separate departures in geometry from loss of the radiation bounds. Test for finite-time control or a precise obstruction before the [phase-space workshop](PROJECT-PLAN.md#next-release-milestone). A single representation must identify which degrees of freedom a projection hides.
 
-The [next calculation](PROJECT-PLAN.md#next-gate) returns to a constraint-compatible family with photon stress. Track the normalised Paper 5 moments, their ordered derivatives and the geometrical response over a common interval. Compare with exact FL and the D3 free-streaming obstruction. Propagation of all coupled constraints and general nonlinear stability remain open.
+The [version roadmap](PROJECT-PLAN.md#version-roadmap) allows additional patches and compatible studies. The numbers are provisional. No candidate or release is scheduled.
 
-A separate problem is to derive an intermediate almost-FLRW description by coarse-graining the resolved nonlinear equations. The [project plan](PROJECT-PLAN.md#future-situation) distinguishes evolution along the flow from a change of resolution and asks when FLRW follows as an infrared limit.
+### Physical time and scale
+
+At fixed resolution we follow the exact 1+3 flow along matter worldlines. The [covariant RG question](PROJECT-PLAN.md#connection-to-the-covariant-rg-project) compares the same physical solution at different resolutions. An almost-FLRW effective description may retain unresolved stress even when the resolved shear is small. Test for RW geometry first, then ask whether the specified FL source dynamics follow. The existence of the exact FL subset alone establishes neither infrared limit.
+
+[Proper length, angular rank, redshift and conformal time](PROJECT-PLAN.md#time-scale-and-observation) · [Comparison with Buchert averaging](PROJECT-PLAN.md#buchert-comparison)
 
 ### Late-time acceleration and trace-free gravity
 
@@ -499,7 +507,7 @@ The [D16 review](AUDIT.md#d16-review) records the joint estimates, rotation test
 | v1.1.4 | D13 ordered third variations and F15 | Accepted on main |
 | v1.1.5 | D14 integrated residual and F16 | Accepted on main |
 | v1.1.6 | D15 received brightness and F17 | Accepted on main |
-| v1.1.7 | D16 higher angular ranks and F18 | Under review on main, untagged |
+| v1.1.7 | D16 higher angular ranks and F18 | Accepted on main, untagged |
 
 ## Citation and licence
 

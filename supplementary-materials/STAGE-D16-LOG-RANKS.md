@@ -1,6 +1,6 @@
 # D16 — Where do the two missing shear components go?
 
-**v1.1.7 · 29 December 2026 · under review**
+**v1.1.7 · 29 December 2026 · accepted**
 
 The [D15 cubic sky](STAGE-D15-LOG-BRIGHTNESS.md#3-a-singular-log-projection-at-finite-brightness) has two shear directions with zero logarithmic quadrupole response at amplitude seven. Each produces nonzero signals at ranks four and six. Combining ranks two and four suffices for every real amplitude in this family. Including rank six strengthens the bound.
 

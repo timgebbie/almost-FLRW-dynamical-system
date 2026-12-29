@@ -1,6 +1,6 @@
 # Version and Release Policy
 
-**Status:** v1.1.7 under review on main · v1.0.0 released on 28 December 2026.
+**Status:** v1.1.7 accepted on main, untagged · v1.0.0 released on 28 December 2026.
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
@@ -180,7 +180,7 @@ For D9–D16 the version column uses reconciled project labels. The [original id
 | 1.1.4 | D13 ordered third variations | [D13 review](AUDIT.md#d13-review) | Accepted checkpoint | ab9b1600407bd4b4b54f6aa51dc015701f8bf479 | Six orders, redshift endpoints and radiation smallness audit |
 | 1.1.5 | D14 integrated directional residual | [D14 review](AUDIT.md#d14-review) | Accepted checkpoint | 6b6fc1175938bb92e2695572229ab39f3189ec4e | Shear margin, angular transport and rotation commutator |
 | 1.1.6 | D15 received brightness | [D15 review](AUDIT.md#d15-review) | Accepted checkpoint | be6fec625d25ceefef487317913ef2d98f890fa6 | Cubic null modes, rank mixing and positivity |
-| 1.1.7 | D16 higher angular ranks | [D16 review](AUDIT.md#d16-review) | Under review | bbecb9e55c8660b8d29fe9cd159f91f406549d16 (original), no tag | Sharp cubic shear bounds and rotation residual |
+| 1.1.7 | D16 higher angular ranks | [D16 review](AUDIT.md#d16-review) | Accepted checkpoint | 016c49d1995c288882a7529c5c2e6e48d594b067 (reconciled), no tag | Sharp cubic shear bounds and rotation residual |
 
 For every established historical milestone, record:
 
@@ -593,11 +593,11 @@ A direction to proceed with a scientific stage does not authorise a change to th
 
 ### Current situation
 
-The first software baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). GitHub published the release on 28 December 2026. The maintainer accepted [D15 at be6fec625d25ceefef487317913ef2d98f890fa6](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/be6fec625d25ceefef487317913ef2d98f890fa6). The [reconciliation](AUDIT.md#version-reconciliation) restores the three-part convention at v1.1.7. [D16](AUDIT.md#d16-review) remains under review. No candidate is active. The [first release record](RELEASE-READINESS.md) remains historical.
+The first software baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). GitHub published the release on 28 December 2026. The maintainer accepted [D16 at 016c49d1995c288882a7529c5c2e6e48d594b067](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/016c49d1995c288882a7529c5c2e6e48d594b067). The [reconciliation](AUDIT.md#version-reconciliation) preserves the original identifiers. The [planning amendment](AUDIT.md#project-plan-triage) uses Sec. 2.5. No candidate is active.
 
 ### Evidence accepted
 
-The [release audit](AUDIT.md#release-review) covers eleven checks, two additional audits and 65 outputs. D9 passed twelve check scripts, two additional audits and a 70-output reconstruction. D10 passed thirteen check scripts, two further audits and a 76-output reconstruction. D11 passed fourteen check scripts, two further audits and an 82-output reconstruction. D12 passed fifteen check scripts, two further audits and an 87-output reconstruction. D13 passed sixteen check scripts, two further audits and a 93-output reconstruction. D14 passed seventeen check scripts, two further audits and a 99-output reconstruction. D15 passed eighteen check scripts, two further audits and a 106-output reconstruction. D16 adds one test script, one figure script and five outputs. Its scientific interpretation awaits acceptance.
+The [release audit](AUDIT.md#release-review) covers eleven checks, two additional audits and 65 outputs. D9 passed twelve check scripts, two additional audits and a 70-output reconstruction. D10 passed thirteen check scripts, two further audits and a 76-output reconstruction. D11 passed fourteen check scripts, two further audits and an 82-output reconstruction. D12 passed fifteen check scripts, two further audits and an 87-output reconstruction. D13 passed sixteen check scripts, two further audits and a 93-output reconstruction. D14 passed seventeen check scripts, two further audits and a 99-output reconstruction. D15 passed eighteen check scripts, two further audits and a 106-output reconstruction. D16 passed nineteen check scripts, two further audits and a 111-output reconstruction. Its accepted claim is local shear recovery on the cubic family.
 
 ### Future situation
 
@@ -605,17 +605,26 @@ The [release audit](AUDIT.md#release-review) covers eleven checks, two additiona
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D16 under review. The general fourth-harmonic extension is deferred.
+**Review** D16 accepted. The next scientific checkpoint is proposed.
 
-The [agreed milestone](PROJECT-PLAN.md#next-release-milestone) has no assigned version or release date. The development checkpoints remain untagged.
+The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule of proposed versions, questions and acceptance tests. The ledger in Sec. 4 records actual work. The first proposed minor, v1.2.0, concerns the constrained state and comparison of existing trajectories. The [workshop](PROJECT-PLAN.md#next-release-milestone) has no assigned release number or date.
 
-### Decision required
+| Change | Apply the convention |
+|---|---|
+| Clarify planning or record acceptance | Sec. 2.5 permits the same version. Update the audit and manifest. |
+| Correct an existing result without extending its scope | Next patch, for example v1.1.8 after v1.1.7. Identify any numerical change and rerun affected checks. |
+| Add a compatible method, investigation or substantive comparison | Next minor with patch zero. State its scientific question, product, comparator and stopping condition. A new experiment cannot be hidden in a patch. |
+| Introduce an incompatible or materially different accepted baseline | Sec. 2.1 requires a separate decision and reproducible old and new baselines. The importance of a milestone alone does not select v2.0.0. |
+
+If an intervening minor is needed, record which open question requires it and why in the audit. Reassign only unopened proposals in the plan. Keep accepted versions and their evidence intact. Align NEXT, the README and this section before proceeding. A proposed number does not change VERSION. Apply Sec. 2.4 only at an imminent, intended tag and release.
+
+### Distribution
 
 The [MIT licence](LICENSE.md) applies to original Python code only. Text and figures are reserved. GitHub reports the repository as public. The maintainer controls visibility and any new manuscript distribution. Do not attach the private research archive to a release.
 
 ### Next gate
 
-Run the [control check](scripts/check_control.py) before the reference build. Keep [NEXT.md](NEXT.md) as the sole live handoff. Its current situation records the accepted source, evidence and any failed or deferred checks. Its future situation records the next objective and the criterion for accepting it. Prepend the detailed review to [AUDIT.md](AUDIT.md) and update its descending index.
+Review the [comparison criteria](PROJECT-PLAN.md#next-gate) before commissioning any additional computation. Run the [control check](scripts/check_control.py) before the reference build. Keep [NEXT.md](NEXT.md) as the sole live handoff. Its current situation records the accepted source, evidence and any failed or deferred checks. Its future situation records the next objective and the criterion for accepting it. Prepend the detailed review to [AUDIT.md](AUDIT.md) and update its descending index.
 
 ## 14. Adoption and maintenance
 
@@ -628,4 +637,3 @@ Future revisions to this policy must be traceable, reviewed, and consistent with
 **Governing rule:** Historical provenance must be verified, development must be distinguishable from acceptance, and every accepted release must have an identifiable source, documented evidence, and explicit authorisation.
 
 **A release is an evidenced and accepted state of the project, not merely a version number.**
-

@@ -1,10 +1,30 @@
 # Almost-FLRW dynamical systems · v1.1.7
 
-[Latest review](#configuration-and-scope-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#project-plan-triage) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## Project plan triage
+
+**29 December 2026 · v1.1.7 · documentation only.** The maintainer accepted [D16 at 016c49d1995c288882a7529c5c2e6e48d594b067](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/016c49d1995c288882a7529c5c2e6e48d594b067). The proposed roadmap awaits review.
+
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** D16 accepted. The next scientific checkpoint is proposed.
+
+**Finding.** The objective in the early project plans, the [released plan](https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/v1.0.0/PROJECT-PLAN.md) and the accepted development tree agrees. The work list gave local angular inversions and derivative estimates a succession of checkpoints without requiring a comparison of transverse trajectories. The previous next step named a new computation before identifying the missing part of that comparison. The [supplement](supplementary-materials/README.md#45-future-direction-covariant-coarse-graining-and-infrared-cosmological-dynamics) retained the time and scale questions. They were too remote from the development decisions.
+
+**Disposition.** Keep F1–F3 as the invariant reference. Use D1–D8 for the dynamical examples, restrictions and rotation tests. Use D9–D16 to test assumptions. D3 must remain geometrically FL under the proposed comparison. D13–D14 warn against assuming a bound which already controls shear. D15–D16 supply local information only. Hold both the general fourth harmonic and the exploratory plane-family derivative survey outside the committed scientific work. Neither is a required milestone. No D17 result is adopted.
+
+**Corrective action.** The [deliverables](PROJECT-PLAN.md#scientific-deliverables) now determine the [forward sequence](PROJECT-PLAN.md#version-roadmap). A new calculation needs a named missing estimate, an independent control and a decision it can change. Carry the state and constraints into a later resolution comparison. The RG work must supply a physical scale map. The phase-space workshop and any later release remain separate decisions.
+
+**Existing comparison.** At both D4 anchors the [stored histories](outputs/D4-plane.csv) at positions 0 and π/4 have equal initial expansion, curvature and deceleration, zero shear, and opposite quadrupoles. At the next sample (scaled proper time 0.02) the shear signs differ, as the initial shear equation predicts. The [plan](PROJECT-PLAN.md#next-gate) uses this example to test a projection. It does not establish instability. The early D2 and D4 reference epochs differ.
+
+**Boundary.** Only planning, status, documentation, citation wording and integrity metadata change. The exact equations, model inputs, tests, all 111 reference outputs, frozen sources, preprint and released tag are retained. This review establishes scope and provenance. It supplies no new physics proof or general stability claim. The historical sections below record status at the time of each review.
 
 ## Configuration and scope review
 
-**v1.1.7 · 29 December 2026 · configuration correction only.** Scientific acceptance extends through D15. D16 remains under review. The [v1.0.0 tag](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is unchanged.
+**v1.1.7 · 29 December 2026 · configuration correction only.** At the time of this correction, scientific acceptance extended through D15 and D16 was under review. The [v1.0.0 tag](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is unchanged.
 
 ### Version reconciliation
 
@@ -29,7 +49,7 @@ The project labels below reconcile the ledger. Cite original work by its actual 
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D16 under review. The general fourth-harmonic extension is deferred.
+At the correction, D16 was under review and the general fourth harmonic was deferred.
 
 The [objective](PROJECT-PLAN.md#scientific-objective) agrees with the [released plan](https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/v1.0.0/PROJECT-PLAN.md#scientific-objective). The open question is whether constraint-compatible data retain the regional bounds under evolution. Paper 5, Sec. III B, assumes those bounds throughout the region. D1 distinguishes an exactly isotropic distribution from FL geometry with compatible higher angular structure. Keep that distinction when interpreting a phase portrait.
 
@@ -56,7 +76,7 @@ This audit tests provenance, computational repeatability and the scope of the cl
 
 ## D16 review
 
-**v1.1.7 · 29 December 2026 · under review.** Comparison with the accepted [D15 at be6fec625d25ceefef487317913ef2d98f890fa6](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/be6fec625d25ceefef487317913ef2d98f890fa6). The v1.0.0 tag remains at da8a99e. GitHub rendered 141 README and 66 supplementary expressions at D15.
+**v1.1.7 · 29 December 2026 · subsequently accepted.** Comparison with the accepted [D15 at be6fec625d25ceefef487317913ef2d98f890fa6](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/be6fec625d25ceefef487317913ef2d98f890fa6). The v1.0.0 tag remains at da8a99e. GitHub rendered 141 README and 66 supplementary expressions at D15.
 
 ### Current situation
 
@@ -250,7 +270,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
-| Higher angular ranks | Cubic estimate under review | [D16](supplementary-materials/STAGE-D16-LOG-RANKS.md) and [checks](diagnostics/D16-checks.txt) |
+| Higher angular ranks | Accepted cubic estimate | [D16](supplementary-materials/STAGE-D16-LOG-RANKS.md) and [checks](diagnostics/D16-checks.txt) |
 | Log brightness and shear | Accepted projection comparison | [D15](supplementary-materials/STAGE-D15-LOG-BRIGHTNESS.md) and [checks](diagnostics/D15-checks.txt) |
 | Integrated residual and shear | Accepted conditional estimate | [D14](supplementary-materials/STAGE-D14-RESIDUAL.md) and [checks](diagnostics/D14-checks.txt) |
 | Ordered third variations | Accepted conditional estimate | [D13](supplementary-materials/STAGE-D13-THIRD.md) and [checks](diagnostics/D13-checks.txt) |
@@ -267,7 +287,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

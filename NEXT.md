@@ -2,7 +2,9 @@
 
 ## Current situation
 
-**v1.1.7 · D16 under review.** The last accepted development checkpoint is [D15 at be6fec625d25ceefef487317913ef2d98f890fa6](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/be6fec625d25ceefef487317913ef2d98f890fa6). The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [recovery audit](AUDIT.md#configuration-and-scope-review), [D16 review](AUDIT.md#d16-review), [D16 calculation](supplementary-materials/STAGE-D16-LOG-RANKS.md), [Fig. 18](figures/Log-ranks-panel.png), [checks](diagnostics/D16-checks.txt) and [version policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 111 outputs on main and 65 at the tag. Keep the private research archive separate.
+**v1.1.7 · D16 accepted.** The last accepted scientific checkpoint is [D16 at 016c49d1995c288882a7529c5c2e6e48d594b067](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/016c49d1995c288882a7529c5c2e6e48d594b067).
+
+The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [triage](AUDIT.md#project-plan-triage), [scientific deliverables](PROJECT-PLAN.md#scientific-deliverables), [version roadmap](PROJECT-PLAN.md#version-roadmap) and [policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 111 outputs on main and 65 at the tag. Keep the private research archive separate.
 
 ### Resume from a fresh checkout
 
@@ -33,11 +35,13 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D16 under review. The general fourth-harmonic extension is deferred.
+**Review** D16 accepted. The next scientific checkpoint is proposed.
 
-First review D16 as a local recovery calculation. No new scientific work or candidate is implied by the version correction. The earlier proposal to generalise the log sky is on hold. Use [the project plan](PROJECT-PLAN.md#next-gate) for the next proposed study. Start with the D1 equations and D4/D5 stress feedback. List which Paper 5 derivative bounds can be evaluated independently on a common interval. Use exact FL and D3/D9 as controls. Report missing estimates before extending the model. Distinguish loss of radiation regularity from growth of geometrical departures.
+**Resume with the [state comparison](PROJECT-PLAN.md#next-gate).** The first proposed minor is v1.2.0. Start with the [D1 contract](supplementary-materials/STAGE-D-CONTRACT.md), F1–F3 and the existing D2–D5 solutions. Identify the common state, constraints, admissible comparison events, FL limit and independent controls. Distinguish geometric FL from a fully isotropic sky. Compare the transverse geometry and the conditional radiation bounds separately. Stop at the first unmatchable quantity. Do not assign uncomputed variables a zero value.
 
-Workshop the [single phase-space representation](PROJECT-PLAN.md#next-release-milestone) at the major milestone. Leave the projection and design open until then.
+No new derivative survey, angular extension or display design is an active task. For each proposed addition identify which question in the [roadmap](PROJECT-PLAN.md#version-roadmap) it answers and what observation would change the stability conclusion. Keep the rotating problem visible. Record what the [scale comparison](PROJECT-PLAN.md#connection-to-the-covariant-rg-project) would need from each trajectory. No smoothing prescription has been selected.
+
+Workshop the [single phase-space representation](PROJECT-PLAN.md#next-release-milestone) with the maintainer at the agreed milestone. Bring a propagation result or a precise obstruction and the reproducible comparisons.
 
 Use `vX.Y.Z` for ordinary checkpoints. Keep status separate. Reserve `-rc.N` for the [final pre-release review](VERSION_POLICY.md#24-release-candidates). Record any change of scope or convention separately with the maintainer decision. No release is scheduled.
 

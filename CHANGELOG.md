@@ -1,6 +1,8 @@
 # Change log
 
-## v1.1.7 — 29 December 2026 · D16 under review
+## v1.1.7 — 29 December 2026 · D16 accepted
+
+- Record D16 acceptance and [triage the project plan](AUDIT.md#project-plan-triage) under Sec. 2.5. Restore the link between the stability question, the common phase-space representation and the later physical scale comparison. Future version numbers are proposals. No computational changes.
 
 - Restore the three-part project convention and separate review status. See the [version reconciliation](AUDIT.md#version-reconciliation) for original D9–D16 identities. Relabel the P1 and D9–D11 diagnostic headings, add the control check and restore regional propagation as the priority. No scientific result or release status changes.
 - Record D15 acceptance. Resolve both quadrupole degeneracies of the cubic log sky.

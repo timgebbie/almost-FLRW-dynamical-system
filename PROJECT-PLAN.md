@@ -1,6 +1,6 @@
 # Project plan — Almost-FLRW dynamical systems
 
-**Version:** v1.1.7 · 29 December 2026 · D16 under review
+**Version:** v1.1.7 · 29 December 2026 · D16 accepted
 
 ## Scientific objective
 
@@ -10,19 +10,139 @@ RW denotes geometrical symmetry; FL adds the field equations and dynamics. The a
 
 ## Current situation
 
+**What is the dynamical status of an almost-FLRW universe?** Start from a constrained family near the geometric FL subset. Which departures remain small, which grow, and which approach zero as the universe expands? Which of these conclusions survive a change of physical resolution? See [time, scale and observation](#time-scale-and-observation) and the [Buchert comparison](#buchert-comparison).
+
 **Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D16 under review. The general fourth-harmonic extension is deferred.
+**Review** D16 accepted. The next scientific checkpoint is proposed.
 
-The [scope review](AUDIT.md#scope-review) distinguishes direct dynamical evidence from auxiliary radiation estimates. The [version reconciliation](AUDIT.md#version-reconciliation) records the original identifiers for D9–D16.
+The [v1.0.0 release](RELEASE-NOTES.md) established the exact FL reference and restricted examples through D8. The accepted work through [v1.1.7](AUDIT.md#d16-review) identifies obstructions and conditional estimates. **We have individual trajectories and tests. We still lack a common account of their transverse dynamics, the extent of stability and the information lost in representing them.** [Next gate](#next-gate) · [Version roadmap](#version-roadmap) · [Evidence by stage](#programme)
 
-The [accepted software baseline](RELEASE-NOTES.md) covers the exact expanding FL density flow, its signed near-flat control and the restricted covariant calculations D1–D8. The [audit](AUDIT.md#claim-status) records the remaining qualifications. [D9](supplementary-materials/STAGE-D9-OCTOPOLE.md) supplies the conditional octopole estimate and a family-specific threshold. [D10](supplementary-materials/STAGE-D10-CHARACTERISTICS.md) gives sufficient conditions on the incoming brightness, photon paths and integrated redshift, checked on the three D9 scalings. [D11](supplementary-materials/STAGE-D11-VARIATION.md) identifies the derivative of the entry event, the role of projected curvature and the first directional redshift variation. [D12](supplementary-materials/STAGE-D12-SECOND.md) gives the ordered second variations, including the derivative of projected curvature and the moving intersection. [D13](supplementary-materials/STAGE-D13-THIRD.md) supplies the conditional third variation and identifies the shear already present in the local residual hypothesis. [D14](supplementary-materials/STAGE-D14-RESIDUAL.md) shows when the regional integrated residual already controls the shear and isolates the rotational action on its quadrupole. [D15](supplementary-materials/STAGE-D15-LOG-BRIGHTNESS.md) shows that a finite fourth harmonic can make the log quadrupole inversion singular even on a positive sky with an invertible normalised operator. [D16](supplementary-materials/STAGE-D16-LOG-RANKS.md) recovers the missing modes on the cubic family and gives sharp inverse bounds for two selections of ranks. The supplementary edition and P1 manuscript keep their own versions.
+## Scientific deliverables
+
+| Question | Required result | Evidence and gap |
+|---|---|---|
+| How does the universe evolve within FL? | An invariant state space with equilibria, invariant faces, directed trajectories, a Planck-normalised orbit, signed curvature and local deceleration. | [F1](figures/FLRW-baseline-panel.png)–[F3](figures/FLRW-near-flat-panel.png) establish the reference on their stated domains. The spectrum within FL says nothing by itself about transverse stability. |
+| What can move away from FL? | A constrained 1+3 state, exact evolution and a class of admissible data. Show how the FL subset is recovered. Identify independent degrees of freedom, constrained quantities and observables. | [D1](supplementary-materials/STAGE-D-CONTRACT.md) specifies the state. D2 and D4 give restricted nonlinear trajectories. D6–D8 supply partial rotating evidence. Their union is not a closed system. |
+| What keeps a solution close, or allows departure? | For a stated class and interval, bound transverse geometric quantities from independent data or demonstrate exactly where the argument fails. Test the radiation hypotheses and the geometry separately. | [D3](supplementary-materials/STAGE-D3-REGIONAL.md) gives an exact obstruction to propagation from initial low moments alone. D9–D16 inform the assumptions. A general nonlinear stability result remains open. |
+| How is the argument seen in phase space? | **One reproducible representation** connecting the FL reference, transverse trajectories, domain of control and failures. Every curve must identify its equations, initial data, constraints and limitations. | F1–F18 are inputs. Workshop the common representation at the [milestone](#next-release-milestone). Its projection is undecided. |
+| What remains after coarse-graining? | A matched description at more than one physical resolution. Test separately whether RW geometry emerges and whether the surviving sources give the specified FL dynamics. | The [scale-dependent formulation](#connection-to-the-covariant-rg-project) is proposed. No scale flow or infrared attraction has been established. |
+
+For each result supply the mathematical argument in the [supplement](supplementary-materials/README.md), reproducible Python inputs, histories, checks and figures where applicable, and a statement of scope in the [audit](AUDIT.md#claim-status). The [preprint](preprint/README.md) remains a dated P1 draft. A later synthesis must link its equations and figures to the accepted calculation.
+
+## Future situation
+
+### Version roadmap
+
+This is the single forward plan under [Secs. 2 and 13 of the version policy](VERSION_POLICY.md#13-current-and-future-situation). **Only v1.1.7 is current.** The later numbers indicate a possible sequence of compatible contributions. No future version, tag or candidate is authorised by this table.
+
+| Version | Decision | Evidence required before advancing |
+|---|---|---|
+| v1.1.7 · accepted | Retain the FL reference, restricted trajectories and local estimates. | Use the [accepted evidence](AUDIT.md#claim-status) with its original limits. |
+| v1.2.0 · proposed | Can the existing solutions be compared in a common constrained state space? | Reconstruct the FL limit and at least one nonzero transverse family. Compare with the exact D3 control. Identify any missing variables or inequivalent clocks. Report the first obstruction if matching fails. |
+| v1.3.0 · proposed | Which transverse departures stay controlled in the matched class? | Supply an estimate uniform across the family on a common regular interval or a precise obstruction. Compare geometry with radiation regularity. Identify what changes when rotation is admitted. |
+| v1.4.0 · proposed | Can the complete argument for that class be read in one phase-space representation? | Workshop the design together. Reproduce it from checked trajectories. Disclose projection losses, missing sectors and any unproved boundary. Review the scientific result separately from release readiness. |
+| v1.5.0 · proposed | Can the same class provide a controlled test for the covariant RG work? | Specify a physical scale map and compare the same solution at two resolutions. Account for correlations, noncommutation and constraints. Give the RW and FL tests separately, or identify a failure of the map. |
+
+Corrections may use v1.1.8, v1.2.1 or the next patch on the then active line. An unforeseen compatible investigation can take the next minor number if it resolves a named obstruction. Record the reason, test and affected proposals in [AUDIT](AUDIT.md), then move only unopened proposals. A major scientific milestone does not by itself warrant v2.0.0. A different accepted baseline requires a separate decision. The RG project has its own version sequence.
+
+## Next gate
+
+**First reconstruct the comparison from existing solutions.** Use the [physical frame](#physical-frame-and-almost-egs-smallness) and a common definition of the target. No new angular calculation or wavelength survey is scheduled.
+
+1. **State and constraints.** Start with the D1 geodesic dust frame, dust, collisionless photons and constant cosmological term. Retain kinematics, both Weyl tensors, the full radiation distribution and the spatial information needed by the constraints. Distinguish geometric FL with compatible stress from the smaller isotropic-distribution subset. Identify each symmetry reduction and any omitted modes.
+2. **Comparison.** Match a reference event, expansion scale, sources and interval for each admissible comparison. Recover the FL orbit and compare D2 homogeneous shear and D4 spatial photon stress with their respective FL limits. Keep the early toy model distinct from the Planck-normalised reference. Test the matching before overlaying any curves.
+3. **Evidence.** Track signed departures where available and normalised bounds on shear, rotation, Weyl curvature and gradients. Record expansion, local deceleration and signed curvature separately. Respect the domain of intrinsic spatial curvature. Label each quantity as evolved, derived, supplied, zero by symmetry or unavailable. Distinguish growth away from the FL set from drift along it.
+4. **Falsification.** D3 must remain geometrically FL even when its radiation derivative loses uniform control. D2 must retain its nonzero shear. Check the Einstein constraints and FL limit independently. If different states share displayed coordinates but have different projected velocities, document the missing information. A projection need not define an autonomous flow.
+
+**First check using existing data.** The [D2 histories](outputs/D2-histories.csv) use expansion time, whereas [D4](outputs/D4-plane.csv) uses scaled dust proper time. Both have a present anchor. Their early anchors differ ($`N_a=-10`$ and $`-8`$). Match physical sources and reference expansion without forcing identical local expansion in the presence of shear. Use $`dN=H\,dt`$ along each expanding worldline.
+
+In [D4](supplementary-materials/STAGE-D4-PLANE.md), the events at $`x=0`$ and $`x=\pi/4`$ start with identical densities, expansion, deceleration, scalar curvature and zero shear. Their photon quadrupoles have opposite signs. The initial shear equation gives $`\dot s(0)=r_0 P`$ in D4 units. Dropping the stress and associated Weyl information would assign opposite shear velocities to the same displayed point. This gives a concrete test of what a phase portrait hides.
+
+**Stop** if the states, constraints, clocks or norms cannot be compared. The next intervention must name the missing term, how it affects the stability conclusion and how a control will detect it. A derivative survey is justified only if it resolves that specific gap. Preserve a failure as evidence.
+
+### Stability test
+
+Paper 5 gives conditional regional bounds. To establish dynamical persistence, derive the required bounds from independent admissible data, with constants independent of the smallness parameter. Retain the ordered derivatives, fixed expansion scale, redshift, energy and inverse margins. Test D3/D9 against any proposed estimate. Avoid assuming a small directional residual which already bounds the shear. Follow the geometric response even when a sufficient radiation condition fails.
+
+For rotation, separate stretching from dilution, test the magnetic Weyl and remaining Ricci and Bianchi constraints, and check the vorticity derivative and absorption hypotheses. Include terms generated by vector products. A vector first variation or an irrotational solution cannot decide the rotating problem. State separately what is established for finite time, what suggests attraction, and what remains untested. A finite collection of numerical trajectories cannot establish a uniform theorem.
+
+## Next release milestone
+
+The agreed major milestone is a single phase-space representation of the full stability argument for the stated solution class. Workshop the representation with the maintainer at that gate. Leave the variables used for display, projection and graphical design open until then.
+
+Bring the constrained covariant state, invariant FL family, Planck reference orbit, transverse evolution and the regional almost-EGS hypotheses to the workshop. Show which trajectories remain controlled, where control is lost and what the evidence says about geometry in each case. Keep the independent curvature budget visible in the argument. Record any degrees of freedom lost in projection. A projected trajectory need not define an autonomous flow. Do not interpret a missing derivative estimate as a physical instability.
+
+For release review, require a substantive propagation result or precise obstruction in the declared class, independent checks, reproducible trajectories or counterexamples and a single agreed representation linking the evidence. State the limits of the result against Paper 5. A local angular inversion or a version repair alone is insufficient.
+
+Only after that scientific review and a decision to tag and release would a release candidate be useful. The release number, date and decision remain open.
+
+Preserve the [accepted evidence](AUDIT.md) and use [NEXT.md](NEXT.md) for the live handoff.
+
+## Connection to the covariant RG project
+
+**Stage E.** The [supplement, Sec. 4.5](supplementary-materials/README.md#45-future-direction-covariant-coarse-graining-and-infrared-cosmological-dynamics) identifies the classical UV theory with the resolved nonlinear 1+3 equations. Scale-dependent almost-FLRW dynamics are a proposed intermediate description. The exact FL invariant subset supplies a reference against which to test the proposed IR limit.
+
+| Keep fixed | Vary | Question |
+|---|---|---|
+| Physical resolution | Proper time along the specified congruence | Do departures from FL remain small, grow or decay? |
+| Underlying solution and matched physical events | Proper coarse-graining length | Which resolved departures and unresolved correlations persist as the resolution changes? |
+
+**Shared output.** Record the fields, signed components, normalisations, frame, domain and constraint residuals with each time trajectory. The RG investigation must specify tensor transport, the averaging domain and effective sources. Compare evolution followed by coarse-graining with coarse-graining followed by effective evolution. Retain any difference, including its contribution to the constraints. Grid refinement tests numerical accuracy. Varying a wavelength changes the data. Neither operation supplies that comparison.
+
+**Three controls.** Preserve exact FL. Test whether a smoothing prescription that preserves parallel homogeneous fields retains homogeneous Bianchi I shear. Use the D3 sky to check for information hidden by the stress tensor. A small resolved shear can coexist with a finite shear variance in the expansion equation. Track both before inferring an effective dynamics.
+
+**Separate infrared questions.** First require compatible homogeneous and isotropic geometry, including reconstruction and spatial curvature. Then test the Friedmann and Raychaudhuri equations with the specified matter content. Surviving isotropic correlations may change the effective source even if the RW test succeeds. Attraction under expansion and attraction under coarse-graining are independent claims.
+
+### Time, scale and observation
+
+| Quantity | Role in the comparison |
+|---|---|
+| Dust proper time $`t`$ and local expansion $`N`$ | Follow the constrained trajectory along a specified congruence. Compare matched events. Rotating dust admits no orthogonal dust foliation. |
+| Proper length $`L`$ | Specify the physical resolution of a proposed covariant map $`X_L=\mathcal C_L[X]`$. Compare the same solution at matched events as $`\ln(L/L_0)`$ varies. Distinguish a fixed proper length from a comoving window which expands. |
+| Wavenumber $`k`$ | Describes a mode of the input solution. On flat FL, its proper wavelength is $`2\pi a/k`$ for comoving $`k`$. The ratio $`kL/a`$ compares that mode with a proper window. The periodic D4 mode label needs its own physical calibration. |
+| Radiation rank $`\ell`$ | Resolves direction on the local sky of a specified observer. The dipole, quadrupole, octopole and rank four enter Paper 5. Their projected spatial derivatives are independent information. Truncating the angular hierarchy does not define a spatial average. |
+| Redshift $`z`$ | Along a null ray $`1+z=E_{\rm em}/E_{\rm obs}`$ with $`E=-u_a p^a`$ in the respective physical frames. This differs from the local radiation dilution rate $`d=-\dot{\ln\mu}`$ used by Paper 5. In D4 the symbol $`z`$ denotes direction cosine. |
+| Conformal time $`\eta`$ | In the FL comparison $`d\eta=dt/a`$. In flat FL with $`c=1`$, radial comoving distance is $`\chi=\eta_{\rm obs}-\eta_{\rm em}`$. D3 uses conformal time for streaming. No common conformal clock is assumed for general data. |
+
+For a narrow source shell on the flat FL reference, the small-angle estimate $`\ell\simeq k_\perp\chi`$ uses a transverse comoving wavenumber. Equivalently a feature of angular size $`\theta`$ subtends proper length $`D_A(z)\theta`$. The actual [radiation projection](https://arxiv.org/abs/astro-ph/0110414) weights a range of modes and source events. No unique identification of $`L`$ with $`\ell`$ follows. Measurements on one past light cone cannot by themselves certify the regional derivative bounds.
+
+### Buchert comparison
+
+In the [original irrotational dust problem](https://arxiv.org/abs/gr-qc/9906015), a comoving spatial domain has volume scale factor $`a_{\mathcal D}=(V_{\mathcal D}/V_{\mathcal D,0})^{1/3}`$. Its averaged scalar equations retain the curvature and kinematical backreaction
+
+```math
+Q_{\mathcal D}=\frac{2}{3}\left(\langle\Theta^2\rangle_{\mathcal D}
+-\langle\Theta\rangle_{\mathcal D}^2\right)-2\langle\sigma^2\rangle_{\mathcal D},
+\qquad \sigma^2=\tfrac12\sigma_{ab}\sigma^{ab}.
+```
+
+This is a scalar benchmark in its dust limit with the same domain and averaging prescription. The transported volume of one domain may grow even if no comparison between resolutions has been made. [Buchert and Carfora](https://arxiv.org/abs/gr-qc/0210037) also address scale dependence and geometrical smoothing.
+
+Our proposed comparison asks which signed shear and Weyl components, radiation moments and correlations must be retained to evolve the resolved state and propagate its constraints. A domain expansion history and $`Q_{\mathcal D}`$ alone cannot recover those quantities. Recheck the almost-EGS hypotheses at each resolution, including the effects of smoothing on derivatives and normalisation. Effective stress or modified radiation transport may take the resolved equations outside the hypotheses of Paper 5. In that case identify the extra terms before applying any geometric bound.
+
+## Later investigations
+
+The general fourth harmonic of log brightness is parked. Reconsider it only for an identified failure of the physical moment estimate. General rotating closure and unrestricted spatial dependence need their own evidence. The following acceleration programme has no allocated version.
+
+**Stage F — late-time reacceleration in the trace-free formulation.** The constant-Λ FLRW model already passes from deceleration ($q>0$) to acceleration ($q<0$); this is the null result, not a prediction unique to TFG. The project will investigate a physically distinct mechanism for the late-time acceleration, not introduce an ad hoc time dependence in $\Lambda$. Use the preferred trace-free formulation of Paper 5, Sec. V, and retain the following order:
+
+1. Fix the physical source split, congruence and observational reference, preserving the dust/photon assumptions wherever claimed. The conserved TFG branch with the same integration constant is GR; test exact agreement first.
+2. Determine whether a Stage E effective stress or exchange current follows from a stated physical hypothesis and covariant coarse-graining. A varying $\Lambda_{\rm eff}$ needs $\nabla_b\Lambda_{\rm eff}=\kappa J_b$ with integrable $J_b$, and total effective stress conservation. A conserved additional stress is another candidate. A pure trace reshuffle is physically degenerate.
+3. Require a closed, constraint-compatible FL and transverse system, with the Stage D geometric, radiation and derivative controls. Recover the accepted reference in the null limit before investigating deviations. Do not weaken the almost-EGS hypotheses silently when effective flux or anisotropic stress is present.
+4. Compare the onset redshift, $q_0$, $q\to-1$ versus other admissible asymptotics, $H(z)$ and distances; later test growth, shear/Weyl and radiation effects against independent observations. A change in $q$ alone is not enough to identify gravity, source physics or coarse-graining; a small $q<-1$ excursion in a curved constant-Λ control is not evidence of phantom matter. The Planck-projected background is a comparison reference, not a refit of the new model.
+
+Stages E and F may inform one another, but the closure and physical source identification are separate gates. The first deliverable for F will be a mathematical consistency and identifiability proposal, not a fitted model.
+
+**Deferred:** general positive-curvature compactification, contracting or bouncing models, general spatially inhomogeneous closure, observational calibration and implementation of new trace-free source physics (Stage F). The project is not an f(R) model, nor a claim to solve quantum gravity.
 
 ## Programme
 
-| Stage | Scope | Evidence or next deliverable |
+Historical record through v1.1.7. The [roadmap](#version-roadmap) governs proposed work. Earlier experiment specifications below are retained for reproducibility.
+
+| Stage | Scope | Evidence at the checkpoint |
 |---|---|---|
 | A / P1 | Exact FLRW mathematics | Accepted with the v0.3.3 consolidation |
 | B / P3 | Visual grammar | F1 paired geometry and flow; F2 density/deceleration histories; F3 signed curvature response; F4 signed Bianchi trajectories, F5 free streaming and F6 spatial response; optional alternative projection deferred |
@@ -46,11 +166,7 @@ The [accepted software baseline](RELEASE-NOTES.md) covers the exact expanding FL
 | D13 | Ordered third variations | v1.1.4 accepted, F15 |
 | D14 | Integrated directional residual | v1.1.5 accepted, F16 |
 | D15 | Logarithmic and brightness moments | v1.1.6 accepted, F17 |
-| D16 | Higher angular projections | v1.1.7 under review, F18 |
-| Next proposed study | Regional evolution with photon stress | Check the normalised radiation hierarchy and geometric response in a constrained family |
-| Deferred | General fourth harmonic of log brightness | Revisit if a specific missing regional estimate requires it |
-| E | Covariant coarse-graining | Derive an intermediate scale-dependent model, effective constraints and closure residuals; investigate FLRW as an IR limit |
-| F | Late-time acceleration / trace-free gravity | Compare any independently motivated effective trace-free source or exchange closure with conserved GR/TFG; verify identifiability, consistency and observable differences |
+| D16 | Higher angular projections | v1.1.7 accepted, F18 |
 
 ## P2 — numerical cross-check and diagnostic histories (accepted)
 
@@ -115,46 +231,8 @@ A metric may represent a solution or check an embedding. Avoid assuming a metric
 
 ## Evidence from D7–D16
 
-[D7](supplementary-materials/STAGE-D7-STRETCH.md) isolates the quadratic vorticity response. [D8](supplementary-materials/STAGE-D8-ABSORPTION.md) propagates the radiation-gradient curl and rotation divergence and separates absorption from regularity. [D9](supplementary-materials/STAGE-D9-OCTOPOLE.md) isolates the differentiated rank-four flux, the rank-five shear term and the projected commutators. D10 transports the full brightness from a transverse section. D11 gives the first variation of ray direction and redshift in the physical frame. D12 retains both orders of differentiation and identifies the curvature gradient. D13 gives a third derivative bound conditional on regularity of curvature, kinematics and the section. D14 shows that regional first derivative smallness of the integrated residual implies a conditional shear bound. D15 compares the received log and normalised brightness moments and identifies a singular log projection. Retain the Paper 5 variables for the primary estimate. D16 resolves the cubic singularity without imposing a moment closure. The general fourth-harmonic extension remains a separate local question. Keep the remaining Ricci and Bianchi constraints open until their coupled propagation is shown. Include scalar and tensor harmonics generated by vector products, check constraints at each order and separate the change in rotation direction from the change in magnitude. Compare against the D6 tangent and test the full regional hypothesis list. Track the Paper 5 Eq. (14) spectral radius only with all required envelopes. Retain separate tests for an exactly isotropic sky and an axisymmetric sky with an invisible axial rotation. Report the unknown inputs explicitly. A global extension of F1b needs additional charts for the closed sector and the turning points at H=0.
+[D7](supplementary-materials/STAGE-D7-STRETCH.md) isolates the quadratic vorticity response. [D8](supplementary-materials/STAGE-D8-ABSORPTION.md) propagates the radiation-gradient curl and rotation divergence and separates absorption from regularity. [D9](supplementary-materials/STAGE-D9-OCTOPOLE.md) isolates the differentiated rank-four flux, the rank-five shear term and the projected commutators. D10 transports the full brightness from a transverse section. D11 gives the first variation of ray direction and redshift in the physical frame. D12 retains both orders of differentiation and identifies the curvature gradient. D13 gives a third derivative bound conditional on regularity of curvature, kinematics and the section. D14 shows that regional first derivative smallness of the integrated residual implies a conditional shear bound. D15 compares the received log and normalised brightness moments and identifies a singular log projection. Retain the Paper 5 variables for the primary estimate. D16 resolves the cubic singularity without imposing a moment closure. The general fourth-harmonic extension remains a separate local question. The rotating extension still requires the remaining Ricci and Bianchi constraints, induced scalar and tensor terms, and the independent envelopes in Paper 5 Eq. (14).
 
 ## First software release
 
 The [release record](RELEASE-READINESS.md) and [tagged build instructions](https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/v1.0.0/BUILD.md) describe the first release. [BUILD](BUILD.md) follows the current development tree. The software and the dated P1 template have separate scientific scopes. The [change log](CHANGELOG.md) preserves earlier checkpoints.
-
-## Future situation
-
-**Stage D.** Establish sufficient conditions for propagating the radiation derivative bounds and the remaining Ricci and Bianchi constraints. Use the D3 family to test any proposed uniform estimate. Track redshift, inversion margins, rotation regularity and absorption separately. Compare conserved trace-free gravity with GR on the same sources and distinguish local deceleration from observational inference.
-
-**Stage E.** Interpret exact nonlinear 1+3 dynamics as the resolved classical UV description; almost-FLRW as a candidate intermediate coarse-grained description; FLRW as a candidate IR effective limit. Time evolution at fixed resolution and scale evolution are distinct. A covariant coarse-graining must address tensor transport, frame, domain, nonlinear residuals and constraint compatibility; no claim of emergent FLRW has yet been established. See the supplement for the mathematical formulation.
-
-**Stage F — late-time reacceleration in the trace-free formulation.** The constant-Λ FLRW model already passes from deceleration ($q>0$) to acceleration ($q<0$); this is the null result, not a prediction unique to TFG. The project will investigate a physically distinct mechanism for the late-time acceleration, not introduce an ad hoc time dependence in $\Lambda$. Use the preferred trace-free formulation of Paper 5, Sec. V, and retain the following order:
-
-1. Fix the physical source split, congruence and observational reference, preserving the dust/photon assumptions wherever claimed. The conserved TFG branch with the same integration constant is GR; test exact agreement first.
-2. Determine whether a Stage E effective stress or exchange current follows from a stated physical hypothesis and covariant coarse-graining. A varying $\Lambda_{\rm eff}$ needs $\nabla_b\Lambda_{\rm eff}=\kappa J_b$ with integrable $J_b$, and total effective stress conservation. A conserved additional stress is another candidate. A pure trace reshuffle is physically degenerate.
-3. Require a closed, constraint-compatible FL and transverse system, with the Stage D geometric, radiation and derivative controls. Recover the accepted reference in the null limit before investigating deviations. Do not weaken the almost-EGS hypotheses silently when effective flux or anisotropic stress is present.
-4. Compare the onset redshift, $q_0$, $q\to-1$ versus other admissible asymptotics, $H(z)$ and distances; later test growth, shear/Weyl and radiation effects against independent observations. A change in $q$ alone is not enough to identify gravity, source physics or coarse-graining; a small $q<-1$ excursion in a curved constant-Λ control is not evidence of phantom matter. The Planck-projected background is a comparison reference, not a refit of the new model.
-
-Stages E and F may inform one another, but the closure and physical source identification are separate gates. The first deliverable for F will be a mathematical consistency and identifiability proposal, not a fitted model.
-
-**Deferred:** general positive-curvature compactification, contracting or bouncing models, general spatially inhomogeneous closure, observational calibration and implementation of new trace-free source physics (Stage F). The project is not an f(R) model, nor a claim to solve quantum gravity.
-
-## Next gate
-
-Complete the scientific review of D16 separately. For the next dynamical study, use the [D1 state and constraints](supplementary-materials/STAGE-D-CONTRACT.md) and the normalised radiation variables of [Paper 5](source/README.md). A sufficient hypothesis already containing the desired shear bound cannot serve as an independent explanation of that bound.
-
-1. **Specify the family.** Start from the [D4 plane-symmetric evolution](supplementary-materials/STAGE-D4-PLANE.md) and [D5 regularity tests](supplementary-materials/STAGE-D5-REGULARITY.md). State the geodesic dust frame, admissible initial and boundary data, amplitude and wavelength scaling, fixed reference expansion and common regular interval. Verify the constraints and brightness positivity. Keep the irrotational restriction explicit. Its special slicing cannot be transferred to rotating dust.
-2. **Identify the missing estimates.** Classify each input as independently supplied, evolved, derived or unresolved. For the normalised dipole, quadrupole and octopole require smallness through three ordered derivatives. For the fourth moment require boundedness through two. Track the energy, expansion, redshift and inverse margins. In a rotating extension also track the second spatial derivative of vorticity and the absorption margin. Do not fill in unavailable quantities with zero.
-3. **Test propagation.** Compare with the exact FL limit and D3/D9 controls on a common interval. Separate amplitude and wavelength from grid refinement. Monitor independent constraint residuals and compare shear, electric and magnetic Weyl curvature, gradients and local deceleration with the matched FL orbit. Identify components that vanish by symmetry. Retain the data and error estimates needed for the later phase-space workshop.
-4. **Decide the claim.** Stop at the first missing estimate or failed constraint and report the obstruction. Distinguish a converged finite calculation from a family-uniform bound. A failure of the sufficient radiation hypotheses alone does not establish a geometrical instability. Retain the coupled rotating Ricci and Bianchi problem separately.
-
-## Next release milestone
-
-The agreed major milestone is a single phase-space representation of the full stability argument for the stated solution class. Workshop the representation with the maintainer at that gate. Leave the variables used for display, projection and graphical design open until then.
-
-Bring the constrained covariant state, invariant FL family, Planck reference orbit, transverse evolution and the regional almost-EGS hypotheses to the workshop. Show which trajectories remain controlled, where control is lost and what the evidence says about geometry in each case. Keep the independent curvature budget visible in the argument. Record any degrees of freedom lost in projection. A projected trajectory need not define an autonomous flow. Do not interpret a missing derivative estimate as a physical instability.
-
-For release review, require a substantive propagation result or precise obstruction in the declared class, independent checks, reproducible trajectories or counterexamples and a single agreed representation linking the evidence. State the limits of the result against Paper 5. A local angular inversion or a version repair alone is insufficient.
-
-Only after that scientific review and a decision to tag and release would a release candidate be useful. The next number, date and release decision remain open.
-
-Preserve the [accepted evidence](AUDIT.md) and use [NEXT.md](NEXT.md) for the live handoff.
