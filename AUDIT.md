@@ -1,10 +1,60 @@
-# Almost-FLRW dynamical systems · v1.1.0-dev.8
+# Almost-FLRW dynamical systems · v1.1.7
 
-[Latest review](#d16-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#configuration-and-scope-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## Configuration and scope review
+
+**v1.1.7 · 29 December 2026 · configuration correction only.** Scientific acceptance extends through D15. D16 remains under review. The [v1.0.0 tag](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is unchanged.
+
+### Version reconciliation
+
+At [the opening of D9](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a9cb785fc7e5202bbfdc7b793611a904efb01152) the development suffix and the rule permitting it were introduced together. The implementation treated permission to continue the science as approval to change the convention. The change lacked separate review. The maintainer directed restoration of three-part checkpoint versions and reserved candidates for final evaluation just before a tag and release.
+
+The project labels below reconcile the ledger. Cite original work by its actual commit and original identifier. The first seven reconciled labels are cross-references, never retrospective tags or claims that the historical files bore those numbers. The current correction uses v1.1.7. No original commit, archive or tag is rewritten.
+
+| Stage | Original identifier | Reconciled label | Original checkpoint commit | Scientific status |
+|---|---|---|---|---|
+| D9 | `v1.1.0-dev.1` | v1.1.0 | [97e52efbe4dd2a46ac3a2931ebaded8b6c124811](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/97e52efbe4dd2a46ac3a2931ebaded8b6c124811) | Accepted |
+| D10 | `v1.1.0-dev.2` | v1.1.1 | [d22a3e17ea86a2a7ff1abfd433207db14232022e](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/d22a3e17ea86a2a7ff1abfd433207db14232022e) | Accepted |
+| D11 | `v1.1.0-dev.3` | v1.1.2 | [9c45dcaa0215a5123ac486454e618bad7bb13465](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/9c45dcaa0215a5123ac486454e618bad7bb13465) | Accepted |
+| D12 | `v1.1.0-dev.4` | v1.1.3 | [601973cb8dff11cce63591d33c9136c748842167](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/601973cb8dff11cce63591d33c9136c748842167) | Accepted |
+| D13 | `v1.1.0-dev.5` | v1.1.4 | [ab9b1600407bd4b4b54f6aa51dc015701f8bf479](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ab9b1600407bd4b4b54f6aa51dc015701f8bf479) | Accepted |
+| D14 | `v1.1.0-dev.6` | v1.1.5 | [6b6fc1175938bb92e2695572229ab39f3189ec4e](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/6b6fc1175938bb92e2695572229ab39f3189ec4e) | Accepted |
+| D15 | `v1.1.0-dev.7` | v1.1.6 | [be6fec625d25ceefef487317913ef2d98f890fa6](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/be6fec625d25ceefef487317913ef2d98f890fa6) | Accepted |
+| D16 | `v1.1.0-dev.8` | v1.1.7 | [bbecb9e55c8660b8d29fe9cd159f91f406549d16](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/bbecb9e55c8660b8d29fe9cd159f91f406549d16) | Under review |
+
+### Scope review
+
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** D16 under review. The general fourth-harmonic extension is deferred.
+
+The [objective](PROJECT-PLAN.md#scientific-objective) agrees with the [released plan](https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/v1.0.0/PROJECT-PLAN.md#scientific-objective). The open question is whether constraint-compatible data retain the regional bounds under evolution. Paper 5, Sec. III B, assumes those bounds throughout the region. D1 distinguishes an exactly isotropic distribution from FL geometry with compatible higher angular structure. Keep that distinction when interpreting a phase portrait.
+
+| Evidence | What it supports | Limit for the main problem |
+|---|---|---|
+| P1–P2, signed curvature | Invariant FL trajectories and a Planck-normalised reference | Near-flatness alone leaves anisotropy and gradients unconstrained |
+| D1–D5 | [Restricted evolution](supplementary-materials/STAGE-D4-PLANE.md) with stress feedback and [an exact obstruction](supplementary-materials/STAGE-D3-REGIONAL.md) | In D3 the octopole third derivative grows across a high-frequency family while the stress stays FL. The geometry remains FL |
+| D6–D8 | Tilted data, a vector first variation, stretching and [two propagated relations](supplementary-materials/STAGE-D8-ABSORPTION.md) | The conditional rotation comparison does not propagate the full set of constraints |
+| D9–D12 | [Derivative threshold](supplementary-materials/STAGE-D9-OCTOPOLE.md) and characteristic transport | Additional regularity of the data and geometry enters the estimates |
+| D13–D14 | [Circularity test](supplementary-materials/STAGE-D13-THIRD.md#4-independent-smallness-audit) for directional redshift | Small local directional residual already controls shear. A proposed propagation proof must avoid assuming its conclusion |
+| D15–D16 | Local loss and recovery of shear information for a positive cubic sky | Projected derivatives are supplied at one event. Even a uniform angular inverse gives no independent evolution estimate |
+
+The maintainer selected a single phase-space representation of the stability argument as the major milestone. The design is reserved for joint review at that gate. The proposed generalisation to arbitrary fourth harmonics is deferred. It had displaced the dynamical question in the handoff. Retain it as an optional diagnostic if a missing estimate calls for it. [The next study](PROJECT-PLAN.md#next-gate) returns to the normalised quantities and geometric response. Stages E and F remain future work. No new source, global slicing or perturbation scheme is introduced.
+
+### Integrity and limitations
+
+Compared the manifest blobs on GitHub at the release and all eight original checkpoint commits with the local manifests and verified their listed files. All nine matched. The original scientific objective, all released functions, numerical configurations and tests are intact in D16. Of the 65 released reference outputs, 64 are byte-identical and one differs in the P1 version heading.
+
+Compared with the original D16 snapshot, the correction leaves all functions, numerical inputs, figure generators, figures, numerical tables, source fingerprints and manuscript files unchanged. Four of 111 reference outputs have version-only changes on line one (P1, D9, D10, D11). The three D9–D11 test scripts differ only in the report labels. All other reference outputs match. The [build](BUILD.md) regenerates the corrected set and checks it byte for byte.
+
+This audit tests provenance, computational repeatability and the scope of the claims. It does not independently prove every equation. The rotating Weyl terms in D1 retain their original transcription qualification. General nonlinear stability remains open. The [control check](scripts/check_control.py) detects a changed objective, convention or inconsistent live status. Scientific decisions still require review.
 
 ## D16 review
 
-**v1.1.0-dev.8 · 29 December 2026 · under review.** Comparison with the accepted [D15 at be6fec625d25ceefef487317913ef2d98f890fa6](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/be6fec625d25ceefef487317913ef2d98f890fa6). The v1.0.0 tag remains at da8a99e. GitHub rendered 141 README and 66 supplementary expressions at D15.
+**v1.1.7 · 29 December 2026 · under review.** Comparison with the accepted [D15 at be6fec625d25ceefef487317913ef2d98f890fa6](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/be6fec625d25ceefef487317913ef2d98f890fa6). The v1.0.0 tag remains at da8a99e. GitHub rendered 141 README and 66 supplementary expressions at D15.
 
 ### Current situation
 
@@ -18,11 +68,11 @@ The [angular calculation](supplementary-materials/STAGE-D16-LOG-RANKS.md) uses t
 
 ### Future situation
 
-D17 should test ranks two and six for a general pure fourth harmonic of log brightness, distinguishing the angular selection rules from the consequences of cubic symmetry.
+The original D17 proposal concerned ranks two and six for a general fourth harmonic. It is deferred by the [scope review](#scope-review).
 
 ## D15 review
 
-**v1.1.0-dev.7 · 29 December 2026 · accepted.** Comparison with the accepted [D14 at 6b6fc1175938bb92e2695572229ab39f3189ec4e](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/6b6fc1175938bb92e2695572229ab39f3189ec4e). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 136 README and 63 supplementary expressions at D14.
+**v1.1.6 · 29 December 2026 · accepted.** Comparison with the accepted [D14 at 6b6fc1175938bb92e2695572229ab39f3189ec4e](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/6b6fc1175938bb92e2695572229ab39f3189ec4e). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 136 README and 63 supplementary expressions at D14.
 
 ### Current situation
 
@@ -42,7 +92,7 @@ D16 should determine where the missing log shear components enter the higher ang
 
 ## D14 review
 
-**v1.1.0-dev.6 · 29 December 2026 · accepted.** Comparison with the accepted [D13 at ab9b1600407bd4b4b54f6aa51dc015701f8bf479](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ab9b1600407bd4b4b54f6aa51dc015701f8bf479). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 129 README and 90 supplementary expressions at D13.
+**v1.1.5 · 29 December 2026 · accepted.** Comparison with the accepted [D13 at ab9b1600407bd4b4b54f6aa51dc015701f8bf479](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ab9b1600407bd4b4b54f6aa51dc015701f8bf479). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 129 README and 90 supplementary expressions at D13.
 
 ### Current situation
 
@@ -62,7 +112,7 @@ D15 should compare the logarithmic and normalised moments of a positive received
 
 ## D13 review
 
-**v1.1.0-dev.5 · 29 December 2026 · accepted.** Comparison with the accepted [D12 at 601973cb8dff11cce63591d33c9136c748842167](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/601973cb8dff11cce63591d33c9136c748842167). The v1.0.0 tag remains at da8a99e. GitHub rendered 120 README and 85 supplementary expressions at D12.
+**v1.1.4 · 29 December 2026 · accepted.** Comparison with the accepted [D12 at 601973cb8dff11cce63591d33c9136c748842167](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/601973cb8dff11cce63591d33c9136c748842167). The v1.0.0 tag remains at da8a99e. GitHub rendered 120 README and 85 supplementary expressions at D12.
 
 ### Current situation
 
@@ -82,7 +132,7 @@ D14 should examine how the regional derivatives of the integrated directional re
 
 ## D12 review
 
-**v1.1.0-dev.4 · 28 December 2026 · accepted.** Comparison with the accepted [D11 at 9c45dcaa0215a5123ac486454e618bad7bb13465](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/9c45dcaa0215a5123ac486454e618bad7bb13465). The v1.0.0 tag remains at da8a99e.
+**v1.1.3 · 28 December 2026 · accepted.** Comparison with the accepted [D11 at 9c45dcaa0215a5123ac486454e618bad7bb13465](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/9c45dcaa0215a5123ac486454e618bad7bb13465). The v1.0.0 tag remains at da8a99e.
 
 ### Current situation
 
@@ -100,7 +150,7 @@ D13 should track the third variation and compare permutations. The conditional s
 
 ## D11 review
 
-**v1.1.0-dev.3 · 28 December 2026 · accepted.** Comparison with the accepted [D10 at d22a3e17ea86a2a7ff1abfd433207db14232022e](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/d22a3e17ea86a2a7ff1abfd433207db14232022e). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 110 README and 109 supplementary expressions at D10.
+**v1.1.2 · 28 December 2026 · accepted.** Comparison with the accepted [D10 at d22a3e17ea86a2a7ff1abfd433207db14232022e](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/d22a3e17ea86a2a7ff1abfd433207db14232022e). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 110 README and 109 supplementary expressions at D10.
 
 ### Current situation
 
@@ -118,7 +168,7 @@ D12 should differentiate the ray equations and the entry condition again. Test i
 
 ## D10 review
 
-**v1.1.0-dev.2 · 28 December 2026 · accepted.** Comparison with the accepted [D9 at 97e52efbe4dd2a46ac3a2931ebaded8b6c124811](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/97e52efbe4dd2a46ac3a2931ebaded8b6c124811). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 106 README and 102 supplementary expressions on the accepted D9 revision.
+**v1.1.1 · 28 December 2026 · accepted.** Comparison with the accepted [D9 at 97e52efbe4dd2a46ac3a2931ebaded8b6c124811](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/97e52efbe4dd2a46ac3a2931ebaded8b6c124811). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 106 README and 102 supplementary expressions on the accepted D9 revision.
 
 ### Current situation
 
@@ -136,7 +186,7 @@ Derive a first projected variation in the physical frame and check it on the cur
 
 ## D9 review
 
-**v1.1.0-dev.1 · 28 December 2026 · accepted.** The published baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The stable tag and main agreed before this extension. The stable README rendered all 102 expressions on GitHub.
+**v1.1.0 · 28 December 2026 · accepted.** The published baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The stable tag and main agreed before this extension. The stable README rendered all 102 expressions on GitHub.
 
 ### Current situation
 
@@ -215,7 +265,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.1.0-dev.8](#d16-review) · [v1.1.0-dev.7](#d15-review) · [v1.1.0-dev.6](#d14-review) · [v1.1.0-dev.5](#d13-review) · [v1.1.0-dev.4](#d12-review) · [v1.1.0-dev.3](#d11-review) · [v1.1.0-dev.2](#d10-review) · [v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

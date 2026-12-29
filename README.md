@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v1.1.0-dev.8 · 29 December 2026 · under review**
+**Tim Gebbie · University of Cape Town · v1.1.7 · 29 December 2026 · under review**
 
 **Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
 
@@ -18,7 +18,9 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 ## Current situation
 
-[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the accepted software baseline through D8. The development line is accepted through [D15](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/be6fec625d25ceefef487317913ef2d98f890fa6). **D16 is under review on main.** On the cubic sky, adding the fourth angular rank recovers all five shear components for every finite amplitude. Rank six improves the uniform estimate. The [reference build](BUILD.md#reference-build) reproduces 111 files, including the figures, numerical histories and verification records. The [audit](AUDIT.md#claim-status) distinguishes the exact results from the restricted models.
+**Central question.** Starting from compatible data close to the FL family, which bounds on shear, vorticity, Weyl curvature and matter gradients persist under the exact evolution? The Planck-normalised FL orbit provides the reference. The recent angular calculations test what the radiation can tell us locally.
+
+[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the accepted software baseline through D8. The development line is accepted through [D15](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/be6fec625d25ceefef487317913ef2d98f890fa6). **D16 is under review on main.** The [scope audit](AUDIT.md#scope-review) separates the local calculation from the regional evolution problem. On the cubic sky, adding the fourth angular rank recovers all five shear components for every finite amplitude. Rank six improves the uniform estimate. The [reference build](BUILD.md#reference-build) reproduces 111 files, including the figures, numerical histories and verification records. The [audit](AUDIT.md#claim-status) distinguishes the exact results from the restricted models.
 
 | Calculation | Result | Evidence |
 |---|---|---|
@@ -360,7 +362,15 @@ Cubic symmetry makes the rotation signal orthogonal to the shear response. It re
 
 ## Future situation
 
-D17 will test how much of the estimate survives for a general fourth harmonic when cubic symmetry is removed. The normalised Paper 5 moments remain the primary variables for almost-EGS. Propagation of the coupled constraints and general nonlinear stability remain open.
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** D16 under review. The general fourth-harmonic extension is deferred.
+
+The representation will be workshopped at the [major milestone](PROJECT-PLAN.md#next-release-milestone). Its design remains open.
+
+The [next calculation](PROJECT-PLAN.md#next-gate) returns to a constraint-compatible family with photon stress. Track the normalised Paper 5 moments, their ordered derivatives and the geometrical response over a common interval. Compare with exact FL and the D3 free-streaming obstruction. Propagation of all coupled constraints and general nonlinear stability remain open.
 
 A separate problem is to derive an intermediate almost-FLRW description by coarse-graining the resolved nonlinear equations. The [project plan](PROJECT-PLAN.md#future-situation) distinguishes evolution along the flow from a change of resolution and asks when FLRW follows as an infrared limit.
 
@@ -461,7 +471,7 @@ The [D16 review](AUDIT.md#d16-review) records the joint estimates, rotation test
 
 ## Version-control policy
 
-[VERSION](VERSION) identifies the software tree. [CITATION.cff](CITATION.cff) records the version for citation. Release tags are immutable. See the [version policy](VERSION_POLICY.md), [release record](RELEASE-READINESS.md) and [change log](CHANGELOG.md).
+[VERSION](VERSION) identifies the software tree. Ordinary checkpoints use `vX.Y.Z`. A release candidate is reserved for the final evaluation before an intended tag and release. D9–D16 use the [version reconciliation](AUDIT.md#version-reconciliation). The original commits retain their original identifiers. [CITATION.cff](CITATION.cff) records the version for citation. Release tags are immutable. See the [version policy](VERSION_POLICY.md), [release record](RELEASE-READINESS.md) and [change log](CHANGELOG.md).
 
 | Version | Scope | Status |
 |---|---|---|
@@ -482,14 +492,14 @@ The [D16 review](AUDIT.md#d16-review) records the joint estimates, rotation test
 | v0.13.0 | D8 constraint propagation, regional comparison and F10 | Accepted on main |
 | v1.0.0-rc.1 | Reproducible study through D8 | [Accepted candidate](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/64fbc0771ec70ffb99814097df9852fe260b6c66) |
 | v1.0.0 | First software baseline through D8 | Published as [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) |
-| v1.1.0-dev.1 | D9 octopole transport and F11 | Accepted on main |
-| v1.1.0-dev.2 | D10 photon characteristics and F12 | Accepted on main |
-| v1.1.0-dev.3 | D11 projected ray variations and F13 | Accepted on main |
-| v1.1.0-dev.4 | D12 ordered second variations and F14 | Accepted on main |
-| v1.1.0-dev.5 | D13 ordered third variations and F15 | Accepted on main |
-| v1.1.0-dev.6 | D14 integrated residual and F16 | Accepted on main |
-| v1.1.0-dev.7 | D15 received brightness and F17 | Accepted on main |
-| v1.1.0-dev.8 | D16 higher angular ranks and F18 | Under review on main, untagged |
+| v1.1.0 | D9 octopole transport and F11 | Accepted on main |
+| v1.1.1 | D10 photon characteristics and F12 | Accepted on main |
+| v1.1.2 | D11 projected ray variations and F13 | Accepted on main |
+| v1.1.3 | D12 ordered second variations and F14 | Accepted on main |
+| v1.1.4 | D13 ordered third variations and F15 | Accepted on main |
+| v1.1.5 | D14 integrated residual and F16 | Accepted on main |
+| v1.1.6 | D15 received brightness and F17 | Accepted on main |
+| v1.1.7 | D16 higher angular ranks and F18 | Under review on main, untagged |
 
 ## Citation and licence
 

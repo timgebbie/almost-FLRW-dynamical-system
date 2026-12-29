@@ -166,7 +166,7 @@ for k in modes:
         out.append([k, word or 'I', q, *peaks, err])
 table('D10-ordered.csv', ['k', 'word', 'inverse_a', 'peak_original', 'peak_middle',
                           'peak_threshold', 'scaled_error'], out)
-report = f"""D10 | v1.1.0-dev.2 | photon characteristics
+report = f"""D10 | v1.1.1 | photon characteristics
 PASS {cfg['envelope_cases']} scalar Taylor tests and three invalid monopole floors
 PASS finite fourth moment, contraction {w@(H*T4):.10g}, lower moments vanish
 PASS {len(phases)} phases, inlet phase error {phase_err:.4g}, kernel error {transport_err:.4g}

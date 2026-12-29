@@ -111,7 +111,7 @@ with (root/'outputs/D9-scaling.csv').open('w', newline='') as stream:
         assert np.allclose(peak, impulse, rtol=tol, atol=0)
         assert np.allclose(peak/value[-1]/eps, [k**3, k, 1], rtol=tol, atol=0)
         out.writerow([k, eps, *peak])
-report = f"""D9 | v1.1.0-dev.1 | conditional octopole transport
+report = f"""D9 | v1.1.0 | conditional octopole transport
 PASS {len(errors)} local angular tests, maximum rank-three residual {max(errors):.4g}
 PASS fifth moment traces and skew action on six slots
 PASS exact K'(u)/u^3 lower bound {lower} on 0 < u <= 1

@@ -1,4 +1,4 @@
-AlmostFLRW-DS v1.1.0-dev.8 — P1 verification
+AlmostFLRW-DS v1.1.7 — P1 verification
 Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0; SymPy 1.14.0; Matplotlib 3.10.8
 PASS  Planck CMBR model: stamped density projection and photon-only equality z=5756.03.
 PASS  Constraint propagation: sum F = bar_n (sum x-1).

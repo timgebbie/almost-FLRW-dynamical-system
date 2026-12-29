@@ -1,6 +1,6 @@
 # D12 — Ordered second variations of photon transport
 
-**v1.1.0-dev.4 · 28 December 2026 · accepted checkpoint**
+**v1.1.3 · 28 December 2026 · accepted checkpoint**
 
 [D10](STAGE-D10-CHARACTERISTICS.md) needs up to three derivatives of the map from the receiving sky to the incoming radiation. We take the second derivative here. Even in flat spacetime the order of differentiation can affect the direction measured in the changing rest spaces. The logarithm of the energy ratio is a scalar and gives a separate symmetry check.
 

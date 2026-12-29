@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v1.1.0-dev.8 under review on main · v1.0.0 released on 28 December 2026.
+**Status:** v1.1.7 under review on main · v1.0.0 released on 28 December 2026.
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `1.1.0-dev.8`
+**Version identifier:** `1.1.7`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -91,26 +91,11 @@ Where a patch changes numerical outputs, reported evidence, or observable behavi
 
 A correction that materially changes the accepted scientific or functional baseline may require a minor or major release instead.
 
-### 2.4 Development snapshots and release candidates
+### 2.4 Release candidates
 
-Use `MAJOR.MINOR.PATCH-dev.N` for a numbered development snapshot on main before candidate review. The suffix identifies unaccepted work. Increment it for a new checkpoint on the same line. A development identifier confers no tag or release status.
+Ordinary development checkpoints use `vX.Y.Z`. Keep `VERSION` and the citation version as `X.Y.Z`. Record the scientific stage, review status and commit separately. No development suffix, build suffix or fourth numerical component is permitted. Classify a change by its scientific or functional scope under Secs. 2.1–2.3. A new stage does not automatically earn a patch, a minor version or a tag.
 
-
-Release candidate identifiers use the form:
-
-`MAJOR.MINOR.PATCH-rc.N`
-
-A release candidate represents a version submitted for evaluation.
-
-It does not imply that:
-
-- All tests have passed.
-- Scientific or computational results have been accepted.
-- Source provenance has been verified.
-- Integration is complete.
-- A stable release tag exists.
-
-Release candidates may be superseded without being promoted to stable releases.
+Reserve `vX.Y.Z-rc.N` for final evaluation of a substantial milestone immediately before an intended `vX.Y.Z` tag and release. The candidate is optional. Identify the intended tag, frozen scope, evidence and maintainer decision before entering that phase. Use a positive candidate number. A routine review, a repair or a plan is insufficient. A candidate can be withdrawn. Tagging and publication still require explicit approval under Sec. 10.
 
 ### 2.5 Documentation-only amendments
 
@@ -132,10 +117,10 @@ The following identifiers must be distinguished wherever they exist:
 
 | Identifier | Meaning |
 |---|---|
-| Repository version | Version of the accepted repository package |
+| Repository version | Version of the repository package, with acceptance recorded separately |
 | Component version | Version of an individual module or workflow |
 | Development snapshot | Identifiable work-in-progress source state |
-| Release candidate | Candidate submitted for validation |
+| Release candidate | Final evaluation immediately before a planned tag and release |
 | Git commit SHA | Exact source revision |
 | Git release tag | Named reference to an accepted or explicitly designated version |
 | Data version or fingerprint | Identity of the input dataset or source |
@@ -165,7 +150,7 @@ A historical ledger must distinguish verified releases from reconstructed milest
 
 ### 4.2 Version ledger template
 
-Populate the following table only with project-supported evidence.
+For D9–D16 the version column uses reconciled project labels. The [original identifiers and commits](AUDIT.md#version-reconciliation) remain the historical record. The mapping assigns no retrospective tags, releases or scientific approvals.
 
 | Version / stage | Scope or milestone | Evidence source | Status | Commit / tag | Verification |
 |---|---|---|---|---|---|
@@ -188,14 +173,14 @@ Populate the following table only with project-supported evidence.
 | 0.13.0 | Constraint transport | Conditional regional comparison and F10 | Accepted checkpoint | 23e277d1aac00bbfefb1dbc019d3c997bdeba64c | Two identities, comparison tests, D3 |
 | 1.0.0-rc.1 | Study through D8 | [Candidate review](AUDIT.md#candidate-review) | Accepted candidate | 64fbc0771ec70ffb99814097df9852fe260b6c66 | Isolated rebuild and metadata validation |
 | 1.0.0 | First software baseline | [Release review](AUDIT.md#release-review) | Verified release | [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd) | Reproduction and distribution checks |
-| 1.1.0-dev.1 | D9 octopole transport | [D9 review](AUDIT.md#d9-review) | Accepted checkpoint | 97e52efbe4dd2a46ac3a2931ebaded8b6c124811 | Local projection, transport and full reconstruction |
-| 1.1.0-dev.2 | D10 photon characteristics | [D10 review](AUDIT.md#d10-review) | Accepted checkpoint | d22a3e17ea86a2a7ff1abfd433207db14232022e | Angular projection, ordered words and reconstruction |
-| 1.1.0-dev.3 | D11 projected ray variations | [D11 review](AUDIT.md#d11-review) | Accepted checkpoint | 9c45dcaa0215a5123ac486454e618bad7bb13465 | Curved entry, rotating test frame and angular controls |
-| 1.1.0-dev.4 | D12 ordered second variations | [D12 review](AUDIT.md#d12-review) | Accepted checkpoint | 601973cb8dff11cce63591d33c9136c748842167 | Direction commutator, moving crossing and redshift symmetry |
-| 1.1.0-dev.5 | D13 ordered third variations | [D13 review](AUDIT.md#d13-review) | Accepted checkpoint | ab9b1600407bd4b4b54f6aa51dc015701f8bf479 | Six orders, redshift endpoints and radiation smallness audit |
-| 1.1.0-dev.6 | D14 integrated directional residual | [D14 review](AUDIT.md#d14-review) | Accepted checkpoint | 6b6fc1175938bb92e2695572229ab39f3189ec4e | Shear margin, angular transport and rotation commutator |
-| 1.1.0-dev.7 | D15 received brightness | [D15 review](AUDIT.md#d15-review) | Accepted checkpoint | be6fec625d25ceefef487317913ef2d98f890fa6 | Cubic null modes, rank mixing and positivity |
-| 1.1.0-dev.8 | D16 higher angular ranks | [D16 review](AUDIT.md#d16-review) | Under review | main, no tag | Sharp cubic shear bounds and rotation residual |
+| 1.1.0 | D9 octopole transport | [D9 review](AUDIT.md#d9-review) | Accepted checkpoint | 97e52efbe4dd2a46ac3a2931ebaded8b6c124811 | Local projection, transport and full reconstruction |
+| 1.1.1 | D10 photon characteristics | [D10 review](AUDIT.md#d10-review) | Accepted checkpoint | d22a3e17ea86a2a7ff1abfd433207db14232022e | Angular projection, ordered words and reconstruction |
+| 1.1.2 | D11 projected ray variations | [D11 review](AUDIT.md#d11-review) | Accepted checkpoint | 9c45dcaa0215a5123ac486454e618bad7bb13465 | Curved entry, rotating test frame and angular controls |
+| 1.1.3 | D12 ordered second variations | [D12 review](AUDIT.md#d12-review) | Accepted checkpoint | 601973cb8dff11cce63591d33c9136c748842167 | Direction commutator, moving crossing and redshift symmetry |
+| 1.1.4 | D13 ordered third variations | [D13 review](AUDIT.md#d13-review) | Accepted checkpoint | ab9b1600407bd4b4b54f6aa51dc015701f8bf479 | Six orders, redshift endpoints and radiation smallness audit |
+| 1.1.5 | D14 integrated directional residual | [D14 review](AUDIT.md#d14-review) | Accepted checkpoint | 6b6fc1175938bb92e2695572229ab39f3189ec4e | Shear margin, angular transport and rotation commutator |
+| 1.1.6 | D15 received brightness | [D15 review](AUDIT.md#d15-review) | Accepted checkpoint | be6fec625d25ceefef487317913ef2d98f890fa6 | Cubic null modes, rank mixing and positivity |
+| 1.1.7 | D16 higher angular ranks | [D16 review](AUDIT.md#d16-review) | Under review | bbecb9e55c8660b8d29fe9cd159f91f406549d16 (original), no tag | Sharp cubic shear bounds and rotation residual |
 
 For every established historical milestone, record:
 
@@ -602,11 +587,13 @@ An audit, development plan, or automated workflow does not independently authori
 
 Any exception to this policy must be explicitly documented, justified, and approved.
 
+A direction to proceed with a scientific stage does not authorise a change to the numbering convention, project objective or release status. Present a proposed change separately, record its justification and maintainer decision in the audit and preserve the prior record. Check each proposed calculation against the active problem in the project plan. State the physical question, assumptions, observable or bound, independent control and stopping condition. Record supporting calculations separately when they leave the primary question open.
+
 ## 13. Current and Future situation
 
 ### Current situation
 
-The first software baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). GitHub published the release on 28 December 2026. The maintainer accepted [D15 at be6fec625d25ceefef487317913ef2d98f890fa6](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/be6fec625d25ceefef487317913ef2d98f890fa6). The compatible v1.1.0 line continues on main with [D16](AUDIT.md#d16-review) under review. The [first release record](RELEASE-READINESS.md) remains historical.
+The first software baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). GitHub published the release on 28 December 2026. The maintainer accepted [D15 at be6fec625d25ceefef487317913ef2d98f890fa6](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/be6fec625d25ceefef487317913ef2d98f890fa6). The [reconciliation](AUDIT.md#version-reconciliation) restores the three-part convention at v1.1.7. [D16](AUDIT.md#d16-review) remains under review. No candidate is active. The [first release record](RELEASE-READINESS.md) remains historical.
 
 ### Evidence accepted
 
@@ -614,7 +601,13 @@ The [release audit](AUDIT.md#release-review) covers eleven checks, two additiona
 
 ### Future situation
 
-Review the D16 bounds before extending the calculation beyond cubic symmetry. The development checkpoints remain untagged.
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** D16 under review. The general fourth-harmonic extension is deferred.
+
+The [agreed milestone](PROJECT-PLAN.md#next-release-milestone) has no assigned version or release date. The development checkpoints remain untagged.
 
 ### Decision required
 
@@ -622,7 +615,7 @@ The [MIT licence](LICENSE.md) applies to original Python code only. Text and fig
 
 ### Next gate
 
-Keep [NEXT.md](NEXT.md) as the sole live handoff. Its current situation records the accepted source, evidence and any failed or deferred checks. Its future situation records the next objective and the criterion for accepting it. Prepend the detailed review to [AUDIT.md](AUDIT.md) and update its descending index.
+Run the [control check](scripts/check_control.py) before the reference build. Keep [NEXT.md](NEXT.md) as the sole live handoff. Its current situation records the accepted source, evidence and any failed or deferred checks. Its future situation records the next objective and the criterion for accepting it. Prepend the detailed review to [AUDIT.md](AUDIT.md) and update its descending index.
 
 ## 14. Adoption and maintenance
 

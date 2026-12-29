@@ -10,9 +10,12 @@ python3.12 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements-lock.txt
 python -m pip check
+python scripts/check_control.py
 python scripts/reproduce.py
 sha256sum -c FILE-MANIFEST-SHA256.txt
 ```
+
+The [control check](scripts/check_control.py) uses the standard library. It also runs inside the verifier. It checks the version, current documents, scientific objective and declared priority before running any calculations. Use `python scripts/check_control.py --self-test` to exercise rejection cases. The check covers recorded decisions and textual consistency. A reviewer must assess scientific relevance. For an explicitly authorised final candidate only, record a standalone line of the form `Final candidate for tag vX.Y.Z` in NEXT.md with the actual intended tag and record the decision in the audit. Remove the line when the candidate phase ends.
 
 The verifier checks file digests and package versions before copying code and inputs into temporary storage. It runs nineteen check scripts, twenty data and plotting scripts, the historical accuracy pilot and the separate tilted embedding audit. Assertions must be enabled. It sets one OpenBLAS thread and uses a fresh Matplotlib cache. The final line should read `111 outputs matched byte for byte`. These comprise 42 figure files, 38 diagnostic files and thirty-one output tables.
 

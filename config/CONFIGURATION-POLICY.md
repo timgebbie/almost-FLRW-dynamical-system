@@ -1,6 +1,6 @@
-# Configuration policy — v1.1.0-dev.8
+# Configuration policy — v1.1.7
 
-Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
+The [project policy](../VERSION_POLICY.md#2-version-conventions) governs the three-part version. The [control check](../scripts/check_control.py) runs before reproduction and checks current metadata, the objective, priority and review state. Preserve the original label and commit when reconciling history. Document a maintainer-approved change of convention or scientific objective before updating a protected reference. A successful check cannot authorise that change.
 
 | Controlled item | Authoritative path |
 |---|---|

@@ -1,4 +1,4 @@
-D11 | v1.1.0-dev.3 | projected first variations
+D11 | v1.1.2 | projected first variations
 PASS 121 D10 directions, 3 inlet derivatives each, maximum error 2.6217e-12
 PASS 128 local comparison and energy variations
 PASS three invalid transverse margins rejected

@@ -1,4 +1,4 @@
-D10 | v1.1.0-dev.2 | photon characteristics
+D10 | v1.1.1 | photon characteristics
 PASS 128 scalar Taylor tests and three invalid monopole floors
 PASS finite fourth moment, contraction 0.05079365079, lower moments vanish
 PASS 121 phases, inlet phase error 1.066e-14, kernel error 3.233e-15

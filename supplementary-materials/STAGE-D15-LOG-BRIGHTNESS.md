@@ -1,6 +1,6 @@
 # D15 — Two projections of the same received sky
 
-**v1.1.0-dev.7 · 29 December 2026 · accepted checkpoint**
+**v1.1.6 · 29 December 2026 · accepted checkpoint**
 
 The logarithm of positive received brightness removes the choice of incoming section from the [D14 shear equation](STAGE-D14-RESIDUAL.md). What does this gain cost? A finite fourth harmonic can make the logarithmic quadrupole insensitive to two shear components. The normalised brightness operator of [Paper 5](../source/README.md) retains a positive lower bound on the same sky.
 

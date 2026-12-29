@@ -1,48 +1,49 @@
 # Change log
 
-## v1.1.0-dev.8 — 29 December 2026 · D16 under review
+## v1.1.7 — 29 December 2026 · D16 under review
 
+- Restore the three-part project convention and separate review status. See the [version reconciliation](AUDIT.md#version-reconciliation) for original D9–D16 identities. Relabel the P1 and D9–D11 diagnostic headings, add the control check and restore regional propagation as the priority. No scientific result or release status changes.
 - Record D15 acceptance. Resolve both quadrupole degeneracies of the cubic log sky.
 - Derive sharp joint bounds and separate the rank-four rotation residual from shear.
-- Add Fig. 18, two tables and the verification record. Among the earlier 106 outputs only the P1 version heading changes.
+- Add Fig. 18, two tables and the verification record. In the original D16 calculation only the P1 heading changed among the earlier 106 outputs.
 
-## v1.1.0-dev.7 — 29 December 2026 · D15 accepted
+## v1.1.6 — 29 December 2026 · D15 accepted
 
 - Record D14 acceptance. Compare the normalised and logarithmic projections of the same received brightness.
 - Derive the two-dimensional kernel of the log shear operator for the cubic family. Test angular rank mixing, rotation and the small brightness floor.
 - Add Fig. 17, four tables and the D15 verification record. Among the earlier 99 outputs only the P1 version heading changes.
 
-## v1.1.0-dev.6 — 29 December 2026 · D14 accepted
+## v1.1.5 — 29 December 2026 · D14 accepted
 
 - Record D13 acceptance. Derive the conditional shear estimate from the integrated directional residual and its first horizontal derivatives.
 - Isolate rotation acting on the quadrupole. Check direct angular differentiation, integration by parts, two tilted sections and the D2 homogeneous model.
 - Add Fig. 16, three tables and the D14 verification record. Among the earlier 93 outputs only the P1 version heading changes.
 
-## v1.1.0-dev.5 — 29 December 2026 · D13 accepted
+## v1.1.4 — 29 December 2026 · D13 accepted
 
 - Record D12 acceptance. Derive ordered third variations of the ray map, intersection and log redshift.
 - Check six permutations, the fourteen lower-limit terms and the local shear projection. Separate a common log brightness shift from the directional residual.
 - Add Fig. 15, three tables and the D13 verification record. Among the earlier 87 outputs only the P1 version heading changes.
 
-## v1.1.0-dev.4 — 28 December 2026 · D12 accepted
+## v1.1.3 — 28 December 2026 · D12 accepted
 
 - Record D11 acceptance. Derive the ordered second variations of the photon path, local direction and log redshift, including the variation of the crossing.
 - Compare both derivative orders against ray intersections. Test the projected curvature gradient and the redshift boundary terms separately.
 - Add Fig. 14, two tables and the D12 verification record. Of the earlier 82 outputs only the P1 version heading changes.
 
-## v1.1.0-dev.3 — 28 December 2026 · D11 accepted
+## v1.1.2 — 28 December 2026 · D11 accepted
 
 - Record D10 acceptance. Derive the first projected ray variation and a conditional bound in the physical geodesic dust frame.
 - Check the D10 entry derivative, the changing rest spaces of a rotating frame and the redshift boundary term. Compare rigid and direction-dependent sky rotations.
 - Add Fig. 13, three tables and the D11 verification record. Of the earlier 76 outputs only the P1 version heading changes.
 
-## v1.1.0-dev.2 — 28 December 2026 · D10 accepted
+## v1.1.1 — 28 December 2026 · D10 accepted
 
 - Record the accepted D9 checkpoint and derive sufficient full-sky bounds along characteristics through three ordered derivatives.
 - Retain a finite fourth moment, test the curved entry section and recover all three D9 scalings. Add separate angular and redshift controls.
 - Add Fig. 12, three tables and the verification record. Of the 70 prior outputs only the P1 version heading changes.
 
-## v1.1.0-dev.1 — 28 December 2026 · D9 accepted
+## v1.1.0 — 28 December 2026 · D9 accepted
 
 - Derive the normalised rank-three equation in the geodesic dust frame and give conditional estimates for ordered derivatives.
 - Compare direct sky integration with the projected equation. Test the rank-four flux and three amplitude scalings of the D3 sky in Fig. 11.

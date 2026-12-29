@@ -39,6 +39,8 @@ def commands():
 
 
 def main():
+    subprocess.run([sys.executable, str(ROOT / 'scripts/check_control.py'), '--self-test'],
+                   cwd=ROOT, check=True)
     expected = verify()
     print('Python', sys.version.split()[0], flush=True)
     if not __debug__ or os.environ.get('PYTHONOPTIMIZE'):

@@ -216,7 +216,7 @@ for _ in range(cfg['algebra_cases']):
     radial = [abs(dtau), abs(unit(xi)@dxi), abs(unit(eta)@deta)]
     assert np.all(radial <= M@np.array([abs(tau), np.linalg.norm(xi), np.linalg.norm(eta)]) + tol)
     assert abs(dQ-(e0@dB@e0+2*eta@shear@e0)) < tol
-report = f"""D11 | v1.1.0-dev.3 | projected first variations
+report = f"""D11 | v1.1.2 | projected first variations
 PASS {len(z)} D10 directions, 3 inlet derivatives each, maximum error {fl_err:.5g}
 PASS {cfg['algebra_cases']} local comparison and energy variations
 PASS three invalid transverse margins rejected

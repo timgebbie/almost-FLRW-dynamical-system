@@ -1,6 +1,6 @@
 # D11 — First variation of photon transport
 
-**v1.1.0-dev.3 · 28 December 2026 · accepted checkpoint**
+**v1.1.2 · 28 December 2026 · accepted checkpoint**
 
 [D10](STAGE-D10-CHARACTERISTICS.md) requires derivatives of the position and direction at which a received photon entered the region. Here we derive the first variation, including the change in the point of entry. The variation compares rays within one exact solution. No perturbation of a background metric is introduced.
 

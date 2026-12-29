@@ -1,4 +1,4 @@
-D9 | v1.1.0-dev.1 | conditional octopole transport
+D9 | v1.1.0 | conditional octopole transport
 PASS 24 local angular tests, maximum rank-three residual 1.561e-15
 PASS fifth moment traces and skew action on six slots
 PASS exact K'(u)/u^3 lower bound 17/675675 on 0 < u <= 1

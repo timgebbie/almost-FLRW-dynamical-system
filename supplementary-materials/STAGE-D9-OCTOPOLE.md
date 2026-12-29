@@ -1,6 +1,6 @@
 # D9 — Transport of the radiation octopole
 
-**v1.1.0-dev.1 · 28 December 2026 · accepted checkpoint**
+**v1.1.0 · 28 December 2026 · accepted checkpoint**
 
 The [D8 comparison](STAGE-D8-ABSORPTION.md) constrains rotation if the radiation estimates already hold. Here we isolate a separate question. What feeds the third ordered derivative of the octopole? We derive a sufficient transport estimate and test its sharpness in one exact family.
 
