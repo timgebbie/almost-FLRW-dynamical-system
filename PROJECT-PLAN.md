@@ -46,7 +46,7 @@ This is the single forward plan under [Secs. 2 and 13 of the version policy](VER
 | v1.2.0 · under review | Can the existing solutions be compared in a common constrained state space? | Reconstruct the FL limit and at least one nonzero transverse family. Compare with the exact D3 control. Identify any missing variables or inequivalent clocks. Report the first obstruction if matching fails. |
 | v1.3.0 · proposed | Which transverse departures stay controlled in the matched class? | Supply an estimate uniform across the family on a common regular interval or a precise obstruction. Compare geometry with radiation regularity. Identify what changes when rotation is admitted. |
 | v1.4.0 · proposed | Can the complete argument for that class be read in one phase-space representation? | Workshop the design together. Reproduce it from checked trajectories. Disclose projection losses, missing sectors and any unproved boundary. Review the scientific result separately from release readiness. |
-| v1.5.0 · proposed | Can the same class provide a controlled test for the covariant RG work? | Specify a physical scale map and compare the same solution at two resolutions. Account for correlations, noncommutation and constraints. Give the RW and FL tests separately, or identify a failure of the map. |
+| v1.5.0 · proposed | Can the same class provide a controlled test for the covariant RG work? | Compare the same solution at two physical resolutions. Specify the effective state at each, its constraints, missing correlations or memory, and the map between them. Test RW geometry and FL dynamics separately. |
 
 Use the next patch on the active line for corrections, for example v1.2.1 after v1.2.0. An unforeseen compatible investigation can take the next minor number if it resolves a named obstruction. Record the reason, test and affected proposals in [AUDIT](AUDIT.md), then move only unopened proposals. A major scientific milestone does not by itself warrant v2.0.0. A different accepted baseline requires a separate decision. The RG project has its own version sequence.
 
@@ -81,7 +81,7 @@ For rotation, separate stretching from dilution, test the magnetic Weyl and rema
 
 The agreed major milestone is a single phase-space representation of the full stability argument for the stated solution class. Workshop the representation with the maintainer at that gate. Leave the variables used for display, projection and graphical design open until then.
 
-Bring the constrained covariant state, invariant FL family, Planck reference orbit, transverse evolution and the regional almost-EGS hypotheses to the workshop. Show which trajectories remain controlled, where control is lost and what the evidence says about geometry in each case. Keep the independent curvature budget visible in the argument. Record any degrees of freedom lost in projection. A projected trajectory need not define an autonomous flow. Do not interpret a missing derivative estimate as a physical instability.
+Bring the constrained covariant state, invariant FL family, Planck reference orbit, transverse evolution and the regional almost-EGS hypotheses to the workshop. Show which trajectories remain controlled, where control is lost and what the evidence says about geometry in each case. Keep the independent curvature budget visible in the argument. Record any degrees of freedom lost in projection. A projected trajectory need not define an autonomous flow. One representation of the stability argument does not require the same phase space at every physical resolution. Do not interpret a missing derivative estimate as a physical instability.
 
 For release review, require a substantive propagation result or precise obstruction in the declared class, independent checks, reproducible trajectories or counterexamples and a single agreed representation linking the evidence. State the limits of the result against Paper 5. A local angular inversion or a version repair alone is insufficient.
 
@@ -103,6 +103,18 @@ Preserve the [accepted evidence](AUDIT.md) and use [NEXT.md](NEXT.md) for the li
 **Three controls.** Preserve exact FL. Test whether a smoothing prescription that preserves parallel homogeneous fields retains homogeneous Bianchi I shear. Use the D3 sky to check for information hidden by the stress tensor. A small resolved shear can coexist with a finite shear variance in the expansion equation. Track both before inferring an effective dynamics.
 
 **Separate infrared questions.** First require compatible homogeneous and isotropic geometry, including reconstruction and spatial curvature. Then test the Friedmann and Raychaudhuri equations with the specified matter content. Surviving isotropic correlations may change the effective source even if the RW test succeeds. Attraction under expansion and attraction under coarse-graining are independent claims.
+
+### Effective phase space and reconstruction
+
+**What must a state predict at resolution L?** Begin with a specified observable, time interval and error tolerance. Distinguish the constrained 1+3 fields, the quantities a projection displays, and the variables a closed effective theory needs. The latter may form a new phase space at each resolution. Closure can require new correlation variables, effective sources or a history even when the resolved description retains fewer spatial modes.
+
+| Stage | Test | Decision |
+|---|---|---|
+| D17 and proposed v1.3.0 | Use the opposite dipole rates and the D3 geometric degeneracy to identify lost information. | Separate a missing state variable from a failure of a regional bound or a geometric instability. |
+| Proposed v1.4.0 workshop | Identify each projected trajectory, hidden degrees of freedom and the type of boundary supported by the evidence. | Distinguish the edge of a sufficient almost-EGS estimate from a dynamical separatrix or an invariant transport barrier. |
+| Proposed v1.5.0 scale comparison | At matched events compare resolved evolution with the effective prediction, including the effects of noncommutation. | Report residuals, constraints and uncertainty at each scale. Allow different effective variables and specify how shared observables are matched. |
+
+[Delay reconstruction under uncertainty](supplementary-materials/STAGE-D17-STATE-COMPARISON.md#5-reconstruction-and-closure) is a possible way to identify predictive variables. A [KAM interpretation](supplementary-materials/STAGE-D17-STATE-COMPARISON.md#6-which-boundary) requires a suitable dynamical sector and evidence for invariant tori and their role in transport. Neither investigation is required to begin the regional stability test. No new milestone is assigned.
 
 ### Time, scale and observation
 

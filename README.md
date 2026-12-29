@@ -384,7 +384,9 @@ Here $`v`$ and $`P`$ are the longitudinal dipole and quadrupole, $`D_1`$ is the 
 | D4 at $`x=\pi/8`$ | 0 | +0.010667 | +0.000211 |
 | D4 at $`x=3\pi/8`$ | 0 | −0.010667 | −0.000211 |
 
-The signs use one oriented spatial frame. Even the magnitude of the rate distinguishes the plane solution from FL. A phase portrait that omits spatial information can assign several velocities to the same point. A future coarse-graining must account for the stress divergence. This example establishes a limitation of the projected state. The stability question remains open.
+The signs use one oriented spatial frame. Even the magnitude of the rate distinguishes the plane solution from FL. The local variables displayed here fail to determine a unique dipole rate. The two sites belong to a spatially varying solution. D17 has applied no spatial filter.
+
+**Closure may change the phase space.** At physical resolution $`L`$, the effective state may include correlations, additional fields or information carried by past evolution. D17 gives a test for any proposed closure that aims to predict the dipole. It leaves the covariant RG programme and the stability question open. See [effective phase space and reconstruction](PROJECT-PLAN.md#effective-phase-space-and-reconstruction).
 
 [Derivation](supplementary-materials/STAGE-D17-STATE-COMPARISON.md) · [Matched histories](outputs/D17-comparison.csv) · [Four sites](outputs/D17-sites.csv) · [D3 control](outputs/D17-streaming.csv) · [Audit](AUDIT.md#d17-review)
 

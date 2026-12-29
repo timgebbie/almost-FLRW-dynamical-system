@@ -78,3 +78,46 @@ The output omits the full angular field, the full set of ordered derivatives and
 A future physical window needs the frame, transport between sites, volume element and proper length. For this plane model the longitudinal proper increment in reference units is $`e^A dx`$. Preserve the radiation energy and stress separately. In general smoothing $`rP`$ and dividing by smoothed $`r`$ differs from smoothing $`P`$. Compare the smoothed stress divergence with the divergence computed from the resolved state and test the constraint residuals. An isotropic effective source must also pass the separate FL dynamics test.
 
 No smoothing kernel, effective stress, global slicing or new source has been assumed. Grid refinement holds the physical solution fixed and checks numerical error. The physical scale comparison remains a [later milestone](../PROJECT-PLAN.md#version-roadmap).
+
+## 5. Reconstruction and closure
+
+**Scope of the obstruction.** Let $`X`$ denote admissible covariant data and $`p(X)`$ the instantaneous local variables tested at the nodes, omitting the stress gradient. For an exact deterministic evolution law on those variables, a necessary condition at the same epoch and for the same equations is
+
+```math
+p(X_1)=p(X_2)
+\quad\Longrightarrow\quad
+\frac{d}{d\tau}p(X_1)=\frac{d}{d\tau}p(X_2).
+```
+
+Derivatives are taken along the corresponding dust worldlines. D17 violates this condition for the dipole. A spatially resolved field theory can already distinguish the two neighbourhoods by differentiation. The example places no such restriction on a different choice of state.
+
+**Effective dynamics.** At a specified physical length $`L`$ let $`Y_L=\mathcal C_L[X]`$ denote the retained fields after a covariant comparison of tensors. A candidate closed description could take the form
+
+```math
+Z_L=(Y_L,G_L)\in\mathcal P_L,\qquad
+D_t^{(L)} Z_L=F_L[Z_L],\qquad \mathcal K_L[Z_L]=0 .
+```
+
+Here $`G_L`$ represents additional information such as stress correlations, $`\mathcal P_L`$ is a proposed effective phase space and $`\mathcal K_L`$ denotes the effective constraints. The equations must propagate those constraints. The state may be a field, and a finite set of instantaneous variables may fail. Eliminating unresolved variables can leave memory and dependence on unresolved initial conditions, as in [Mori–Zwanzig reduction](https://arxiv.org/abs/1611.06277). A history space or a conditional probability law may then be appropriate. A statistical closure must specify the ensemble and test its predictions as distributions.
+
+At two resolutions, compare predictions for a common physical observable, such as the resolved flux, after specifying the matching map. For D4, test the residual between averaging the physical stress divergence and taking the resolved divergence of the effective stress. State the transport prescription and retain any unresolved correlation and commutator terms. The two effective spaces need not have identical coordinates or dimension. A successful fit at one scale alone gives no RG flow.
+
+**What can observations reconstruct?** For a measured quantity $`y_L`$ along a specified worldline, one candidate is a vector of delays
+
+```math
+\big(y_L(t),y_L(t-\Delta t),\ldots,y_L(t-(m-1)\Delta t)\big).
+```
+
+[Takens’ theorem](https://doi.org/10.1007/BFb0091924) gives a delay embedding for generic pairs of smooth dynamics and observations on a compact finite-dimensional manifold under its stated hypotheses. Such an embedding represents an existing state up to a change of coordinates. Physical closure asks which degrees of freedom are sufficient at a chosen scale. The full Einstein–Liouville hierarchy has no assumed finite-dimensional embedding here.
+
+D3 provides a direct observability check. Its geometry and stress agree with FL throughout the evolution. Every delay vector formed solely from those identical histories remains identical. That is sufficient for their shared geometric history but cannot reconstruct the hidden radiation multipoles. Adding measurements sensitive to the radiation is a different experiment.
+
+Separate [noise in measured coordinates](https://arxiv.org/abs/1609.06347) from [stochastic forcing of the dynamics](https://doi.org/10.1007/s00332-003-0534-4). For a proposed reconstruction, compare instantaneous observables, physically augmented variables and delays on independent initial data. Vary the cadence, lag, history length and observational errors. Report prediction error, uncertainty calibration and constraint defects over a specified horizon. Use only information available before the forecast. The current samples have no pre-anchor history. A past-light-cone catalogue would require its own observation map before being interpreted as a worldline time series.
+
+## 6. Which boundary?
+
+The edge of the region where the almost-EGS hypotheses can be verified marks the reach of a sufficient estimate. D3 shows why that edge may be crossed without leaving FL geometry. A dynamical boundary requires evidence about trajectories on either side and the evolution of the boundary itself.
+
+For a possible [classical KAM interpretation](https://arxiv.org/abs/0908.2234), first exhibit a sufficiently regular near-integrable Hamiltonian sector, its nondegeneracy and nonresonant frequencies. Determine whether any persistent invariant tori actually separate the accessible region. Higher codimension can allow transport around a torus. A change in a projected plot alone cannot locate a last invariant torus.
+
+There is a direct check on the choice of sector. In the [conserved expanding dust model](STAGE-D-CONTRACT.md#2-exact-evolution-contract), $`\dot\rho_m=-3H\rho_m<0`$ for positive density. A trajectory retaining that density cannot recur to its initial state while it remains on this branch. A proposed recurrent sector would therefore need a justified reduction or a separate dynamics. Neither a KAM boundary nor a new effective theory has been established in D17.

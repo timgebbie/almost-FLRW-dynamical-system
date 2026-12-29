@@ -41,6 +41,8 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 After acceptance, use the [proposed v1.3.0 stability test](PROJECT-PLAN.md#next-gate) to ask what bounds the divergence of photon stress and its geometric response. Stop at the first missing estimate. Defer physical smoothing to the proposed v1.5.0 study.
 
+Keep the [effective phase space](PROJECT-PLAN.md#effective-phase-space-and-reconstruction) open. D17 tests one instantaneous projection. Record which observables a candidate state predicts and what correlations or memory are missing. Delay reconstruction under uncertainty and possible KAM barriers are conditional research questions. Neither is a conclusion of D17.
+
 No new derivative survey, angular extension or display design is an active task. For each proposed addition identify which question in the [roadmap](PROJECT-PLAN.md#version-roadmap) it answers and what observation would change the stability conclusion. Keep the rotating problem visible. Record what the [scale comparison](PROJECT-PLAN.md#connection-to-the-covariant-rg-project) would need from each trajectory. No smoothing prescription has been selected.
 
 Workshop the [single phase-space representation](PROJECT-PLAN.md#next-release-milestone) with the maintainer at the agreed milestone. Bring a propagation result or a precise obstruction and the reproducible comparisons.

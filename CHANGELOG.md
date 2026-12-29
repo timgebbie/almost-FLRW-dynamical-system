@@ -2,6 +2,7 @@
 
 ## v1.2.0 — 29 December 2026 · D17 under review
 
+- Clarify the distinction between local projection, closure in a potentially different effective phase space and delay reconstruction. Record conditions for investigating KAM barriers. No calculations change in this clarification.
 - Match the present FL, D2, D3 and D4 solutions using elapsed dust proper time. Check D5 at common samples. Demonstrate the loss of the spatial stress gradient in a local state projection.
 - Retain signed spatial data and make the sampled D4 sky available on replay for later coarse-graining. No window or effective source is selected.
 - Check that the current roadmap entry matches the active version and review status, and that proposed numbers are later three-part versions.
