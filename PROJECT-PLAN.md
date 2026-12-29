@@ -73,7 +73,7 @@ Proposed starting interval $-12\le N-N_0\le 6$; adjust if the relevant transitio
 - constraint sum, positivity/invariance and finite values;
 - maximum absolute density error against analytic reference (provisional target $10^{-7}$, reviewed alongside convergence and actual values);
 - boundary preservation, fixed-point eigenvalues and agreement with the two single-fluid GE reductions;
-- $q'=-\tfrac12\operatorname{Var}_x(n)\le0$ on the compact nonnegative sector; locate $q=0$ where a crossing occurs;
+- $q'=-\tfrac12\mathrm{Var}_x(n)\le0$ on the compact nonnegative sector; locate $q=0$ where a crossing occurs;
 - dimensional Friedmann residual and Hubble reconstruction, with scale/units stated.
 
 Use scale-aware errors where a component is tiny, and report numerical failures rather than clipping them or silently shortening intervals. Boundary points belonging to $\Lambda=0$ or other absent-species families require appropriate reconstruction; a fixed positive $\Lambda$ is not reconstructed on its zero-density face.

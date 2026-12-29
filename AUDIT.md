@@ -50,6 +50,8 @@ Compared the manifest blobs on GitHub at the release and all eight original chec
 
 Compared with the original D16 snapshot, the correction leaves all functions, numerical inputs, figure generators, figures, numerical tables, source fingerprints and manuscript files unchanged. Four of 111 reference outputs have version-only changes on line one (P1, D9, D10, D11). The three D9–D11 test scripts differ only in the report labels. All other reference outputs match. The [build](BUILD.md) regenerates the corrected set and checks it byte for byte.
 
+On the first browser pass all 146 README expressions rendered. GitHub rejected the variance macro in the P2 section of the project plan. The follow-up uses upright letters for the same variance. The equation and all calculation inputs are unchanged.
+
 This audit tests provenance, computational repeatability and the scope of the claims. It does not independently prove every equation. The rotating Weyl terms in D1 retain their original transcription qualification. General nonlinear stability remains open. The [control check](scripts/check_control.py) detects a changed objective, convention or inconsistent live status. Scientific decisions still require review.
 
 ## D16 review
