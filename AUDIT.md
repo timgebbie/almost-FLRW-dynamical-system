@@ -1,6 +1,24 @@
-# Almost-FLRW dynamical systems · v1.2.0
+# Almost-FLRW dynamical systems · v1.3.0
 
-[Latest review](#d17-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#d18-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## D18 review
+
+**v1.3.0 · 29 December 2026 · under review.** Proceeding from the accepted restricted comparison at [D17 at e1c1abda6e9115d694e4a98559b968525ee6555c](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/e1c1abda6e9115d694e4a98559b968525ee6555c). D18 implements the next compatible investigation under Sec. 2.2. The objective, priority, milestone and numbering convention are unchanged.
+
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** D18 under review. The finite-time estimate assumes smooth plane solutions and small initial data for the full brightness.
+
+**Alignment.** The maintainer confirmed the exact 1+3 starting point. The [plan](PROJECT-PLAN.md#next-gate) ties the dimension question to the sufficient regional conditions and to the later display of trajectories. The [inventory](diagnostics/D18-inventory.csv) counts 52 radiation norms and ten further entries. It imposes no dimension on the state. Reconstruction and invariant barriers remain conditional questions. No release, choice of projection or coarse-graining operation follows.
+
+**Result under review.** In [smooth plane symmetry](supplementary-materials/STAGE-D18-BOUNDS.md), the constraints remove spatial derivatives from the frame evolution. Their homogeneous propagation and transport of the full brightness yield an estimate uniform in a small family on a common regular interval. The initial norm is stronger than Paper 5. This does not prove common existence, future attraction, general rotation control or persistence from low moments alone. Retain D3 and D9 as tests of those distinctions.
+
+**Checks.** [Symbolic identities](tests/check_window.py) cover the two angular balances, two expansion equations and three residuals. The [replay](outputs/D18-replay.csv) compares two formulations at 31 times on two grids for four amplitudes. The largest field and brightness differences were below 1.08 × 10⁻¹¹ and 3.03 × 10⁻¹¹ respectively. Both calculations use spectral discretisation. Samples cannot certify continuum bounds. The isolated build regenerated 118 outputs byte for byte with 21 checks, 20 data and plotting scripts and two further audits. Local MathJax checks covered the README, plan and D18 supplement. Only the version heading changes among previous outputs.
+
+**Decision.** Review the independent data, derivative count and uniformity before the joint workshop. Keep the proposed two-resolution comparison separate.
 
 ## D17 review
 
@@ -292,7 +310,8 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
-| Common local state | Restricted comparison under review | [D17](#d17-review) identifies the missing stress gradient. Closure remains open. |
+| Regional persistence | Conditional plane estimate under review | [D18](#d18-review) requires stronger data and common smooth existence. |
+| Common local state | Accepted restricted comparison | [D17](#d17-review) identifies the missing stress gradient. Closure remains open. |
 | Higher angular ranks | Accepted cubic estimate | [D16](supplementary-materials/STAGE-D16-LOG-RANKS.md) and [checks](diagnostics/D16-checks.txt) |
 | Log brightness and shear | Accepted projection comparison | [D15](supplementary-materials/STAGE-D15-LOG-BRIGHTNESS.md) and [checks](diagnostics/D15-checks.txt) |
 | Integrated residual and shear | Accepted conditional estimate | [D14](supplementary-materials/STAGE-D14-RESIDUAL.md) and [checks](diagnostics/D14-checks.txt) |
@@ -310,7 +329,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.3.0](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

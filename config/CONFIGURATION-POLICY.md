@@ -1,4 +1,4 @@
-# Configuration policy — v1.2.0
+# Configuration policy — v1.3.0
 
 The [project policy](../VERSION_POLICY.md#2-version-conventions) governs the three-part version. The [control check](../scripts/check_control.py) runs before reproduction and checks current metadata, the objective, priority and review state. Preserve the original label and commit when reconciling history. Document a maintainer-approved change of convention or scientific objective before updating a protected reference. A successful check cannot authorise that change.
 
@@ -54,5 +54,7 @@ D14 uses [d14.json](d14.json) for sky resolutions, derivative steps, inlet dista
 D15 uses [d15.json](d15.json) for the two sky resolutions, amplitude grids, brightness floors, random local data, tolerances and minimum singular value. Keep the exact cubic amplitude seven in the grid. The [test](../tests/check_log_brightness.py) requires rejection at that singular point and compares the two inversions on common regular data. The logarithmic calculation requires strictly positive brightness. Do not insert a numerical floor into the sky.
 
 D16 uses [d16.json](d16.json) for the signed amplitude grid, two angular grids, rotated trials, seed and numerical margins. Preserve the controls at −10.5, 0 and 7. The [test](../tests/check_log_ranks.py) uses angular RMS for every rank. It checks the analytic minima independently of the amplitude grid.
+
+D18 fixes the DOP853 relative tolerance in [d18.json](d18.json) and uses one tenth of it as absolute tolerance. Inherit the D17 present anchor and spatial tolerance and the D4 time grid, mode, base and reference grids. Replay zero, nominal, half and reversed amplitudes. The [check](../tests/check_window.py) uses the ordered D6 words. These tolerances test numerical agreement only.
 
 D17 uses [d17.json](d17.json) for the common present anchor, D2 shear control, clock interpolation grids, D3 mode and tolerances. Inherit the P1 flat sources, D2 reference solver and D4 mode, amplitude, proper duration and grids. The [test](../tests/check_state_comparison.py) reads the D2, D4 and D5 histories. Keep spatial node signs, the independent FL control and the early-epoch exclusion explicit. Changes of spatial resolution here test numerical accuracy only.

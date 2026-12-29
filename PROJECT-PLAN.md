@@ -1,6 +1,6 @@
 # Project plan — Almost-FLRW dynamical systems
 
-**Version:** v1.2.0 · 29 December 2026 · D17 under review
+**Version:** v1.3.0 · 29 December 2026 · D18 under review
 
 ## Scientific objective
 
@@ -16,9 +16,9 @@ RW denotes geometrical symmetry; FL adds the field equations and dynamics. The a
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D17 under review. The comparison retains spatial data for later coarse-graining.
+**Review** D18 under review. The finite-time estimate assumes smooth plane solutions and small initial data for the full brightness.
 
-The [v1.0.0 release](RELEASE-NOTES.md) established the exact FL reference and restricted examples through D8. The accepted work through [v1.1.7](AUDIT.md#d16-review) identifies obstructions and conditional estimates. [D17](supplementary-materials/STAGE-D17-STATE-COMPARISON.md) matches restricted trajectories at the present anchor and identifies spatial information lost in a local projection. A family-uniform stability estimate and the common phase portrait remain open.
+The [v1.0.0 release](RELEASE-NOTES.md) established the exact FL reference and restricted examples through D8. The accepted work through [v1.1.7](AUDIT.md#d16-review) identifies obstructions and conditional estimates. [D17](supplementary-materials/STAGE-D17-STATE-COMPARISON.md) matches restricted trajectories at the present anchor and identifies spatial information lost in a local projection. [D18](supplementary-materials/STAGE-D18-BOUNDS.md) gives a conditional finite-time estimate in the irrotational plane sector. Rotation, general data and the common phase portrait remain open.
 
 [Next gate](#next-gate) · [Version roadmap](#version-roadmap) · [Evidence by stage](#programme)
 
@@ -28,7 +28,7 @@ The [v1.0.0 release](RELEASE-NOTES.md) established the exact FL reference and re
 |---|---|---|
 | How does the universe evolve within FL? | An invariant state space with equilibria, invariant faces, directed trajectories, a Planck-normalised orbit, signed curvature and local deceleration. | [F1](figures/FLRW-baseline-panel.png)–[F3](figures/FLRW-near-flat-panel.png) establish the reference on their stated domains. The spectrum within FL says nothing by itself about transverse stability. |
 | What can move away from FL? | A constrained 1+3 state, exact evolution and a class of admissible data. Show how the FL subset is recovered. Identify independent degrees of freedom, constrained quantities and observables. | [D1](supplementary-materials/STAGE-D-CONTRACT.md) specifies the state. D2 and D4 give restricted nonlinear trajectories. D6–D8 supply partial rotating evidence. Their union is not a closed system. |
-| What keeps a solution close, or allows departure? | For a stated class and interval, bound transverse geometric quantities from independent data or demonstrate exactly where the argument fails. Test the radiation hypotheses and the geometry separately. | [D3](supplementary-materials/STAGE-D3-REGIONAL.md) gives an exact obstruction to propagation from initial low moments alone. D9–D16 inform the assumptions. A general nonlinear stability result remains open. |
+| What keeps a solution close, or allows departure? | For a stated class and interval, bound transverse geometric quantities from independent data or demonstrate exactly where the argument fails. Test the radiation hypotheses and the geometry separately. | [D3](supplementary-materials/STAGE-D3-REGIONAL.md) gives an exact obstruction to propagation from initial low moments alone. D9–D16 inform the assumptions. [D18](supplementary-materials/STAGE-D18-BOUNDS.md) uses stronger initial data. A general nonlinear stability result remains open. |
 | How is the argument seen in phase space? | **One reproducible representation** connecting the FL reference, transverse trajectories, domain of control and failures. Every curve must identify its equations, initial data, constraints and limitations. | F1–F18 are inputs. Workshop the common representation at the [milestone](#next-release-milestone). Its projection is undecided. |
 | What remains after coarse-graining? | A matched description at more than one physical resolution. Test separately whether RW geometry emerges and whether the surviving sources give the specified FL dynamics. | The [scale-dependent formulation](#connection-to-the-covariant-rg-project) is proposed. No scale flow or infrared attraction has been established. |
 
@@ -38,23 +38,25 @@ For each result supply the mathematical argument in the [supplement](supplementa
 
 ### Version roadmap
 
-This is the single forward plan under [Secs. 2 and 13 of the version policy](VERSION_POLICY.md#13-current-and-future-situation). **v1.2.0 is under review. The last accepted scientific checkpoint is v1.1.7.** The later numbers indicate a possible sequence of compatible contributions. No future version, tag or candidate is authorised by this table.
+This is the single forward plan under [Secs. 2 and 13 of the version policy](VERSION_POLICY.md#13-current-and-future-situation). **v1.3.0 is under review. The last accepted scientific checkpoint is v1.2.0.** The later numbers indicate a possible sequence of compatible contributions. No future version, tag or candidate is authorised by this table.
 
 | Version | Decision | Evidence required before advancing |
 |---|---|---|
 | v1.1.7 · accepted | Retain the FL reference, restricted trajectories and local estimates. | Use the [accepted evidence](AUDIT.md#claim-status) with its original limits. |
-| v1.2.0 · under review | Can the existing solutions be compared in a common constrained state space? | Reconstruct the FL limit and at least one nonzero transverse family. Compare with the exact D3 control. Identify any missing variables or inequivalent clocks. Report the first obstruction if matching fails. |
-| v1.3.0 · proposed | Which transverse departures stay controlled in the matched class? | Supply an estimate uniform across the family on a common regular interval or a precise obstruction. Compare geometry with radiation regularity. Identify what changes when rotation is admitted. |
+| v1.2.0 · accepted | Can the existing solutions be compared in a common constrained state space? | Reconstruct the FL limit and at least one nonzero transverse family. Compare with the exact D3 control. Identify any missing variables or inequivalent clocks. Report the first obstruction if matching fails. |
+| v1.3.0 · under review | Which transverse departures stay controlled in the matched class? | Supply an estimate uniform across the family on a common regular interval or a precise obstruction. Compare geometry with radiation regularity. Identify what changes when rotation is admitted. |
 | v1.4.0 · proposed | Can the complete argument for that class be read in one phase-space representation? | Workshop the design together. Reproduce it from checked trajectories. Disclose projection losses, missing sectors and any unproved boundary. Review the scientific result separately from release readiness. |
 | v1.5.0 · proposed | Can the same class provide a controlled test for the covariant RG work? | Compare the same solution at two physical resolutions. Specify the effective state at each, its constraints, missing correlations or memory, and the map between them. Test RW geometry and FL dynamics separately. |
 
-Use the next patch on the active line for corrections, for example v1.2.1 after v1.2.0. An unforeseen compatible investigation can take the next minor number if it resolves a named obstruction. Record the reason, test and affected proposals in [AUDIT](AUDIT.md), then move only unopened proposals. A major scientific milestone does not by itself warrant v2.0.0. A different accepted baseline requires a separate decision. The RG project has its own version sequence.
+Use the next patch on the active line for corrections, for example v1.3.1 after v1.3.0. An unforeseen compatible investigation can take the next minor number if it resolves a named obstruction. Record the reason, test and affected proposals in [AUDIT](AUDIT.md), then move only unopened proposals. A major scientific milestone does not by itself warrant v2.0.0. A different accepted baseline requires a separate decision. The RG project has its own version sequence.
 
 ## Next gate
 
-**Review the [D17 comparison](supplementary-materials/STAGE-D17-STATE-COMPARISON.md).** Check the common duration, the FL limit and the two pairs of matched sites against the criteria below. Coarse-graining compatibility requires replayable spatial profiles, the full angular input, physical stretches and signed stress gradients. The [replay](functions/state_comparison.py) provides these for D4. The four exported worldlines alone are insufficient.
+**Review [D18](supplementary-materials/STAGE-D18-BOUNDS.md) against the [stability test](#stability-test).** Check that the constrained equations propagate their residuals, that the third derivative estimate closes uniformly on the stated interval and that the geometric conclusions follow. The additional initial control of the entire brightness is essential to this argument. Keep the counterexamples D3 and D9 alongside it. Stop if a derivative, inverse margin or common regularity assumption is missing.
 
-After acceptance, the proposed v1.3.0 question is whether independent data control the radiation stress divergence and the resulting geometry throughout a regular interval in the matched class. Start with the exact momentum and shear equations. Identify the first uncontrolled spatial or angular term, check against D3 and D4, and report any extra assumption explicitly. Preserve the distinction between failure of a radiation estimate and growth in the geometry. Keep v1.5.0 as the proposed first comparison at different physical resolutions.
+**How many dimensions?** Identify the signed data required to evolve a solution, the [regional diagnostics](diagnostics/D18-inventory.csv) used to test its almost-EGS bounds and the coordinates used to display it. Each bound needs a domain, normalisation, margin and source of evidence. Track what is measured, proved, imposed by symmetry or unavailable. The number of diagnostics gives no minimal dimension for a predictive model.
+
+On acceptance, take the restricted result and its limitations to the [joint workshop](#next-release-milestone). Retain the [D17 spatial profiles](functions/state_comparison.py) for the subsequent scale comparison. No projection, smoothing operation or finite closure is adopted here.
 
 ### D17 comparison criteria
 
@@ -98,7 +100,7 @@ Preserve the [accepted evidence](AUDIT.md) and use [NEXT.md](NEXT.md) for the li
 | Physical resolution | Proper time along the specified congruence | Do departures from FL remain small, grow or decay? |
 | Underlying solution and matched physical events | Proper coarse-graining length | Which resolved departures and unresolved correlations persist as the resolution changes? |
 
-**Shared output.** Record the fields, signed components, normalisations, frame, domain and constraint residuals with each time trajectory. The RG investigation must specify tensor transport, the averaging domain and effective sources. Compare evolution followed by coarse-graining with coarse-graining followed by effective evolution. Retain any difference, including its contribution to the constraints. Grid refinement tests numerical accuracy. Varying a wavelength changes the data. Neither operation supplies that comparison.
+**Shared output.** Record the fields, signed components, normalisations, frame, domain and constraint residuals with each time trajectory. The RG investigation must specify tensor transport, the averaging domain and effective sources. Reassess the almost-EGS hypotheses at each resolution. If induced sources change the equations, derive their contributions to the estimates before using a geometric bound. Compare evolution followed by coarse-graining with coarse-graining followed by effective evolution. Retain any difference, including its contribution to the constraints. Grid refinement tests numerical accuracy. Varying a wavelength changes the data. Neither operation supplies that comparison.
 
 **Three controls.** Preserve exact FL. Test whether a smoothing prescription that preserves parallel homogeneous fields retains homogeneous Bianchi I shear. Use the D3 sky to check for information hidden by the stress tensor. A small resolved shear can coexist with a finite shear variance in the expansion equation. Track both before inferring an effective dynamics.
 
@@ -110,11 +112,11 @@ Preserve the [accepted evidence](AUDIT.md) and use [NEXT.md](NEXT.md) for the li
 
 | Stage | Test | Decision |
 |---|---|---|
-| D17 and proposed v1.3.0 | Use the opposite dipole rates and the D3 geometric degeneracy to identify lost information. | Separate a missing state variable from a failure of a regional bound or a geometric instability. |
+| D17 and D18 | Use the opposite dipole rates and the D3 geometric degeneracy to identify lost information. | Separate a missing state variable from a failure of a regional bound or a geometric instability. |
 | Proposed v1.4.0 workshop | Identify each projected trajectory, hidden degrees of freedom and the type of boundary supported by the evidence. | Distinguish the edge of a sufficient almost-EGS estimate from a dynamical separatrix or an invariant transport barrier. |
 | Proposed v1.5.0 scale comparison | At matched events compare resolved evolution with the effective prediction, including the effects of noncommutation. | Report residuals, constraints and uncertainty at each scale. Allow different effective variables and specify how shared observables are matched. |
 
-[Delay reconstruction under uncertainty](supplementary-materials/STAGE-D17-STATE-COMPARISON.md#5-reconstruction-and-closure) is a possible way to identify predictive variables. A [KAM interpretation](supplementary-materials/STAGE-D17-STATE-COMPARISON.md#6-which-boundary) requires a suitable dynamical sector and evidence for invariant tori and their role in transport. Neither investigation is required to begin the regional stability test. No new milestone is assigned.
+[Delay reconstruction under uncertainty](supplementary-materials/STAGE-D17-STATE-COMPARISON.md#5-reconstruction-and-closure) is a possible way to identify predictive variables. A [KAM interpretation](supplementary-materials/STAGE-D17-STATE-COMPARISON.md#6-which-boundary) requires a suitable dynamical sector and evidence for invariant tori and their role in transport. Both are deferred. No new milestone is assigned.
 
 ### Time, scale and observation
 
@@ -160,7 +162,7 @@ Stages E and F may inform one another, but the closure and physical source ident
 
 ## Programme
 
-Record through the v1.2.0 review. The [roadmap](#version-roadmap) governs proposed work. Earlier experiment specifications below are retained for reproducibility.
+Record through the v1.3.0 review. The [roadmap](#version-roadmap) governs proposed work. Earlier experiment specifications below are retained for reproducibility.
 
 | Stage | Scope | Evidence at the checkpoint |
 |---|---|---|
@@ -187,7 +189,8 @@ Record through the v1.2.0 review. The [roadmap](#version-roadmap) governs propos
 | D14 | Integrated directional residual | v1.1.5 accepted, F16 |
 | D15 | Logarithmic and brightness moments | v1.1.6 accepted, F17 |
 | D16 | Higher angular projections | v1.1.7 accepted, F18 |
-| D17 | Matched states and projection limits | v1.2.0 under review, [histories](outputs/D17-comparison.csv) |
+| D17 | Matched states and projection limits | v1.2.0 accepted, [histories](outputs/D17-comparison.csv) |
+| D18 | Regional propagation in smooth plane symmetry | v1.3.0 under review, [estimate](supplementary-materials/STAGE-D18-BOUNDS.md) |
 
 ## P2 — numerical cross-check and diagnostic histories (accepted)
 

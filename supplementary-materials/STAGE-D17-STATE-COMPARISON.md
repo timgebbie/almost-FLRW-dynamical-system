@@ -1,6 +1,6 @@
 # D17 — Which states have the same local data?
 
-**v1.2.0 · 29 December 2026 · under review**
+**v1.2.0 · 29 December 2026 · accepted checkpoint**
 
 The [D1 state](STAGE-D-CONTRACT.md) includes a radiation field and the spatial information needed by the constraints. A short list of local observables can label trajectories from different solutions. Can that list also determine their velocities? Two tests below distinguish instantaneous non-uniqueness from later separation.
 

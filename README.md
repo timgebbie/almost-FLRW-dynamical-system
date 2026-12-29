@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v1.2.0 · 29 December 2026 · under review**
+**Tim Gebbie · University of Cape Town · v1.3.0 · 29 December 2026 · under review**
 
 **Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
 
@@ -20,14 +20,15 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 **Central question.** For which constraint-compatible data does an almost-FLRW universe remain close to the geometric FL subset as it expands? The [Planck-normalised orbit](#f1--flrw-from-first-principles) is a reference within that subset. The transverse problem concerns shear, rotation, both Weyl tensors, matter gradients and radiation. A trajectory may move away from the reference orbit while remaining exactly FL.
 
-[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the software release through D8. Development is accepted through [D16 at 016c49d1995c288882a7529c5c2e6e48d594b067](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/016c49d1995c288882a7529c5c2e6e48d594b067). **D17 is under review.** The [reference build](BUILD.md#reference-build) reproduces 115 files.
+[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the software release through D8. Development is accepted through [D17 at e1c1abda6e9115d694e4a98559b968525ee6555c](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/e1c1abda6e9115d694e4a98559b968525ee6555c). **D18 is under review.** The [reference build](BUILD.md#reference-build) reproduces 118 files.
 
-**What is established?** The exact FL flow and restricted transverse trajectories are available. [D3](supplementary-materials/STAGE-D3-REGIONAL.md) shows why loss of a sufficient radiation bound alone cannot diagnose geometric instability. [D16](AUDIT.md#d16-review) recovers local shear information on a particular sky. Regional stability for the coupled problem remains open.
+**What is established?** The exact FL flow and restricted transverse trajectories are available. [D3](supplementary-materials/STAGE-D3-REGIONAL.md) shows why loss of a sufficient radiation bound alone cannot diagnose geometric instability. [D16](AUDIT.md#d16-review) recovers local shear information on a particular sky. [D18](#d18--which-bounds-persist) gives a finite-time estimate for smooth plane solutions. General regional stability remains open.
 
 [Scientific deliverables](PROJECT-PLAN.md#scientific-deliverables) · [Version roadmap](PROJECT-PLAN.md#version-roadmap) · [Future situation](#future-situation) · [Claim status](AUDIT.md#claim-status)
 
 | Calculation | Result | Evidence |
 |---|---|---|
+| Almost-EGS bounds | Sufficient initial regularity controls the radiation and geometry in a restricted class. | [D18](#d18--which-bounds-persist) · [Checks](diagnostics/D18-checks.txt) |
 | Matched states | An initially isotropic local sky can develop a dipole through the spatial stress gradient. | [D17](#d17--which-local-states-evolve-differently) · [Checks](diagnostics/D17-checks.txt) |
 | FL density flow | Fifteen histories, four solver settings and both directions give 120 comparisons over $`-12\le N\le 6`$. The signed near-flat study adds 72 cases. | [P2](diagnostics/P2-checks.txt) · [Curvature](diagnostics/near-flat-checks.txt) |
 | Shear and radiation | Two formulations of the axisymmetric Bianchi I model agree. A plane-symmetric calculation follows the response to photon stress. | [D2](diagnostics/D2-checks.txt) · [D4](diagnostics/D4-checks.txt) |
@@ -42,7 +43,7 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 | Received brightness | A fourth harmonic can make the logarithmic quadrupole insensitive to shear in two directions. | [D15](diagnostics/D15-checks.txt) · [Fig. 17](#f17--what-can-the-logarithmic-quadrupole-miss) |
 | Higher angular ranks | Ranks two and four recover all shear components on the cubic family. | [D16](diagnostics/D16-checks.txt) · [Fig. 18](#f18--where-do-the-missing-shear-components-go) |
 
-The [supplement](supplementary-materials/README.md) has its own edition, v0.22.0 for D17. The [historical APS draft](preprint/README.md) covers Fig. 1. Its account of outstanding verification predates P2.
+The [supplement](supplementary-materials/README.md) has its own edition, v0.23.0 for D18. The [historical APS draft](preprint/README.md) covers Fig. 1. Its account of outstanding verification predates P2.
 
 ## Physical frame and almost-EGS smallness
 
@@ -390,15 +391,29 @@ The signs use one oriented spatial frame. Even the magnitude of the rate disting
 
 [Derivation](supplementary-materials/STAGE-D17-STATE-COMPARISON.md) · [Matched histories](outputs/D17-comparison.csv) · [Four sites](outputs/D17-sites.csv) · [D3 control](outputs/D17-streaming.csv) · [Audit](AUDIT.md#d17-review)
 
+## D18 — Which bounds persist?
+
+The almost-EGS inequalities define a region of sufficient control. To decide whether a solution stays there, we need both the evolving fields and the margins in those inequalities. The [inventory](diagnostics/D18-inventory.csv) counts 45 small radiation norms, seven bounded ones and ten further diagnostics including the rotating comparison. Even a complete list of their values would lose signs, directions and spatial information. The exact state is a constrained set of fields. A finite dimension for a closed effective description remains to be determined.
+
+For smooth, constrained, irrotational plane solutions near the expanding flat FL reference, let $`E`$ measure departures of the frame variables, dust and full brightness through three derivatives in the fixed D4 labels and photon direction. On a common regular interval the [estimate](supplementary-materials/STAGE-D18-BOUNDS.md) is
+
+```math
+E(\tau)\le E(0)\exp(C_T\tau),\qquad 0\le\tau\le T .
+```
+
+Sufficiently small initial data in this stronger norm preserve the regional bounds over that interval. The constant is uniform in the family. No decay or numerical threshold follows. [D3](supplementary-materials/STAGE-D3-REGIONAL.md) shows why a test using only the initial low moments can fail even with exact FL geometry. Rotation remains open.
+
+[Constraint identities](tests/check_window.py) · [Two numerical formulations](outputs/D18-replay.csv) · [Audit](AUDIT.md#d18-review)
+
 ## Future situation
 
 **Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D17 under review. The comparison retains spatial data for later coarse-graining.
+**Review** D18 under review. The finite-time estimate assumes smooth plane solutions and small initial data for the full brightness.
 
-The [next gate](PROJECT-PLAN.md#next-gate) is to review the matched comparison, then determine whether independent initial data control regional radiation and geometric departures on a common interval. Keep the opposing D3 and D4 examples in view. The [phase-space workshop](PROJECT-PLAN.md#next-release-milestone) follows a substantive propagation result or a precise obstruction.
+The [next gate](PROJECT-PLAN.md#next-gate) is to review the D18 argument and its assumptions. The [phase-space workshop](PROJECT-PLAN.md#next-release-milestone) follows acceptance.
 
 The [version roadmap](PROJECT-PLAN.md#version-roadmap) allows additional patches and compatible studies. The numbers are provisional. No candidate or release is scheduled.
 
@@ -445,7 +460,7 @@ The FL equilibrium spectra describe the invariant subset. The rotating calculati
 
 ## Reproduce
 
-From the repository root, use Python 3.12.16 in a fresh virtual environment. The complete run checks the snapshot and compares 115 regenerated files byte for byte. See [BUILD](BUILD.md) for the reference environment and the separate manuscript build.
+From the repository root, use Python 3.12.16 in a fresh virtual environment. The complete run checks the snapshot and compares 118 regenerated files byte for byte. See [BUILD](BUILD.md) for the reference environment and the separate manuscript build.
 
 ```sh
 python -m pip install -r requirements-lock.txt
@@ -477,6 +492,7 @@ Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
     python tests/check_log_brightness.py
     python tests/check_log_ranks.py
     python tests/check_state_comparison.py
+    python tests/check_window.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -502,7 +518,7 @@ Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
 
 ## Verification status
 
-The [D17 review](AUDIT.md#d17-review) records the clock, constraints and projection tests. The [D16 review](AUDIT.md#d16-review) records the joint estimates, rotation test and limits of the cubic example. The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, the prior accuracy failure and the scope of the checks. The [current and future work](VERSION_POLICY.md#13-current-and-future-situation) follows the same scientific boundary as the [handoff](NEXT.md).
+The [D18 review](AUDIT.md#d18-review) records the conditional estimate and replay. The [D17 review](AUDIT.md#d17-review) records the clock, constraints and projection tests. The [D16 review](AUDIT.md#d16-review) records the joint estimates, rotation test and limits of the cubic example. The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, the prior accuracy failure and the scope of the checks. The [current and future work](VERSION_POLICY.md#13-current-and-future-situation) follows the same scientific boundary as the [handoff](NEXT.md).
 
 ## Version-control policy
 
@@ -535,7 +551,8 @@ The [D17 review](AUDIT.md#d17-review) records the clock, constraints and project
 | v1.1.5 | D14 integrated residual and F16 | Accepted on main |
 | v1.1.6 | D15 received brightness and F17 | Accepted on main |
 | v1.1.7 | D16 higher angular ranks and F18 | Accepted on main, untagged |
-| v1.2.0 | D17 matched states and projection limits | Under review on main, untagged |
+| v1.2.0 | D17 matched states and projection limits | Accepted on main, untagged |
+| v1.3.0 | D18 conditional regional bounds in plane symmetry | Under review on main, untagged |
 
 ## Citation and licence
 

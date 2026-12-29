@@ -2,9 +2,9 @@
 
 ## Current situation
 
-**v1.2.0 · D17 under review.** The last accepted scientific checkpoint is [D16 at 016c49d1995c288882a7529c5c2e6e48d594b067](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/016c49d1995c288882a7529c5c2e6e48d594b067).
+**v1.3.0 · D18 under review.** The last accepted scientific checkpoint is [D17 at e1c1abda6e9115d694e4a98559b968525ee6555c](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/e1c1abda6e9115d694e4a98559b968525ee6555c).
 
-The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [triage](AUDIT.md#project-plan-triage), [scientific deliverables](PROJECT-PLAN.md#scientific-deliverables), [version roadmap](PROJECT-PLAN.md#version-roadmap) and [policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 115 outputs on main and 65 at the tag. Keep the private research archive separate.
+The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [triage](AUDIT.md#project-plan-triage), [scientific deliverables](PROJECT-PLAN.md#scientific-deliverables), [version roadmap](PROJECT-PLAN.md#version-roadmap) and [policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 118 outputs on main and 65 at the tag. Keep the private research archive separate.
 
 ### Resume from a fresh checkout
 
@@ -35,17 +35,15 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D17 under review. The comparison retains spatial data for later coarse-graining.
+**Review** D18 under review. The finite-time estimate assumes smooth plane solutions and small initial data for the full brightness.
 
-**Review [D17](AUDIT.md#d17-review) against the [aligned plan at a9d7f0cf0602aab01af41709fe652d1f02b23b08](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a9d7f0cf0602aab01af41709fe652d1f02b23b08).** Read the [matched cases](supplementary-materials/STAGE-D17-STATE-COMPARISON.md), [site table](outputs/D17-sites.csv) and [checks](diagnostics/D17-checks.txt). The same local sky and geometry can have different dipole velocities. Recover the signed stress gradient and the full D4 spatial fields from the [replay](functions/state_comparison.py). Treat D3 as a separate exact FL geometry control.
+**Review [D18](AUDIT.md#d18-review).** Read the [estimate](supplementary-materials/STAGE-D18-BOUNDS.md), [inventory](diagnostics/D18-inventory.csv) and [replay](outputs/D18-replay.csv). Check the independent initial hypothesis, constraint propagation, uniform constants, ordered derivatives and geometric conclusions. Screen against D3 and D9. Stop if the claim needs a new derivative or relies on an unproved existence interval.
 
-After acceptance, use the [proposed v1.3.0 stability test](PROJECT-PLAN.md#next-gate) to ask what bounds the divergence of photon stress and its geometric response. Stop at the first missing estimate. Defer physical smoothing to the proposed v1.5.0 study.
+Upon acceptance, workshop the proposed v1.4.0 representation with the maintainer. Bring signed trajectories, the domain and margins of sufficient control, and the exact FL example with lost radiation regularity. Distinguish the 62 recorded quantities from the unknown number of independent predictive variables. Leave the choice of projection open. The first physical scale comparison remains proposed for v1.5.0.
 
 Keep the [effective phase space](PROJECT-PLAN.md#effective-phase-space-and-reconstruction) open. D17 tests one instantaneous projection. Record which observables a candidate state predicts and what correlations or memory are missing. Delay reconstruction under uncertainty and possible KAM barriers are conditional research questions. Neither is a conclusion of D17.
 
 No new derivative survey, angular extension or display design is an active task. For each proposed addition identify which question in the [roadmap](PROJECT-PLAN.md#version-roadmap) it answers and what observation would change the stability conclusion. Keep the rotating problem visible. Record what the [scale comparison](PROJECT-PLAN.md#connection-to-the-covariant-rg-project) would need from each trajectory. No smoothing prescription has been selected.
-
-Workshop the [single phase-space representation](PROJECT-PLAN.md#next-release-milestone) with the maintainer at the agreed milestone. Bring a propagation result or a precise obstruction and the reproducible comparisons.
 
 Use `vX.Y.Z` for ordinary checkpoints. Keep status separate. Reserve `-rc.N` for the [final pre-release review](VERSION_POLICY.md#24-release-candidates). Record any change of scope or convention separately with the maintainer decision. No release is scheduled.
 

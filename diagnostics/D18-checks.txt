@@ -1,0 +1,8 @@
+D18 constrained plane evolution
+45 small and 7 bounded radiation norms, 1464 component slots before dependencies
+10 additional diagnostics including the conditional rotating comparison
+Angular moments, two rate substitutions and three constraint identities exact
+8 comparisons on 31 proper times, all sites and angular nodes
+Nine fields, brightness, four residuals and sign translation checked below 1e-08
+Sampled positivity and nonzero dipole controls passed
+No numerical certification of regional suprema or of an amplitude threshold

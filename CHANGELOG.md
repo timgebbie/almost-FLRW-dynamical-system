@@ -1,6 +1,12 @@
 # Change log
 
-## v1.2.0 — 29 December 2026 · D17 under review
+## v1.3.0 — 29 December 2026 · D18 under review
+
+- Derive a finite-time estimate near flat FL for smooth irrotational plane solutions with stronger initial regularity. Preserve the D3 obstruction and the rotating question.
+- Record the regional almost-EGS diagnostics separately from dynamical dimension. Check the ordered derivatives against D6.
+- Verify the constraint identities and replay D4 with a second formulation. Add two diagnostics, one table and supplementary edition v0.23.0. Only the P1 version heading changes in earlier outputs.
+
+## v1.2.0 — 29 December 2026 · D17 accepted
 
 - Clarify the distinction between local projection, closure in a potentially different effective phase space and delay reconstruction. Record conditions for investigating KAM barriers. No calculations change in this clarification.
 - Match the present FL, D2, D3 and D4 solutions using elapsed dust proper time. Check D5 at common samples. Demonstrate the loss of the spatial stress gradient in a local state projection.

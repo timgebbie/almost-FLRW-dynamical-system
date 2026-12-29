@@ -1,0 +1,63 @@
+quantity,outer_to_inner,radiation_slots,statistic,condition
+v,value,3,sup norm,O(eps)
+v,D,9,sup norm,O(eps)
+v,T,3,sup norm,O(eps)
+v,DD,27,sup norm,O(eps)
+v,DT,9,sup norm,O(eps)
+v,TD,9,sup norm,O(eps)
+v,TT,3,sup norm,O(eps)
+v,DDD,81,sup norm,O(eps)
+v,DDT,27,sup norm,O(eps)
+v,DTD,27,sup norm,O(eps)
+v,DTT,9,sup norm,O(eps)
+v,TDD,27,sup norm,O(eps)
+v,TDT,9,sup norm,O(eps)
+v,TTD,9,sup norm,O(eps)
+v,TTT,3,sup norm,O(eps)
+P,value,5,sup norm,O(eps)
+P,D,15,sup norm,O(eps)
+P,T,5,sup norm,O(eps)
+P,DD,45,sup norm,O(eps)
+P,DT,15,sup norm,O(eps)
+P,TD,15,sup norm,O(eps)
+P,TT,5,sup norm,O(eps)
+P,DDD,135,sup norm,O(eps)
+P,DDT,45,sup norm,O(eps)
+P,DTD,45,sup norm,O(eps)
+P,DTT,15,sup norm,O(eps)
+P,TDD,45,sup norm,O(eps)
+P,TDT,15,sup norm,O(eps)
+P,TTD,15,sup norm,O(eps)
+P,TTT,5,sup norm,O(eps)
+R,value,7,sup norm,O(eps)
+R,D,21,sup norm,O(eps)
+R,T,7,sup norm,O(eps)
+R,DD,63,sup norm,O(eps)
+R,DT,21,sup norm,O(eps)
+R,TD,21,sup norm,O(eps)
+R,TT,7,sup norm,O(eps)
+R,DDD,189,sup norm,O(eps)
+R,DDT,63,sup norm,O(eps)
+R,DTD,63,sup norm,O(eps)
+R,DTT,21,sup norm,O(eps)
+R,TDD,63,sup norm,O(eps)
+R,TDT,21,sup norm,O(eps)
+R,TTD,21,sup norm,O(eps)
+R,TTT,7,sup norm,O(eps)
+U,value,9,sup norm,bounded
+U,D,27,sup norm,bounded
+U,T,9,sup norm,bounded
+U,DD,81,sup norm,bounded
+U,DT,27,sup norm,bounded
+U,TD,27,sup norm,bounded
+U,TT,9,sup norm,bounded
+H/H*,,,inf,>=1
+H/H*,,,sup,bounded
+kappa mu/H*^2,,,sup,bounded
+d/H*,,,inf,positive margin
+d/H*,,,sup norm D,bounded
+omega/H*,,,sup norm DD,bounded
+m,,,inf,positive margin
+c0,,,inf,positive margin
+delta,,,inf,positive margin
+rho(A_s),,,regional,below 1 with gap if rotating

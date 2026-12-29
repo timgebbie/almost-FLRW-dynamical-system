@@ -17,7 +17,7 @@ sha256sum -c FILE-MANIFEST-SHA256.txt
 
 The [control check](scripts/check_control.py) uses the standard library. It also runs inside the verifier. It checks the version, current documents, scientific objective, current roadmap entry, forward numbering and declared priority before running any calculations. Use `python scripts/check_control.py --self-test` to exercise rejection cases. The check covers recorded decisions and textual consistency. A reviewer must assess scientific relevance. For an explicitly authorised final candidate only, record a standalone line of the form `Final candidate for tag vX.Y.Z` in NEXT.md with the actual intended tag and record the decision in the audit. Remove the line when the candidate phase ends.
 
-The verifier checks file digests and package versions before copying code and inputs into temporary storage. It runs twenty check scripts, twenty data and plotting scripts, the historical accuracy pilot and the separate tilted embedding audit. Assertions must be enabled. It sets one OpenBLAS thread and uses a fresh Matplotlib cache. The final line should read `115 outputs matched byte for byte`. These comprise 42 figure files, 39 diagnostic files and thirty-four output tables.
+The verifier checks file digests and package versions before copying code and inputs into temporary storage. It runs twenty-one check scripts, twenty data and plotting scripts, the historical accuracy pilot and the separate tilted embedding audit. Assertions must be enabled. It sets one OpenBLAS thread and uses a fresh Matplotlib cache. The final line should read `118 outputs matched byte for byte`. These comprise 42 figure files, 41 diagnostic files and thirty-five output tables.
 
 No source-paper PDFs are needed. Internet access is needed only to obtain the software and its dependencies. A different Python patch level changes the P1 report. System fonts and numerical libraries can also affect file identity. Inspect any differences before interpreting them scientifically. The manifest verifies the supplied snapshot. It does not authenticate the origin of a download.
 
@@ -45,6 +45,7 @@ These commands regenerate files in place. Use a disposable copy and set `OPENBLA
     python tests/check_log_brightness.py
     python tests/check_log_ranks.py
     python tests/check_state_comparison.py
+    python tests/check_window.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -72,6 +73,7 @@ D7 uses the D6 source histories generated in memory. The additional command `pyt
 
 Expected outputs:
 
+- diagnostics/D18-{inventory.csv,checks.txt} and outputs/D18-replay.csv. Run tests/check_window.py after tests/check_vector.py for the D6 words. Compare all sampled fields and brightness on both D4 grids.
 - diagnostics/D17-checks.txt and outputs/D17-{comparison,sites,streaming}.csv. Run after the D2–D5 checks. The ten histories on the common proper-time grid are projections of restricted models. The streaming table adds an exact phase-one event.
 - diagnostics/D16-checks.txt, outputs/D16-{ranks,local}.csv and figures/Log-ranks-panel.{png,pdf}. F18 uses the rank scan. The local table tests rotated skies, shear recovery and the rotation residual.
 - diagnostics/D15-checks.txt, outputs/D15-{cubic,mixing,local,floor}.csv and figures/Log-brightness-panel.{png,pdf}. F17 uses the cubic and mixing tables. The local and floor tables check the two inversions and sensitivity to dim directions.
