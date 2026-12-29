@@ -1,4 +1,4 @@
-# Configuration policy — v1.1.0-dev.6
+# Configuration policy — v1.1.0-dev.7
 
 Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
 
@@ -50,3 +50,5 @@ D12 uses [d12.json](d12.json) for the independent seed, difference steps, numeri
 D13 uses [d13.json](d13.json) for three difference steps, the independent seed, section bend, quadrature orders, gates and manufactured modes. It inherits the flat density history from P1, FL section from D10, rotating frame and sampling counts from D11 and background solver tolerances from D12. The [test](../tests/check_third.py) reduces the FL cosine range to leave room for the full stencil. Preserve the distinction between the FL history, flat kinematic frame and manufactured angular weight.
 
 D14 uses [d14.json](d14.json) for sky resolutions, derivative steps, inlet distances, algebraic rotation rates, seed and tolerances. The [test](../tests/check_residual.py) takes the velocity gradient and tilt from D11. The D2 comparison uses the present cohort, reference solver, isotropic incoming brightness, extreme signed shears and the zero control. Keep the kinematic frame, the homogeneous Einstein–Liouville solution and the prescribed quadrupole tests distinct.
+
+D15 uses [d15.json](d15.json) for the two sky resolutions, amplitude grids, brightness floors, random local data, tolerances and minimum singular value. Keep the exact cubic amplitude seven in the grid. The [test](../tests/check_log_brightness.py) requires rejection at that singular point and compares the two inversions on common regular data. The logarithmic calculation requires strictly positive brightness. Do not insert a numerical floor into the sky.

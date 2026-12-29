@@ -1,10 +1,30 @@
-# Almost-FLRW dynamical systems · v1.1.0-dev.6
+# Almost-FLRW dynamical systems · v1.1.0-dev.7
 
-[Latest review](#d14-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#d15-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## D15 review
+
+**v1.1.0-dev.7 · 29 December 2026 · under review.** Comparison with the accepted [D14 at 6b6fc1175938bb92e2695572229ab39f3189ec4e](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/6b6fc1175938bb92e2695572229ab39f3189ec4e). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 136 README and 63 supplementary expressions at D14.
+
+### Current situation
+
+The [received log brightness](supplementary-materials/STAGE-D15-LOG-BRIGHTNESS.md) needs no incoming section. Its quadrupole removes the density gradient but requires its own inverse bound. The [cubic family](outputs/D15-cubic.csv) extends the angular pattern of Paper 5, Sec. VI. Its positive, homogeneous sky is compatible with flat FL dynamics. At amplitude seven the log shear operator has two zero eigenvalues while the ordinary shear operator has minimum eigenvalue 0.42198 and analytic lower bound one third. This is a property of the projection.
+
+**Checks.** Two local diagonal unit shear inputs at that amplitude gave log quadrupole rate norms below 1.044 × 10⁻¹⁴. The ordinary rates had norm 0.42198. The [24 regular local examples](outputs/D15-local.csv) at two resolutions recovered the input shear within 6.263 × 10⁻¹⁴ in the coupled inversion and 4.880 × 10⁻¹⁴ in the log inversion. Suppressing the log rotation term raised the maximum error to 0.4224 in test units. These are prescribed local data. The exact homogeneous FL example itself has vanishing shear.
+
+**Limits of the comparison.** [Fig. 17](figures/Log-brightness-panel.png) shows the two zero modes and the [induced quadrupoles](outputs/D15-mixing.csv). Smallness of the first three angular ranks alone does not transfer in either direction. The [floor test](outputs/D15-floor.csv) isolates unbounded sensitivity of a log derivative as brightness tends to zero. The normalised variables of Paper 5 remain primary.
+
+**Resolution.** The initial 32 and 64 polar node comparison failed the 2 × 10⁻⁹ criterion in the axial log example, with a change of 1.742 × 10⁻⁸. Increasing the grids to 48 and 96 polar nodes with twice as many azimuths reduced the maximum change across the compared tables to 1.096 × 10⁻¹¹ or less. The tolerance was unchanged.
+
+**Reproduction.** The [reference build](BUILD.md) ran eighteen check scripts, nineteen generation scripts and two additional audits. All 106 outputs matched byte for byte. The P1 version heading is the only change to earlier outputs. The release, manuscript and frozen sources remain unchanged.
+
+### Future situation
+
+D16 should determine where the missing log shear components enter the higher angular projections. The coupled Ricci and Bianchi constraints and nonlinear almost-EGS stability remain open.
 
 ## D14 review
 
-**v1.1.0-dev.6 · 29 December 2026 · under review.** Comparison with the accepted [D13 at ab9b1600407bd4b4b54f6aa51dc015701f8bf479](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ab9b1600407bd4b4b54f6aa51dc015701f8bf479). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 129 README and 90 supplementary expressions at D13.
+**v1.1.0-dev.6 · 29 December 2026 · accepted.** Comparison with the accepted [D13 at ab9b1600407bd4b4b54f6aa51dc015701f8bf479](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ab9b1600407bd4b4b54f6aa51dc015701f8bf479). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 129 README and 90 supplementary expressions at D13.
 
 ### Current situation
 
@@ -160,7 +180,8 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
-| Integrated residual and shear | Conditional, under review | [D14](supplementary-materials/STAGE-D14-RESIDUAL.md) and [checks](diagnostics/D14-checks.txt) |
+| Log brightness and shear | Projection comparison under review | [D15](supplementary-materials/STAGE-D15-LOG-BRIGHTNESS.md) and [checks](diagnostics/D15-checks.txt) |
+| Integrated residual and shear | Accepted conditional estimate | [D14](supplementary-materials/STAGE-D14-RESIDUAL.md) and [checks](diagnostics/D14-checks.txt) |
 | Ordered third variations | Accepted conditional estimate | [D13](supplementary-materials/STAGE-D13-THIRD.md) and [checks](diagnostics/D13-checks.txt) |
 | Ordered second variations | Accepted conditional estimate | [D12](supplementary-materials/STAGE-D12-SECOND.md) and [checks](diagnostics/D12-checks.txt) |
 | Projected first variation | Accepted conditional estimate | [D11](supplementary-materials/STAGE-D11-VARIATION.md) and [checks](diagnostics/D11-checks.txt) |
@@ -175,7 +196,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.1.0-dev.6](#d14-review) · [v1.1.0-dev.5](#d13-review) · [v1.1.0-dev.4](#d12-review) · [v1.1.0-dev.3](#d11-review) · [v1.1.0-dev.2](#d10-review) · [v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.1.0-dev.7](#d15-review) · [v1.1.0-dev.6](#d14-review) · [v1.1.0-dev.5](#d13-review) · [v1.1.0-dev.4](#d12-review) · [v1.1.0-dev.3](#d11-review) · [v1.1.0-dev.2](#d10-review) · [v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

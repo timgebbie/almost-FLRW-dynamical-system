@@ -14,7 +14,7 @@ python scripts/reproduce.py
 sha256sum -c FILE-MANIFEST-SHA256.txt
 ```
 
-The verifier checks file digests and package versions before copying code and inputs into temporary storage. It runs seventeen check scripts, eighteen data and plotting scripts, the historical accuracy pilot and the separate tilted embedding audit. Assertions must be enabled. It sets one OpenBLAS thread and uses a fresh Matplotlib cache. The final line should read `99 outputs matched byte for byte`. These comprise 38 figure files, 36 diagnostic files and twenty-five output tables.
+The verifier checks file digests and package versions before copying code and inputs into temporary storage. It runs eighteen check scripts, nineteen data and plotting scripts, the historical accuracy pilot and the separate tilted embedding audit. Assertions must be enabled. It sets one OpenBLAS thread and uses a fresh Matplotlib cache. The final line should read `106 outputs matched byte for byte`. These comprise 40 figure files, 37 diagnostic files and twenty-nine output tables.
 
 No source-paper PDFs are needed. Internet access is needed only to obtain the software and its dependencies. A different Python patch level changes the P1 report. System fonts and numerical libraries can also affect file identity. Inspect any differences before interpreting them scientifically. The manifest verifies the supplied snapshot. It does not authenticate the origin of a download.
 
@@ -39,6 +39,7 @@ These commands regenerate files in place. Use a disposable copy and set `OPENBLA
     python tests/check_second.py
     python tests/check_third.py
     python tests/check_residual.py
+    python tests/check_log_brightness.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -57,6 +58,7 @@ These commands regenerate files in place. Use a disposable copy and set `OPENBLA
     python scripts/make_second.py
     python scripts/make_third.py
     python scripts/make_residual.py
+    python scripts/make_log_brightness.py
 
 For the D4 reference files set OPENBLAS_NUM_THREADS=1 before running Python. The plane test uses the existing P1 and D2 modules.
 
@@ -64,6 +66,7 @@ D7 uses the D6 source histories generated in memory. The additional command `pyt
 
 Expected outputs:
 
+- diagnostics/D15-checks.txt, outputs/D15-{cubic,mixing,local,floor}.csv and figures/Log-brightness-panel.{png,pdf}. F17 uses the cubic and mixing tables. The local and floor tables check the two inversions and sensitivity to dim directions.
 - diagnostics/D14-checks.txt, outputs/D14-{rays,bianchi,spin}.csv and figures/Residual-panel.{png,pdf}. F16 uses the ray and rotation tables. The Bianchi table records the independent D2 check.
 - diagnostics/D13-checks.txt, outputs/D13-{entry,rays,sky}.csv and figures/Third-panel.{png,pdf}. F15 uses the entry and sky tables. The six derivative orders are in the ray table.
 - diagnostics/D12-checks.txt, outputs/D12-{entry,rays}.csv and figures/Second-panel.{png,pdf}. F14 compares the FL redshift derivative and the direction commutator with ray differences.

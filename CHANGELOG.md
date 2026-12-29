@@ -1,6 +1,12 @@
 # Change log
 
-## v1.1.0-dev.6 — 29 December 2026 · D14 under review
+## v1.1.0-dev.7 — 29 December 2026 · D15 under review
+
+- Record D14 acceptance. Compare the normalised and logarithmic projections of the same received brightness.
+- Derive the two-dimensional kernel of the log shear operator for the cubic family. Test angular rank mixing, rotation and the small brightness floor.
+- Add Fig. 17, four tables and the D15 verification record. Among the earlier 99 outputs only the P1 version heading changes.
+
+## v1.1.0-dev.6 — 29 December 2026 · D14 accepted
 
 - Record D13 acceptance. Derive the conditional shear estimate from the integrated directional residual and its first horizontal derivatives.
 - Isolate rotation acting on the quadrupole. Check direct angular differentiation, integration by parts, two tilted sections and the D2 homogeneous model.

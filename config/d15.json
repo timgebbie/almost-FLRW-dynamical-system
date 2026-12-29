@@ -1,0 +1,17 @@
+{
+  "sky_orders": [48, 96],
+  "azimuth_multiplier": 2,
+  "cubic_range": [0, 9],
+  "cubic_samples": 73,
+  "zonal_range": [-0.8, 0.8],
+  "zonal_samples": 81,
+  "floor_powers": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+  "seed": 1507,
+  "jet_cases": 24,
+  "jet_scale": 0.25,
+  "inverse_floor": 1e-9,
+  "identity_gate": 2e-11,
+  "resolution_gate": 2e-9,
+  "sensitivity_gate": 1e-10,
+  "omission_minimum": 0.001
+}

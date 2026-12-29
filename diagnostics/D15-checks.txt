@@ -1,0 +1,12 @@
+D15 | Positive received sky and normalised brightness
+Sky orders [48, 96] | 48 local comparisons including rotation
+Maximum errors in density gradient, normalised shear and log shear
+1.89599e-14  6.26289e-14  4.87972e-14
+Peak log shear error without the rotation term  0.422355
+Cubic and zonal identities, maximum residual  5.05729e-14
+At a=7, two unit diagonal shear inputs, both sky orders
+Minimum ordinary quadrupole rate norm  0.421984172
+Maximum log quadrupole rate norm  1.0439e-14
+Peak change on doubling both sky resolutions  1.09512e-11
+Floor test, maximum scaled quadrature error  4.38512e-16
+The log inversion rejects the singular case. Local data do not prove regional stability.

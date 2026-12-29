@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v1.1.0-dev.6 under review on main · v1.0.0 released on 28 December 2026.
+**Status:** v1.1.0-dev.7 under review on main · v1.0.0 released on 28 December 2026.
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `1.1.0-dev.6`
+**Version identifier:** `1.1.0-dev.7`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -193,7 +193,8 @@ Populate the following table only with project-supported evidence.
 | 1.1.0-dev.3 | D11 projected ray variations | [D11 review](AUDIT.md#d11-review) | Accepted checkpoint | 9c45dcaa0215a5123ac486454e618bad7bb13465 | Curved entry, rotating test frame and angular controls |
 | 1.1.0-dev.4 | D12 ordered second variations | [D12 review](AUDIT.md#d12-review) | Accepted checkpoint | 601973cb8dff11cce63591d33c9136c748842167 | Direction commutator, moving crossing and redshift symmetry |
 | 1.1.0-dev.5 | D13 ordered third variations | [D13 review](AUDIT.md#d13-review) | Accepted checkpoint | ab9b1600407bd4b4b54f6aa51dc015701f8bf479 | Six orders, redshift endpoints and radiation smallness audit |
-| 1.1.0-dev.6 | D14 integrated directional residual | [D14 review](AUDIT.md#d14-review) | Under review | main, no tag | Shear margin, angular transport and rotation commutator |
+| 1.1.0-dev.6 | D14 integrated directional residual | [D14 review](AUDIT.md#d14-review) | Accepted checkpoint | 6b6fc1175938bb92e2695572229ab39f3189ec4e | Shear margin, angular transport and rotation commutator |
+| 1.1.0-dev.7 | D15 received brightness | [D15 review](AUDIT.md#d15-review) | Under review | main, no tag | Cubic null modes, rank mixing and positivity |
 
 For every established historical milestone, record:
 
@@ -604,15 +605,15 @@ Any exception to this policy must be explicitly documented, justified, and appro
 
 ### Current situation
 
-The first software baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). GitHub published the release on 28 December 2026. The maintainer accepted [D13 at ab9b1600407bd4b4b54f6aa51dc015701f8bf479](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ab9b1600407bd4b4b54f6aa51dc015701f8bf479). The compatible v1.1.0 line continues on main with [D14](AUDIT.md#d14-review) under review. The [first release record](RELEASE-READINESS.md) remains historical.
+The first software baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). GitHub published the release on 28 December 2026. The maintainer accepted [D14 at 6b6fc1175938bb92e2695572229ab39f3189ec4e](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/6b6fc1175938bb92e2695572229ab39f3189ec4e). The compatible v1.1.0 line continues on main with [D15](AUDIT.md#d15-review) under review. The [first release record](RELEASE-READINESS.md) remains historical.
 
 ### Evidence accepted
 
-The [release audit](AUDIT.md#release-review) covers eleven checks, two additional audits and 65 outputs. D9 passed twelve check scripts, two additional audits and a 70-output reconstruction. D10 passed thirteen check scripts, two further audits and a 76-output reconstruction. D11 passed fourteen check scripts, two further audits and an 82-output reconstruction. D12 passed fifteen check scripts, two further audits and an 87-output reconstruction. D13 passed sixteen check scripts, two further audits and a 93-output reconstruction. D14 adds one test script, one figure script and six outputs. Its scientific interpretation awaits acceptance.
+The [release audit](AUDIT.md#release-review) covers eleven checks, two additional audits and 65 outputs. D9 passed twelve check scripts, two additional audits and a 70-output reconstruction. D10 passed thirteen check scripts, two further audits and a 76-output reconstruction. D11 passed fourteen check scripts, two further audits and an 82-output reconstruction. D12 passed fifteen check scripts, two further audits and an 87-output reconstruction. D13 passed sixteen check scripts, two further audits and a 93-output reconstruction. D14 passed seventeen check scripts, two further audits and a 99-output reconstruction. D15 adds one test script, one figure script and seven outputs. Its scientific interpretation awaits acceptance.
 
 ### Future situation
 
-Review the integrated residual estimate before comparing logarithmic and normalised brightness moments. The development checkpoints remain untagged.
+Review the D15 comparison before proceeding to the higher angular projections. The development checkpoints remain untagged.
 
 ### Decision required
 

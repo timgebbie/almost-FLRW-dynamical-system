@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v1.1.0-dev.6 · 29 December 2026 · under review**
+**Tim Gebbie · University of Cape Town · v1.1.0-dev.7 · 29 December 2026 · under review**
 
 **Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
 
@@ -18,7 +18,7 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 ## Current situation
 
-[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the accepted software baseline through D8. The development line is accepted through [D13](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ab9b1600407bd4b4b54f6aa51dc015701f8bf479). **D14 is under review on main.** It identifies the shear bound already implied by the regional redshift hypothesis and shows how vorticity enters that bound. The [reference build](BUILD.md#reference-build) reproduces 99 files, including the figures, numerical histories and verification records. The [audit](AUDIT.md#claim-status) distinguishes the exact results from the restricted models.
+[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the accepted software baseline through D8. The development line is accepted through [D14](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/6b6fc1175938bb92e2695572229ab39f3189ec4e). **D15 is under review on main.** It compares two ways of inferring shear from the same received radiation field. A positive sky can leave the logarithmic quadrupole insensitive to two shear components while the normalised brightness equation remains invertible. The [reference build](BUILD.md#reference-build) reproduces 106 files, including the figures, numerical histories and verification records. The [audit](AUDIT.md#claim-status) distinguishes the exact results from the restricted models.
 
 | Calculation | Result | Evidence |
 |---|---|---|
@@ -32,8 +32,9 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 | Second variations | Derivative order matters for the projected photon direction. The redshift derivatives commute. | [D12](diagnostics/D12-checks.txt) · [Fig. 14](#f14--does-the-order-of-variation-matter) |
 | Third variations | A small directional redshift residual can have large spatial derivatives. | [D13](diagnostics/D13-checks.txt) · [Fig. 15](#f15--what-must-remain-small) |
 | Integrated residual | Its first regional derivatives constrain shear when angular transport is controlled. | [D14](diagnostics/D14-checks.txt) · [Fig. 16](#f16--when-does-rotation-affect-the-shear-estimate) |
+| Received brightness | A fourth harmonic can make the logarithmic quadrupole insensitive to shear in two directions. | [D15](diagnostics/D15-checks.txt) · [Fig. 17](#f17--what-can-the-logarithmic-quadrupole-miss) |
 
-The [supplement](supplementary-materials/README.md) has its own edition, v0.19.0 for D14. The [historical APS draft](preprint/README.md) covers Fig. 1. Its account of outstanding verification predates P2.
+The [supplement](supplementary-materials/README.md) has its own edition, v0.20.0 for D15. The [historical APS draft](preprint/README.md) covers Fig. 1. Its account of outstanding verification predates P2.
 
 ## Physical frame and almost-EGS smallness
 
@@ -322,9 +323,26 @@ With bounded rotation, regional smallness of the residual and its first horizont
 
 [D14 derivation](supplementary-materials/STAGE-D14-RESIDUAL.md) · [Checks](diagnostics/D14-checks.txt) · [Rotating frame](outputs/D14-rays.csv) · [Bianchi I](outputs/D14-bianchi.csv) · [Figure PDF](figures/Residual-panel.pdf)
 
+## F17 — What can the logarithmic quadrupole miss?
+
+![Eigenvalues of the two shear operators and angular mixing from a fourth harmonic](figures/Log-brightness-panel.png)
+
+**Fig. 17.** Left, the shear operators for a positive cubic-symmetric sky. Right, a fourth harmonic in normalised brightness generates a quadrupole in its logarithm. Starting with a fourth harmonic in log brightness also generates a quadrupole on exponentiation. The dashed curves show the quadratic terms.
+
+In a local orthonormal dust frame let $`C_4=e_1^4+e_2^4+e_3^4-3/5`$. For the normalised brightness $`F_a`$ below, the first three angular moments of both the brightness and its centred logarithm vanish. The log shear operator on the two trace-free diagonal modes has eigenvalue
+
+```math
+F_a=\frac{\exp(aC_4)}{\langle\exp(aC_4)\rangle},\qquad
+\lambda_{\rm diag}=\frac8{15}\left(1-\frac a7\right).
+```
+
+At $`a=7`$ both modes disappear from the logarithmic quadrupole equation. The normalised shear operator of Paper 5 retains a lower bound of $`1/3`$ on this family. The sky is compatible with exact flat FL evolution. The zero eigenvalue indicates a loss of information in one projection and carries no implication of dynamical instability.
+
+[D15 derivation](supplementary-materials/STAGE-D15-LOG-BRIGHTNESS.md) · [Checks](diagnostics/D15-checks.txt) · [Cubic sky](outputs/D15-cubic.csv) · [Brightness floor](outputs/D15-floor.csv) · [Figure PDF](figures/Log-brightness-panel.pdf)
+
 ## Future situation
 
-D15 will test whether the same projection can be applied directly to positive received brightness, without choosing a reference sky at entry. It will compare the logarithmic moments with the normalised radiation moments used in Paper 5, allowing finite higher multipoles. Coupled Ricci and Bianchi constraint propagation and general nonlinear stability remain open.
+D16 will locate the shear information missed by the log quadrupole in higher angular ranks and test whether a joint projection restores a uniform inverse bound on the cubic family. The normalised Paper 5 moments remain the primary variables for almost-EGS. Propagation of the coupled constraints and general nonlinear stability remain open.
 
 A separate problem is to derive an intermediate almost-FLRW description by coarse-graining the resolved nonlinear equations. The [project plan](PROJECT-PLAN.md#future-situation) distinguishes evolution along the flow from a change of resolution and asks when FLRW follows as an infrared limit.
 
@@ -365,7 +383,7 @@ The FL equilibrium spectra describe the invariant subset. The rotating calculati
 
 ## Reproduce
 
-From the repository root, use Python 3.12.16 in a fresh virtual environment. The complete run checks the snapshot and compares 99 regenerated files byte for byte. See [BUILD](BUILD.md) for the reference environment and the separate manuscript build.
+From the repository root, use Python 3.12.16 in a fresh virtual environment. The complete run checks the snapshot and compares 106 regenerated files byte for byte. See [BUILD](BUILD.md) for the reference environment and the separate manuscript build.
 
 ```sh
 python -m pip install -r requirements-lock.txt
@@ -394,6 +412,7 @@ Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
     python tests/check_second.py
     python tests/check_third.py
     python tests/check_residual.py
+    python tests/check_log_brightness.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -412,12 +431,13 @@ Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
     python scripts/make_second.py
     python scripts/make_third.py
     python scripts/make_residual.py
+    python scripts/make_log_brightness.py
 
 </details>
 
 ## Verification status
 
-The [D14 review](AUDIT.md#d14-review) records the shear estimate, its assumptions and the numerical controls. The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, the prior accuracy failure and the scope of the checks. The [current and future work](VERSION_POLICY.md#13-current-and-future-situation) follows the same scientific boundary as the [handoff](NEXT.md).
+The [D15 review](AUDIT.md#d15-review) records the comparison, the singular case and the resolution test. The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, the prior accuracy failure and the scope of the checks. The [current and future work](VERSION_POLICY.md#13-current-and-future-situation) follows the same scientific boundary as the [handoff](NEXT.md).
 
 ## Version-control policy
 
@@ -447,7 +467,8 @@ The [D14 review](AUDIT.md#d14-review) records the shear estimate, its assumption
 | v1.1.0-dev.3 | D11 projected ray variations and F13 | Accepted on main |
 | v1.1.0-dev.4 | D12 ordered second variations and F14 | Accepted on main |
 | v1.1.0-dev.5 | D13 ordered third variations and F15 | Accepted on main |
-| v1.1.0-dev.6 | D14 integrated residual and F16 | Under review on main, untagged |
+| v1.1.0-dev.6 | D14 integrated residual and F16 | Accepted on main |
+| v1.1.0-dev.7 | D15 received brightness and F17 | Under review on main, untagged |
 
 ## Citation and licence
 

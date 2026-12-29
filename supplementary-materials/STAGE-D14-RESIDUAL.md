@@ -1,6 +1,6 @@
 # D14 — Shear from the integrated directional residual
 
-**v1.1.0-dev.6 · 29 December 2026 · under review**
+**v1.1.0-dev.6 · 29 December 2026 · accepted checkpoint**
 
 Does the regional smallness condition used in [D10](STAGE-D10-CHARACTERISTICS.md) already imply a shear bound? **Yes, provided angular transport by rotation is controlled.** Only one horizontal derivative is needed here. A bound on the rotation rate suffices when the residual is small. A sharper test uses the action of rotation on its quadrupole.
 
