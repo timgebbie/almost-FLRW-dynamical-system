@@ -23,15 +23,15 @@ def verify():
             raise SystemExit(f'Checksum mismatch: {name}')
         entries.add(name)
     expected = {name for name in entries if name.split('/')[0] in OUTPUTS}
-    if len(expected) != 118:
-        raise SystemExit('This reference set requires 118 outputs')
+    if len(expected) != 122:
+        raise SystemExit('This reference set requires 122 outputs')
     return expected
 
 
 def commands():
     checks = sorted((ROOT / 'tests').glob('check_*.py'))
     plots = sorted((ROOT / 'scripts').glob('make_*.py'))
-    if len(checks) != 21 or len(plots) != 19:
+    if len(checks) != 22 or len(plots) != 20:
         raise SystemExit('Unexpected check or figure inventory')
     paths = checks + [ROOT / 'scripts/explore_flrw.py'] + plots
     paths += [ROOT / 'tests/audit_long_interval.py', ROOT / 'tests/audit_embedding.py']

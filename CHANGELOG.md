@@ -1,5 +1,11 @@
 # Change log
 
+## v1.4.0 — 29 December 2026 · D19 under review
+
+- Close the visual workshop. Reproduce the linked density, shear and radiation fraction views in Python as Fig. 19. Label the worldlines by the sign of their initial radiation quadrupole.
+- Derive the initial radiation fraction response and compare both signs with the plane solution. Preserve the missing node, full period and the distinction between a signed component and a regional bound.
+- Add one table, one diagnostic, PNG and PDF figures and supplementary edition v0.24.0. Only the P1 version heading changes among the previous outputs. No changes to the governing equations, dependencies, licence or release status.
+
 ## v1.3.0 — 29 December 2026 · D18 accepted
 
 - Record acceptance of the restricted estimate. Add the conceptual framework to the README and open the joint phase-space workshop. The scientific results and version are unchanged.

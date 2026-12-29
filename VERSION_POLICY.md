@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v1.3.0 accepted on main, untagged · v1.0.0 released on 28 December 2026.
+**Status:** v1.4.0 under review on main, untagged · v1.0.0 released on 28 December 2026.
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `1.3.0`
+**Version identifier:** `1.4.0`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -183,6 +183,7 @@ For D9–D16 the version column uses reconciled project labels. The [original id
 | 1.1.7 | D16 higher angular ranks | [D16 review](AUDIT.md#d16-review) | Accepted checkpoint | 016c49d1995c288882a7529c5c2e6e48d594b067 (reconciled), no tag | Sharp cubic shear bounds and rotation residual |
 | 1.2.0 | D17 matched states | [D17 review](AUDIT.md#d17-review) | Accepted checkpoint | e1c1abda6e9115d694e4a98559b968525ee6555c, no tag | Common clock, constrained FL limit, spatial projection and D3 control |
 | 1.3.0 | D18 finite-time estimate | [D18 acceptance](AUDIT.md#d18-acceptance) | Accepted checkpoint | 28a17704aaf25e50fd02e3d542e813c627a626b4, no tag | Smooth plane solutions and independent numerical replay |
+| 1.4.0 | D19 linked phase portrait | [D19 review](AUDIT.md#d19-review) | Under review | main, no tag | Signed trajectories and the initial radiation fraction balance |
 
 For every established historical milestone, record:
 
@@ -607,14 +608,14 @@ The [release audit](AUDIT.md#release-review) covers eleven checks, two additiona
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D18 accepted. The finite-time estimate assumes smooth plane solutions and small initial departures in the full brightness.
+**Review** D19 under review. The linked design is agreed. The comparison concerns a smooth irrotational plane solution at fixed resolution.
 
-The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule of proposed versions, questions and acceptance tests. The ledger in Sec. 4 records actual work. The [agreed projection](PROJECT-PLAN.md#next-gate) fixes the visual design for v1.4.0. The scientific comparison requires separate review. The first physical resolution comparison remains proposed for v1.5.0. The [milestone](PROJECT-PLAN.md#next-release-milestone) has no assigned release number or date.
+The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule of proposed versions, questions and acceptance tests. The ledger in Sec. 4 records actual work. The [workshop](AUDIT.md#workshop-decision) closed under Sec. 2.5. The [v1.4.0 comparison](AUDIT.md#d19-review) adds an independently reproducible analysis and reporting workflow under Sec. 2.2. Scientific acceptance is pending. The first physical resolution comparison remains proposed for v1.5.0. The [milestone](PROJECT-PLAN.md#next-release-milestone) has no assigned release number or date.
 
 | Change | Apply the convention |
 |---|---|
 | Clarify planning or record acceptance | Sec. 2.5 permits the same version. Update the audit and manifest. |
-| Correct an existing result without extending its scope | Next patch, for example v1.3.1 after v1.3.0. Identify any numerical change and rerun affected checks. |
+| Correct an existing result without extending its scope | Next patch, for example v1.4.1 after v1.4.0. Identify any numerical change and rerun affected checks. |
 | Add a compatible method, investigation or substantive comparison | Next minor with patch zero. State its scientific question, product, comparator and stopping condition. A new experiment cannot be hidden in a patch. |
 | Introduce an incompatible or materially different accepted baseline | Sec. 2.1 requires a separate decision and reproducible old and new baselines. The importance of a milestone alone does not select v2.0.0. |
 

@@ -1,6 +1,6 @@
 # Project plan — Almost-FLRW dynamical systems
 
-**Version:** v1.3.0 · 29 December 2026 · D18 accepted
+**Version:** v1.4.0 · 29 December 2026 · D19 under review
 
 ## Scientific objective
 
@@ -16,9 +16,9 @@ RW denotes geometrical symmetry; FL adds the field equations and dynamics. The a
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D18 accepted. The finite-time estimate assumes smooth plane solutions and small initial departures in the full brightness.
+**Review** D19 under review. The linked design is agreed. The comparison concerns a smooth irrotational plane solution at fixed resolution.
 
-The [v1.0.0 release](RELEASE-NOTES.md) established the exact FL reference and restricted examples through D8. The accepted work through [v1.1.7](AUDIT.md#d16-review) identifies obstructions and conditional estimates. [D17](supplementary-materials/STAGE-D17-STATE-COMPARISON.md) matches restricted trajectories at the present anchor and identifies spatial information lost in a local projection. [D18](supplementary-materials/STAGE-D18-BOUNDS.md) gives a conditional finite-time estimate in the irrotational plane sector. The maintainer selected the [linked views](#next-gate) for the common phase portrait. Rotation and general data remain open.
+The [v1.0.0 release](RELEASE-NOTES.md) established the exact FL reference and restricted examples through D8. The accepted work through [v1.1.7](AUDIT.md#d16-review) identifies obstructions and conditional estimates. [D17](supplementary-materials/STAGE-D17-STATE-COMPARISON.md) matches restricted trajectories at the present anchor and identifies spatial information lost in a local projection. [D18](supplementary-materials/STAGE-D18-BOUNDS.md) gives a conditional finite-time estimate in the irrotational plane sector. The [linked views](README.md#f19--from-the-fl-orbit-to-local-departures) now connect that argument to the signed stress, shear and radiation fraction. Rotation and general data remain open.
 
 [Next gate](#next-gate) · [Version roadmap](#version-roadmap) · [Evidence by stage](#programme)
 
@@ -38,21 +38,21 @@ For each result supply the mathematical argument in the [supplement](supplementa
 
 ### Version roadmap
 
-This is the single forward plan under [Secs. 2 and 13 of the version policy](VERSION_POLICY.md#13-current-and-future-situation). **v1.3.0 is the latest accepted scientific checkpoint.** The later numbers indicate a possible sequence of compatible contributions. No future version, tag or candidate is authorised by this table.
+This is the single forward plan under [Secs. 2 and 13 of the version policy](VERSION_POLICY.md#13-current-and-future-situation). **v1.3.0 is the latest accepted scientific checkpoint.** The v1.4.0 comparison is under review. Proposed versions indicate a possible sequence of compatible contributions. No future version, tag or candidate is authorised by this table.
 
 | Version | Decision | Evidence required before advancing |
 |---|---|---|
 | v1.1.7 · accepted | Retain the FL reference, restricted trajectories and local estimates. | Use the [accepted evidence](AUDIT.md#claim-status) with its original limits. |
 | v1.2.0 · accepted | Can the existing solutions be compared in a common constrained state space? | Reconstruct the FL limit and at least one nonzero transverse family. Compare with the exact D3 control. Identify any missing variables or inequivalent clocks. Report the first obstruction if matching fails. |
 | v1.3.0 · accepted | Which transverse departures stay controlled in the matched class? | Supply an estimate uniform across the family on a common regular interval or a precise obstruction. Compare geometry with radiation regularity. Identify what changes when rotation is admitted. |
-| v1.4.0 · proposed | Can the complete argument for that class be read in one phase-space representation? | Reproduce the agreed linked views. Test the signs at the extrema and the missing gradients at the nodes. State the conditional estimate alongside the counterexample. Review the scientific result separately from release readiness. |
+| v1.4.0 · under review | Can the complete argument for that class be read in one phase-space representation? | Reproduce the agreed linked views. Test the signs at the extrema and the missing gradients at the nodes. State the conditional estimate alongside the counterexample. Review the scientific result separately from release readiness. |
 | v1.5.0 · proposed | Can the same class provide a controlled test for the covariant RG work? | Compare the same solution at two physical resolutions. Specify the effective state at each, its constraints, missing correlations or memory, and the map between them. Test RW geometry and FL dynamics separately. |
 
-Use the next patch on the active line for corrections, for example v1.3.1 after v1.3.0. An unforeseen compatible investigation can take the next minor number if it resolves a named obstruction. Record the reason, test and affected proposals in [AUDIT](AUDIT.md), then move only unopened proposals. A major scientific milestone does not by itself warrant v2.0.0. A different accepted baseline requires a separate decision. The RG project has its own version sequence.
+Use the next patch on the active line for corrections, for example v1.4.1 after v1.4.0. An unforeseen compatible investigation can take the next minor number if it resolves a named obstruction. Record the reason, test and affected proposals in [AUDIT](AUDIT.md), then move only unopened proposals. A major scientific milestone does not by itself warrant v2.0.0. A different accepted baseline requires a separate decision. The RG project has its own version sequence.
 
 ## Next gate
 
-**Agreed representation for v1.4.0.** The maintainer selected *AlmostFLRW-Linked-Views*. The question is whether a reader can follow the same dust worldlines from the FL comparison to the shear response, then identify what the projection omits from the almost-EGS argument. Preserve the three panels, perspective and signed components. Clarify the legend and caption.
+**Review v1.4.0.** The workshop closed with the selection of [Fig. 19](figures/AlmostFLRW-Linked-Views.pdf). Compare the [D19 derivation](supplementary-materials/STAGE-D19-LINKED-VIEWS.md) with the [signed data](outputs/D19-views.csv) and [checks](diagnostics/D19-checks.txt). The question is whether a reader can follow the same dust worldlines from the FL comparison to the shear response, then identify what the projection omits from the almost-EGS argument. The two extrema are identified by signs in the legend and at their starting points.
 
 | View | What the reader follows | What must be checked |
 |---|---|---|
@@ -62,7 +62,7 @@ Use the next patch on the active line for corrections, for example v1.3.1 after 
 
 **Visual conventions.** Blue follows the FL reference. Orange follows the positive initial quadrupole extremum and teal the negative one. Give the sign in the label so that colour is optional. Open and filled circles delimit the interval. Arrows follow increasing proper time. B and C share a camera, axis scales on their common plane and dashed projections onto it. The mesh joins nearby dust worldlines. It is a sampled family within one solution. Use the same meaning for each symbol across figures and label all scale factors.
 
-**Test the interpretation before accepting the figure.**
+**Questions for scientific acceptance.**
 
 1. Recover the [D17 sites](outputs/D17-sites.csv) from the signed fields. At the nodes the initially isotropic skies have opposite dipole rates. A local match to FL cannot determine the spatial stress gradient.
 2. Relate the quadrupole to one radiation input and the shear to a geometric consequence. State the [D18 assumptions](supplementary-materials/STAGE-D18-BOUNDS.md), including the full initial brightness and a common smooth interval. The amplitude $`\eta`$ and wavenumber $`k`$ specify the data. The family parameter $`\epsilon`$ controls regional norms. No numerical threshold is known for this run.
@@ -72,7 +72,7 @@ Use the next patch on the active line for corrections, for example v1.3.1 after 
 
 **How many dimensions?** Identify the signed data required to evolve a solution, the [regional diagnostics](diagnostics/D18-inventory.csv) used to test its almost-EGS bounds and the coordinates used to display it. Each bound needs a domain, normalisation, margin and source of evidence. Track what is measured, proved, imposed by symmetry or unavailable. The number of diagnostics gives no minimal dimension for a predictive model.
 
-Retain the [D17 spatial profiles](functions/state_comparison.py) for the subsequent scale comparison. The [header diagram](README.md#conceptual-framework) describes a proposed change of resolution. The linked views follow proper-time evolution at fixed resolution. No smoothing operation or finite closure is adopted here.
+If accepted, use the longitudinal photon momentum balance for the first proposed two-resolution comparison. Specify a proper length, a transport rule and the physical observable. Compare the resolved divergence with the divergence of the resolved stress including weight, connection and transport terms. Check exact FL first and report the first failed constraint or prediction if closure fails. Retain the [D17 spatial profiles](functions/state_comparison.py) for the subsequent scale comparison. The [header diagram](README.md#conceptual-framework) describes a proposed change of resolution. The linked views follow proper-time evolution at fixed resolution. No smoothing operation or finite closure is adopted here.
 
 ### D17 comparison criteria
 
@@ -178,7 +178,7 @@ Stages E and F may inform one another, but the closure and physical source ident
 
 ## Programme
 
-Record through the acceptance of v1.3.0. The [roadmap](#version-roadmap) governs proposed work. Earlier experiment specifications below are retained for reproducibility.
+Record through the review of v1.4.0. The [roadmap](#version-roadmap) governs proposed work. Earlier experiment specifications below are retained for reproducibility.
 
 | Stage | Scope | Evidence at the checkpoint |
 |---|---|---|
@@ -207,6 +207,7 @@ Record through the acceptance of v1.3.0. The [roadmap](#version-roadmap) governs
 | D16 | Higher angular projections | v1.1.7 accepted, F18 |
 | D17 | Matched states and projection limits | v1.2.0 accepted, [histories](outputs/D17-comparison.csv) |
 | D18 | Regional propagation in smooth plane symmetry | v1.3.0 accepted, [estimate](supplementary-materials/STAGE-D18-BOUNDS.md) |
+| D19 | Linked projections of the FL orbit, signed shear and radiation fraction | v1.4.0 under review, [analysis](supplementary-materials/STAGE-D19-LINKED-VIEWS.md) |
 
 ## P2 — numerical cross-check and diagnostic histories (accepted)
 

@@ -1,6 +1,26 @@
-# Almost-FLRW dynamical systems · v1.3.0
+# Almost-FLRW dynamical systems · v1.4.0
 
-[Latest review](#workshop-decision) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#d19-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## D19 review
+
+**v1.4.0 · 29 December 2026 · under review.** The [workshop decision](#workshop-decision) and [starting audit](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/5113a145d34f3045f9676bfbffc961c37cc3214a) precede this comparison. The signed spatial data, analytic response and reproducible projections constitute a compatible reporting and analysis extension under [Sec. 2.2](VERSION_POLICY.md#22-minor-versions). The maintainer accepted the visual design. The scientific review remains open.
+
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** D19 under review. The linked design is agreed. The comparison concerns a smooth irrotational plane solution at fixed resolution.
+
+**Question.** How do opposite quadrupoles of equal initial norm source shear, and which conditions are lost in projection? [Fig. 19](README.md#f19--from-the-fl-orbit-to-local-departures) retains the selected camera and common expansion–quadrupole plane. The initial signs now appear on both surfaces. The [energy balance](supplementary-materials/STAGE-D19-LINKED-VIEWS.md#2-why-the-radiation-fraction-has-the-opposite-ordering) predicts the opposite ordering of the radiation fraction for these initial data. The radiation gradient is initially greatest at the two nodes. A projection on which their skies coincide hides their opposite dipole rates.
+
+**Evidence.** The [test](tests/check_views.py) reproduces four D17 histories from all 128 sites. It checks the D2 matches, D3 geometry, D9 derivative scaling, both constraints, reflection and translation. The [signed period](outputs/D19-views.csv) retains 32 sites at 31 times. The 17 displayed tracks cover both extrema and one node. The [diagnostics](diagnostics/D19-checks.txt) give a peak density constraint residual below $`10^{-12}`$ and agreement in radiation fraction with the second D18 formulation to $`1.11\times10^{-16}`$. The initial second derivative agrees with a six-sample difference to $`1.34\times10^{-11}`$ in absolute units. This last check does not resolve the small quadratic shear work. Differentiating the fraction symbolically with the D18 principal expansion rates recovers the full expression independently, including its quadratic term.
+
+**Limits.** D18 assumes full initial brightness control and common smooth existence. A finite set of samples cannot certify regional margins. The [D3 counterexample](supplementary-materials/STAGE-D3-REGIONAL.md) survives the projection. An almost-EGS threshold for these data, geometric instability, attraction, a rotating extension and a physical scale flow have not been established.
+
+**Reproduction.** The isolated [reference build](BUILD.md#reference-build) reproduced all 122 outputs byte for byte with 22 checks, 21 data and plotting scripts and two further audits. Outputs include the [PDF](figures/AlmostFLRW-Linked-Views.pdf) and [PNG](figures/AlmostFLRW-Linked-Views.png). No solver, dependency or previously accepted numerical field changed. The only previous output with a new digest is the P1 version heading. The original workshop rendering remains separate. All three projections agree with its coordinates to the ten decimal places retained in display units. The revised labels were inspected in both formats. Local MathJax checks covered the README, plan and D19 supplement. Live GitHub rendering is checked separately after integration.
+
+**Decision.** Review the comparison against [the agreed tests](PROJECT-PLAN.md#next-gate) before the proposed two-resolution experiment. No release candidate or tag.
 
 ## Workshop decision
 
@@ -332,6 +352,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
+| Linked projections | [D19 under review](#d19-review) | Signed pressure and its gradient have different roles. The mesh gives no boundary of the almost-EGS region. |
 | Regional persistence | [Accepted conditional plane estimate](#d18-acceptance) | [D18](#d18-review) requires stronger data and common smooth existence. |
 | Common local state | Accepted restricted comparison | [D17](#d17-review) identifies the missing stress gradient. Closure remains open. |
 | Higher angular ranks | Accepted cubic estimate | [D16](supplementary-materials/STAGE-D16-LOG-RANKS.md) and [checks](diagnostics/D16-checks.txt) |
@@ -351,7 +372,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

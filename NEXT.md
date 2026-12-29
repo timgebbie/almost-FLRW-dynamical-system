@@ -2,9 +2,9 @@
 
 ## Current situation
 
-**v1.3.0 · D18 accepted.** The last accepted scientific checkpoint is [D18 at 28a17704aaf25e50fd02e3d542e813c627a626b4](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/28a17704aaf25e50fd02e3d542e813c627a626b4).
+**v1.4.0 · D19 under review.** The last accepted scientific checkpoint is [D18 at 28a17704aaf25e50fd02e3d542e813c627a626b4](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/28a17704aaf25e50fd02e3d542e813c627a626b4).
 
-The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [triage](AUDIT.md#project-plan-triage), [scientific deliverables](PROJECT-PLAN.md#scientific-deliverables), [version roadmap](PROJECT-PLAN.md#version-roadmap) and [policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 118 outputs on main and 65 at the tag. Keep the private research archive separate.
+The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [triage](AUDIT.md#project-plan-triage), [scientific deliverables](PROJECT-PLAN.md#scientific-deliverables), [version roadmap](PROJECT-PLAN.md#version-roadmap) and [policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 122 outputs on main and 65 at the tag. Keep the private research archive separate.
 
 ### Resume from a fresh checkout
 
@@ -35,11 +35,15 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D18 accepted. The finite-time estimate assumes smooth plane solutions and small initial departures in the full brightness.
+**Review** D19 under review. The linked design is agreed. The comparison concerns a smooth irrotational plane solution at fixed resolution.
 
-**Current task — [linked views](PROJECT-PLAN.md#next-gate).** The maintainer accepted the three-panel design. Reproduce it from the [D17 histories](outputs/D17-comparison.csv) and the D4 plane evolution. Label the crest and trough by the sign of the initial quadrupole. Verify the shear rates, radiation fraction offsets and the [node comparison](outputs/D17-sites.csv). Preserve the camera and colour conventions. Keep the initial amplitude and regional smallness parameter distinct.
+**Current task — [scientific review of D19](PROJECT-PLAN.md#next-gate).** The [workshop is closed](AUDIT.md#workshop-decision). Review [Fig. 19](README.md#f19--from-the-fl-orbit-to-local-departures) alongside its [derivation](supplementary-materials/STAGE-D19-LINKED-VIEWS.md) and [checks](diagnostics/D19-checks.txt).
 
-Keep the sufficient bounds and the geometric response distinct. D18 gives no numerical threshold for the individual runs. Distinguish the 62 diagnostics from the unknown dimension of a predictive state. The [README diagram](README.md#conceptual-framework) describes the proposed scale comparison for v1.5.0. The two surfaces use fixed physical resolution. D4 excludes rotation by symmetry.
+1. Confirm the signed shear rates and why the radiation fraction first separates at second order in proper time. Trace the same two sites in both views.
+2. Use the [second node omitted from the figure](outputs/D17-sites.csv), the homogeneous D2 matches and the [D3 control](outputs/D9-scaling.csv) to test the loss of information. The [full period](outputs/D19-views.csv) retains both nodes.
+3. Check the [D18 hypotheses](supplementary-materials/STAGE-D18-BOUNDS.md). The mesh is a projection of one irrotational solution. A uniform bound or a threshold for the run cannot be read off it. The 62 diagnostics do not give the dimension of a closed theory.
+
+**After scientific acceptance.** The proposed v1.5.0 investigation starts with the longitudinal photon momentum balance. Define the same physical stress divergence at two proper lengths, with a frame, domain, transport and volume weight. Use exact FL as the first control. Compare resolving the divergence with taking the divergence of the resolved stress. Retain any discrepancy and check the constraints. Distinguish RW symmetry from FL dynamics. No window, rotating solution or RG fixed point has been chosen.
 
 Keep the [effective phase space](PROJECT-PLAN.md#effective-phase-space-and-reconstruction) open. D17 tests one instantaneous projection. Record which observables a candidate state predicts and what correlations or memory are missing. Delay reconstruction under uncertainty and possible KAM barriers are conditional research questions. Neither is a conclusion of D17.
 

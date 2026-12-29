@@ -1,0 +1,13 @@
+D19 | Fixed resolution, present anchor, signed components before plotting
+31 proper times, 128 sites, 32 sites per period, 17 tracks on the mesh
+D17 signed histories, extrema, nodes, translation and reflection passed
+Initial P extrema +/-0.00266666667, Frobenius norm there 0.00326598632
+Initial dS/dtau at extrema +/-4.360192e-07, dv/dtau at nodes +/-0.0106666667
+D18 principal rates give the exact initial fraction identity including shear work
+Initial fraction accelerations at extrema -2.32543583e-06, 2.32543564e-06
+Peak absolute error in six-sample acceleration check 1.3338e-11
+Final fraction offsets -2.85311033e-08, 2.85311053e-08
+Peak density constraint residual 9.9487e-13
+Peak fraction difference against D18 replay 1.1026e-16
+D2 matched initial stress separates. D3 FL geometry coexists with D9 derivative growth.
+No inferred epsilon, stability boundary, rotating solution or scale flow.

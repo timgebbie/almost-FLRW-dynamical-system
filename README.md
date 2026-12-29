@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v1.3.0 · 29 December 2026 · accepted checkpoint**
+**Tim Gebbie · University of Cape Town · v1.4.0 · 29 December 2026 · under review**
 
 **Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
 
@@ -32,7 +32,7 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 **Central question.** For which constraint-compatible data does an almost-FLRW universe remain close to the geometric FL subset as it expands? The [Planck-normalised orbit](#f1--flrw-from-first-principles) is a reference within that subset. The transverse problem concerns shear, rotation, both Weyl tensors, matter gradients and radiation. A trajectory may move away from the reference orbit while remaining exactly FL.
 
-[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the software release through D8. Development is accepted through [D18 at 28a17704aaf25e50fd02e3d542e813c627a626b4](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/28a17704aaf25e50fd02e3d542e813c627a626b4). The [reference build](BUILD.md#reference-build) reproduces 118 files.
+[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the software release through D8. Development is accepted through [D18 at 28a17704aaf25e50fd02e3d542e813c627a626b4](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/28a17704aaf25e50fd02e3d542e813c627a626b4). The [linked phase portrait](#f19--from-the-fl-orbit-to-local-departures) is under review. The [reference build](BUILD.md#reference-build) reproduces 122 files.
 
 **What is established?** The exact FL flow and restricted transverse trajectories are available. [D3](supplementary-materials/STAGE-D3-REGIONAL.md) shows why loss of a sufficient radiation bound alone cannot diagnose geometric instability. [D16](AUDIT.md#d16-review) recovers local shear information on a particular sky. [D18](#d18--which-bounds-persist) gives a finite-time estimate for smooth plane solutions. General regional stability remains open.
 
@@ -40,6 +40,7 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 | Calculation | Result | Evidence |
 |---|---|---|
+| Linked views | Two initial radiation quadrupoles of equal magnitude and opposite sign source opposite shear rates. | [F19](#f19--from-the-fl-orbit-to-local-departures) · [Checks](diagnostics/D19-checks.txt) |
 | Almost-EGS bounds | Sufficient initial regularity controls the radiation and geometry in a restricted class. | [D18](#d18--which-bounds-persist) · [Checks](diagnostics/D18-checks.txt) |
 | Matched states | An initially isotropic local sky can develop a dipole through the spatial stress gradient. | [D17](#d17--which-local-states-evolve-differently) · [Checks](diagnostics/D17-checks.txt) |
 | FL density flow | Fifteen histories, four solver settings and both directions give 120 comparisons over $`-12\le N\le 6`$. The signed near-flat study adds 72 cases. | [P2](diagnostics/P2-checks.txt) · [Curvature](diagnostics/near-flat-checks.txt) |
@@ -55,7 +56,7 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 | Received brightness | A fourth harmonic can make the logarithmic quadrupole insensitive to shear in two directions. | [D15](diagnostics/D15-checks.txt) · [Fig. 17](#f17--what-can-the-logarithmic-quadrupole-miss) |
 | Higher angular ranks | Ranks two and four recover all shear components on the cubic family. | [D16](diagnostics/D16-checks.txt) · [Fig. 18](#f18--where-do-the-missing-shear-components-go) |
 
-The [supplement](supplementary-materials/README.md) has its own edition, v0.23.0 for D18. The [historical APS draft](preprint/README.md) covers Fig. 1. Its account of outstanding verification predates P2.
+The [supplement](supplementary-materials/README.md) has its own edition, v0.24.0 for D19. The [historical APS draft](preprint/README.md) covers Fig. 1. Its account of outstanding verification predates P2.
 
 ## Physical frame and almost-EGS smallness
 
@@ -181,7 +182,7 @@ The initial low-moment bounds alone cannot ensure uniform regional bounds. Paper
 \qquad r_0=\kappa\mu_0/H_{\mathrm{ref}}^2 .
 ```
 
-The pressure gradient generates a photon flux whose divergence sources intrinsic curvature. The left panels follow the initial pressure crest. The right panels show one wavelength at the final time. Each row uses its own scale. The early collisionless toy and the present anchor are independent experiments. The change in local deceleration has no direct interpretation as a fitted or averaged acceleration.
+The pressure gradient generates a photon flux whose divergence sources intrinsic curvature. The left panels follow the crest of the initial longitudinal radiation quadrupole, where the pressure along the axis is greatest. The right panels show one wavelength at the final time. Each row uses its own scale. The early collisionless toy and the present anchor are independent experiments. The change in local deceleration has no direct interpretation as a fitted or averaged acceleration.
 
 [Equations and limits](supplementary-materials/STAGE-D4-PLANE.md) · [Checks](diagnostics/D4-checks.txt) · [Resolution study](diagnostics/D4-resolution.csv) · [F6 PDF](figures/Plane-response-panel.pdf).
 
@@ -189,7 +190,7 @@ The pressure gradient generates a photon flux whose divergence sources intrinsic
 
 ![Projected orbits, derivative control, inverse margin and rotation](figures/Regularity-panel.png)
 
-**Fig. 7.** Arrows track projected pressure-crest trajectories. The cross locates the FL projection. A positive shear inversion margin can coexist with rapid growth of derivative norms across wavelengths. At right below, open circles indicate expansion-normalised passive rotation. The D4 dust itself remains irrotational.
+**Fig. 7.** Arrows track the projected worldlines starting at a crest of the longitudinal radiation quadrupole. The cross locates the FL projection. A positive shear inversion margin can coexist with rapid growth of derivative norms across wavelengths. At right below, open circles indicate expansion-normalised passive rotation. The D4 dust itself remains irrotational.
 
 For geodesic dust with nonzero vorticity and $`n^a=\omega^a/|\omega|`$,
 
@@ -386,7 +387,7 @@ At the anchor, the photon momentum balance in the dust frame gives
 
 ```math
 \left.\frac{dv}{d\tau}\right|_0=-D_1P,\qquad
-P(0,x)=\frac{2\alpha}{15}\cos(4x),\qquad \alpha=0.02 .
+P(0,x)=\frac{2\eta}{15}\cos(4x),\qquad \eta=0.02 .
 ```
 
 Here $`v`$ and $`P`$ are the longitudinal dipole and quadrupole, $`D_1`$ is the projected derivative in reference units and $`\tau`$ is elapsed dust proper time in the same units.
@@ -417,15 +418,39 @@ Sufficiently small initial data in this stronger norm preserve the regional boun
 
 [Constraint identities](tests/check_window.py) · [Two numerical formulations](outputs/D18-replay.csv) · [Audit](AUDIT.md#d18-review)
 
+## F19 — From the FL orbit to local departures
+
+![The FL reference and two views of the same plane solution. Positive initial quadrupole gives positive shear and a negative radiation fraction offset. The negative extremum gives the reverse signs.](figures/AlmostFLRW-Linked-Views.png)
+
+**Fig. 19. Projected nonlinear dynamics in the neighbourhood of the FL invariant subset.** The principal representation uses the normalised expansion, radiation quadrupole and longitudinal shear in the geodesic dust frame. The blue trajectory denotes the Planck-normalised FL reference with Robertson–Walker geometry. The coloured surfaces join neighbouring dust worldlines in one plane-symmetric solution of the coupled nonlinear Einstein–Liouville equations. **A** marks the interval compared in **B** and **C**. Arrows follow the dust flow. Dashed coloured curves project the same worldlines onto the common $`(h,P)`$ plane.
+
+**Crest and trough refer to the initial quadrupole.** The two sites start with equal radiation density and zero shear. At the orange crest the longitudinal radiation pressure exceeds $`\mu/3`$. At the teal trough it lies below $`\mu/3`$. In the geodesic dust frame,
+
+```math
+P(0,x)=P_0\cos(4x),\qquad P_0=\frac{2\eta}{15},\qquad
+\left.\frac{dS}{d\tau}\right|_0=r_0P(0,x).
+```
+
+| Worldline | Initial $`P`$ | B. Initial shear rate | C. Radiation fraction relative to FL at $`\tau=0.6`$ |
+|---|---:|---:|---:|
+| Crest, orange | $`+P_0`$ | $`+4.36\times10^{-7}`$ | $`-2.85\times10^{-8}`$ |
+| Trough, teal | $`-P_0`$ | $`-4.36\times10^{-7}`$ | $`+2.85\times10^{-8}`$ |
+
+The ordering reverses in C because the initial pressure variation drives radiation away from the crest and towards the trough. Both offsets start at zero. Here $`r_0=\kappa\mu_0/H_{\rm ref}^2`$ and $`\tau`$ measures elapsed dust proper time in anchor units. The [energy balance](supplementary-materials/STAGE-D19-LINKED-VIEWS.md#2-why-the-radiation-fraction-has-the-opposite-ordering) explains why they first separate at second order in elapsed proper time.
+
+**What does the figure establish about almost-EGS stability?** The two extrema contribute equally to the initial quadrupole norm. At the [nodes](#d17--which-local-states-evolve-differently), $`P=0`$ but $`|D_1P|`$ is greatest. The [regional bounds](#d18--which-bounds-persist) test both kinds of information. The amplitude $`\eta=0.02`$ specifies this initial sky. The smallness parameter $`\epsilon`$ controls a family of norms. Membership of the almost-FLRW class requires independent control of the regional almost-EGS conditions. The surface gives no threshold for $`\epsilon`$. [D3](supplementary-materials/STAGE-D3-REGIONAL.md) can follow the blue curve even when a uniform radiation derivative bound fails. Vorticity vanishes throughout D4 by symmetry.
+
+[Derivation and limits](supplementary-materials/STAGE-D19-LINKED-VIEWS.md) · [One period](outputs/D19-views.csv) · [Checks](diagnostics/D19-checks.txt) · [F19 PDF](figures/AlmostFLRW-Linked-Views.pdf) · [Audit](AUDIT.md#d19-review)
+
 ## Future situation
 
 **Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D18 accepted. The finite-time estimate assumes smooth plane solutions and small initial departures in the full brightness.
+**Review** D19 under review. The linked design is agreed. The comparison concerns a smooth irrotational plane solution at fixed resolution.
 
-The [agreed linked views](PROJECT-PLAN.md#next-gate) follow the same plane solution in shear and radiation fraction. The crest and trough label opposite extrema of the initial longitudinal radiation quadrupole. Both start with the same density and zero shear. Regional smallness requires separate control of the radiation moments and their derivatives.
+The [scientific review](PROJECT-PLAN.md#next-gate) tests the projected trajectories against the conditional estimate and the counterexample. The next proposed investigation compares the same stress divergence at two physical resolutions. A rotating comparison needs compatible solutions with nonzero vorticity.
 
 The [version roadmap](PROJECT-PLAN.md#version-roadmap) allows additional patches and compatible studies. The numbers are provisional. No candidate or release is scheduled.
 
@@ -472,7 +497,7 @@ The FL equilibrium spectra describe the invariant subset. The rotating calculati
 
 ## Reproduce
 
-From the repository root, use Python 3.12.16 in a fresh virtual environment. The complete run checks the snapshot and compares 118 regenerated files byte for byte. See [BUILD](BUILD.md) for the reference environment and the separate manuscript build.
+From the repository root, use Python 3.12.16 in a fresh virtual environment. The complete run checks the snapshot and compares 122 regenerated files byte for byte. See [BUILD](BUILD.md) for the reference environment and the separate manuscript build.
 
 ```sh
 python -m pip install -r requirements-lock.txt
@@ -505,6 +530,7 @@ Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
     python tests/check_log_ranks.py
     python tests/check_state_comparison.py
     python tests/check_window.py
+    python tests/check_views.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -525,12 +551,13 @@ Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
     python scripts/make_residual.py
     python scripts/make_log_brightness.py
     python scripts/make_log_ranks.py
+    python scripts/make_linked_views.py
 
 </details>
 
 ## Verification status
 
-The [D18 review](AUDIT.md#d18-review) records the conditional estimate and replay. The [D17 review](AUDIT.md#d17-review) records the clock, constraints and projection tests. The [D16 review](AUDIT.md#d16-review) records the joint estimates, rotation test and limits of the cubic example. The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, the prior accuracy failure and the scope of the checks. The [current and future work](VERSION_POLICY.md#13-current-and-future-situation) follows the same scientific boundary as the [handoff](NEXT.md).
+The [D19 review](AUDIT.md#d19-review) records the linked projections and signed checks. The [D18 review](AUDIT.md#d18-review) records the conditional estimate and replay. The [D17 review](AUDIT.md#d17-review) records the clock, constraints and projection tests. The [D16 review](AUDIT.md#d16-review) records the joint estimates, rotation test and limits of the cubic example. The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, the prior accuracy failure and the scope of the checks. The [current and future work](VERSION_POLICY.md#13-current-and-future-situation) follows the same scientific boundary as the [handoff](NEXT.md).
 
 ## Version-control policy
 
@@ -565,6 +592,7 @@ The [D18 review](AUDIT.md#d18-review) records the conditional estimate and repla
 | v1.1.7 | D16 higher angular ranks and F18 | Accepted on main, untagged |
 | v1.2.0 | D17 matched states and projection limits | Accepted on main, untagged |
 | v1.3.0 | D18 conditional regional bounds in plane symmetry | Accepted on main, untagged |
+| v1.4.0 | D19 linked phase portrait and F19 | Under review on main, untagged |
 
 ## Citation and licence
 
