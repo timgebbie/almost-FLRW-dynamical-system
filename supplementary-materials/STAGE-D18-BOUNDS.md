@@ -1,6 +1,6 @@
 # D18 — Which almost-EGS bounds persist?
 
-**v1.3.0 · 29 December 2026 · under review**
+**v1.3.0 · 29 December 2026 · accepted checkpoint**
 
 **Question.** Can we infer regional smallness from independent initial data in the [D17 comparison](STAGE-D17-STATE-COMPARISON.md)? We give a sufficient finite-time estimate for smooth irrotational plane solutions near a fixed expanding flat FL solution. It requires initial regularity of the entire bolometric brightness. It leaves the general rotating problem open.
 

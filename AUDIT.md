@@ -1,6 +1,18 @@
 # Almost-FLRW dynamical systems · v1.3.0
 
-[Latest review](#d18-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#d18-acceptance) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## D18 acceptance
+
+**v1.3.0 · 29 December 2026 · accepted.** The maintainer accepted [D18 at 28a17704aaf25e50fd02e3d542e813c627a626b4](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/28a17704aaf25e50fd02e3d542e813c627a626b4). This covers the conditional result in the [original review](#d18-review). Common smooth existence, stronger initial control of the full brightness and irrotational plane symmetry remain assumptions. General rotating stability and the infrared limit remain open.
+
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** D18 accepted. The finite-time estimate assumes smooth plane solutions and small initial departures in the full brightness.
+
+**Documentation under [Sec. 2.5](VERSION_POLICY.md#25-documentation-only-amendments).** The [README framework](README.md#conceptual-framework) separates the proposed change of physical resolution from evolution at fixed resolution. The [workshop brief](PROJECT-PLAN.md#next-gate) compares candidate readings of the accepted trajectories, including the coincident states and the exact FL control. The projection remains open. No new scientific stage, computation, figure number, candidate or tag. The 118 reference outputs are unchanged.
 
 ## D18 review
 
@@ -310,7 +322,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
-| Regional persistence | Conditional plane estimate under review | [D18](#d18-review) requires stronger data and common smooth existence. |
+| Regional persistence | [Accepted conditional plane estimate](#d18-acceptance) | [D18](#d18-review) requires stronger data and common smooth existence. |
 | Common local state | Accepted restricted comparison | [D17](#d17-review) identifies the missing stress gradient. Closure remains open. |
 | Higher angular ranks | Accepted cubic estimate | [D16](supplementary-materials/STAGE-D16-LOG-RANKS.md) and [checks](diagnostics/D16-checks.txt) |
 | Log brightness and shear | Accepted projection comparison | [D15](supplementary-materials/STAGE-D15-LOG-BRIGHTNESS.md) and [checks](diagnostics/D15-checks.txt) |
@@ -329,7 +341,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.3.0](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

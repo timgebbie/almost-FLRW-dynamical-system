@@ -1,6 +1,6 @@
 # Project plan — Almost-FLRW dynamical systems
 
-**Version:** v1.3.0 · 29 December 2026 · D18 under review
+**Version:** v1.3.0 · 29 December 2026 · D18 accepted
 
 ## Scientific objective
 
@@ -16,7 +16,7 @@ RW denotes geometrical symmetry; FL adds the field equations and dynamics. The a
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D18 under review. The finite-time estimate assumes smooth plane solutions and small initial data for the full brightness.
+**Review** D18 accepted. The finite-time estimate assumes smooth plane solutions and small initial departures in the full brightness.
 
 The [v1.0.0 release](RELEASE-NOTES.md) established the exact FL reference and restricted examples through D8. The accepted work through [v1.1.7](AUDIT.md#d16-review) identifies obstructions and conditional estimates. [D17](supplementary-materials/STAGE-D17-STATE-COMPARISON.md) matches restricted trajectories at the present anchor and identifies spatial information lost in a local projection. [D18](supplementary-materials/STAGE-D18-BOUNDS.md) gives a conditional finite-time estimate in the irrotational plane sector. Rotation, general data and the common phase portrait remain open.
 
@@ -38,13 +38,13 @@ For each result supply the mathematical argument in the [supplement](supplementa
 
 ### Version roadmap
 
-This is the single forward plan under [Secs. 2 and 13 of the version policy](VERSION_POLICY.md#13-current-and-future-situation). **v1.3.0 is under review. The last accepted scientific checkpoint is v1.2.0.** The later numbers indicate a possible sequence of compatible contributions. No future version, tag or candidate is authorised by this table.
+This is the single forward plan under [Secs. 2 and 13 of the version policy](VERSION_POLICY.md#13-current-and-future-situation). **v1.3.0 is the latest accepted scientific checkpoint.** The later numbers indicate a possible sequence of compatible contributions. No future version, tag or candidate is authorised by this table.
 
 | Version | Decision | Evidence required before advancing |
 |---|---|---|
 | v1.1.7 · accepted | Retain the FL reference, restricted trajectories and local estimates. | Use the [accepted evidence](AUDIT.md#claim-status) with its original limits. |
 | v1.2.0 · accepted | Can the existing solutions be compared in a common constrained state space? | Reconstruct the FL limit and at least one nonzero transverse family. Compare with the exact D3 control. Identify any missing variables or inequivalent clocks. Report the first obstruction if matching fails. |
-| v1.3.0 · under review | Which transverse departures stay controlled in the matched class? | Supply an estimate uniform across the family on a common regular interval or a precise obstruction. Compare geometry with radiation regularity. Identify what changes when rotation is admitted. |
+| v1.3.0 · accepted | Which transverse departures stay controlled in the matched class? | Supply an estimate uniform across the family on a common regular interval or a precise obstruction. Compare geometry with radiation regularity. Identify what changes when rotation is admitted. |
 | v1.4.0 · proposed | Can the complete argument for that class be read in one phase-space representation? | Workshop the design together. Reproduce it from checked trajectories. Disclose projection losses, missing sectors and any unproved boundary. Review the scientific result separately from release readiness. |
 | v1.5.0 · proposed | Can the same class provide a controlled test for the covariant RG work? | Compare the same solution at two physical resolutions. Specify the effective state at each, its constraints, missing correlations or memory, and the map between them. Test RW geometry and FL dynamics separately. |
 
@@ -52,11 +52,20 @@ Use the next patch on the active line for corrections, for example v1.3.1 after 
 
 ## Next gate
 
-**Review [D18](supplementary-materials/STAGE-D18-BOUNDS.md) against the [stability test](#stability-test).** Check that the constrained equations propagate their residuals, that the third derivative estimate closes uniformly on the stated interval and that the geometric conclusions follow. The additional initial control of the entire brightness is essential to this argument. Keep the counterexamples D3 and D9 alongside it. Stop if a derivative, inverse margin or common regularity assumption is missing.
+**Joint phase-space workshop for proposed v1.4.0.** Choose a projection that makes the [accepted finite-time estimate](supplementary-materials/STAGE-D18-BOUNDS.md) and its limitations legible alongside the exact FL reference. Use the [matched trajectories](outputs/D17-comparison.csv) at the present anchor. First compare the following readings of the same solutions.
+
+| Question for the figure | Evidence to retain | What the projection can hide |
+|---|---|---|
+| Where is the FL orbit? | A tangential variable such as $`h=H/H_{\rm ref}`$, with the Planck-normalised dust–photon reference and direction of expansion. | All points on the FL orbit collapse to the origin in a purely transverse projection. |
+| How does stress source geometry? | Plot signed quadrupole $`P`$ against signed shear $`S`$ for the two D4 extrema and their homogeneous D2 comparators. Mark direction and the common proper duration. | The initial points coincide pairwise. Spatial transport separates the histories. Retain the distinct scale of the initial-shear control. |
+| Can identical local skies evolve differently? | Compare dipole $`v`$ with the longitudinal gradient $`D_1P`$ at the [two nodes](outputs/D17-sites.csv). | The local sky alone omits the gradient. Agreement in the displayed coordinates cannot establish closure. |
+| Where does the stability argument apply? | State the strong initial norm, regular interval and margins of D18. Keep the [D3 and D9 scaling test](outputs/D9-scaling.csv) visible beside the geometric FL control. | An individual sample cannot establish a uniform family bound. D18 supplies no numerical boundary to shade. |
+
+A possible design uses one principal view with linked projections, following the invariant-face figures already used for FL. Compare it with a single transverse plane annotated by the reference expansion. Select the view together before assigning a figure number or adopting a projection. Preserve signed curvature as an independent diagnostic, and label rotation as excluded by symmetry in this comparison.
 
 **How many dimensions?** Identify the signed data required to evolve a solution, the [regional diagnostics](diagnostics/D18-inventory.csv) used to test its almost-EGS bounds and the coordinates used to display it. Each bound needs a domain, normalisation, margin and source of evidence. Track what is measured, proved, imposed by symmetry or unavailable. The number of diagnostics gives no minimal dimension for a predictive model.
 
-On acceptance, take the restricted result and its limitations to the [joint workshop](#next-release-milestone). Retain the [D17 spatial profiles](functions/state_comparison.py) for the subsequent scale comparison. No projection, smoothing operation or finite closure is adopted here.
+Retain the [D17 spatial profiles](functions/state_comparison.py) for the subsequent scale comparison. The [header diagram](README.md#conceptual-framework) describes a proposed change of resolution. The workshop follows proper-time evolution at fixed resolution. No smoothing operation or finite closure is adopted here.
 
 ### D17 comparison criteria
 
@@ -81,7 +90,7 @@ For rotation, separate stretching from dilution, test the magnetic Weyl and rema
 
 ## Next release milestone
 
-The agreed major milestone is a single phase-space representation of the full stability argument for the stated solution class. Workshop the representation with the maintainer at that gate. Leave the variables used for display, projection and graphical design open until then.
+The agreed major milestone is a single phase-space representation of the full stability argument for the stated solution class. The [workshop](#next-gate) is the current task. Leave the final choice of coordinates and graphical design to the joint review.
 
 Bring the constrained covariant state, invariant FL family, Planck reference orbit, transverse evolution and the regional almost-EGS hypotheses to the workshop. Show which trajectories remain controlled, where control is lost and what the evidence says about geometry in each case. Keep the independent curvature budget visible in the argument. Record any degrees of freedom lost in projection. A projected trajectory need not define an autonomous flow. One representation of the stability argument does not require the same phase space at every physical resolution. Do not interpret a missing derivative estimate as a physical instability.
 
@@ -162,7 +171,7 @@ Stages E and F may inform one another, but the closure and physical source ident
 
 ## Programme
 
-Record through the v1.3.0 review. The [roadmap](#version-roadmap) governs proposed work. Earlier experiment specifications below are retained for reproducibility.
+Record through the acceptance of v1.3.0. The [roadmap](#version-roadmap) governs proposed work. Earlier experiment specifications below are retained for reproducibility.
 
 | Stage | Scope | Evidence at the checkpoint |
 |---|---|---|
@@ -190,7 +199,7 @@ Record through the v1.3.0 review. The [roadmap](#version-roadmap) governs propos
 | D15 | Logarithmic and brightness moments | v1.1.6 accepted, F17 |
 | D16 | Higher angular projections | v1.1.7 accepted, F18 |
 | D17 | Matched states and projection limits | v1.2.0 accepted, [histories](outputs/D17-comparison.csv) |
-| D18 | Regional propagation in smooth plane symmetry | v1.3.0 under review, [estimate](supplementary-materials/STAGE-D18-BOUNDS.md) |
+| D18 | Regional propagation in smooth plane symmetry | v1.3.0 accepted, [estimate](supplementary-materials/STAGE-D18-BOUNDS.md) |
 
 ## P2 — numerical cross-check and diagnostic histories (accepted)
 

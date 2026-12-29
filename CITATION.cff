@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: >-
-  This untagged development checkpoint is under review. Cite the exact commit used.
+  This accepted development checkpoint is untagged. Cite the exact commit used.
   The first stable software release is v1.0.0.
   The MIT licence applies only to original Python source code.
   The project text and figures are reserved. See LICENSE.md.

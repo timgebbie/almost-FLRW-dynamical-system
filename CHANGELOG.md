@@ -1,7 +1,8 @@
 # Change log
 
-## v1.3.0 — 29 December 2026 · D18 under review
+## v1.3.0 — 29 December 2026 · D18 accepted
 
+- Record acceptance of the restricted estimate. Add the conceptual framework to the README and open the joint phase-space workshop. The scientific results and version are unchanged.
 - Derive a finite-time estimate near flat FL for smooth irrotational plane solutions with stronger initial regularity. Preserve the D3 obstruction and the rotating question.
 - Record the regional almost-EGS diagnostics separately from dynamical dimension. Check the ordered derivatives against D6.
 - Verify the constraint identities and replay D4 with a second formulation. Add two diagnostics, one table and supplementary edition v0.23.0. Only the P1 version heading changes in earlier outputs.

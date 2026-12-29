@@ -1,8 +1,20 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v1.3.0 · 29 December 2026 · under review**
+**Tim Gebbie · University of Cape Town · v1.3.0 · 29 December 2026 · accepted checkpoint**
 
 **Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
+
+## Conceptual framework
+
+```math
+\underbrace{\text{Exact nonlinear GR}}_{\text{UV, }1+3\text{ covariant}}
+\;\xrightarrow{\ \mathcal C_L\ }\;
+\underbrace{\text{Almost-FLRW}}_{\text{Effective dynamics}}
+\;\xrightarrow{\ \mathcal C_{L'}\ }\;
+\underbrace{\text{FLRW}}_{\text{Proposed IR limit}}
+```
+
+The arrows indicate [proposed coarse-graining](PROJECT-PLAN.md#connection-to-the-covariant-rg-project) at increasing physical lengths $`L<L'`$. At each fixed resolution we ask whether evolution along the matter worldlines preserves the almost-EGS bounds. The infrared test asks separately whether RW symmetry emerges and whether the effective sources give the specified FL dynamics.
 
 [Resume on main](NEXT.md) · [Project plan](PROJECT-PLAN.md) · [Supplementary materials](supplementary-materials/README.md) · [Audit](AUDIT.md) · [Version policy](VERSION_POLICY.md) · [Reproduce](#reproduce) · [Release notes](RELEASE-NOTES.md)
 
@@ -20,7 +32,7 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 **Central question.** For which constraint-compatible data does an almost-FLRW universe remain close to the geometric FL subset as it expands? The [Planck-normalised orbit](#f1--flrw-from-first-principles) is a reference within that subset. The transverse problem concerns shear, rotation, both Weyl tensors, matter gradients and radiation. A trajectory may move away from the reference orbit while remaining exactly FL.
 
-[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the software release through D8. Development is accepted through [D17 at e1c1abda6e9115d694e4a98559b968525ee6555c](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/e1c1abda6e9115d694e4a98559b968525ee6555c). **D18 is under review.** The [reference build](BUILD.md#reference-build) reproduces 118 files.
+[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the software release through D8. Development is accepted through [D18 at 28a17704aaf25e50fd02e3d542e813c627a626b4](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/28a17704aaf25e50fd02e3d542e813c627a626b4). The [reference build](BUILD.md#reference-build) reproduces 118 files.
 
 **What is established?** The exact FL flow and restricted transverse trajectories are available. [D3](supplementary-materials/STAGE-D3-REGIONAL.md) shows why loss of a sufficient radiation bound alone cannot diagnose geometric instability. [D16](AUDIT.md#d16-review) recovers local shear information on a particular sky. [D18](#d18--which-bounds-persist) gives a finite-time estimate for smooth plane solutions. General regional stability remains open.
 
@@ -411,9 +423,9 @@ Sufficiently small initial data in this stronger norm preserve the regional boun
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D18 under review. The finite-time estimate assumes smooth plane solutions and small initial data for the full brightness.
+**Review** D18 accepted. The finite-time estimate assumes smooth plane solutions and small initial departures in the full brightness.
 
-The [next gate](PROJECT-PLAN.md#next-gate) is to review the D18 argument and its assumptions. The [phase-space workshop](PROJECT-PLAN.md#next-release-milestone) follows acceptance.
+The [phase-space workshop](PROJECT-PLAN.md#next-gate) will compare projections of the same signed trajectories. The representation must show where a sufficient radiation bound can fail while the geometry remains FL.
 
 The [version roadmap](PROJECT-PLAN.md#version-roadmap) allows additional patches and compatible studies. The numbers are provisional. No candidate or release is scheduled.
 
@@ -552,7 +564,7 @@ The [D18 review](AUDIT.md#d18-review) records the conditional estimate and repla
 | v1.1.6 | D15 received brightness and F17 | Accepted on main |
 | v1.1.7 | D16 higher angular ranks and F18 | Accepted on main, untagged |
 | v1.2.0 | D17 matched states and projection limits | Accepted on main, untagged |
-| v1.3.0 | D18 conditional regional bounds in plane symmetry | Under review on main, untagged |
+| v1.3.0 | D18 conditional regional bounds in plane symmetry | Accepted on main, untagged |
 
 ## Citation and licence
 
