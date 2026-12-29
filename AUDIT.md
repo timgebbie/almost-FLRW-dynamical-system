@@ -1,6 +1,16 @@
 # Almost-FLRW dynamical systems · v1.3.0
 
-[Latest review](#d18-acceptance) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#workshop-decision) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## Workshop decision
+
+**29 December 2026 · v1.3.0 · planning amendment.** The maintainer accepted the *AlmostFLRW-Linked-Views* design and requested clearer labels and a caption relating its two extrema to almost-EGS smallness. The [plan](PROJECT-PLAN.md#next-gate), [handoff](NEXT.md) and current policy now reflect that decision. This closes the workshop under [Sec. 2.5](VERSION_POLICY.md#25-documentation-only-amendments). The scientific comparison and any release decision remain separate.
+
+**Audit of the starting point.** At [9a3bd14](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/9a3bd1494b5031f0a2ec69c33ae30580832c82f2) the manifest, version and scope checks passed. A fresh isolated run regenerated all 118 outputs byte for byte. The protected objective and three-part convention are unchanged. The prior handoff still asked for a choice of projection. The accepted visual design resolves that question.
+
+**Scientific audit.** Rechecked the [four sites](outputs/D17-sites.csv) and matched [histories](outputs/D17-comparison.csv). The two extrema agree in initial energy density, expansion, zero shear and quadrupole magnitude. The longitudinal pressure deviations have opposite signs. The largest initial absolute stress gradients occur instead at the two nodes where the quadrupole vanishes. Thus neither a colour nor a local point can label the domain of the [regional estimate](supplementary-materials/STAGE-D18-BOUNDS.md). The [D3 control](outputs/D9-scaling.csv) retains FL geometry while a radiation derivative grows across the family. No change to the dynamics or accepted data is required.
+
+**Decision to proceed.** Reconstruct the linked projections from the existing exact equations. Compare the signed trajectories and the omitted information before assessing the scope of the stability conclusion. Leave rotation beyond plane symmetry, physical coarse-graining and release approval open.
 
 ## D18 acceptance
 
@@ -341,7 +351,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

@@ -609,7 +609,7 @@ The [release audit](AUDIT.md#release-review) covers eleven checks, two additiona
 
 **Review** D18 accepted. The finite-time estimate assumes smooth plane solutions and small initial departures in the full brightness.
 
-The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule of proposed versions, questions and acceptance tests. The ledger in Sec. 4 records actual work. The joint workshop is open. The proposed v1.4.0 representation awaits agreement on the projection. The first physical resolution comparison remains proposed for v1.5.0. The [workshop](PROJECT-PLAN.md#next-release-milestone) has no assigned release number or date.
+The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule of proposed versions, questions and acceptance tests. The ledger in Sec. 4 records actual work. The [agreed projection](PROJECT-PLAN.md#next-gate) fixes the visual design for v1.4.0. The scientific comparison requires separate review. The first physical resolution comparison remains proposed for v1.5.0. The [milestone](PROJECT-PLAN.md#next-release-milestone) has no assigned release number or date.
 
 | Change | Apply the convention |
 |---|---|

@@ -425,7 +425,7 @@ Sufficiently small initial data in this stronger norm preserve the regional boun
 
 **Review** D18 accepted. The finite-time estimate assumes smooth plane solutions and small initial departures in the full brightness.
 
-The [phase-space workshop](PROJECT-PLAN.md#next-gate) will compare projections of the same signed trajectories. The representation must show where a sufficient radiation bound can fail while the geometry remains FL.
+The [agreed linked views](PROJECT-PLAN.md#next-gate) follow the same plane solution in shear and radiation fraction. The crest and trough label opposite extrema of the initial longitudinal radiation quadrupole. Both start with the same density and zero shear. Regional smallness requires separate control of the radiation moments and their derivatives.
 
 The [version roadmap](PROJECT-PLAN.md#version-roadmap) allows additional patches and compatible studies. The numbers are provisional. No candidate or release is scheduled.
 
