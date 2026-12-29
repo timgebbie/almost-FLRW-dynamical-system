@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: >-
-  This is an untagged development checkpoint. Cite the exact commit used.
+  This untagged development checkpoint is under review. Cite the exact commit used.
   The first stable software release is v1.0.0.
   The MIT licence applies only to original Python source code.
   The project text and figures are reserved. See LICENSE.md.
@@ -10,7 +10,7 @@ authors:
   - family-names: Gebbie
     given-names: Tim
     affiliation: University of Cape Town
-version: "1.1.7"
+version: "1.2.0"
 repository-code: "https://github.com/timgebbie/almost-FLRW-dynamical-system"
 license-url: "https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/v1.0.0/LICENSE.md"
 abstract: >-

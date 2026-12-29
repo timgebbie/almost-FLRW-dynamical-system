@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v1.1.7 accepted on main, untagged · v1.0.0 released on 28 December 2026.
+**Status:** v1.2.0 under review on main, untagged · v1.0.0 released on 28 December 2026.
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `1.1.7`
+**Version identifier:** `1.2.0`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -181,6 +181,7 @@ For D9–D16 the version column uses reconciled project labels. The [original id
 | 1.1.5 | D14 integrated directional residual | [D14 review](AUDIT.md#d14-review) | Accepted checkpoint | 6b6fc1175938bb92e2695572229ab39f3189ec4e | Shear margin, angular transport and rotation commutator |
 | 1.1.6 | D15 received brightness | [D15 review](AUDIT.md#d15-review) | Accepted checkpoint | be6fec625d25ceefef487317913ef2d98f890fa6 | Cubic null modes, rank mixing and positivity |
 | 1.1.7 | D16 higher angular ranks | [D16 review](AUDIT.md#d16-review) | Accepted checkpoint | 016c49d1995c288882a7529c5c2e6e48d594b067 (reconciled), no tag | Sharp cubic shear bounds and rotation residual |
+| 1.2.0 | D17 matched states | [D17 review](AUDIT.md#d17-review) | Under review | main, untagged | Common clock, constrained FL limit, spatial projection and D3 control |
 
 For every established historical milestone, record:
 
@@ -593,7 +594,7 @@ A direction to proceed with a scientific stage does not authorise a change to th
 
 ### Current situation
 
-The first software baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). GitHub published the release on 28 December 2026. The maintainer accepted [D16 at 016c49d1995c288882a7529c5c2e6e48d594b067](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/016c49d1995c288882a7529c5c2e6e48d594b067). The [reconciliation](AUDIT.md#version-reconciliation) preserves the original identifiers. The [planning amendment](AUDIT.md#project-plan-triage) uses Sec. 2.5. No candidate is active.
+The first software baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). GitHub published the release on 28 December 2026. The maintainer accepted [D16 at 016c49d1995c288882a7529c5c2e6e48d594b067](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/016c49d1995c288882a7529c5c2e6e48d594b067). The [reconciliation](AUDIT.md#version-reconciliation) preserves the original identifiers. The [planning amendment](AUDIT.md#project-plan-triage) uses Sec. 2.5. The [D17 study](AUDIT.md#d17-review) adds a compatible method for comparing trajectories under Sec. 2.2. Its interpretation is under review. No candidate is active.
 
 ### Evidence accepted
 
@@ -605,14 +606,14 @@ The [release audit](AUDIT.md#release-review) covers eleven checks, two additiona
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D16 accepted. The next scientific checkpoint is proposed.
+**Review** D17 under review. The comparison retains spatial data for later coarse-graining.
 
-The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule of proposed versions, questions and acceptance tests. The ledger in Sec. 4 records actual work. The first proposed minor, v1.2.0, concerns the constrained state and comparison of existing trajectories. The [workshop](PROJECT-PLAN.md#next-release-milestone) has no assigned release number or date.
+The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule of proposed versions, questions and acceptance tests. The ledger in Sec. 4 records actual work. The current comparison preserves the fields needed for a future resolution study. The next proposed minor, v1.3.0, concerns regional propagation in the matched class. The [workshop](PROJECT-PLAN.md#next-release-milestone) has no assigned release number or date.
 
 | Change | Apply the convention |
 |---|---|
 | Clarify planning or record acceptance | Sec. 2.5 permits the same version. Update the audit and manifest. |
-| Correct an existing result without extending its scope | Next patch, for example v1.1.8 after v1.1.7. Identify any numerical change and rerun affected checks. |
+| Correct an existing result without extending its scope | Next patch, for example v1.2.1 after v1.2.0. Identify any numerical change and rerun affected checks. |
 | Add a compatible method, investigation or substantive comparison | Next minor with patch zero. State its scientific question, product, comparator and stopping condition. A new experiment cannot be hidden in a patch. |
 | Introduce an incompatible or materially different accepted baseline | Sec. 2.1 requires a separate decision and reproducible old and new baselines. The importance of a milestone alone does not select v2.0.0. |
 

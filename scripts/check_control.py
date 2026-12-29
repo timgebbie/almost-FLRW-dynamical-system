@@ -64,6 +64,18 @@ def validate(files):
     for name in LIVE:
         for record in (PRIORITY, MILESTONE, status):
             require(record in files[name].splitlines(), 'Scope or review mismatch in '+name)
+    plan = files['PROJECT-PLAN.md']
+    roadmap = plan.partition('### Version roadmap\n')[2].partition('\n## ')[0]
+    rows = re.findall(r'^\| v([^ ]+) · ([^|]+?) \|', roadmap, re.M)
+    labels = [label for number, label in rows if number == v]
+    require(len(labels) == 1 and status.split('.')[0].endswith(' '+labels[0]),
+            'Current version or review status missing from roadmap')
+    current = tuple(map(int, v.split('-')[0].split('.')))
+    for number, label in rows:
+        if label == 'proposed':
+            require(re.fullmatch(CORE, number) and
+                    tuple(map(int, number.split('.'))) > current,
+                    'Proposals must be later three-part versions')
     summary = status.split('**Review** ')[1].split('.')[0]
     for name in ('CHANGELOG.md', 'NEXT.md', 'PROJECT-PLAN.md'):
         line = next(s for s in files[name].splitlines() if s.startswith(HEADINGS[name]))
@@ -84,6 +96,7 @@ def self_test(files):
             continue
         raise RuntimeError('Accepted invalid version or candidate state '+ver)
     for path, token in [('CITATION.cff', '\nversion:'), ('NEXT.md', MILESTONE),
+                        ('PROJECT-PLAN.md', '### Version roadmap'),
                         ('README.md', PRIORITY), ('PROJECT-PLAN.md', '## Scientific objective'),
                         ('VERSION_POLICY.md', '### 2.4 Release candidates'),
                         ('AUDIT.md', '**Review** '), ('CHANGELOG.md', '## v')]:

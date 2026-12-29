@@ -1,10 +1,30 @@
-# Almost-FLRW dynamical systems · v1.1.7
+# Almost-FLRW dynamical systems · v1.2.0
 
-[Latest review](#project-plan-triage) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#d17-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## D17 review
+
+**v1.2.0 · 29 December 2026 · under review.** Compared with the [aligned plan at a9d7f0cf0602aab01af41709fe652d1f02b23b08](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a9d7f0cf0602aab01af41709fe652d1f02b23b08). The maintainer accepted retaining spatial information for later coarse-graining in the matched comparison. This is a compatible method under Sec. 2.2. The earlier derivative survey and the proposed angular extension remain outside this work.
+
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** D17 under review. The comparison retains spatial data for later coarse-graining.
+
+**Question.** Do the [matched local variables](supplementary-materials/STAGE-D17-STATE-COMPARISON.md) determine a velocity? The [site table](outputs/D17-sites.csv) shows that equal local geometry and isotropic brightness permit different dipole rates if the stress gradient is omitted. At the two extrema, even matching the first gradient to the homogeneous case does not ensure a common later quadrupole. D3 independently retains FL geometry with an evolving octopole.
+
+**Verification.** The [ten histories](outputs/D17-comparison.csv) cover 31 proper times per case. The [checks](diagnostics/D17-checks.txt) include the D2 shear control, stress of both signs, FL limits, the D3 phase-one [streaming control](outputs/D17-streaming.csv), all 128 D4 sites and the D5 origin. Maximum clock refinement change across the D2 observables was below 1.51 × 10⁻¹³. D4 agrees exactly with the stored eight fields. The maximum D4 balance or constraint residual was below 4.49 × 10⁻¹¹. The two electric Weyl reconstructions use the same solution. The sampled FL cancellation in D3 is checked separately from the analytic argument. The only earlier output change is the P1 version heading.
+
+**Failed check and repair.** The first comparison failed by 0.54849 in the directional log stretches. The new recorder had retained mutable views of the evolving D4 arrays. Copying both stretches at observation time fixed the history. The test now checks the directional sum against three times local expansion at every site and sample. The original solver and tolerances are unchanged.
+
+**Reproduction.** The isolated build regenerated 115 outputs byte for byte with 20 check scripts, 20 data and plotting scripts and the two additional audits. The control tests rejected a stale proposal, a development suffix and a mismatched approval label. Scientific acceptance remains separate.
+
+**Limits and next decision.** These are irrotational solutions. No uniform stability claim, angular closure, smoothing operation or new phase portrait follows. The proposed [next gate](PROJECT-PLAN.md#next-gate) must distinguish an uncontrolled stress divergence from an actual growth of the geometry. Review D17 before proceeding.
 
 ## Project plan triage
 
-**29 December 2026 · v1.1.7 · documentation only.** The maintainer accepted [D16 at 016c49d1995c288882a7529c5c2e6e48d594b067](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/016c49d1995c288882a7529c5c2e6e48d594b067). The proposed roadmap awaits review.
+**29 December 2026 · v1.1.7 · documentation only.** The maintainer accepted [D16 at 016c49d1995c288882a7529c5c2e6e48d594b067](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/016c49d1995c288882a7529c5c2e6e48d594b067). At this point the proposed roadmap awaited review.
 
 **Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
 
@@ -270,6 +290,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
+| Common local state | Restricted comparison under review | [D17](#d17-review) identifies the missing stress gradient. Closure remains open. |
 | Higher angular ranks | Accepted cubic estimate | [D16](supplementary-materials/STAGE-D16-LOG-RANKS.md) and [checks](diagnostics/D16-checks.txt) |
 | Log brightness and shear | Accepted projection comparison | [D15](supplementary-materials/STAGE-D15-LOG-BRIGHTNESS.md) and [checks](diagnostics/D15-checks.txt) |
 | Integrated residual and shear | Accepted conditional estimate | [D14](supplementary-materials/STAGE-D14-RESIDUAL.md) and [checks](diagnostics/D14-checks.txt) |
@@ -287,7 +308,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

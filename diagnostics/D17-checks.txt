@@ -1,0 +1,43 @@
+D17 | Matched dust proper time, present FL reference
+10 histories, 31 samples each, 128 D4 spatial sites checked.
+null clock refinement: 1.3233858e-13
+null D2 independent system and clock: 2.8299585e-13
+null Hamiltonian: 5.371259e-13
+plus clock refinement: 1.2878587e-13
+plus D2 independent system and clock: 2.7666758e-13
+plus Hamiltonian: 5.7243099e-13
+minus clock refinement: 1.3056223e-13
+minus D2 independent system and clock: 2.8288483e-13
+minus Hamiltonian: 5.3823612e-13
+shear clock refinement: 1.5099033e-13
+shear D2 independent system and clock: 2.8410607e-13
+shear Hamiltonian: 3.5149661e-13
+D2 archived plus: 0
+D2 archived minus: 0
+D2 archived shear: 0
+D2 archived null: 0
+FL vs D2: 5.371259e-13
+D4 sky replay: 1.8973538e-19
+D4 refinement all common sites: 1.2693582e-11
+D4 balances and constraints: 4.4854629e-11
+D4 electric Weyl identity: 7.8011508e-16
+D4 volume and density: 3.3306691e-16
+D4 directional scale history: 2.220446e-16
+D4 signed shear rate: 2.0742278e-16
+D4 signed flux rate: 4.0245585e-16
+D4 homogeneous vs D2 plus: 1.340765e-11
+D4 homogeneous vs D2 minus: 1.3408359e-11
+D4 homogeneous vs D2 null: 1.3407296e-11
+D4 saved history: 0
+D5 common time and origin: 5.7874585e-13
+crest initial local match: 3.7747583e-15
+trough initial local match: 3.6082248e-15
+node1 initial local match: 6.6613381e-16
+node2 initial local match: 6.6613381e-16
+initial D4 stress gradient: 7.3717074e-15
+D4_crest gradient at extremum: 1.5079015e-16
+D4_trough gradient at extremum: 3.7069598e-17
+D3 phase one: 2.9019349e-18
+D3 phase one at tau=0.286046984, max stress defect 3.45261e-19
+PASS restricted comparison. A local projection loses the radiation gradient.
+No scale map, rotating solution, uniform bound or stability inference.

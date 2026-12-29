@@ -1,0 +1,10 @@
+{
+  "anchor": 0,
+  "d2_shear": 0.001,
+  "d2_samples": [401, 801],
+  "d2_end": 0.7,
+  "d3_mode": 4,
+  "matching_tolerance": 1e-10,
+  "spatial_tolerance": 1e-8,
+  "initial_tolerance": 1e-12
+}

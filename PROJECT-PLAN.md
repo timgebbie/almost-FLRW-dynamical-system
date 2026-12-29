@@ -1,6 +1,6 @@
 # Project plan — Almost-FLRW dynamical systems
 
-**Version:** v1.1.7 · 29 December 2026 · D16 accepted
+**Version:** v1.2.0 · 29 December 2026 · D17 under review
 
 ## Scientific objective
 
@@ -16,9 +16,11 @@ RW denotes geometrical symmetry; FL adds the field equations and dynamics. The a
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** D16 accepted. The next scientific checkpoint is proposed.
+**Review** D17 under review. The comparison retains spatial data for later coarse-graining.
 
-The [v1.0.0 release](RELEASE-NOTES.md) established the exact FL reference and restricted examples through D8. The accepted work through [v1.1.7](AUDIT.md#d16-review) identifies obstructions and conditional estimates. **We have individual trajectories and tests. We still lack a common account of their transverse dynamics, the extent of stability and the information lost in representing them.** [Next gate](#next-gate) · [Version roadmap](#version-roadmap) · [Evidence by stage](#programme)
+The [v1.0.0 release](RELEASE-NOTES.md) established the exact FL reference and restricted examples through D8. The accepted work through [v1.1.7](AUDIT.md#d16-review) identifies obstructions and conditional estimates. [D17](supplementary-materials/STAGE-D17-STATE-COMPARISON.md) matches restricted trajectories at the present anchor and identifies spatial information lost in a local projection. A family-uniform stability estimate and the common phase portrait remain open.
+
+[Next gate](#next-gate) · [Version roadmap](#version-roadmap) · [Evidence by stage](#programme)
 
 ## Scientific deliverables
 
@@ -36,21 +38,27 @@ For each result supply the mathematical argument in the [supplement](supplementa
 
 ### Version roadmap
 
-This is the single forward plan under [Secs. 2 and 13 of the version policy](VERSION_POLICY.md#13-current-and-future-situation). **Only v1.1.7 is current.** The later numbers indicate a possible sequence of compatible contributions. No future version, tag or candidate is authorised by this table.
+This is the single forward plan under [Secs. 2 and 13 of the version policy](VERSION_POLICY.md#13-current-and-future-situation). **v1.2.0 is under review. The last accepted scientific checkpoint is v1.1.7.** The later numbers indicate a possible sequence of compatible contributions. No future version, tag or candidate is authorised by this table.
 
 | Version | Decision | Evidence required before advancing |
 |---|---|---|
 | v1.1.7 · accepted | Retain the FL reference, restricted trajectories and local estimates. | Use the [accepted evidence](AUDIT.md#claim-status) with its original limits. |
-| v1.2.0 · proposed | Can the existing solutions be compared in a common constrained state space? | Reconstruct the FL limit and at least one nonzero transverse family. Compare with the exact D3 control. Identify any missing variables or inequivalent clocks. Report the first obstruction if matching fails. |
+| v1.2.0 · under review | Can the existing solutions be compared in a common constrained state space? | Reconstruct the FL limit and at least one nonzero transverse family. Compare with the exact D3 control. Identify any missing variables or inequivalent clocks. Report the first obstruction if matching fails. |
 | v1.3.0 · proposed | Which transverse departures stay controlled in the matched class? | Supply an estimate uniform across the family on a common regular interval or a precise obstruction. Compare geometry with radiation regularity. Identify what changes when rotation is admitted. |
 | v1.4.0 · proposed | Can the complete argument for that class be read in one phase-space representation? | Workshop the design together. Reproduce it from checked trajectories. Disclose projection losses, missing sectors and any unproved boundary. Review the scientific result separately from release readiness. |
 | v1.5.0 · proposed | Can the same class provide a controlled test for the covariant RG work? | Specify a physical scale map and compare the same solution at two resolutions. Account for correlations, noncommutation and constraints. Give the RW and FL tests separately, or identify a failure of the map. |
 
-Corrections may use v1.1.8, v1.2.1 or the next patch on the then active line. An unforeseen compatible investigation can take the next minor number if it resolves a named obstruction. Record the reason, test and affected proposals in [AUDIT](AUDIT.md), then move only unopened proposals. A major scientific milestone does not by itself warrant v2.0.0. A different accepted baseline requires a separate decision. The RG project has its own version sequence.
+Use the next patch on the active line for corrections, for example v1.2.1 after v1.2.0. An unforeseen compatible investigation can take the next minor number if it resolves a named obstruction. Record the reason, test and affected proposals in [AUDIT](AUDIT.md), then move only unopened proposals. A major scientific milestone does not by itself warrant v2.0.0. A different accepted baseline requires a separate decision. The RG project has its own version sequence.
 
 ## Next gate
 
-**First reconstruct the comparison from existing solutions.** Use the [physical frame](#physical-frame-and-almost-egs-smallness) and a common definition of the target. No new angular calculation or wavelength survey is scheduled.
+**Review the [D17 comparison](supplementary-materials/STAGE-D17-STATE-COMPARISON.md).** Check the common duration, the FL limit and the two pairs of matched sites against the criteria below. Coarse-graining compatibility requires replayable spatial profiles, the full angular input, physical stretches and signed stress gradients. The [replay](functions/state_comparison.py) provides these for D4. The four exported worldlines alone are insufficient.
+
+After acceptance, the proposed v1.3.0 question is whether independent data control the radiation stress divergence and the resulting geometry throughout a regular interval in the matched class. Start with the exact momentum and shear equations. Identify the first uncontrolled spatial or angular term, check against D3 and D4, and report any extra assumption explicitly. Preserve the distinction between failure of a radiation estimate and growth in the geometry. Keep v1.5.0 as the proposed first comparison at different physical resolutions.
+
+### D17 comparison criteria
+
+Use the [physical frame](#physical-frame-and-almost-egs-smallness) and a common definition of the target. No new angular calculation or wavelength survey is scheduled.
 
 1. **State and constraints.** Start with the D1 geodesic dust frame, dust, collisionless photons and constant cosmological term. Retain kinematics, both Weyl tensors, the full radiation distribution and the spatial information needed by the constraints. Distinguish geometric FL with compatible stress from the smaller isotropic-distribution subset. Identify each symmetry reduction and any omitted modes.
 2. **Comparison.** Match a reference event, expansion scale, sources and interval for each admissible comparison. Recover the FL orbit and compare D2 homogeneous shear and D4 spatial photon stress with their respective FL limits. Keep the early toy model distinct from the Planck-normalised reference. Test the matching before overlaying any curves.
@@ -140,7 +148,7 @@ Stages E and F may inform one another, but the closure and physical source ident
 
 ## Programme
 
-Historical record through v1.1.7. The [roadmap](#version-roadmap) governs proposed work. Earlier experiment specifications below are retained for reproducibility.
+Record through the v1.2.0 review. The [roadmap](#version-roadmap) governs proposed work. Earlier experiment specifications below are retained for reproducibility.
 
 | Stage | Scope | Evidence at the checkpoint |
 |---|---|---|
@@ -167,6 +175,7 @@ Historical record through v1.1.7. The [roadmap](#version-roadmap) governs propos
 | D14 | Integrated directional residual | v1.1.5 accepted, F16 |
 | D15 | Logarithmic and brightness moments | v1.1.6 accepted, F17 |
 | D16 | Higher angular projections | v1.1.7 accepted, F18 |
+| D17 | Matched states and projection limits | v1.2.0 under review, [histories](outputs/D17-comparison.csv) |
 
 ## P2 — numerical cross-check and diagnostic histories (accepted)
 

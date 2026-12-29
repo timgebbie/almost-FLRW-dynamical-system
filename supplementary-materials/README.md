@@ -1,6 +1,6 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.21.0 · 29 December 2026 · D16 accepted with v1.1.7. D15 was accepted with edition v0.20.0. D14 was accepted with edition v0.19.0. D13 was accepted with edition v0.18.0. D12 was accepted with edition v0.17.0. D11 was accepted with edition v0.16.0. D10 was accepted with edition v0.15.0. D9 was accepted with edition v0.14.0. Edition v0.13.0 remains with the v1.0.0 release. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
+**Edition:** v0.22.0 · 29 December 2026 · D17 under review with v1.2.0. D16 was accepted with edition v0.21.0. D15 was accepted with edition v0.20.0. D14 was accepted with edition v0.19.0. D13 was accepted with edition v0.18.0. D12 was accepted with edition v0.17.0. D11 was accepted with edition v0.16.0. D10 was accepted with edition v0.15.0. D9 was accepted with edition v0.14.0. Edition v0.13.0 remains with the v1.0.0 release. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
 
 The [version reconciliation](../AUDIT.md#version-reconciliation) applies to the D9–D16 project labels. The independent supplementary editions and the calculations are unchanged.
 
@@ -525,3 +525,7 @@ The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and G
 [D15](STAGE-D15-LOG-BRIGHTNESS.md) compares the centred log brightness and the ordinary normalised moments. [Fig. 17](../figures/Log-brightness-panel.png) shows loss of two log shear modes for a positive cubic sky and the generation of quadrupoles from a fourth harmonic.
 
 [D16](STAGE-D16-LOG-RANKS.md) recovers the shear modes missed by the log quadrupole. [Fig. 18](../figures/Log-ranks-panel.png) shows the rank contributions and sharp uniform bounds for the cubic sky.
+
+## D17 — Matched states
+
+[D17](STAGE-D17-STATE-COMPARISON.md) compares existing solutions at the present reference. The [four sites](../outputs/D17-sites.csv) show where a projection loses spatial information. The replay retains the sampled radiation field and physical stretches for later scale comparisons.
