@@ -1,10 +1,30 @@
-# Almost-FLRW dynamical systems · v1.1.0-dev.5
+# Almost-FLRW dynamical systems · v1.1.0-dev.6
 
-[Latest review](#d13-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#d14-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## D14 review
+
+**v1.1.0-dev.6 · 29 December 2026 · under review.** Comparison with the accepted [D13 at ab9b1600407bd4b4b54f6aa51dc015701f8bf479](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ab9b1600407bd4b4b54f6aa51dc015701f8bf479). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 129 README and 90 supplementary expressions at D13.
+
+### Current situation
+
+The [integrated residual calculation](supplementary-materials/STAGE-D14-RESIDUAL.md) answers the question raised by D13. Under bounded rotation the D10 regional smallness hypothesis on the directional log residual already controls the shear through first order in the derivatives of that residual. The exact forcing contains the rotation commutator. A symmetry axis can make it zero. The result requires a consistent incoming section and a uniform inverse margin. Neither a single sky nor a sliding integration window supplies those hypotheses.
+
+**Angular tests.** Direct angular differentiation, the weak form and the rank-four decomposition agreed within 8.575 × 10⁻¹⁵ on 32 prescribed fields at two resolutions. The positive branch rejects nonpositive test matrices. [Fig. 16](figures/Residual-panel.png) includes [40 algebraic cases](outputs/D14-spin.csv) with two alignments and two rotation laws. The rapidly increasing rate tests the need to control the product. It lies outside the uniformly bounded rotation hypothesis.
+
+**Ray tests.** In the [rotating geodesic frame](outputs/D14-rays.csv) both tilts and 40 offsets at two resolutions recovered the reference shear to within 3.357 × 10⁻¹³ at the finer step. The smallest sampled eigenvalue was 0.49984. Suppressing rotation raised the peak error to 0.05214, suppressing shear drift to 0.00609. These numbers are specific to a flat test frame with shear norm 0.09443.
+
+**Coupled control.** The [D2 comparison](outputs/D14-bianchi.csv) has 726 rows over three initial shears and two sky resolutions. The maximum error against the second integration was below 8.866 × 10⁻¹⁵. The initial residual vanishes in all three cases. Its derivative distinguishes the three shears. The model is homogeneous and irrotational.
+
+**Reproduction.** The [reference build](BUILD.md) ran seventeen check scripts, eighteen generation scripts and two additional audits. All 99 outputs matched byte for byte. Among the earlier 93 outputs only the P1 heading changed. The manuscript, frozen sources and release are unchanged.
+
+### Future situation
+
+D15 should compare the logarithmic and normalised moments of a positive received sky. An independent estimate on the radiation data, propagation of the remaining constraints and nonlinear almost-EGS stability remain open.
 
 ## D13 review
 
-**v1.1.0-dev.5 · 29 December 2026 · under review.** Comparison with the accepted [D12 at 601973cb8dff11cce63591d33c9136c748842167](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/601973cb8dff11cce63591d33c9136c748842167). The v1.0.0 tag remains at da8a99e. GitHub rendered 120 README and 85 supplementary expressions at D12.
+**v1.1.0-dev.5 · 29 December 2026 · accepted.** Comparison with the accepted [D12 at 601973cb8dff11cce63591d33c9136c748842167](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/601973cb8dff11cce63591d33c9136c748842167). The v1.0.0 tag remains at da8a99e. GitHub rendered 120 README and 85 supplementary expressions at D12.
 
 ### Current situation
 
@@ -140,7 +160,8 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
-| Ordered third variations | Conditional, under review | [D13](supplementary-materials/STAGE-D13-THIRD.md) and [checks](diagnostics/D13-checks.txt) |
+| Integrated residual and shear | Conditional, under review | [D14](supplementary-materials/STAGE-D14-RESIDUAL.md) and [checks](diagnostics/D14-checks.txt) |
+| Ordered third variations | Accepted conditional estimate | [D13](supplementary-materials/STAGE-D13-THIRD.md) and [checks](diagnostics/D13-checks.txt) |
 | Ordered second variations | Accepted conditional estimate | [D12](supplementary-materials/STAGE-D12-SECOND.md) and [checks](diagnostics/D12-checks.txt) |
 | Projected first variation | Accepted conditional estimate | [D11](supplementary-materials/STAGE-D11-VARIATION.md) and [checks](diagnostics/D11-checks.txt) |
 | Transported brightness | Accepted conditional estimate | [D10](supplementary-materials/STAGE-D10-CHARACTERISTICS.md) and [sky projection](outputs/D10-sky.csv) |
@@ -154,7 +175,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.1.0-dev.5](#d13-review) · [v1.1.0-dev.4](#d12-review) · [v1.1.0-dev.3](#d11-review) · [v1.1.0-dev.2](#d10-review) · [v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.1.0-dev.6](#d14-review) · [v1.1.0-dev.5](#d13-review) · [v1.1.0-dev.4](#d12-review) · [v1.1.0-dev.3](#d11-review) · [v1.1.0-dev.2](#d10-review) · [v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

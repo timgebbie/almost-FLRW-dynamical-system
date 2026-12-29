@@ -2,7 +2,7 @@
 
 ## Current situation
 
-**v1.1.0-dev.5 · D13 under review.** The last accepted development checkpoint is [D12 at 601973cb8dff11cce63591d33c9136c748842167](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/601973cb8dff11cce63591d33c9136c748842167). The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [latest audit](AUDIT.md#d13-review), [D13 calculation](supplementary-materials/STAGE-D13-THIRD.md), [Fig. 15](figures/Third-panel.png), [checks](diagnostics/D13-checks.txt) and [version policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 93 outputs on main and 65 at the tag. Keep the private research archive separate.
+**v1.1.0-dev.6 · D14 under review.** The last accepted development checkpoint is [D13 at ab9b1600407bd4b4b54f6aa51dc015701f8bf479](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ab9b1600407bd4b4b54f6aa51dc015701f8bf479). The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [latest audit](AUDIT.md#d14-review), [D14 calculation](supplementary-materials/STAGE-D14-RESIDUAL.md), [Fig. 16](figures/Residual-panel.png), [checks](diagnostics/D14-checks.txt) and [version policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 99 outputs on main and 65 at the tag. Keep the private research archive separate.
 
 ### Resume from a fresh checkout
 
@@ -28,8 +28,8 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 ## Future situation
 
-Review D13. Check the two adjacent swaps, the fourteen lower-limit terms, the role of the common factor and the shear quadrupole. The endpoint tests cover FL and a flat rotating frame. The high-frequency sky example is manufactured.
+Review D14. Check the fixed incoming section, both angular transport terms, the rank-four trace subtraction and the lower eigenvalue bound. The rotation example tests the quadrupole algebra only. The rotating frame is kinematic. The coupled control is homogeneous Bianchi I.
 
-D14 should use a common compatible incoming section and derive the Liouville derivative of the integrated residual after removing its received angular mean. Project its quadrupole. Retain angular transport by shear and rotation, test integration by parts on the sky and identify the exact bounds required. Separate a regional hypothesis from smallness along a single ray. Check whether the proposed radiation input already supplies the shear conclusion. Keep coupled constraint propagation and general nonlinear stability open.
+D15 should derive the corresponding identity for the centred logarithm of positive received brightness. Compare it with the D1 and Paper 5 normalised moments on the same sky. Test a finite fourth moment, the effect of a small brightness floor and the conditions under which one set of hypotheses controls the other. Keep the rotation term and distinguish regional derivative information from a single sky. Audit what is independent of the entry section. Keep general constraint propagation and dynamical stability open.
 
 Prepend new reviews and update the index in [AUDIT](AUDIT.md). Keep earlier evidence, failures and qualifications. Track local and live rendering separately. Use main, preserve frozen sources and reserve tags for explicit approval. This is the sole live handoff.

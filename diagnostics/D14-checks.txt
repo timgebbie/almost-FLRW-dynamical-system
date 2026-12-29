@@ -1,0 +1,13 @@
+D14 | Integrated residual and shear
+PSTF algebra | 32 fields, sky orders [16, 32]
+Peak integration by parts, rank decomposition, symmetry or bound violation  8.57427e-15
+D11 frame | 160 configurations, both inlet tilts, steps [0.002, 0.001]
+Peak shear errors by step  4.9591e-12  3.35678e-13
+Peak pointwise transport error  1.152e-10
+Peak direct vs weak angular term  8.01491e-15
+Minimum sampled eigenvalue  0.499838
+Peak errors omitting rotation or shear drift  0.0521435  0.00608572
+Reference shear norm  0.0944281
+D2 homogeneous control | 726 comparisons, peak error  8.86513e-15
+Algebraic rotation tests | 40 cases, aligned and noncommuting
+The projection gives a conditional shear estimate. No coupled stability claim.

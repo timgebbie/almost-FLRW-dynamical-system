@@ -1,4 +1,4 @@
-# Configuration policy — v1.1.0-dev.5
+# Configuration policy — v1.1.0-dev.6
 
 Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
 
@@ -48,3 +48,5 @@ D11 uses [d11.json](d11.json) for the ray family, tilted plane, differentiation 
 D12 uses [d12.json](d12.json) for the independent seed, difference steps, numerical tolerances and minimum response to omitted terms. It reuses the [P1 flat history](p1.json), [D10 section](d10.json) and [D11 frame, sampling and solver tolerances](d11.json). The [test](../tests/check_second.py) compares both derivative orders. Report component errors separately from rest-space norms. Keep the FL and flat kinematic controls distinct.
 
 D13 uses [d13.json](d13.json) for three difference steps, the independent seed, section bend, quadrature orders, gates and manufactured modes. It inherits the flat density history from P1, FL section from D10, rotating frame and sampling counts from D11 and background solver tolerances from D12. The [test](../tests/check_third.py) reduces the FL cosine range to leave room for the full stencil. Preserve the distinction between the FL history, flat kinematic frame and manufactured angular weight.
+
+D14 uses [d14.json](d14.json) for sky resolutions, derivative steps, inlet distances, algebraic rotation rates, seed and tolerances. The [test](../tests/check_residual.py) takes the velocity gradient and tilt from D11. The D2 comparison uses the present cohort, reference solver, isotropic incoming brightness, extreme signed shears and the zero control. Keep the kinematic frame, the homogeneous Einstein–Liouville solution and the prescribed quadrupole tests distinct.

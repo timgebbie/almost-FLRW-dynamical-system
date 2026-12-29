@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v1.1.0-dev.5 · 29 December 2026 · under review**
+**Tim Gebbie · University of Cape Town · v1.1.0-dev.6 · 29 December 2026 · under review**
 
 **Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
 
@@ -18,7 +18,7 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 ## Current situation
 
-[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the accepted software baseline through D8. The development line is accepted through [D12](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/601973cb8dff11cce63591d33c9136c748842167). **D13 is under review on main.** It derives the third variation of the photon entry map and examines which radiation bounds can be assumed independently of small shear. The [reference build](BUILD.md#reference-build) reproduces 93 files, including the figures, numerical histories and verification records. The [audit](AUDIT.md#claim-status) distinguishes the exact results from the restricted models.
+[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the accepted software baseline through D8. The development line is accepted through [D13](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/ab9b1600407bd4b4b54f6aa51dc015701f8bf479). **D14 is under review on main.** It identifies the shear bound already implied by the regional redshift hypothesis and shows how vorticity enters that bound. The [reference build](BUILD.md#reference-build) reproduces 99 files, including the figures, numerical histories and verification records. The [audit](AUDIT.md#claim-status) distinguishes the exact results from the restricted models.
 
 | Calculation | Result | Evidence |
 |---|---|---|
@@ -31,8 +31,9 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 | Neighbouring rays | Rotation can change the time component of ray separation. A common rotation of the sky preserves angular rank. | [D11](diagnostics/D11-checks.txt) · [Fig. 13](#f13--how-do-neighbouring-rays-separate) |
 | Second variations | Derivative order matters for the projected photon direction. The redshift derivatives commute. | [D12](diagnostics/D12-checks.txt) · [Fig. 14](#f14--does-the-order-of-variation-matter) |
 | Third variations | A small directional redshift residual can have large spatial derivatives. | [D13](diagnostics/D13-checks.txt) · [Fig. 15](#f15--what-must-remain-small) |
+| Integrated residual | Its first regional derivatives constrain shear when angular transport is controlled. | [D14](diagnostics/D14-checks.txt) · [Fig. 16](#f16--when-does-rotation-affect-the-shear-estimate) |
 
-The [supplement](supplementary-materials/README.md) has its own edition, v0.18.0 for D13. The [historical APS draft](preprint/README.md) covers Fig. 1. Its account of outstanding verification predates P2.
+The [supplement](supplementary-materials/README.md) has its own edition, v0.19.0 for D14. The [historical APS draft](preprint/README.md) covers Fig. 1. Its account of outstanding verification predates P2.
 
 ## Physical frame and almost-EGS smallness
 
@@ -305,9 +306,25 @@ Here $`J`$ is a positive, direction-independent reference brightness. A uniform 
 
 [D13 derivation and audit](supplementary-materials/STAGE-D13-THIRD.md) · [Checks](diagnostics/D13-checks.txt) · [Six orders](outputs/D13-rays.csv) · [Sky integral](outputs/D13-sky.csv) · [Figure PDF](figures/Third-panel.pdf)
 
+## F16 — When does rotation affect the shear estimate?
+
+![Shear errors when angular transport is omitted and the response of two quadrupoles to rotation](figures/Residual-panel.png)
+
+**Fig. 16.** Left, the full angular transport recovers the known shear in a rotating geodesic frame for two different tilts of the entry plane. One tilt is shown. Right, in a separate algebraic test, rotation about a symmetry axis leaves the quadrupole unchanged. For the other quadrupole a rotation rate growing as $`1/\epsilon`$ offsets its decreasing amplitude.
+
+Let $`\rho=r-\langle r\rangle`$ be the integrated log brightness residual with its sky mean removed. Write $`R_2`$ for its quadrupole, $`T`$ for the quadrupole of its horizontal derivative along the photon and $`K_{ab}=\varepsilon_{abc}\omega^c`$. If the shear operator has lower eigenvalue bound $`m>0`$, then
+
+```math
+\|\sigma\|\le\frac{\|T\|+\|K R_2-R_2 K\|}{m}.
+```
+
+With bounded rotation, regional smallness of the residual and its first horizontal derivatives already implies small shear. A single sky lacks this derivative information. The rotation term measures how the quadrupole changes with orientation. The calculation gives no dynamical instability rate.
+
+[D14 derivation](supplementary-materials/STAGE-D14-RESIDUAL.md) · [Checks](diagnostics/D14-checks.txt) · [Rotating frame](outputs/D14-rays.csv) · [Bianchi I](outputs/D14-bianchi.csv) · [Figure PDF](figures/Residual-panel.pdf)
+
 ## Future situation
 
-D11–D13 give conditional bounds through third order on the photon entry map. D14 will examine whether smallness of the integrated directional residual and its regional derivatives also implies a shear bound. The coupled Ricci and Bianchi constraints and nonlinear stability remain open.
+D15 will test whether the same projection can be applied directly to positive received brightness, without choosing a reference sky at entry. It will compare the logarithmic moments with the normalised radiation moments used in Paper 5, allowing finite higher multipoles. Coupled Ricci and Bianchi constraint propagation and general nonlinear stability remain open.
 
 A separate problem is to derive an intermediate almost-FLRW description by coarse-graining the resolved nonlinear equations. The [project plan](PROJECT-PLAN.md#future-situation) distinguishes evolution along the flow from a change of resolution and asks when FLRW follows as an infrared limit.
 
@@ -348,7 +365,7 @@ The FL equilibrium spectra describe the invariant subset. The rotating calculati
 
 ## Reproduce
 
-From the repository root, use Python 3.12.16 in a fresh virtual environment. The complete run checks the snapshot and compares 93 regenerated files byte for byte. See [BUILD](BUILD.md) for the reference environment and the separate manuscript build.
+From the repository root, use Python 3.12.16 in a fresh virtual environment. The complete run checks the snapshot and compares 99 regenerated files byte for byte. See [BUILD](BUILD.md) for the reference environment and the separate manuscript build.
 
 ```sh
 python -m pip install -r requirements-lock.txt
@@ -376,6 +393,7 @@ Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
     python tests/check_variation.py
     python tests/check_second.py
     python tests/check_third.py
+    python tests/check_residual.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -393,12 +411,13 @@ Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
     python scripts/make_variation.py
     python scripts/make_second.py
     python scripts/make_third.py
+    python scripts/make_residual.py
 
 </details>
 
 ## Verification status
 
-The [D13 review](AUDIT.md#d13-review) records the third variations and the audit of independent assumptions. The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, the prior accuracy failure and the scope of the checks. The [current and future work](VERSION_POLICY.md#13-current-and-future-situation) follows the same scientific boundary as the [handoff](NEXT.md).
+The [D14 review](AUDIT.md#d14-review) records the shear estimate, its assumptions and the numerical controls. The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, the prior accuracy failure and the scope of the checks. The [current and future work](VERSION_POLICY.md#13-current-and-future-situation) follows the same scientific boundary as the [handoff](NEXT.md).
 
 ## Version-control policy
 
@@ -427,7 +446,8 @@ The [D13 review](AUDIT.md#d13-review) records the third variations and the audit
 | v1.1.0-dev.2 | D10 photon characteristics and F12 | Accepted on main |
 | v1.1.0-dev.3 | D11 projected ray variations and F13 | Accepted on main |
 | v1.1.0-dev.4 | D12 ordered second variations and F14 | Accepted on main |
-| v1.1.0-dev.5 | D13 ordered third variations and F15 | Under review on main, untagged |
+| v1.1.0-dev.5 | D13 ordered third variations and F15 | Accepted on main |
+| v1.1.0-dev.6 | D14 integrated residual and F16 | Under review on main, untagged |
 
 ## Citation and licence
 

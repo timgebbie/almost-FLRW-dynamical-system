@@ -1,6 +1,12 @@
 # Change log
 
-## v1.1.0-dev.5 — 29 December 2026 · D13 under review
+## v1.1.0-dev.6 — 29 December 2026 · D14 under review
+
+- Record D13 acceptance. Derive the conditional shear estimate from the integrated directional residual and its first horizontal derivatives.
+- Isolate rotation acting on the quadrupole. Check direct angular differentiation, integration by parts, two tilted sections and the D2 homogeneous model.
+- Add Fig. 16, three tables and the D14 verification record. Among the earlier 93 outputs only the P1 version heading changes.
+
+## v1.1.0-dev.5 — 29 December 2026 · D13 accepted
 
 - Record D12 acceptance. Derive ordered third variations of the ray map, intersection and log redshift.
 - Check six permutations, the fourteen lower-limit terms and the local shear projection. Separate a common log brightness shift from the directional residual.

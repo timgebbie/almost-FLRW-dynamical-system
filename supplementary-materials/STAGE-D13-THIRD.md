@@ -1,6 +1,6 @@
 # D13 — Third variations and the radiation smallness assumption
 
-**v1.1.0-dev.5 · 29 December 2026 · under review**
+**v1.1.0-dev.5 · 29 December 2026 · accepted checkpoint**
 
 The [D10 estimate](STAGE-D10-CHARACTERISTICS.md#2-sufficient-conditions-for-three-ordered-derivatives) needs three derivatives of the entry map and independent smallness of the transported brightness difference. We derive a conditional bound for the last map derivative. We then examine what the redshift assumption already says about shear.
 
