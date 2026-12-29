@@ -1,4 +1,4 @@
-# Configuration policy — v1.1.0-dev.7
+# Configuration policy — v1.1.0-dev.8
 
 Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
 
@@ -52,3 +52,5 @@ D13 uses [d13.json](d13.json) for three difference steps, the independent seed, 
 D14 uses [d14.json](d14.json) for sky resolutions, derivative steps, inlet distances, algebraic rotation rates, seed and tolerances. The [test](../tests/check_residual.py) takes the velocity gradient and tilt from D11. The D2 comparison uses the present cohort, reference solver, isotropic incoming brightness, extreme signed shears and the zero control. Keep the kinematic frame, the homogeneous Einstein–Liouville solution and the prescribed quadrupole tests distinct.
 
 D15 uses [d15.json](d15.json) for the two sky resolutions, amplitude grids, brightness floors, random local data, tolerances and minimum singular value. Keep the exact cubic amplitude seven in the grid. The [test](../tests/check_log_brightness.py) requires rejection at that singular point and compares the two inversions on common regular data. The logarithmic calculation requires strictly positive brightness. Do not insert a numerical floor into the sky.
+
+D16 uses [d16.json](d16.json) for the signed amplitude grid, two angular grids, rotated trials, seed and numerical margins. Preserve the controls at −10.5, 0 and 7. The [test](../tests/check_log_ranks.py) uses angular RMS for every rank. It checks the analytic minima independently of the amplitude grid.

@@ -1,0 +1,15 @@
+D16 | Local shear response to a cubic logarithmic sky
+PSTF Frobenius norm to angular RMS. Each sector gives squared gains.
+Diagonal through rank 2: minimum 0 at a=7
+Diagonal through rank 4: minimum 128/665 at a=121/19
+Diagonal through rank 6: minimum 3712/3885 at a=143/37
+Off-diagonal through rank 2: minimum 0 at a=-21/2
+Off-diagonal through rank 4: minimum 288/2555 at a=-726/73
+Off-diagonal through rank 6: minimum 28064/21735 at a=-286/69
+Angular orders [12, 24], 185 amplitudes each. Maximum change 3.375078e-14.
+Quadrupole ranks 2 at -10.5 and 3 at 7. Both singular solves rejected.
+48 rotated trials. Peak shear errors for 2+4, 2+4+6, and omitted rotation:
+2.815796e-14 1.696849e-14 4.600107e-14
+Peak residual omitting rotation 1.340104e+01.
+Maximum identity or recovery defect 2.439297e-13 below 2.00e-11.
+PASS. Local kinetic tests only. No regional constraint or stability claim.

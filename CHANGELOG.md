@@ -1,6 +1,12 @@
 # Change log
 
-## v1.1.0-dev.7 — 29 December 2026 · D15 under review
+## v1.1.0-dev.8 — 29 December 2026 · D16 under review
+
+- Record D15 acceptance. Resolve both quadrupole degeneracies of the cubic log sky.
+- Derive sharp joint bounds and separate the rank-four rotation residual from shear.
+- Add Fig. 18, two tables and the verification record. Among the earlier 106 outputs only the P1 version heading changes.
+
+## v1.1.0-dev.7 — 29 December 2026 · D15 accepted
 
 - Record D14 acceptance. Compare the normalised and logarithmic projections of the same received brightness.
 - Derive the two-dimensional kernel of the log shear operator for the cubic family. Test angular rank mixing, rotation and the small brightness floor.

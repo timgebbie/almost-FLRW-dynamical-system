@@ -1,10 +1,28 @@
-# Almost-FLRW dynamical systems · v1.1.0-dev.7
+# Almost-FLRW dynamical systems · v1.1.0-dev.8
 
-[Latest review](#d15-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#d16-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## D16 review
+
+**v1.1.0-dev.8 · 29 December 2026 · under review.** Comparison with the accepted [D15 at be6fec625d25ceefef487317913ef2d98f890fa6](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/be6fec625d25ceefef487317913ef2d98f890fa6). The v1.0.0 tag remains at da8a99e. GitHub rendered 141 README and 66 supplementary expressions at D15.
+
+### Current situation
+
+The [angular calculation](supplementary-materials/STAGE-D16-LOG-RANKS.md) uses the spatial Frobenius norm and uniform angular RMS. It accounts for the two missing diagonal modes at seven and the three missing off-diagonal modes at −10.5. Symbolic integration gives sharp uniform smallest singular values of 0.33574 for ranks two and four and 0.97748 with rank six added. [Fig. 18](figures/Log-ranks-panel.png) distinguishes the individual gains from the minimum across all five directions.
+
+**Verification.** The [direct projection](outputs/D16-ranks.csv) used 185 signed amplitudes, 12 and 24 polar nodes and twice as many azimuths. The maximum resolution change was below 3.376 × 10⁻¹⁴. Both singular quadrupole solves were rejected. The [48 local trials](outputs/D16-local.csv) include eight orientations, both degeneracies and the isotropic control on each grid. Maximum shear errors were below 2.816 × 10⁻¹⁴ for two ranks and 1.697 × 10⁻¹⁴ for three. Omitting rotation left a residual as large as 13.4011 in test units. Orthogonality protected the cubic shear estimate.
+
+**Scope.** The [checks](diagnostics/D16-checks.txt) concern a local inverse. The regional derivative data, propagation of the coupled constraints and nonlinear almost-EGS stability remain open. The normalised Paper 5 formulation stays primary.
+
+**Reproduction.** Nineteen check scripts, twenty generation scripts and two additional audits reproduced all 111 outputs byte for byte. Only the P1 version heading changed among earlier outputs. The stable release, draft and frozen sources remain unchanged.
+
+### Future situation
+
+D17 should test ranks two and six for a general pure fourth harmonic of log brightness, distinguishing the angular selection rules from the consequences of cubic symmetry.
 
 ## D15 review
 
-**v1.1.0-dev.7 · 29 December 2026 · under review.** Comparison with the accepted [D14 at 6b6fc1175938bb92e2695572229ab39f3189ec4e](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/6b6fc1175938bb92e2695572229ab39f3189ec4e). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 136 README and 63 supplementary expressions at D14.
+**v1.1.0-dev.7 · 29 December 2026 · accepted.** Comparison with the accepted [D14 at 6b6fc1175938bb92e2695572229ab39f3189ec4e](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/6b6fc1175938bb92e2695572229ab39f3189ec4e). The stable v1.0.0 tag remains at da8a99e. GitHub rendered 136 README and 63 supplementary expressions at D14.
 
 ### Current situation
 
@@ -180,7 +198,8 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
-| Log brightness and shear | Projection comparison under review | [D15](supplementary-materials/STAGE-D15-LOG-BRIGHTNESS.md) and [checks](diagnostics/D15-checks.txt) |
+| Higher angular ranks | Cubic estimate under review | [D16](supplementary-materials/STAGE-D16-LOG-RANKS.md) and [checks](diagnostics/D16-checks.txt) |
+| Log brightness and shear | Accepted projection comparison | [D15](supplementary-materials/STAGE-D15-LOG-BRIGHTNESS.md) and [checks](diagnostics/D15-checks.txt) |
 | Integrated residual and shear | Accepted conditional estimate | [D14](supplementary-materials/STAGE-D14-RESIDUAL.md) and [checks](diagnostics/D14-checks.txt) |
 | Ordered third variations | Accepted conditional estimate | [D13](supplementary-materials/STAGE-D13-THIRD.md) and [checks](diagnostics/D13-checks.txt) |
 | Ordered second variations | Accepted conditional estimate | [D12](supplementary-materials/STAGE-D12-SECOND.md) and [checks](diagnostics/D12-checks.txt) |
@@ -196,7 +215,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.1.0-dev.7](#d15-review) · [v1.1.0-dev.6](#d14-review) · [v1.1.0-dev.5](#d13-review) · [v1.1.0-dev.4](#d12-review) · [v1.1.0-dev.3](#d11-review) · [v1.1.0-dev.2](#d10-review) · [v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.1.0-dev.8](#d16-review) · [v1.1.0-dev.7](#d15-review) · [v1.1.0-dev.6](#d14-review) · [v1.1.0-dev.5](#d13-review) · [v1.1.0-dev.4](#d12-review) · [v1.1.0-dev.3](#d11-review) · [v1.1.0-dev.2](#d10-review) · [v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

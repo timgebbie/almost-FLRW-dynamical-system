@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v1.1.0-dev.7 · 29 December 2026 · under review**
+**Tim Gebbie · University of Cape Town · v1.1.0-dev.8 · 29 December 2026 · under review**
 
 **Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
 
@@ -18,7 +18,7 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 
 ## Current situation
 
-[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the accepted software baseline through D8. The development line is accepted through [D14](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/6b6fc1175938bb92e2695572229ab39f3189ec4e). **D15 is under review on main.** It compares two ways of inferring shear from the same received radiation field. A positive sky can leave the logarithmic quadrupole insensitive to two shear components while the normalised brightness equation remains invertible. The [reference build](BUILD.md#reference-build) reproduces 106 files, including the figures, numerical histories and verification records. The [audit](AUDIT.md#claim-status) distinguishes the exact results from the restricted models.
+[v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) is the accepted software baseline through D8. The development line is accepted through [D15](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/be6fec625d25ceefef487317913ef2d98f890fa6). **D16 is under review on main.** On the cubic sky, adding the fourth angular rank recovers all five shear components for every finite amplitude. Rank six improves the uniform estimate. The [reference build](BUILD.md#reference-build) reproduces 111 files, including the figures, numerical histories and verification records. The [audit](AUDIT.md#claim-status) distinguishes the exact results from the restricted models.
 
 | Calculation | Result | Evidence |
 |---|---|---|
@@ -33,8 +33,9 @@ Almost-RW is a question of controlled departures in geometry; almost-FL concerns
 | Third variations | A small directional redshift residual can have large spatial derivatives. | [D13](diagnostics/D13-checks.txt) · [Fig. 15](#f15--what-must-remain-small) |
 | Integrated residual | Its first regional derivatives constrain shear when angular transport is controlled. | [D14](diagnostics/D14-checks.txt) · [Fig. 16](#f16--when-does-rotation-affect-the-shear-estimate) |
 | Received brightness | A fourth harmonic can make the logarithmic quadrupole insensitive to shear in two directions. | [D15](diagnostics/D15-checks.txt) · [Fig. 17](#f17--what-can-the-logarithmic-quadrupole-miss) |
+| Higher angular ranks | Ranks two and four recover all shear components on the cubic family. | [D16](diagnostics/D16-checks.txt) · [Fig. 18](#f18--where-do-the-missing-shear-components-go) |
 
-The [supplement](supplementary-materials/README.md) has its own edition, v0.20.0 for D15. The [historical APS draft](preprint/README.md) covers Fig. 1. Its account of outstanding verification predates P2.
+The [supplement](supplementary-materials/README.md) has its own edition, v0.21.0 for D16. The [historical APS draft](preprint/README.md) covers Fig. 1. Its account of outstanding verification predates P2.
 
 ## Physical frame and almost-EGS smallness
 
@@ -340,9 +341,26 @@ At $`a=7`$ both modes disappear from the logarithmic quadrupole equation. The no
 
 [D15 derivation](supplementary-materials/STAGE-D15-LOG-BRIGHTNESS.md) · [Checks](diagnostics/D15-checks.txt) · [Cubic sky](outputs/D15-cubic.csv) · [Brightness floor](outputs/D15-floor.csv) · [Figure PDF](figures/Log-brightness-panel.pdf)
 
+## F18 — Where do the missing shear components go?
+
+![RMS response by rank and smallest singular values across five shear components](figures/Log-ranks-panel.png)
+
+**Fig. 18.** Left, the two diagonal modes missed at $`a=7`$ each produce a rank-four signal and a larger rank-six signal. Right, the quadrupole also loses three off-diagonal modes at $`a=-21/2`$. The dotted lines give the sharp lower bounds for the combined projections.
+
+Let $`A_J`$ project the local log shear response onto the angular ranks in $`J`$. Measure the shear in the spatial Frobenius norm and each angular signal by its RMS over the sphere. For every real amplitude of the cubic family in Fig. 17,
+
+```math
+\|A_{\{2,4\}}\sigma\|\ge\sqrt{\frac{288}{2555}}\,|\sigma|,\qquad
+\|A_{\{2,4,6\}}\sigma\|\ge\sqrt{\frac{3712}{3885}}\,|\sigma| .
+```
+
+Cubic symmetry makes the rotation signal orthogonal to the shear response. It remains visible in the rank-four residual. The estimate requires horizontal derivatives of the log brightness. Small low moments alone do not provide these data.
+
+[D16 derivation](supplementary-materials/STAGE-D16-LOG-RANKS.md) · [Checks](diagnostics/D16-checks.txt) · [Rank scan](outputs/D16-ranks.csv) · [Rotated trials](outputs/D16-local.csv) · [Figure PDF](figures/Log-ranks-panel.pdf)
+
 ## Future situation
 
-D16 will locate the shear information missed by the log quadrupole in higher angular ranks and test whether a joint projection restores a uniform inverse bound on the cubic family. The normalised Paper 5 moments remain the primary variables for almost-EGS. Propagation of the coupled constraints and general nonlinear stability remain open.
+D17 will test how much of the estimate survives for a general fourth harmonic when cubic symmetry is removed. The normalised Paper 5 moments remain the primary variables for almost-EGS. Propagation of the coupled constraints and general nonlinear stability remain open.
 
 A separate problem is to derive an intermediate almost-FLRW description by coarse-graining the resolved nonlinear equations. The [project plan](PROJECT-PLAN.md#future-situation) distinguishes evolution along the flow from a change of resolution and asks when FLRW follows as an infrared limit.
 
@@ -383,7 +401,7 @@ The FL equilibrium spectra describe the invariant subset. The rotating calculati
 
 ## Reproduce
 
-From the repository root, use Python 3.12.16 in a fresh virtual environment. The complete run checks the snapshot and compares 106 regenerated files byte for byte. See [BUILD](BUILD.md) for the reference environment and the separate manuscript build.
+From the repository root, use Python 3.12.16 in a fresh virtual environment. The complete run checks the snapshot and compares 111 regenerated files byte for byte. See [BUILD](BUILD.md) for the reference environment and the separate manuscript build.
 
 ```sh
 python -m pip install -r requirements-lock.txt
@@ -413,6 +431,7 @@ Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
     python tests/check_third.py
     python tests/check_residual.py
     python tests/check_log_brightness.py
+    python tests/check_log_ranks.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -432,12 +451,13 @@ Set `OPENBLAS_NUM_THREADS=1` for the reference runs.
     python scripts/make_third.py
     python scripts/make_residual.py
     python scripts/make_log_brightness.py
+    python scripts/make_log_ranks.py
 
 </details>
 
 ## Verification status
 
-The [D15 review](AUDIT.md#d15-review) records the comparison, the singular case and the resolution test. The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, the prior accuracy failure and the scope of the checks. The [current and future work](VERSION_POLICY.md#13-current-and-future-situation) follows the same scientific boundary as the [handoff](NEXT.md).
+The [D16 review](AUDIT.md#d16-review) records the joint estimates, rotation test and limits of the cubic example. The [v1.0.0 audit](AUDIT.md#release-review) records the reference environment, the prior accuracy failure and the scope of the checks. The [current and future work](VERSION_POLICY.md#13-current-and-future-situation) follows the same scientific boundary as the [handoff](NEXT.md).
 
 ## Version-control policy
 
@@ -468,7 +488,8 @@ The [D15 review](AUDIT.md#d15-review) records the comparison, the singular case 
 | v1.1.0-dev.4 | D12 ordered second variations and F14 | Accepted on main |
 | v1.1.0-dev.5 | D13 ordered third variations and F15 | Accepted on main |
 | v1.1.0-dev.6 | D14 integrated residual and F16 | Accepted on main |
-| v1.1.0-dev.7 | D15 received brightness and F17 | Under review on main, untagged |
+| v1.1.0-dev.7 | D15 received brightness and F17 | Accepted on main |
+| v1.1.0-dev.8 | D16 higher angular ranks and F18 | Under review on main, untagged |
 
 ## Citation and licence
 

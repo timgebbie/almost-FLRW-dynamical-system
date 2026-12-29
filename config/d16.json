@@ -1,0 +1,11 @@
+{
+  "sky_orders": [12, 24],
+  "azimuth_multiplier": 2,
+  "amplitude_range": [-13, 10],
+  "samples": 185,
+  "local_amplitudes": [-10.5, 0, 7],
+  "rotations": 8,
+  "seed": 161629,
+  "identity_gate": 2e-11,
+  "inverse_floor": 1e-9
+}
