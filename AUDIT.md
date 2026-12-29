@@ -1,10 +1,30 @@
-# Almost-FLRW dynamical systems · v1.1.0-dev.4
+# Almost-FLRW dynamical systems · v1.1.0-dev.5
 
-[Latest review](#d12-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#d13-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## D13 review
+
+**v1.1.0-dev.5 · 29 December 2026 · under review.** Comparison with the accepted [D12 at 601973cb8dff11cce63591d33c9136c748842167](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/601973cb8dff11cce63591d33c9136c748842167). The v1.0.0 tag remains at da8a99e. GitHub rendered 120 README and 85 supplementary expressions at D12.
+
+### Current situation
+
+The [third variation](supplementary-materials/STAGE-D13-THIRD.md) gives the last of the three conditional entry map bounds in D10. It requires regular geometry, finite flight lengths, transverse sections and control of the receiving frames. The radiation hypotheses remain independent obligations.
+
+**Tests.** [Fig. 15](figures/Third-panel.png) shows the [FL entry test](outputs/D13-entry.csv) and the manufactured sky. The maximum FL error across 121 cosines fell from 1.676 × 10⁻⁵ to 6.795 × 10⁻⁸ or less. The [rotating frame](outputs/D13-rays.csv) tests eight rays and all six derivative orders at three steps. The finest maximum component error was below 7.932 × 10⁻⁹. The direction and adjacent swap residuals were below 3.331 × 10⁻¹⁶. Individual differences can reach a round-off floor. These comparisons test endpoints in two restricted settings. They do not integrate the general third-order curved-spacetime system.
+
+**Moving entry.** The integral and endpoint log redshift derivatives agreed within 5.552 × 10⁻¹⁷ in the rotating test. Omitting the lower-limit terms changed the result by up to 0.4042. The third shift term alone reached 0.1158 in these units.
+
+**Smallness audit.** A common factor drops out of the normalised sky. The [24 prescribed residuals](outputs/D13-sky.csv) show that amplitude alone cannot guarantee third derivative smallness. The local residual integrand already contains shear in its quadrupole. Two quadratures recovered its coefficient on five independent tensors with component errors below 1.666 × 10⁻¹⁵. Assuming this integrand small to infer small shear would be circular.
+
+**Reproduction.** The [reference build](BUILD.md) ran sixteen check scripts, seventeen generation scripts and two additional audits. All 93 outputs matched byte for byte. The P1 version heading is the only change to the earlier 87 outputs. The stable release, manuscript and frozen sources remain unchanged.
+
+### Future situation
+
+D14 should examine how the regional derivatives of the integrated directional residual constrain shear. Include angular transport and the section dependence. The audit leaves general almost-EGS stability and the remaining coupled constraints open.
 
 ## D12 review
 
-**v1.1.0-dev.4 · 28 December 2026 · under review.** Comparison with the accepted [D11 at 9c45dcaa0215a5123ac486454e618bad7bb13465](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/9c45dcaa0215a5123ac486454e618bad7bb13465). The v1.0.0 tag remains at da8a99e.
+**v1.1.0-dev.4 · 28 December 2026 · accepted.** Comparison with the accepted [D11 at 9c45dcaa0215a5123ac486454e618bad7bb13465](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/9c45dcaa0215a5123ac486454e618bad7bb13465). The v1.0.0 tag remains at da8a99e.
 
 ### Current situation
 
@@ -120,7 +140,8 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
-| Ordered second variations | Conditional, under review | [D12](supplementary-materials/STAGE-D12-SECOND.md) and [checks](diagnostics/D12-checks.txt) |
+| Ordered third variations | Conditional, under review | [D13](supplementary-materials/STAGE-D13-THIRD.md) and [checks](diagnostics/D13-checks.txt) |
+| Ordered second variations | Accepted conditional estimate | [D12](supplementary-materials/STAGE-D12-SECOND.md) and [checks](diagnostics/D12-checks.txt) |
 | Projected first variation | Accepted conditional estimate | [D11](supplementary-materials/STAGE-D11-VARIATION.md) and [checks](diagnostics/D11-checks.txt) |
 | Transported brightness | Accepted conditional estimate | [D10](supplementary-materials/STAGE-D10-CHARACTERISTICS.md) and [sky projection](outputs/D10-sky.csv) |
 | Rank-three brightness equation | Accepted checkpoint | [Independent projection](diagnostics/D9-checks.txt) and [derivation](supplementary-materials/STAGE-D9-OCTOPOLE.md) |
@@ -133,7 +154,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.1.0-dev.4](#d12-review) · [v1.1.0-dev.3](#d11-review) · [v1.1.0-dev.2](#d10-review) · [v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.1.0-dev.5](#d13-review) · [v1.1.0-dev.4](#d12-review) · [v1.1.0-dev.3](#d11-review) · [v1.1.0-dev.2](#d10-review) · [v1.1.0-dev.1](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

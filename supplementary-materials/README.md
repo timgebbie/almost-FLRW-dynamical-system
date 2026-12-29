@@ -1,6 +1,6 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.17.0 · 28 December 2026 · D12 under review with v1.1.0-dev.4. D11 was accepted with edition v0.16.0. D10 was accepted with edition v0.15.0. D9 was accepted with edition v0.14.0. Edition v0.13.0 remains with the v1.0.0 release. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
+**Edition:** v0.18.0 · 29 December 2026 · D13 under review with v1.1.0-dev.5. D12 was accepted with edition v0.17.0. D11 was accepted with edition v0.16.0. D10 was accepted with edition v0.15.0. D9 was accepted with edition v0.14.0. Edition v0.13.0 remains with the v1.0.0 release. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
 
 ## 1. Scope
 
@@ -515,3 +515,5 @@ The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and G
 [D11](STAGE-D11-VARIATION.md) derives the projected first variation of a photon path and its redshift. [Fig. 13](../figures/Variation-panel.png) displays the motion of the entry event and the effect of a direction-dependent sky map.
 
 [D12](STAGE-D12-SECOND.md) differentiates the position, projected direction and redshift a second time. [Fig. 14](../figures/Second-panel.png) compares the moving entry correction and the effect of derivative order with independent ray intersections.
+
+[D13](STAGE-D13-THIRD.md) derives the ordered third variations and audits the radiation hypotheses. [Fig. 15](../figures/Third-panel.png) shows the redshift derivative and a family of small directional residuals with different derivative bounds.

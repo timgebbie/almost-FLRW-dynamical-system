@@ -1,4 +1,4 @@
-# Configuration policy — v1.1.0-dev.4
+# Configuration policy — v1.1.0-dev.5
 
 Adapted to the reproducibility conventions used in the CMBR and reaction-boundary repositories.
 
@@ -46,3 +46,5 @@ D10 uses [d10.json](d10.json) for the incoming section, finite fourth moment, sk
 D11 uses [d11.json](d11.json) for the ray family, tilted plane, differentiation steps, angular range, seed and gates. The curved section, fourth moment and sky grid come from [D10](d10.json). The [test](../tests/check_variation.py) doubles both angular resolutions and compares two difference steps against projected propagation. Preserve the separate status of the FL calculation, the flat kinematic check and the prescribed angular maps.
 
 D12 uses [d12.json](d12.json) for the independent seed, difference steps, numerical tolerances and minimum response to omitted terms. It reuses the [P1 flat history](p1.json), [D10 section](d10.json) and [D11 frame, sampling and solver tolerances](d11.json). The [test](../tests/check_second.py) compares both derivative orders. Report component errors separately from rest-space norms. Keep the FL and flat kinematic controls distinct.
+
+D13 uses [d13.json](d13.json) for three difference steps, the independent seed, section bend, quadrature orders, gates and manufactured modes. It inherits the flat density history from P1, FL section from D10, rotating frame and sampling counts from D11 and background solver tolerances from D12. The [test](../tests/check_third.py) reduces the FL cosine range to leave room for the full stencil. Preserve the distinction between the FL history, flat kinematic frame and manufactured angular weight.

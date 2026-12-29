@@ -1,0 +1,14 @@
+D13 | Ordered third derivatives and the smallness audit
+Fourth-order centred differences at steps [0.012, 0.006, 0.003]
+FL | 121 direction cosines, maximum component error by step
+1.67551e-05  1.04879e-06  6.79413e-08
+Rotating geodesic frame | 48 ray and ordering combinations
+9.16996e-07  5.71113e-08  7.93103e-09
+Unit direction and both adjacent swaps  3.33067e-16
+Integrated log redshift vs endpoint ratio  5.55112e-17
+Peak effect of omitting all lower-limit terms  0.404162
+Peak effect of omitting the third entry shift alone  0.11575
+Manufactured residual | 24 cases, two sky resolutions, two common factors
+Peak relative third dipole derivative error  2.81108e-13
+Local shear projection, five independent tensors  1.66533e-15
+Conditional estimates only. No self-gravitating rotating stability claim.

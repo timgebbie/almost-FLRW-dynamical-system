@@ -1,6 +1,12 @@
 # Change log
 
-## v1.1.0-dev.4 — 28 December 2026 · D12 under review
+## v1.1.0-dev.5 — 29 December 2026 · D13 under review
+
+- Record D12 acceptance. Derive ordered third variations of the ray map, intersection and log redshift.
+- Check six permutations, the fourteen lower-limit terms and the local shear projection. Separate a common log brightness shift from the directional residual.
+- Add Fig. 15, three tables and the D13 verification record. Among the earlier 87 outputs only the P1 version heading changes.
+
+## v1.1.0-dev.4 — 28 December 2026 · D12 accepted
 
 - Record D11 acceptance. Derive the ordered second variations of the photon path, local direction and log redshift, including the variation of the crossing.
 - Compare both derivative orders against ray intersections. Test the projected curvature gradient and the redshift boundary terms separately.
