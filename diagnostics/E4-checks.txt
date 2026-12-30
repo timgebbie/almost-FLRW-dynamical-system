@@ -1,0 +1,7 @@
+E4 | Stress response in the D4 plane frame
+Initial absolute rate of stress response at node 2.242384457e-06
+Initial absolute TTT v at crest 5.266285714
+Initial absolute DD R111 at crest 0.8777142857
+Maximum matched-event refinement difference 7.6935e-16
+Only the spatial octopole term separates the initial rates.
+A component estimate at the anchor does not certify regional propagation.

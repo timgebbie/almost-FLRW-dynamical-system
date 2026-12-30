@@ -1,6 +1,26 @@
-# Almost-FLRW dynamical systems · v1.7.0
+# Almost-FLRW dynamical systems · v1.8.0
 
-[Latest review](#e3-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#e4-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## E4 review
+
+**v1.8.0 · 30 December 2026 · under review.** The [stress study](supplementary-materials/STAGE-E4-STRESS-RESPONSE.md) adds a compatible comparison under [Sec. 2.2](VERSION_POLICY.md#22-minor-versions). The preceding [E3 acceptance](#e3-acceptance) authorises this investigation. No tag or candidate.
+
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** E4 under review. E3 is accepted. The octopole gradient determines the initial rate of the stress response in the paired test.
+
+**Result.** At both widths the two phases and half amplitude have the same E3 inputs as the FL control. Only the spatial octopole term separates their initial stress response rates. [Fig. 23](README.md#f23--how-a-hidden-octopole-reaches-the-dipole) uses a node for the gradient and a crest for the second derivative. The latter controls the initial third time derivative of the normalised dipole. The half-amplitude case changes the magnitude as well as the signed prediction. This is an estimate using independent spatial data. It supplies no new regional supremum.
+
+**Numerical audit.** The [balance](diagnostics/E4-balance.csv) includes a mixed control, area and constraints. The direct third difference on the positive phase gave relative errors of 7.45 × 10⁻⁷ and 1.46 × 10⁻⁶ on the original and finer grids. Both pass 10⁻⁵. Refinement did not improve this estimate. Twice differencing the independently projected flux rate gives errors below 1.2 × 10⁻⁸ across the [onset checks](diagnostics/E4-onset.csv). Retain both. Verify the [148 outputs](BUILD.md) from clean inputs and inspect the live rendering separately.
+
+**Decision ahead.** Review the restricted initial estimate. The [next proposal](PROJECT-PLAN.md#next-gate) returns to persistence on a common interval. Leave effective closure, general rotation and scale attraction open.
+
+## E3 acceptance
+
+**30 December 2026.** The maintainer accepted [E3 at 2208339875b55e4f6d0b5e8a94f98b5c359e58f1](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/2208339875b55e4f6d0b5e8a94f98b5c359e58f1), including the [scientific study](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/8e7d7dcb50bef572d180d8fdd20400c8832ae5ae) and [source amendment](#source-amendment-for-stages-e-and-f). This covers the differentiated flux balance and the initial reconstruction in the restricted class. Earlier entries preserve their decision status at the time.
 
 ## Source amendment for Stages E and F
 
@@ -435,7 +455,8 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
-| Evolution of the flux response | [E3 under review](#e3-review) | A hidden stress changes the rate at fixed initial flux response. |
+| Stress response and third dipole derivative | [E4 under review](#e4-review) | A spatial octopole derivative controls an initial component. |
+| Evolution of the flux response | [E3 accepted](#e3-acceptance) | A hidden stress changes the rate at fixed initial flux response. |
 | Resolved prediction and radiation norms | [E2 accepted](#e1-and-e2-acceptance) | Opposite rates are possible at equal retained profiles. Nine smallness entries sampled. |
 | Proper-window comparison | [E1 accepted](#e1-and-e2-acceptance) | Endpoint information explains the leading flux rate correction. Closure remains open. |
 | Linked projections | [D19 accepted](#d19-acceptance) | Signed pressure and its gradient have different roles. The mesh gives no boundary of the almost-EGS region. |
@@ -458,7 +479,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[Source amendment](#source-amendment-for-stages-e-and-f) · [v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.8.0 review](#e4-review) · [E3 acceptance](#e3-acceptance) · [Source amendment](#source-amendment-for-stages-e-and-f) · [v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

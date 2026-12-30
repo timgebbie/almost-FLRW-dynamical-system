@@ -1,5 +1,11 @@
 # Change log
 
+## v1.8.0 — 30 December 2026 · E4 under review
+
+- Record acceptance of v1.7.0, including the Paper 5 and 6 documentation amendment.
+- Derive the resolved stress equation, test the first independent source and relate the third dipole derivative to spatial octopole data at the anchor. Add Fig. 23 and supplementary edition v0.28.0.
+- Retain both time discretisations and the independent flux-rate check. Regional propagation remains open.
+
 ## v1.7.0 — 30 December 2026 · E3 under review
 
 - Documentation amendment under Sec. 2.5. Record the two Zenodo references and separate angular selection from physical resolution and survey depth. No change to the calculations.

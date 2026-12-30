@@ -1,0 +1,19 @@
+{
+  "octopole_brightness": 0.015,
+  "mixed_modes": [3, 5],
+  "duration": 0.24,
+  "intervals": 96,
+  "steps_per_interval": 8,
+  "balance_stride": 16,
+  "log_width_step": 0.004,
+  "tolerances": {
+    "projection": 1e-16,
+    "local_balance": 1e-16,
+    "window_balance": 1e-16,
+    "width_balance": 1e-11,
+    "onset_relative": 1e-5,
+    "constraints": 1e-8,
+    "area": 1e-10,
+    "refinement": 1e-12
+  }
+}
