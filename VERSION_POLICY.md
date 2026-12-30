@@ -611,7 +611,7 @@ The [release audit](AUDIT.md#release-review) covers eleven checks, two additiona
 
 **Review** E1 under review. The fixed-resolution milestone was accepted at D19. The first scale comparison tests the photon momentum balance.
 
-The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule of proposed versions, questions and acceptance tests. The ledger in Sec. 4 records actual work. The [v1.5.0 comparison](AUDIT.md#e1-review) adds a compatible physical window operator and reproducible tests under Sec. 2.2. The proposed next question concerns the missing boundary information. The [release milestone](PROJECT-PLAN.md#next-release-milestone) has no assigned tag or date.
+The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule of proposed versions, questions and acceptance tests. The ledger in Sec. 4 records actual work. The [v1.5.0 comparison](AUDIT.md#e1-review) adds a compatible physical window operator and reproducible tests under Sec. 2.2. The [planning audit](AUDIT.md#radiation-diagnostic-and-plan-audit) separates the prediction question from certification of the regional radiation bounds. The proposed next study concerns the missing boundary information. The [release milestone](PROJECT-PLAN.md#next-release-milestone) has no assigned tag or date.
 
 | Change | Apply the convention |
 |---|---|

@@ -2,6 +2,19 @@
 
 [Latest review](#e1-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
 
+## Radiation diagnostic and plan audit
+
+**30 December 2026 · planning amendment at v1.5.0.** The maintainer requested alignment with the almost-EGS smallness argument and continuation of the work. [Sec. 2.5](VERSION_POLICY.md#25-documentation-only-amendments) applies. This decision authorises the next comparison. It leaves the scientific review of E1 and the release decision separate. The previous explicitly accepted checkpoint is D19.
+
+| Self-consistency check | Amendment |
+|---|---|
+| Paper 5 and D18 | Separate the uniform family parameter, the proposed regional maximum and a sampled subset. Record derivative ordering, missing entries and all independent hypotheses. Correct a possible inference from a single sky or a small quadrupole. |
+| E1 and the conceptual diagram | Both windows act on the same solution. The old roadmap requested a map between the resolved states before establishing that one exists. Make its existence a question. |
+| Dynamics and prediction | Keep the radiation momentum rate as the first observable. The derivative with respect to width already used in E1 requires endpoint information. Withhold it, test independent data and compare geometry and constraints separately. |
+| Version sequence | [v1.6.0](PROJECT-PLAN.md#prediction-test) tests prediction and records measured bounds. The proposed v1.7.0 concerns the time evolution of the first missing information. No new release or change to the protected objective. |
+
+The [plan](PROJECT-PLAN.md#radiation-smallness-at-each-length) also records the possible loss of differentiability when the largest norm changes. A decrease with width does not establish propagation along the dust flow. The signed curvature test, rotating problem, D3 control and independent RW and FL questions remain in scope. No scientific output changes in this amendment.
+
 ## E1 review
 
 **v1.5.0 · 30 December 2026 · under review.** The maintainer accepted [D19](#d19-acceptance) and authorised the two-length investigation. E1 begins the planned scale comparison under [Sec. 2.2](VERSION_POLICY.md#22-minor-versions). The objective, numbering convention and original evolution equations are unchanged.
@@ -395,7 +408,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

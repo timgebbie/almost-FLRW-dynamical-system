@@ -14,7 +14,7 @@
 \underbrace{\text{FLRW}}_{\text{Proposed IR limit}}
 ```
 
-The arrows indicate [proposed coarse-graining](PROJECT-PLAN.md#connection-to-the-covariant-rg-project) at increasing physical lengths $`L<L'`$. At each fixed resolution we ask whether evolution along the matter worldlines preserves the almost-EGS bounds. [Fig. 19](#f19--from-the-fl-orbit-to-local-departures) follows the dust flow. [Fig. 20](#f20--one-radiation-field-at-two-proper-lengths) compares the same events at two proper lengths. The infrared test asks separately whether RW symmetry emerges and whether the effective sources give the specified FL dynamics.
+The arrows describe a research question. The two windows used here act directly on the same underlying solution. Their composition has yet to be justified. We study [proposed coarse-graining](PROJECT-PLAN.md#connection-to-the-covariant-rg-project) at increasing physical lengths $`L<L'`$. At each fixed resolution we ask whether evolution along the matter worldlines preserves the almost-EGS bounds. [Fig. 19](#f19--from-the-fl-orbit-to-local-departures) follows the dust flow. [Fig. 20](#f20--one-radiation-field-at-two-proper-lengths) compares the same events at two proper lengths. The infrared test asks separately whether RW symmetry emerges and whether the effective sources give the specified FL dynamics.
 
 [Resume on main](NEXT.md) · [Project plan](PROJECT-PLAN.md) · [Supplementary materials](supplementary-materials/README.md) · [Audit](AUDIT.md) · [Version policy](VERSION_POLICY.md) · [Reproduce](#reproduce) · [Release notes](RELEASE-NOTES.md)
 
@@ -64,6 +64,10 @@ The [supplement](supplementary-materials/README.md) has its own edition, v0.25.0
 Start with the exact projected equations and constraints in the specified physical congruence. Carry the local rest spaces and projected derivatives along the flow. An event on each worldline can set its proper-time origin. Equal readings need not define a global simultaneity surface. Vorticity obstructs hypersurfaces orthogonal to the flow. A frame specifies how to resolve fields at events. A well-posed spacetime evolution also needs compatible data, including spatial information and constraints.
 
 Use the almost-EGS hypotheses of Paper 5 when an estimate requires smallness. Bound the normalised photon dipole, quadrupole and octopole and their ordered derivatives through degree three uniformly over a region. Bound the rank-four moment and its derivatives through degree two separately. Keep redshift, rotation regularity, inversion and absorption margins explicit. Geometrical bounds must be derived. Neither near-flatness nor a small input tilt supplies these hypotheses.
+
+**What does $`\epsilon`$ control?** For a family of solutions on a common region, each of the [45 radiation norms](supplementary-materials/STAGE-D18-BOUNDS.md#1-what-is-being-counted) is required to obey a bound $`C_i\epsilon`$, with $`C_i`$ independent of the family member. This includes the values and every ordered spatial and projected time derivative through order three in units of a fixed expansion scale $`H_*`$. The initial brightness amplitude $`\eta`$ fixes one profile. It gives no numerical value for $`\epsilon`$.
+
+The [proposed regional diagnostic](PROJECT-PLAN.md#radiation-smallness-at-each-length) takes the maximum of those norms after resolving the fields at proper length $`L`$. A sampled subset has to identify its missing entries. Its largest value alone cannot certify the almost-EGS hypotheses.
 
 A metric may represent a solution or check an embedding. Avoid assuming a metric solution, a global time foliation or a gauge-invariant perturbation scheme as the starting point. Declare every restricted model and the terms it omits.
 

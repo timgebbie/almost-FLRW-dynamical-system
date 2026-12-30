@@ -2,6 +2,8 @@
 
 ## v1.5.0 — 30 December 2026 · E1 under review
 
+- Clarify the family parameter, proposed regional diagnostic and sampled entries in the plan. Specify what the prediction test may use. This documentation amendment changes no results.
+
 - Compare the same D4 events at two proper lengths. Derive the spatial covariance, motion of the boundaries and the width derivative in the normalised volume integral.
 - Check the photon flux rate, constraint and area corrections, almost-EGS orders and numerical limitations. Retain the FL, homogeneous shear and D3 controls.
 - Add Fig. 20, two tables, two diagnostics and supplementary edition v0.25.0. Earlier outputs retain their contents apart from the P1 version heading. The existing evolution code and software dependencies are unchanged.
