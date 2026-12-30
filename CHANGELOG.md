@@ -2,7 +2,8 @@
 
 ## v1.8.0 — 30 December 2026 · E4 under review
 
-- Record acceptance of v1.7.0, including the Paper 5 and 6 documentation amendment.
+- Documentation amendment. Lead each figure with its physical conclusion, consolidate numerical evidence in the supplement and identify sources by author and title.
+- Record acceptance of v1.7.0, including the almost-EGS and local Hubble rate documentation amendment.
 - Derive the resolved stress equation, test the first independent source and relate the third dipole derivative to spatial octopole data at the anchor. Add Fig. 23 and supplementary edition v0.28.0.
 - Retain both time discretisations and the independent flux-rate check. Regional propagation remains open.
 
@@ -120,7 +121,7 @@
 ## v0.13.0 — 28 December 2026 · D8 accepted
 
 - Derive two constraint transport laws and a conditional bound for second spatial derivatives of rotation.
-- Add the Paper 5 comparison test, D3 control, Fig. 10 and audit index.
+- Add the almost-EGS comparison test, D3 control, Fig. 10 and audit index.
 - Remove volatile timestamps from three P1 PDFs, add an isolated rebuild command and document the proposed first public release.
 
 ## v0.12.0 — 28 December 2026 · D7 accepted
@@ -156,7 +157,7 @@
 
 ## v0.6.0 — 17 December 2026 (Stage D1 accepted checkpoint)
 - Open D1 on accepted v0.5.1 main (ea0ef2d5752d23b9b964134c9d721835219b9024). Retain all FL equations, configurations, figures and numerical evidence.
-- Add exact covariant transverse state/constraint contract, audit MGE and Paper 5 sign/coefficient conventions, document ordered gradient and redshift dependencies.
+- Add exact covariant transverse state/constraint contract, audit the signs and coefficients in Maartens, Gebbie and Ellis (1999) and [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391), document ordered gradient and redshift dependencies.
 - Derive and symbolically verify the sourced irrotational spatial-curvature law reducing to the FL signed control.
 - Check 12 manufactured angular jets, 21 exact zonal shear coefficients, rotation-flux component and restricted Hamiltonian/electric-Weyl identities. Select exact axisymmetric Bianchi I photon sector; verify 15 homogeneous initial conditions.
 - D2 time integration with exact full angular quadrature remains next. No general transverse stability, regional absorption propagation, or non-null trace-free result. Maintainer accepted D1; integrate on main; no tag.
@@ -164,7 +165,7 @@
 ## v0.5.1 — 17 December 2026 (documentation patch)
 - Add the definition and interpretation of the deceleration parameter below F2, including the present value and future limit of the Planck-projected reference.
 - Integrate accepted v0.5.0 at f5b55af11db3a227b2be776304c531902a86e010.
-- Record Stage F: physically motivated late-time trace-free-gravity research, linked to Stage E, with conserved null, integrability, effective-stress conservation and source-split identifiability. Extend the supplement with the local Raychaudhuri diagnostic and Paper 5 Sec. V crosswalk.
+- Record Stage F: physically motivated late-time trace-free-gravity research, linked to Stage E, with conserved null, integrability, effective-stress conservation and source-split identifiability. Extend the supplement with the local Raychaudhuri diagnostic and [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Sec. V crosswalk.
 - No changes to the simulation kernels, configuration inputs, figure files, numerical values or frozen sources. Stage D remains next; no non-null source model or new stability result. No tag or release.
 
 ## v0.5.0 — 17 December 2026 (signed near-flatness accepted checkpoint)
@@ -188,7 +189,7 @@
 - Add F1 side-by-side with same camera, geometry and exact flow; no change to equations; replace the prior illustrative flat flow with the stamped CMBR Planck 2018 photon-only comparison. Open histories unchanged.
 - Externalise P1 illustrative inputs; rerun P1; aggregate reported errors unchanged despite the flat control update. No P2 completion claimed.
 - Add APS double-column preprint scaffold based on actual CMBR arXiv v1.2.5 source conventions. No submitted or released manuscript.
-- Record the accepted FL/RW distinction using the CMBR supplementary conventions and extend the Paper 5 physics crosswalk.
+- Record the accepted FL/RW distinction using the CMBR supplementary conventions and extend the almost-EGS physics crosswalk.
 - Record near-flatness as an independent curvature smallness condition and a proposed signed curvature sensitivity control, not a completed closed-sector implementation.
 - Final project audit, long-interval numerical pilot and documented relative-H² limitation. Initial private repository population authorised; no stable tag or release. Preserve frozen source fingerprints.
 
@@ -202,7 +203,7 @@ Record UV/intermediate/IR research direction; no change to initial scope.
 Accepted Python-first plan, draft README and version policy.
 
 ## v0.2.0
-Refine exact baseline, transverse question and source hierarchy; include Paper 5.
+Refine exact baseline, transverse question and source hierarchy; include [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391).
 
 ## v0.1.0
 Initial proposal and two supplied 1999 references.

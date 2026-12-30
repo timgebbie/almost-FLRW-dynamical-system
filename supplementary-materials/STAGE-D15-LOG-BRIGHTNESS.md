@@ -2,11 +2,11 @@
 
 **v1.1.6 · 29 December 2026 · accepted checkpoint**
 
-The logarithm of positive received brightness removes the choice of incoming section from the [D14 shear equation](STAGE-D14-RESIDUAL.md). What does this gain cost? A finite fourth harmonic can make the logarithmic quadrupole insensitive to two shear components. The normalised brightness operator of [Paper 5](../source/README.md) retains a positive lower bound on the same sky.
+The logarithm of positive received brightness removes the choice of incoming section from the [D14 shear equation](STAGE-D14-RESIDUAL.md). What does this gain cost? A finite fourth harmonic can make the logarithmic quadrupole insensitive to two shear components. The normalised brightness operator of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) retains a positive lower bound on the same sky.
 
 ## 1. Received brightness in the geodesic dust frame
 
-Use [D1](STAGE-D-CONTRACT.md#exact-angular-equation) and Paper 5, Eqs. (2)–(5) and (8)–(9). Work in a regular region with full angular coverage and strictly positive collisionless brightness $`I`$. Use the physical geodesic dust velocity. Take projected derivatives on all free slots. The horizontal lift holds the received direction parallel in the rest connection. Write
+Use [D1](STAGE-D-CONTRACT.md#exact-angular-equation) and [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391), Eqs. (2)–(5) and (8)–(9). Work in a regular region with full angular coverage and strictly positive collisionless brightness $`I`$. Use the physical geodesic dust velocity. Take projected derivatives on all free slots. The horizontal lift holds the received direction parallel in the rest connection. Write
 
 ```math
 \begin{aligned}
@@ -49,7 +49,7 @@ T_L&=\langle S\,\mathcal H_e L\rangle
 
 The matrix commutator is $`[K,L_2]=K L_2-L_2 K`$. This equation eliminates the scalar density and its gradient. It requires horizontal derivatives over a region. In particular $`T_L`$ contains the projected time derivative of the log quadrupole and spatial derivatives of the log dipole and octopole.
 
-Write $`(v,P,R,U)`$ for the first four moments weighted by $`F`$, and $`g_\mu=D\ln\mu`$ with $`\mu=4\pi\langle I\rangle`$. Using the operators $`C,N,B,M`$ of D1, Paper 5 gives
+Write $`(v,P,R,U)`$ for the first four moments weighted by $`F`$, and $`g_\mu=D\ln\mu`$ with $`\mu=4\pi\langle I\rangle`$. Using the operators $`C,N,B,M`$ of D1, [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) gives
 
 ```math
 \begin{aligned}
@@ -73,7 +73,7 @@ The [D14 bound](STAGE-D14-RESIDUAL.md#3-a-sufficient-margin-and-a-weaker-input-t
 
 ## 3. A singular log projection at finite brightness
 
-Extend the cubic angular pattern of Paper 5, Sec. VI. In a local orthonormal triad put
+Extend the cubic angular pattern of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391), Sec. VI. In a local orthonormal triad put
 
 ```math
 C_4(e)=e_1^4+e_2^4+e_3^4-\frac35,\qquad
@@ -104,7 +104,7 @@ X:M(X)=\frac23-\langle F_a s_X^2\rangle
   \ \ge\ \frac23-\langle F_a |Xe|^2\rangle=\frac13 .
 ```
 
-This recovers the Paper 5 lower bound independently of the size of the fourth moment. At the same amplitude the numerical minimum eigenvalue is about 0.42198.
+This recovers the lower bound of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) independently of the size of the fourth moment. At the same amplitude the numerical minimum eigenvalue is about 0.42198.
 
 **What is invisible?** The exact FL history above has zero shear. In a separate local angular test set the spatial derivatives and rotation to zero and supply each unit diagonal shear to the Liouville equation. The log quadrupole derivative vanishes for both, while the ordinary quadrupole derivative has norm about 0.42198. This tests the instantaneous response. It neither changes the FL solution nor constructs a second global spacetime. Other angular components of the log derivative can still carry the missing information.
 
@@ -130,7 +130,7 @@ L=bP_4&:\quad
 \end{aligned}
 ```
 
-The coefficient is half of $`\langle P_2P_4^2\rangle=20/693`$. In each case the low moments of the chosen input vanish identically. Fixing a sufficiently small nonzero $`b`$ while taking the almost-EGS parameter to zero leaves a finite induced quadrupole. Thus neither set of low angular moments alone controls the other. The first family can be maintained in the homogeneous flat FL sector. The second is an angular counterexample to a moment implication, with anisotropic stress in general. The examples make no converse claim about all the coupled differential hypotheses of Paper 5.
+The coefficient is half of $`\langle P_2P_4^2\rangle=20/693`$. In each case the low moments of the chosen input vanish identically. Fixing a sufficiently small nonzero $`b`$ while taking the almost-EGS parameter to zero leaves a finite induced quadrupole. Thus neither set of low angular moments alone controls the other. The first family can be maintained in the homogeneous flat FL sector. The second is an angular counterexample to a moment implication, with anisotropic stress in general. The examples make no converse claim about all the coupled differential hypotheses of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391).
 
 **Sensitivity to dim directions.** For $`d>0`$ let $`F_d=(z^2+d)/(1/3+d)`$. Differentiating with respect to the shape parameter gives
 
@@ -148,7 +148,9 @@ The first tends to $`-6/5`$. The second diverges as $`-\pi/(4\sqrt d)`$. This is
 
 ![Cubic eigenvalues and an induced quadrupole from a fourth harmonic](../figures/Log-brightness-panel.png)
 
-**Fig. 17.** Left, the smallest signed eigenvalues on the same cubic sky. The log operator has a two-dimensional kernel at seven. Right, conversion in either direction generates a quadrupole for the two axial examples. Dashed curves are the quadratic terms.
+[Fig. 17](../README.md#f17--what-can-the-logarithmic-quadrupole-miss). At $`a=7`$ the logarithmic quadrupole loses sensitivity to two shear components. The positive lower bound for the normalised brightness inverse shows that this degeneracy depends on the observable.
+
+Left, the smallest signed eigenvalues on the same cubic sky. The log operator has a two-dimensional kernel at seven. Right, conversion in either direction generates a quadrupole for the two axial examples. Dashed curves are the quadratic terms.
 
 The [local test](../outputs/D15-local.csv) generates 24 prescribed skies from exponential polynomials through degree six, with mixed spatial gradients, shear and rotation. Compute the time derivative from the unprojected kinetic equation and normalise it by the monopole. Both inversions use the same received data and supplied rotation. The density gradient and shear are withheld from the inverse calculation. These local tests impose no global slicing or Einstein evolution. The [cubic](../outputs/D15-cubic.csv) tests compare the full D1 matrices with the reduced formula and reject inversion at the null point. The [axial tests](../outputs/D15-mixing.csv) cover 81 amplitudes. The [floor test](../outputs/D15-floor.csv) independently integrates the derivative near the equator.
 

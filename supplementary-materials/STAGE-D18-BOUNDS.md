@@ -6,7 +6,7 @@
 
 ## 1. What is being counted?
 
-Use the [D1 hypotheses](STAGE-D-CONTRACT.md) from [Paper 5, v1.0.0](../source/SHA256SUMS), especially the theorem leading to Eqs. (12)–(14). Fix the matter congruence, a connected regular region and a constant positive expansion scale $`H_*`$. Assume separately conserved positive dust, collisionless photons and constant $`\Lambda`$ in general relativity. Check regularity, positivity, source assumptions and the constraints independently.
+Use the [D1 hypotheses](STAGE-D-CONTRACT.md) from [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391), especially the theorem leading to Eqs. (12)–(14). Fix the matter congruence, a connected regular region and a constant positive expansion scale $`H_*`$. Assume separately conserved positive dust, collisionless photons and constant $`\Lambda`$ in general relativity. Check regularity, positivity, source assumptions and the constraints independently.
 
 In the [inventory](../diagnostics/D18-inventory.csv), D and T denote the spatial and projected time derivatives divided by $`H_*`$. Apply each derivative to the whole tensor including previous derivative indices. Read words from outermost to innermost. Take one regional supremum of the spatial tensor norm for each word, including the value. Keep DT and TD distinct.
 
@@ -31,7 +31,7 @@ Ten further entries are useful for reporting the hypotheses. Here $`d=-\dot{\ln\
 
 **62 is one reporting convention.** Retain the constants, derivative envelopes and off-diagonal bounds behind the comparison. If unavailable, mark the test unresolved. In D4 the rotation derivative is identically zero and the absorption step is inapplicable. The inventory lists requirements, not measurements. A single solution cannot by itself establish a uniform order as $`\epsilon\to0`$.
 
-The response in Paper 5 Eq. (12) concerns eight other quantities. In physical units the sum is
+The response in [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Eq. (12) concerns eight other quantities. In physical units the sum is
 
 ```math
 \frac{|\sigma|+|\omega|+|D\ln\mu|}{H}

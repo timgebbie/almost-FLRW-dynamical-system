@@ -6,7 +6,7 @@
 
 ## 1. Separation in the dust frame
 
-Use [D1](STAGE-D-CONTRACT.md) and [Paper 5](../source/README.md), Eqs. (1)–(2). In the physical geodesic dust congruence set $`B^a{}_b=D_bu^a=Hh^a{}_b+\sigma^a{}_b+K^a{}_b`$, with $`K_{ab}=\varepsilon_{abc}\omega^c`$. Put $`n=u+e`$, where $`e`$ is the received unit spatial direction continued along the photon. Use the local dust length parameter $`s`$ increasing towards reception, with $`s=0`$ at the receiving event. Write $`\mathcal D_Y`$ for the projected connection along any spacetime vector $`Y`$, including its action on every tensor slot. Then
+Use [D1](STAGE-D-CONTRACT.md) and [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391), Eqs. (1)–(2). In the physical geodesic dust congruence set $`B^a{}_b=D_bu^a=Hh^a{}_b+\sigma^a{}_b+K^a{}_b`$, with $`K_{ab}=\varepsilon_{abc}\omega^c`$. Put $`n=u+e`$, where $`e`$ is the received unit spatial direction continued along the photon. Use the local dust length parameter $`s`$ increasing towards reception, with $`s=0`$ at the receiving event. Write $`\mathcal D_Y`$ for the projected connection along any spacetime vector $`Y`$, including its action on every tensor slot. Then
 
 ```math
 Q=e\cdot Be=H+\sigma:ee,\qquad
@@ -112,7 +112,9 @@ A second variation differentiates the curvature action and the gradient of $`B`$
 
 ![Sensitivity of the entry point and angular transfer](../figures/Variation-panel.png)
 
-**Fig. 13.** Left, changing the received longitudinal direction cosine shifts both the position and time of entry in the D10 family. The circles use independently intersected rays. Right, two prescribed maps of the same sky. A common rotation preserves the angular rank. A direction-dependent angle can mix ranks. The right panel is a test of the projection, separate from the rotating congruence below.
+[Fig. 13](../README.md#f13--how-do-neighbouring-rays-separate). Vorticity can give a connecting vector a time component through $`2e^aK_{ab}\xi^b`$. The separate sky example shows how a direction-dependent remapping can transfer power between angular ranks.
+
+Left, changing the received longitudinal direction cosine shifts both the position and time of entry in the D10 family. The circles use independently intersected rays. Right, two prescribed maps of the same sky. A common rotation preserves the angular rank. A direction-dependent angle can mix ranks. The right panel is a test of the projection, separate from the rotating congruence below.
 
 ### Curved FL entry
 

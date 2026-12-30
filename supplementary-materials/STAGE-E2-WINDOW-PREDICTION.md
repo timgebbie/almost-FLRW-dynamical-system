@@ -81,7 +81,7 @@ Compare the prediction $`Y_L-X_L\Delta_h B_L^{\rm area}`$ to the exact rate. E1'
 
 ## 4. A partial almost-EGS diagnostic
 
-[Paper 5 and D18](STAGE-D18-BOUNDS.md#1-what-is-being-counted) require smallness along a family on a common region with an independent fixed scale $`H_*`$. The [plan](../PROJECT-PLAN.md#radiation-smallness-at-each-length) defines the prospective regional diagnostic. For these two tests set $`H_*/H_{\rm ref}=1/2`$ at both lengths. Check the lower expansion margin at the sample points. Resolve physical moments first. Write $`f_\ell`$ for the all-longitudinal component after division by $`r_L`$. Ranks one to four correspond to $`v,P,R,U`$.
+[Gebbie (2026a) and D18](STAGE-D18-BOUNDS.md#1-what-is-being-counted) require smallness along a family on a common region with an independent fixed scale $`H_*`$. The [plan](../PROJECT-PLAN.md#radiation-smallness-at-each-length) defines the prospective regional diagnostic. For these two tests set $`H_*/H_{\rm ref}=1/2`$ at both lengths. Check the lower expansion margin at the sample points. Resolve physical moments first. Write $`f_\ell`$ for the all-longitudinal component after division by $`r_L`$. Ranks one to four correspond to $`v,P,R,U`$.
 
 The grid statistic $`\widehat e_I(L)`$ takes the largest sampled norm over the **nine** entries $`I=\{v,P,R\}\times\{1,\mathcal D_L,\mathcal T_L\}`$. Use the instantaneous E1 connection and projected rate in the nonrotating central triad. Here $`\mathcal D_L`$ means the full scaled spatial derivative. E1 also uses a calligraphic D for the specific stress divergence. For the axial projected symmetric trace-free tensors the squared norms used here are
 

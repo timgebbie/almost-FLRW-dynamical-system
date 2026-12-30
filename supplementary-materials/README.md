@@ -4,6 +4,8 @@
 
 The [version reconciliation](../AUDIT.md#version-reconciliation) applies to the D9–D16 project labels. The independent supplementary editions and the calculations are unchanged.
 
+[Physics and numerical evidence by figure](FIGURE-EVIDENCE.md) · [Source provenance](../source/README.md)
+
 ## 1. Scope
 
 The exact 1+3 covariant Einstein–matter equations define the physical starting point. The initial computation is an exact FLRW restriction, not a perturbative truncation. The figures describe its invariant density sector and give a reference against which transverse departures may later be investigated.
@@ -28,7 +30,7 @@ Use the physical dust congruence in the conserved dust–photon branch, signatur
 
 The three supplied scientific source versions remain frozen.
 
-**Additional reference.** T. Gebbie, *Frame covariance and angular selection of the local Hubble rate*, [10.5281/zenodo.25784272](https://doi.org/10.5281/zenodo.25784272). The [local redshift comparison](LOCAL-REDSHIFT.md) applies Paper 6 to the interpretation of Stages E and F. The evolution and regional hypotheses above are unchanged.
+**Additional reference.** T. Gebbie, *Frame covariance and angular selection of the local Hubble rate*, [10.5281/zenodo.25784272](https://doi.org/10.5281/zenodo.25784272). The [local redshift comparison](LOCAL-REDSHIFT.md) applies [Gebbie (2026b)](https://doi.org/10.5281/zenodo.25784272) to the interpretation of Stages E and F. The evolution and regional hypotheses above are unchanged.
 
 ## 3. Exact FLRW baseline
 
@@ -144,7 +146,9 @@ $$
 
 Here $\mu$ is photon brightness-integrated energy density, $E_{ab}$ and $\mathcal H_{ab}$ denote electric and magnetic Weyl tensors (the preprint uses $H_{ab}$ for magnetic Weyl), $p=\mu/3$, and $A_a=0$ for the chosen separately conserved dust. These quantities are local measures, not a proven distance on $\mathcal X$; metric proximity, higher derivatives and distribution proximity need independent control. Outside the geodesic-dust class the acceleration and additional stresses must be addressed, not dropped.
 
-### 4.2 Paper 5 provides a conditional geometric control mechanism
+<a id="42-paper-5-provides-a-conditional-geometric-control-mechanism"></a>
+
+### 4.2 Conditional geometric bounds from the radiation hierarchy
 
 The preprint's Sec. III supplies a finite-amplitude inverse of the exact covariant brightness hierarchy. Let $v,P,R,U$ denote its physical dipole through fourth-rank moments, $Q=h/3+P$, and $C=Q-vv^{\mathsf T}$. Its reported shear-operator coercivity, Eq. (7), is
 
@@ -153,7 +157,7 @@ s_{\min}(\mathsf M)\ge m=\lambda_{\min}(Q)
 \ge \tfrac13-\|P\|_{\rm op}.
 $$
 
-For prospective implementation, retain the positivity-normalised brightness $F=4\pi I/\mu$, the exact bolometric monopole (Paper 5 Eq. (4), $A_a=0$)
+For prospective implementation, retain the positivity-normalised brightness $F=4\pi I/\mu$, the exact bolometric monopole ([Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Eq. (4), $A_a=0$)
 $$
 \dot{\ln\mu}+4H=-D\cdot v-v\cdot D\ln\mu-P:\sigma,
 $$
@@ -194,7 +198,7 @@ Work initially with the conserved branch; a homogeneous exact FLRW background al
 
 ### 4.4 Trace-free gravity and late-time acceleration
 
-Paper 5 Sec. V states that the trace-free equations with $J_b=\nabla^a T_{ab}=0$ recover constant $\Lambda$ on connected domains, with the same local solution set as GR for matched sources and initial data. Therefore the first FLRW baseline and conserved dust–photon geometric estimates serve as a common GR/conserved trace-free reference. Do not assign a new observable or extra degree of freedom to a mere change of formulation.
+[Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Sec. V states that the trace-free equations with $J_b=\nabla^a T_{ab}=0$ recover constant $\Lambda$ on connected domains, with the same local solution set as GR for matched sources and initial data. Therefore the first FLRW baseline and conserved dust–photon geometric estimates serve as a common GR/conserved trace-free reference. Do not assign a new observable or extra degree of freedom to a mere change of formulation.
 
 With nonconserved effective sources the preprint gives $\nabla_b\Lambda=\kappa J_b$, subject to integrability and an independently specified physical source split and well-posed closure. The Weyl constraint controls the effective density gradient, not a separate $\Lambda$ gradient without extra information. A non-null trace-free model is a later scientific decision, not an extra parameter to fit in the present portrait.
 
@@ -204,7 +208,7 @@ q=\frac{\kappa(\rho+3p)-2\Lambda+4\sigma^2-4\omega^2}{6H^2}.
 $$
 Here $\rho,p$ refer to the total non-$\Lambda$ stress in the chosen frame. This is a local diagnostic on the exact spacetime, not an observation-based or averaged deceleration parameter. It reduces to $q=\tfrac12\Omega_m+\Omega_r-\Omega_\Lambda$ for the FL dust–photon reference. The transition at $z_{\rm acc}\simeq0.635$ and future flat de Sitter limit are already present, including their signed-curvature sensitivities. They are the null comparison. No early inflationary phase is modelled, and $q<-1$ in a closed control does not require phantom sources.
 
-**A possible effective late-time branch (Stage F).** Paper 5, Sec. V, Eq. (25) gives, with $\kappa=8\pi G$ in units $c=1$,
+**A possible effective late-time branch (Stage F).** [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391), Sec. V, Eq. (25) gives, with $\kappa=8\pi G$ in units $c=1$,
 $$
 R_{ab}-\frac14 Rg_{ab}
 =\kappa\left(T_{ab}-\frac14Tg_{ab}\right),\qquad
@@ -218,13 +222,13 @@ $$
 $$
 One cannot prescribe a free $\Lambda_{\rm eff}(t)$ and also leave *all* non-vacuum sources separately conserved. The physical exchange or effective stress must be derived or independently motivated, including its spatial projections outside RW; the balance equation is a constraint, not a closure.
 
-Paper 5 also exposes the degeneracy
+[Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) also exposes the degeneracy
 $$
 T_{ab}\mapsto T_{ab}+\chi g_{ab},\qquad
 \Lambda_{\rm eff}\mapsto\Lambda_{\rm eff}+\kappa\chi,\qquad
 J_b\mapsto J_b+\nabla_b\chi.
 $$
-It leaves $T_{ab}^{\rm eff}$ and geometry unchanged. Consequently even a spatially homogeneous varying $\Lambda_{\rm eff}$ and exact radiation isotropy do not identify new late-time gravitational dynamics. The Weyl constraint bounds the combined effective density gradient. If an independently justified source $X$ preserves geodesic dust and collisionless photons, the inverse transport part of Paper 5 remains applicable; its geometric inequalities involve total flux/stress/derivatives, and separating the dust gradient needs control of $\kappa D_a\rho_X+D_a\Lambda_{\rm eff}$. A conserved effective anisotropic source can also modify dynamics at constant $\Lambda$.
+It leaves $T_{ab}^{\rm eff}$ and geometry unchanged. Consequently even a spatially homogeneous varying $\Lambda_{\rm eff}$ and exact radiation isotropy do not identify new late-time gravitational dynamics. The Weyl constraint bounds the combined effective density gradient. If an independently justified source $X$ preserves geodesic dust and collisionless photons, the inverse transport part of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) remains applicable; its geometric inequalities involve total flux/stress/derivatives, and separating the dust gradient needs control of $\kappa D_a\rho_X+D_a\Lambda_{\rm eff}$. A conserved effective anisotropic source can also modify dynamics at constant $\Lambda$.
 
 Stage E may provide a candidate coarse-grained geometric stress or exchange. Stage F then tests whether that candidate is physically identifiable, compatible with the exact constraints and smallness/regularity controls, and recovers GR/constant-$\Lambda$ TFG as the matched null. Observational discriminants would involve expansion and distance histories together with structure growth and geometrical/radiation effects; the present project has not yet derived a source, established a non-null distinction from GR with effective stress, or performed an inference.
 
@@ -261,7 +265,7 @@ $$
 
 This expression is illustrative: tensor comparison across different points requires an explicit covariant identification or a physically selected frame and transport prescription. The averaging domain, temporal/congruence choice and treatment of vorticity must be specified; no general spatial foliation orthogonal to a rotating congruence is assumed.
 
-Paper 5 furnishes candidate transverse geometric diagnostics and conditional regional bounds. Their scale dependence could help characterise almost-FLRW effective states, but the paper does not supply a coarse-graining operator, prove persistence of its hypotheses under changes of resolution, or show that the residual tends to zero in the IR. Averaging brightness and normalised moments, and controlling their derivatives, require particular care. The coarse-grained constraint and evolution system must be compatible.
+[Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) furnishes candidate transverse geometric diagnostics and conditional regional bounds. Their scale dependence could help characterise almost-FLRW effective states, but the paper does not supply a coarse-graining operator, prove persistence of its hypotheses under changes of resolution, or show that the residual tends to zero in the IR. Averaging brightness and normalised moments, and controlling their derivatives, require particular care. The coarse-grained constraint and evolution system must be compatible.
 
 **Overarching future research question:** Can an almost-FLRW effective theory be constructed by coarse-graining the exact nonlinear 1+3 covariant dynamics, rather than by perturbing the infrared FLRW equations, and under what conditions does its effective dynamics approach FLRW?
 
@@ -270,7 +274,7 @@ The connection to the cosmological fitting and averaging problems should be expl
 
 ### 4.6 Spatial near-flatness as an independent smallness condition
 
-The exact EGS and regional almost-EGS statements concern (near) FLRW, not necessarily spatially flat FLRW. The $\epsilon\to0$ limit of Paper 5 (Sec. III B) gives constant sectional spatial curvature; its value need not be zero. A curved, exact FLRW model can have zero shear, vorticity, Weyl, projected gradients and radiation anisotropy while $|\Omega_k|$ is not small. Near-flatness is an additional empirical condition. Planck 2018 VI (2020), Eq. (47b), combining CMB, lensing and BAO in a curved FLRW model, finds $\Omega_K=0.0007\pm0.0019$ (68%); see [DOI](https://doi.org/10.1051/0004-6361/201833910). This inference is not a pointwise curvature bound in a general inhomogeneous spacetime, nor a statement about perturbative order.
+The exact EGS and regional almost-EGS statements concern (near) FLRW, not necessarily spatially flat FLRW. The $\epsilon\to0$ limit of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) (Sec. III B) gives constant sectional spatial curvature; its value need not be zero. A curved, exact FLRW model can have zero shear, vorticity, Weyl, projected gradients and radiation anisotropy while $|\Omega_k|$ is not small. Near-flatness is an additional empirical condition. Planck 2018 VI (2020), Eq. (47b), combining CMB, lensing and BAO in a curved FLRW model, finds $\Omega_K=0.0007\pm0.0019$ (68%); see [DOI](https://doi.org/10.1051/0004-6361/201833910). This inference is not a pointwise curvature bound in a general inhomogeneous spacetime, nor a statement about perturbative order.
 
 Define $\epsilon_K=|\Omega_k|$ in FLRW, with signed $\Omega_k=-k/(a^2H^2)$. This is a tangential near-flatness direction within the FLRW subset, distinct from departures transverse to FLRW. The flat face is invariant. The exact equation $\Omega_k'=2q\Omega_k$ implies
 $$
@@ -285,13 +289,13 @@ R^{(3)}=2\kappa\rho+2\Lambda-6H^2+2\sigma^2,\qquad
 \mathcal K=-\frac{R^{(3)}}{6H^2}
 =1-\frac{\kappa\rho+\Lambda}{3H^2}-\frac{\sigma^2}{3H^2}.
 $$
-Here $\rho$ is total material and radiation energy density in the chosen frame, excluding $\Lambda$. This reduces to $\Omega_k$ on FLRW. In a genuinely almost-FLRW region use a separate curvature budget $\sup|\mathcal K|$ with declared region and Hubble scale and consider its gradient and trace-free spatial-Ricci part separately. The almost-EGS estimates concerning Weyl, shear and gradients are not an estimate of the homogeneous scalar-curvature mode. In the irrotational region, Paper 5's regional proof additionally controls the ordered spatial shear derivative at order $\epsilon$ (see Eqs. (13)–(14) and the irrotational simplification). Together with its density-gradient and expansion-gradient bounds, and the bounded photon energy budget, differentiating the scalar Gauss relation gives
+Here $\rho$ is total material and radiation energy density in the chosen frame, excluding $\Lambda$. This reduces to $\Omega_k$ on FLRW. In a genuinely almost-FLRW region use a separate curvature budget $\sup|\mathcal K|$ with declared region and Hubble scale and consider its gradient and trace-free spatial-Ricci part separately. The almost-EGS estimates concerning Weyl, shear and gradients are not an estimate of the homogeneous scalar-curvature mode. In the irrotational region, [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391)'s regional proof additionally controls the ordered spatial shear derivative at order $\epsilon$ (see Eqs. (13)–(14) and the irrotational simplification). Together with its density-gradient and expansion-gradient bounds, and the bounded photon energy budget, differentiating the scalar Gauss relation gives
 $$
 D_a R^{(3)}
 =2\kappa D_a\rho-12H D_aH+2\sigma^{bc}D_a\sigma_{bc}
 =O(\epsilon H_*^3).
 $$
-This is a conditional *derived* gradient estimate for the hypersurface scalar, not a new statement in Paper 5 or an amplitude bound. The normalised gradient also involves $R^{(3)}D_aH/H^3$; if $\mathcal K$ is independently bounded, it is controlled. Neither conclusion fixes the integration constant corresponding to homogeneous RW curvature. For a rotating congruence a different covariant projected-curvature definition is required, with appropriate constraints; no orthogonal foliation is assumed. In the coarse-graining problem, distinguish the observationally fitted curvature of the effective model from local curvature and unresolved correlations.
+This is a conditional *derived* gradient estimate for the hypersurface scalar, not a new statement in [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) or an amplitude bound. The normalised gradient also involves $R^{(3)}D_aH/H^3$; if $\mathcal K$ is independently bounded, it is controlled. Neither conclusion fixes the integration constant corresponding to homogeneous RW curvature. For a rotating congruence a different covariant projected-curvature definition is required, with appropriate constraints; no orthogonal foliation is assumed. In the coarse-graining problem, distinguish the observationally fitted curvature of the effective model from local curvature and unresolved correlations.
 
 The signed near-flat control is a family at the stamped Planck densities, holding $\Omega_{m0},\Omega_{r0}$ fixed and setting $\Omega_{k0}=\delta$, $\Omega_{\Lambda0}=1-\Omega_{m0}-\Omega_{r0}-\delta$. For $B(N)=\Omega_{m0}e^{-3N}+\Omega_{r0}e^{-4N}+\Omega_{\Lambda0}^{\rm flat}$,
 $$
@@ -301,13 +305,13 @@ The signed expression is valid only where the Friedmann denominator is positive.
 
 ### 4.7 Stage D1: exact transverse state and consistency contract
 
-The [Stage D1 contract](STAGE-D-CONTRACT.md) specifies the geodesic dust-frame Einstein–Liouville variables, evolution and constraints with the Paper 5 source corrections; its exact curvature equation supplies the irrotational extension of Sec. 4.6,
+The [Stage D1 contract](STAGE-D-CONTRACT.md) specifies the geodesic dust-frame Einstein–Liouville variables, evolution and constraints with the source corrections in [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391); its exact curvature equation supplies the irrotational extension of Sec. 4.6,
 
 $$
 \mathcal K'=2q\mathcal K+\frac{\sigma^{ab} S_{ab}^{(3)}+\kappa\,D^a q_a}{3H^3}.
 $$
 
-The additional terms couple the scalar-curvature budget to transverse geometry and flux gradients. With the Paper 5 hypotheses already controlled, the shear source is second order and the flux divergence can be first order; their propagation cannot be inferred from the FL curvature equation. The contract also states fractional gradient propagation, independent redshift and inverse/absorption budgets, and their limitations.
+The additional terms couple the scalar-curvature budget to transverse geometry and flux gradients. With the almost-EGS hypotheses already controlled, the shear source is second order and the flux divergence can be first order; their propagation cannot be inferred from the FL curvature equation. The contract also states fractional gradient propagation, independent redshift and inverse/absorption budgets, and their limitations.
 
 The first exact invariant test proposed is spatially flat homogeneous axisymmetric Bianchi I, with reflection-symmetric free photons represented by the conserved Killing momenta rather than a finite multipole truncation. Twelve manufactured angular jets, 21 rational zonal shear tests, symbolic curvature and Hamiltonian/electric-Weyl identities and fifteen homogeneous initial states pass. See [D1 report](../diagnostics/D1-checks.txt). D1 is accepted; D2 performs the restricted exact kinetic quadrature and constrained evolution below. D3 retains the general regional problem.
 
@@ -317,11 +321,15 @@ The [D2 supplement](STAGE-D2-BIANCHI-I.md) gives the exact collisionless charact
 
 ![F4 — signed transverse histories](../figures/Bianchi-I-transverse-panel.png)
 
+[Fig. 4](../README.md#f4--exact-axisymmetric-bianchi-i-trajectories). An initially shear-free Bianchi I model develops shear when the photon quadrupole is nonzero, since $`S'|_{S=0}=3\Omega_r P`$. Conversely, shear creates a quadrupole from initially isotropic radiation.
+
 Fig. 4. Signed inputs and two separately anchored ensembles; the finite model is spatially flat and homogeneous. The present backward sample can leave the smallness region while the forward geometry decays and photon anisotropy persists. The toy clarifies stronger radiation coupling without implying pre-decoupling physics. [D2 report](../diagnostics/D2-checks.txt). No regional almost-EGS propagation theorem claimed.
 
 ## 5. P1 first-principles figure
 
 ![F1: exact FLRW invariant geometry and trajectories](../figures/FLRW-baseline-panel.png)
+
+[Fig. 1](../README.md#f1--flrw-from-first-principles). Separate conservation keeps an absent component absent. In the expanding FL sector $`x_i'=({\bar n}-n_i)x_i`$ directs orbits with positive vacuum density towards de Sitter. This describes evolution within the FL subset.
 
 The two panels share the same camera, axes and equilibrium labels. Muted edges show the invariant geometry. The highlighted trajectories show selected solutions of the FL equations.
 
@@ -407,6 +415,8 @@ The largest raw drift occurs on the matter/radiation edge towards positive $N$. 
 
 ![F2: density and deceleration histories](../figures/FLRW-history-panel.png)
 
+[Fig. 2](../README.md#f2--density-and-acceleration-histories). Raychaudhuri’s equation gives acceleration once $`\Omega_\Lambda>\Omega_m/2+\Omega_r`$. The constant-$`\Lambda`$ reference already makes this transition.
+
 Fig. 2 displays exact density and $q$ curves with raw DOP853-tight numerical samples. Since $q'=-\mathrm{Var}_x(n)/2$ on the nonnegative simplex, $q$ decreases along a nontrivial trajectory. The open and curvature-dominated illustrative models show a finite curvature peak at the acceleration transition, as expected from $\Omega_k'=2q\Omega_k$. The exact transition epochs are $N_{\rm acc}=-0.491681$, $-0.365613$, and $-0.229878$ respectively for the three main cases. The first translates to $z_{\rm acc}=0.635062$ relative to the Planck-projected present epoch. The other reference epochs are arbitrary and their transitions are not observational determinations. P2 stays within the expanding flat/open sector; the independent signed control is given in Sec. 6.5.
 
 ### 6.5 Signed near-flatness validation
@@ -475,9 +485,11 @@ The flat reference agrees with P1 at $6.9944\times10^{-15}$ maximum absolute err
 
 ![F3 — signed near-flat FLRW response](../figures/FLRW-near-flat-panel.png)
 
+[Fig. 3](../README.md#f3--signed-near-flatness-within-flrw). Within FL, $`\Omega_k'=2q\Omega_k`$ places the maximum of $`|\Omega_k|`$ at the change from deceleration to acceleration. Small curvature constrains the FL orbit independently of the almost-EGS radiation bounds.
+
 Fig. 3 displays the signed reference and selected numerical samples, flat-reference differences, and centred sensitivity convergence. See [configuration](../config/near-flat.json), [checks](../diagnostics/near-flat-checks.txt), [per-case evidence](../diagnostics/near-flat-cases.csv), [summary](../diagnostics/near-flat-summary.csv), [model extrema](../diagnostics/near-flat-models.csv) and [derivatives](../diagnostics/near-flat-sensitivity.csv). The [history data](../outputs/near-flat-histories.csv) includes the independently evolved raw and physical states.
 
-Near-flatness within the exact FL set and almost-RW geometry remain distinct. Stage D must specify exact transverse state and constraints rather than equating $\delta$ with Paper 5's almost-EGS smallness parameter. The scalar Gauss relation in Sec. 4.6 provides the future regional curvature budget; its evolution with the other geometric controls is not established here.
+Near-flatness within the exact FL set and almost-RW geometry remain distinct. Stage D must specify exact transverse state and constraints rather than equating $\delta$ with [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391)'s almost-EGS smallness parameter. The scalar Gauss relation in Sec. 4.6 provides the future regional curvature budget; its evolution with the other geometric controls is not established here.
 
 ## 7. Reproduction
 
@@ -502,7 +514,7 @@ Tested NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0, Matplotlib 3.10.8. The scripts f
 
 [D3](STAGE-D3-REGIONAL.md) preserves FL stress by azimuthal cancellation. [D4](STAGE-D4-PLANE.md) instead initialises a quadrupole with nonzero pressure gradient and traces its geometric response through the sourced curvature identity.
 
-[D5](STAGE-D5-REGULARITY.md) compares selected ordered derivatives and the geodesic vorticity transport law. The [audit](../AUDIT.md) maps these checks to the Paper 5 hypotheses.
+[D5](STAGE-D5-REGULARITY.md) compares selected ordered derivatives and the geodesic vorticity transport law. The [audit](../AUDIT.md) maps these checks to the almost-EGS hypotheses.
 
 [D6](STAGE-D6-VECTOR.md) gives tilted data and the first variation with radiation feedback. The [ordered inventory](../diagnostics/D6-words.csv) records the remaining nonlinear gaps.
 
@@ -512,7 +524,7 @@ The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and G
 
 [D7](STAGE-D7-STRETCH.md) separates exact propagation, regional bounds and the two-mode response along dust worldlines.
 
-[D8](STAGE-D8-ABSORPTION.md) gives the exact dust-frame constraint transport, an ordered second derivative estimate and the scope of the Paper 5 comparison test.
+[D8](STAGE-D8-ABSORPTION.md) gives the exact dust-frame constraint transport, an ordered second derivative estimate and the scope of the almost-EGS comparison test.
 
 [D9](STAGE-D9-OCTOPOLE.md) derives the exact octopole equation and a conditional estimate for ordered derivatives. The [free-streaming test](../figures/Octopole-panel.png) distinguishes boundedness from smallness.
 
@@ -548,7 +560,7 @@ The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and G
 
 ## E2 — Prediction and the radiation bounds
 
-[Fig. 21](../figures/Window-prediction-panel.pdf) follows the [E1 comparison](STAGE-E1-PROPER-WINDOWS.md). Two distinct phases give identical means across the whole circle and opposite initial flux rates. [The calculation](STAGE-E2-WINDOW-PREDICTION.md) explains why neighbouring widths help and how the area responds. The [inventory](../diagnostics/E2-inventory.csv) separates nine sampled radiation norms from the 36 unassessed higher derivatives and the additional assumptions of Paper 5. The regional estimate and evolution of an enlarged state are open.
+[Fig. 21](../figures/Window-prediction-panel.pdf) follows the [E1 comparison](STAGE-E1-PROPER-WINDOWS.md). Two distinct phases give identical means across the whole circle and opposite initial flux rates. [The calculation](STAGE-E2-WINDOW-PREDICTION.md) explains why neighbouring widths help and how the area responds. The [inventory](../diagnostics/E2-inventory.csv) separates nine sampled radiation norms from the 36 unassessed higher derivatives and the additional assumptions of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391). The regional estimate and evolution of an enlarged state are open.
 
 ## E3 — Evolution of the flux response
 

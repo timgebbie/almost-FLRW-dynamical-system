@@ -2,6 +2,20 @@
 
 [Latest review](#e4-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
 
+## Physics and figure audit
+
+**30 December 2026 · Documentation amendment to v1.8.0 under Sec. 2.5.** Reviewed all 24 figures including Fig. 1b, the two single-panel exports of Fig. 1 and the 19 repeated figure placements in the supplement. Read each caption against its plotted variables, hypotheses and governing equation. See the [figure index](supplementary-materials/FIGURE-EVIDENCE.md) for the original numerical evidence. The graphics, equations of motion and numerical outputs remain unchanged. The project’s historical APS template now cites the source of the regional conditions and explains its density figure. Its original computational scope is preserved.
+
+| Figures | Physical question and limit |
+|---|---|
+| 1–3, including 1b | Density conservation, invariant faces and Raychaudhuri acceleration within FL. Curvature smallness is independent of the almost-EGS hypotheses. |
+| 4–6 | Anisotropic stress, free streaming and spatial sources of curvature. A loss of uniform derivative control need not change FL geometry. |
+| 7–11 | Separate passive rotation, linear vector response, quadratic stretching and conditional absorption. These have different domains of validity. |
+| 12–18 | Distinguish redshift, direction transport, projected derivatives and local shear inversion. Algebraic recovery supplies no stability rate. |
+| 19–23 | Keep the sign of stress, the physical window and the underlying radiation gradients explicit. A bound can be available without a unique reduced velocity. |
+
+Replaced private manuscript numbers with names or author–date citations. Verified the titles of the linked lensing, trace-free gravity and polarisation manuscripts against their pinned first pages. The two Gebbie citations use the supplied preprints and identifiers in [source provenance](source/README.md). Older links and commit identifiers retain their provenance. The release review describes its original snapshot.
+
 ## E4 review
 
 **v1.8.0 · 30 December 2026 · under review.** The [stress study](supplementary-materials/STAGE-E4-STRESS-RESPONSE.md) adds a compatible comparison under [Sec. 2.2](VERSION_POLICY.md#22-minor-versions). The preceding [E3 acceptance](#e3-acceptance) authorises this investigation. No tag or candidate.
@@ -24,7 +38,7 @@
 
 ## Source amendment for Stages E and F
 
-**30 December 2026 · v1.7.0 · documentation only.** Following [Sec. 2.5](VERSION_POLICY.md#25-documentation-only-amendments), record the author's two Zenodo references in [source provenance](source/README.md). The supplied Paper 5 agrees with the frozen SHA-256 digest. Paper 6 supplies a [local angular control and a fixed-endpoint comparison](supplementary-materials/LOCAL-REDSHIFT.md). The proposed tests leave the stress question first. Neither manuscript has been copied into the repository. No change to the accepted data, equations of motion, figure files, review status or release record.
+**30 December 2026 · v1.7.0 · documentation only.** Following [Sec. 2.5](VERSION_POLICY.md#25-documentation-only-amendments), record the author's two Zenodo references in [source provenance](source/README.md). The supplied almost-EGS preprint agrees with the frozen SHA-256 digest. [Gebbie (2026b)](https://doi.org/10.5281/zenodo.25784272) supplies a [local angular control and a fixed-endpoint comparison](supplementary-materials/LOCAL-REDSHIFT.md). The proposed tests leave the stress question first. Neither manuscript has been copied into the repository. No change to the accepted data, equations of motion, figure files, review status or release record.
 
 ## E3 review
 
@@ -76,7 +90,7 @@
 
 | Self-consistency check | Amendment |
 |---|---|
-| Paper 5 and D18 | Separate the uniform family parameter, the proposed regional maximum and a sampled subset. Record derivative ordering, missing entries and all independent hypotheses. Correct a possible inference from a single sky or a small quadrupole. |
+| [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) and D18 | Separate the uniform family parameter, the proposed regional maximum and a sampled subset. Record derivative ordering, missing entries and all independent hypotheses. Correct a possible inference from a single sky or a small quadrupole. |
 | E1 and the conceptual diagram | Both windows act on the same solution. The old roadmap requested a map between the resolved states before establishing that one exists. Make its existence a question. |
 | Dynamics and prediction | Keep the radiation momentum rate as the first observable. The derivative with respect to width already used in E1 requires endpoint information. Withhold it, test independent data and compare geometry and constraints separately. |
 | Version sequence | [v1.6.0](PROJECT-PLAN.md#prediction-test) tests prediction and records measured bounds. The proposed v1.7.0 concerns the time evolution of the first missing information. No new release or change to the protected objective. |
@@ -159,7 +173,7 @@ The [plan](PROJECT-PLAN.md#radiation-smallness-at-each-length) also records the 
 
 **Alignment.** The maintainer confirmed the exact 1+3 starting point. The [plan](PROJECT-PLAN.md#next-gate) ties the dimension question to the sufficient regional conditions and to the later display of trajectories. The [inventory](diagnostics/D18-inventory.csv) counts 52 radiation norms and ten further entries. It imposes no dimension on the state. Reconstruction and invariant barriers remain conditional questions. No release, choice of projection or coarse-graining operation follows.
 
-**Result under review.** In [smooth plane symmetry](supplementary-materials/STAGE-D18-BOUNDS.md), the constraints remove spatial derivatives from the frame evolution. Their homogeneous propagation and transport of the full brightness yield an estimate uniform in a small family on a common regular interval. The initial norm is stronger than Paper 5. This does not prove common existence, future attraction, general rotation control or persistence from low moments alone. Retain D3 and D9 as tests of those distinctions.
+**Result under review.** In [smooth plane symmetry](supplementary-materials/STAGE-D18-BOUNDS.md), the constraints remove spatial derivatives from the frame evolution. Their homogeneous propagation and transport of the full brightness yield an estimate uniform in a small family on a common regular interval. The initial norm is stronger than the assumptions in [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391). This does not prove common existence, future attraction, general rotation control or persistence from low moments alone. Retain D3 and D9 as tests of those distinctions.
 
 **Checks.** [Symbolic identities](tests/check_window.py) cover the two angular balances, two expansion equations and three residuals. The [replay](outputs/D18-replay.csv) compares two formulations at 31 times on two grids for four amplitudes. The largest field and brightness differences were below 1.08 × 10⁻¹¹ and 3.03 × 10⁻¹¹ respectively. Both calculations use spectral discretisation. Samples cannot certify continuum bounds. The isolated build regenerated 118 outputs byte for byte with 21 checks, 20 data and plotting scripts and two further audits. Local MathJax checks covered the README, plan and D18 supplement. Only the version heading changes among previous outputs.
 
@@ -236,7 +250,7 @@ The project labels below reconcile the ledger. Cite original work by its actual 
 
 At the correction, D16 was under review and the general fourth harmonic was deferred.
 
-The [objective](PROJECT-PLAN.md#scientific-objective) agrees with the [released plan](https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/v1.0.0/PROJECT-PLAN.md#scientific-objective). The open question is whether constraint-compatible data retain the regional bounds under evolution. Paper 5, Sec. III B, assumes those bounds throughout the region. D1 distinguishes an exactly isotropic distribution from FL geometry with compatible higher angular structure. Keep that distinction when interpreting a phase portrait.
+The [objective](PROJECT-PLAN.md#scientific-objective) agrees with the [released plan](https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/v1.0.0/PROJECT-PLAN.md#scientific-objective). The open question is whether constraint-compatible data retain the regional bounds under evolution. [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391), Sec. III B, assumes those bounds throughout the region. D1 distinguishes an exactly isotropic distribution from FL geometry with compatible higher angular structure. Keep that distinction when interpreting a phase portrait.
 
 | Evidence | What it supports | Limit for the main problem |
 |---|---|---|
@@ -269,7 +283,7 @@ The [angular calculation](supplementary-materials/STAGE-D16-LOG-RANKS.md) uses t
 
 **Verification.** The [direct projection](outputs/D16-ranks.csv) used 185 signed amplitudes, 12 and 24 polar nodes and twice as many azimuths. The maximum resolution change was below 3.376 × 10⁻¹⁴. Both singular quadrupole solves were rejected. The [48 local trials](outputs/D16-local.csv) include eight orientations, both degeneracies and the isotropic control on each grid. Maximum shear errors were below 2.816 × 10⁻¹⁴ for two ranks and 1.697 × 10⁻¹⁴ for three. Omitting rotation left a residual as large as 13.4011 in test units. Orthogonality protected the cubic shear estimate.
 
-**Scope.** The [checks](diagnostics/D16-checks.txt) concern a local inverse. The regional derivative data, propagation of the coupled constraints and nonlinear almost-EGS stability remain open. The normalised Paper 5 formulation stays primary.
+**Scope.** The [checks](diagnostics/D16-checks.txt) concern a local inverse. The regional derivative data, propagation of the coupled constraints and nonlinear almost-EGS stability remain open. The normalised formulation of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) stays primary.
 
 **Reproduction.** Nineteen check scripts, twenty generation scripts and two additional audits reproduced all 111 outputs byte for byte. Only the P1 version heading changed among earlier outputs. The stable release, draft and frozen sources remain unchanged.
 
@@ -283,11 +297,11 @@ The original D17 proposal concerned ranks two and six for a general fourth harmo
 
 ### Current situation
 
-The [received log brightness](supplementary-materials/STAGE-D15-LOG-BRIGHTNESS.md) needs no incoming section. Its quadrupole removes the density gradient but requires its own inverse bound. The [cubic family](outputs/D15-cubic.csv) extends the angular pattern of Paper 5, Sec. VI. Its positive, homogeneous sky is compatible with flat FL dynamics. At amplitude seven the log shear operator has two zero eigenvalues while the ordinary shear operator has minimum eigenvalue 0.42198 and analytic lower bound one third. This is a property of the projection.
+The [received log brightness](supplementary-materials/STAGE-D15-LOG-BRIGHTNESS.md) needs no incoming section. Its quadrupole removes the density gradient but requires its own inverse bound. The [cubic family](outputs/D15-cubic.csv) extends the angular pattern of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391), Sec. VI. Its positive, homogeneous sky is compatible with flat FL dynamics. At amplitude seven the log shear operator has two zero eigenvalues while the ordinary shear operator has minimum eigenvalue 0.42198 and analytic lower bound one third. This is a property of the projection.
 
 **Checks.** Two local diagonal unit shear inputs at that amplitude gave log quadrupole rate norms below 1.044 × 10⁻¹⁴. The ordinary rates had norm 0.42198. The [24 regular local examples](outputs/D15-local.csv) at two resolutions recovered the input shear within 6.263 × 10⁻¹⁴ in the coupled inversion and 4.880 × 10⁻¹⁴ in the log inversion. Suppressing the log rotation term raised the maximum error to 0.4224 in test units. These are prescribed local data. The exact homogeneous FL example itself has vanishing shear.
 
-**Limits of the comparison.** [Fig. 17](figures/Log-brightness-panel.png) shows the two zero modes and the [induced quadrupoles](outputs/D15-mixing.csv). Smallness of the first three angular ranks alone does not transfer in either direction. The [floor test](outputs/D15-floor.csv) isolates unbounded sensitivity of a log derivative as brightness tends to zero. The normalised variables of Paper 5 remain primary.
+**Limits of the comparison.** [Fig. 17](figures/Log-brightness-panel.png) shows the two zero modes and the [induced quadrupoles](outputs/D15-mixing.csv). Smallness of the first three angular ranks alone does not transfer in either direction. The [floor test](outputs/D15-floor.csv) isolates unbounded sensitivity of a log derivative as brightness tends to zero. The normalised variables of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) remain primary.
 
 **Resolution.** The initial 32 and 64 polar node comparison failed the 2 × 10⁻⁹ criterion in the axial log example, with a change of 1.742 × 10⁻⁸. Increasing the grids to 48 and 96 polar nodes with twice as many azimuths reduced the maximum change across the compared tables to 1.096 × 10⁻¹¹ or less. The tolerance was unchanged.
 
@@ -397,7 +411,7 @@ Derive a first projected variation in the physical frame and check it on the cur
 
 ### Current situation
 
-The [derivation](supplementary-materials/STAGE-D9-OCTOPOLE.md) starts from Paper 5 Eq. (21). The rank-four flux, shear coupling to rank five and projected curvature prevent closure at the octopole. Direct skew actions preserve the norm. Spatial derivatives of the rotation tensor remain. The sufficient estimate for ordered words requires independent source and coefficient bounds.
+The [derivation](supplementary-materials/STAGE-D9-OCTOPOLE.md) starts from [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Eq. (21). The rank-four flux, shear coupling to rank five and projected curvature prevent closure at the octopole. Direct skew actions preserve the norm. Spatial derivatives of the rotation tensor remain. The sufficient estimate for ordered words requires independent source and coefficient bounds.
 
 [Fig. 11](figures/Octopole-panel.png) uses the exact D3 sky and a common smallness parameter. The intermediate amplitude gives bounded third derivatives that fail the required order despite small rank-four derivatives through degree two. The sharp amplitude threshold applies to this family alone. The stress and geometry remain FL.
 
@@ -479,7 +493,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.8.0 review](#e4-review) · [E3 acceptance](#e3-acceptance) · [Source amendment](#source-amendment-for-stages-e-and-f) · [v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[Figure audit](#physics-and-figure-audit) · [v1.8.0 review](#e4-review) · [E3 acceptance](#e3-acceptance) · [Source amendment](#source-amendment-for-stages-e-and-f) · [v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 
@@ -487,7 +501,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 # D7 audit — v0.12.0 accepted · 28 December 2026
 
-Accepted [D6 integration](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da449f327d2655c178febe9130e4ffdaaa0ad41d). The [exact estimate](supplementary-materials/STAGE-D7-STRETCH.md) uses geodesic dust. A shear bound is sufficient for physical dilution. Paper 5 regional assumptions remain conditional.
+Accepted [D6 integration](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da449f327d2655c178febe9130e4ffdaaa0ad41d). The [exact estimate](supplementary-materials/STAGE-D7-STRETCH.md) uses geodesic dust. A shear bound is sufficient for physical dilution. The regional assumptions in [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) remain conditional.
 
 - [Checks](diagnostics/D7-checks.txt) verify zero self-stretching and the signed mixed contraction. Dust shear reconstructed from the D6 electric Weyl and radiation histories agrees within 5.5e-14. This is a shared-source check. [Fig. 9](figures/Stretch-panel.png) uses phase labels and no global time foliation.
 - The two-mode response omits full induced matter, Weyl and radiation evolution. Scalar and PSTF sources have been checked only at the origin. The separate embedding audit found initial Hamiltonian and momentum residuals below 4.5e-15 and 2.7e-16 respectively.
@@ -503,7 +517,7 @@ Accepted [D5 on main](https://github.com/timgebbie/almost-FLRW-dynamical-system/
 
 - [Initial data](supplementary-materials/STAGE-D6-VECTOR.md) use a periodic transverse tilt with normal-isotropic photons. The Hamiltonian identity was checked symbolically. Fourier differentiation checks momentum and the initial physical vorticity. Across 32 inputs, maximum initial constraint residuals are below 3.6e-15.
 - [Vector tests](diagnostics/D6-checks.txt) include 128 main integrations and 16 derivative repeats. Both formulations share the angular system. Dust-frame residuals share a constraint identity. These checks do not constitute independent physical validation or a second nonlinear code.
-- [Order inventory](diagnostics/D6-words.csv) includes each temporal and spatial ordering. The [416 measured coefficients](diagnostics/D6-ordered.csv) are linear vector components. Paper 5 rotating absorption remains unmeasured. No finite-amplitude growth inference is possible here.
+- [Order inventory](diagnostics/D6-words.csv) includes each temporal and spatial ordering. The [416 measured coefficients](diagnostics/D6-ordered.csv) are linear vector components. The rotating absorption condition in [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) remains unmeasured. No finite-amplitude growth inference is possible here.
 - [Fig. 8](figures/Tilted-vector-panel.png) inspected. Projections and signed phase conventions are specified. Early data remain a toy. Existing D1–D5 numerical files preserved apart from the P1 version heading. The APS P1 source is unchanged.
 - Next derive the nonlinear terms and test for symmetry cancellations before attributing any instability to shear stretching. No release or tag.
 
@@ -530,16 +544,16 @@ Accepted [D5 on main](https://github.com/timgebbie/almost-FLRW-dynamical-system/
 
 ## Nonlinear almost-EGS evidence
 
-Reviewed [NonlinearShear, arxiv directory at 70cee05](https://github.com/timgebbie/NonlinearShear/tree/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv). The following crosswalk uses the manuscript versions stored there. The Paper 5 PDF matches the private frozen source byte-for-byte. These files were read without modifying the source repository.
+Reviewed [NonlinearShear, arxiv directory at 70cee05](https://github.com/timgebbie/NonlinearShear/tree/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv). The following crosswalk uses the manuscript versions stored there. The nonlinear almost-EGS PDF matches the private frozen source byte-for-byte. These files were read without modifying the source repository.
 
 | Manuscript | Consequence for this project |
 |---|---|
-| [Paper 1 v1.2.5](https://github.com/timgebbie/NonlinearShear/blob/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv/paper1/TG-FrameCovariantCMBR-v1.2.5-arxiv.pdf) | Rank-enhanced angular drift is a transport effect. An angular derivative growing with rank cannot by itself diagnose exponential rotation or geometrical instability. Keep the dust congruence fixed. |
-| [Paper 3 v0.5.1](https://github.com/timgebbie/NonlinearShear/blob/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv/paper3/ETFG-preprint-v0.5.1.pdf) | The minimal conserved trace-free sector supplies the GR control. Local vorticity in Raychaudhuri alone gives no averaging law or independent effective source for Stage F. |
-| [Paper 4 v1.0.0](https://github.com/timgebbie/NonlinearShear/blob/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv/paper4/Paper4-Polarisation-v1.0.0.pdf) | Polarisation involves screen transport, spin mixing and collision data. The present brightness experiments cover scalar intensity only. Screen basis rotation and dust vorticity have distinct meanings. |
-| [Paper 5 v1.0.0](https://github.com/timgebbie/NonlinearShear/blob/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv/paper5/Paper5-Almost-EGS-v1.0.0.pdf) | Eqs. (8)–(14) and the derivative estimates make the hypothesis gap explicit. The theorem uses regional inputs. A time-evolution estimate for those inputs is a different result. |
+| [T. Gebbie, Frame covariance of CMBR lensing in the exact 1+3 covariant radiation hierarchy, v1.2.5](https://github.com/timgebbie/NonlinearShear/blob/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv/paper1/TG-FrameCovariantCMBR-v1.2.5-arxiv.pdf) | Rank-enhanced angular drift is a transport effect. An angular derivative growing with rank cannot by itself diagnose exponential rotation or geometrical instability. Keep the dust congruence fixed. |
+| [T. Gebbie, Emergent trace-free gravity from geometric degrees of freedom, v0.5.1](https://github.com/timgebbie/NonlinearShear/blob/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv/paper3/ETFG-preprint-v0.5.1.pdf) | The minimal conserved trace-free sector supplies the GR control. Local vorticity in Raychaudhuri alone gives no averaging law or independent effective source for Stage F. |
+| [T. Gebbie, Polarisation in the exact 1+3 covariant radiation multipole hierarchy, v1.0.0](https://github.com/timgebbie/NonlinearShear/blob/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv/paper4/Paper4-Polarisation-v1.0.0.pdf) | Polarisation involves screen transport, spin mixing and collision data. The present brightness experiments cover scalar intensity only. Screen basis rotation and dust vorticity have distinct meanings. |
+| [T. Gebbie, Nonlinear almost-Ehlers–Geren–Sachs limits, v1.0.0](https://github.com/timgebbie/NonlinearShear/blob/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv/paper5/Paper5-Almost-EGS-v1.0.0.pdf) | Eqs. (8)–(14) and the derivative estimates make the hypothesis gap explicit. The theorem uses regional inputs. A time-evolution estimate for those inputs is a different result. |
 
-The [Paper 5 implementation plan](https://github.com/timgebbie/NonlinearShear/blob/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv/paper5/Paper5-Almost-EGS-Stage-C-repository-implementation-plan-v1.0.0.md) assigns its Stage C to the separate reproducibility project. This comparison does not certify or deliver that programme.
+The [Implementation plan for nonlinear almost-EGS bounds](https://github.com/timgebbie/NonlinearShear/blob/70cee052c8ecc7591ab2948daa65f757ad01669f/arxiv/paper5/Paper5-Almost-EGS-Stage-C-repository-implementation-plan-v1.0.0.md) assigns its Stage C to the separate reproducibility project. This comparison does not certify or deliver that programme.
 
 ```mermaid
 flowchart TD
@@ -552,7 +566,7 @@ flowchart TD
     H["D4 and D5 selected spatial derivatives"] --> C
 ```
 
-| Paper 5 requirement | Present evidence | Remaining work |
+| Almost-EGS requirement | Present evidence | Remaining work |
 |---|---|---|
 | C1. Normalised moments and inverse | D1 tensor tests, D2 axial eigenvalues, D5 sampled Schur lower margin | Recover shear against independent geometry on general angular fields with controlled errors. |
 | C2. Ordered derivatives and redshift | D5 follows selected longitudinal components through rank four, volume and redshift ratio | Bound every required projected index and ordering, photon budget, spatial redshift derivative and independent regularity constants over a common region. |
@@ -590,7 +604,7 @@ The next stage should complete the irrotational derivative inventory and formula
 
 20 December 2026 · Accepted D2 commit 392f3ac61ef29924c88b559e4ee1bf73724a00df. Handoff corrected on main at c36233e6c44ccddd154edc8387a9162307a8a64c. D3 accepted on 20 December 2026. Scientific source commit 40df0fdeeb6395f7ba00cf92d5d1a77a3c66ec12.
 
-- [D3](supplementary-materials/STAGE-D3-REGIONAL.md) uses the frozen Paper 5 derivative orders, irrotational dust and a fixed positive reference scale. The degree-seven construction is a new project calculation requiring scientific review. It addresses initial sufficiency. The regional theorem is unaffected.
+- [D3](supplementary-materials/STAGE-D3-REGIONAL.md) uses the frozen almost-EGS derivative orders, irrotational dust and a fixed positive reference scale. The degree-seven construction is a new project calculation requiring scientific review. It addresses initial sufficiency. The regional theorem is unaffected.
 - Exact polynomial moments and Taylor remainder give a strictly positive streaming coefficient. An independent associated Legendre quadrature gives the same value to within 1e-13. The maximum sampled stress perturbation residual is below 5e-18. [Report](diagnostics/D3-checks.txt) and [table](diagnostics/D3-streaming.csv).
 - Symbolic checks cover the energy algebra and integrating factor. The covariant projections and ordered derivative argument are analytic, without formal certification. The ADM residual estimate assumes periodic slices, conserved matter and the spatial trace-reversed equations.
 - All six test scripts pass. The D2 comparison covers 5,445 samples. Prior numerical evidence was preserved apart from the P1 version heading. F5 inspected with comoving derivatives explicitly labelled.
@@ -635,8 +649,8 @@ From a fresh copy with caches removed, reran P1, P2, signed near-flatness, D1 an
 | Area | Finding |
 |---|---|
 | Scope | Exact geodesic physical dust-frame Einstein–Liouville state/constraint contract; fixed constant Lambda (matched GR/conserved TFG). Distinguish geometrical and angular-distribution targets, local and fitted q. No general PDE solver. |
-| Sources | All three frozen source fingerprints pass. MGE printed Eq. (89) quadrupole shear coefficient and Eq. (90) lower-rank sign inspected, compared with Paper 5 App. A; rotation/flux sign component of App. C checked. General Weyl terms transcribed from MGE in stated convention, not all independently rederived. |
-| Regional geometry | Derived and symbolically checked exact sourced irrotational scalar-curvature law, reducing to previous signed FL control when sources vanish. Conditional order estimates require Paper 5 budgets; no proof those budgets propagate. |
+| Sources | All three frozen source fingerprints pass. MGE printed Eq. (89) quadrupole shear coefficient and Eq. (90) lower-rank sign inspected, compared with [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) App. A; rotation/flux sign component of App. C checked. General Weyl terms transcribed from MGE in stated convention, not all independently rederived. |
+| Regional geometry | Derived and symbolically checked exact sourced irrotational scalar-curvature law, reducing to previous signed FL control when sources vanish. Conditional order estimates require the bounds in [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391); no proof those budgets propagate. |
 | Angular consistency | 12 positive manufactured nonaxisymmetric jets; primitive brightness differentiation versus normalised moments and conservation. Maximum monopole 4.45e-16, dipole 2.16e-16, quadrupole 2.78e-16. Weak shear bilinear and matrix/Schur checks pass. Min m=0.329533, c0=0.329473, delta=0.329448, measured min singular M=0.530323. No spatial regional or time evolution inferred from constructed jets. |
 | Coefficients | 21 exact rational zonal shear projections for output ranks 2–8 and three input ranks. Agreement with App. A, not a full independent proof at arbitrary tensor rank. |
 | Restricted transverse sector | Axisymmetric Bianchi I with positive even photons and exact proposed angular closure from spatial Killing momenta. Hamiltonian derivative and electric-Weyl residual symbolically verified on the constraint; 15 initial states with max Hamiltonian residual 1.75e-16, trace-free Gauss residual 3.05e-19 and direct angular pressure error 3.41e-15. No time integration or kinetic closure convergence tested yet. |
@@ -656,7 +670,7 @@ From a fresh copy with caches removed, reran P1, P2, signed near-flatness, D1 an
 **Date:** 17 December 2026. Accepted v0.5.0 integrated on private main at `f5b55af11db3a227b2be776304c531902a86e010`. This patch implements the maintainer's explicit requests to define q under F2 and incorporate late-time acceleration via the trace-free research programme. It does not advance the numerical model.
 
 - The FL deceleration formula follows from the exact Raychaudhuri equation and present inputs; q0 = -0.52923284. The local covariant q identity is stated in the supplement with the geodesic-congruence hypothesis.
-- Paper 5 Sec. V, Eq. (25) provides the conserved TFG null, integrability, effective conservation and trace-reassignment degeneracy. The homogeneous exchange equation has the signs implied by that source. A varying Lambda is not assumed or implemented.
+- [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Sec. V, Eq. (25) provides the conserved TFG null, integrability, effective conservation and trace-reassignment degeneracy. The homogeneous exchange equation has the signs implied by that source. A varying Lambda is not assumed or implemented.
 - Stage F is a planned non-null research question, informed by Stage E closure; Stage D is still the next scientific task. No inference of a new acceleration mechanism from the accepted curves.
 - All simulation kernels, data, figures, input configurations and frozen sources are unchanged. P1 report version heading is refreshed; numerical evidence is unchanged. Relative Markdown links and manifest checked. No stable tag or release.
 
@@ -743,7 +757,7 @@ P2 is numerically complete for its declared nonnegative FLRW domain and error bu
 | Visual evidence | Inspected paired original F1 panel, with a shared camera and labelled Planck reference. Analytic trajectories support the visual claim. |
 | P1 checks | Pass; density error 2.184e-11, constraint drift 8.882e-16, relative H/H0 error 1.739e-11 over N=0 to ±3. Clean extraction reproduced the check report and trajectory CSV exactly in the tested environment. |
 | P2 pilot | New audit script tests 15 named histories (three main, two boundary, four vertices, six edges), two directions and three solver/tolerance settings over N=-12 to 6. Density error stays below 2.14e-8 (target 1e-7); raw constraint drift below 2.15e-8. Independent dimensional Raychaudhuri solve in H0-normalised units loses scale-relative accuracy for very small H². No clipping or projection. |
-| Paper 5 | Source-specific signs and inverse/absorption margins retained; derivative-based scalar curvature gradient is a conditional extension in irrotational class, not a new certified theorem. No assumption of metric stability, full angular isotropy or flatness follows. |
+| [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) | Source-specific signs and inverse/absorption margins retained; derivative-based scalar curvature gradient is a conditional extension in irrotational class, not a new certified theorem. No assumption of metric stability, full angular isotropy or flatness follows. |
 | P2 closure | Outstanding: improve scale-aware H² reconstruction, report convergence rather than only worst-case metrics; add density/q time histories and signed near-flat sensitivity. |
 | Preprint | Actual APS PRD two-column preamble adopted. Local TeX installation lacks REVTeX 4.2; compilation and arXiv packaging pending. No preprint submission or PDF asserted. |
 | Configuration control | Standard VERSION_POLICY.md adapted from the maintainer's general template; one VERSION, one NEXT.md, explicit configuration, source fingerprints, manifests, code and data. Private working archive retains all three source PDFs; repository template omits their bytes. |
@@ -760,7 +774,7 @@ At the radiation vertex by N=6, H²/H0²=e^-24 is tiny. Absolute tolerance conta
 1. Open v0.3.3 as an untagged, recoverable development baseline on main, with the P1 figure and explicit scope.
 2. Close P2: reliable dimensionless and dimensional tests over the agreed range; report per-case convergence, scale-aware norms and reference curves; add density and q histories. Then test signed near-flatness within a verified positive-Friedmann domain.
 3. Agree on an accepted computational milestone and prepare a clean-clone reproduction with REVTeX installed. The preprint remains a distinct working document.
-4. Formulate transverse dynamics in the exact theory: specify geometric state, target, norms, constraints, regional solution assumptions and propagation of Paper 5 margins. Begin with conserved GR/trace-free null branch; no arbitrary finite-dimensional truncation.
+4. Formulate transverse dynamics in the exact theory: specify geometric state, target, norms, constraints, regional solution assumptions and propagation of the margins in [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391). Begin with conserved GR/trace-free null branch; no arbitrary finite-dimensional truncation.
 5. Develop a separately motivated covariant coarse-grained closure and investigate IR dynamics; no emergence theorem asserted.
 
 The point of opening main now is to preserve a controlled scientific baseline and continue development there, not to promote a numerical pilot to an accepted release. No unrelated repository has been modified.

@@ -1,8 +1,8 @@
 # Local expansion, sky selection and distance samples
 
-[Project plan](../PROJECT-PLAN.md#future-situation) · [Source provenance](../source/README.md) · [Paper 5](https://doi.org/10.5281/zenodo.24919391) · [Paper 6](https://doi.org/10.5281/zenodo.25784272)
+[Project plan](../PROJECT-PLAN.md#future-situation) · [Source provenance](../source/README.md) · [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) · [Gebbie (2026b)](https://doi.org/10.5281/zenodo.25784272)
 
-Paper 5, Sec. III, sets conditional regional geometric bounds. Paper 6, Eqs. (3) and (6), gives a way to ask what part of that geometry enters a local redshift measurement. The following controls are proposed for interpretation of Stages E and F.
+[Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391), Sec. III, sets conditional regional geometric bounds. [Gebbie (2026b)](https://doi.org/10.5281/zenodo.25784272), Eqs. (3) and (6), gives a way to ask what part of that geometry enters a local redshift measurement. The following controls are proposed for interpretation of Stages E and F.
 
 ## Stage E
 
@@ -38,7 +38,7 @@ Angular rank, redshift and optical depth do not determine a unique proper width.
 
 ## Stage F
 
-Paper 6, Secs. IV–V, suggests two tests before interpreting a change in a Hubble estimate.
+[Gebbie (2026b)](https://doi.org/10.5281/zenodo.25784272), Secs. IV–V, suggests two tests before interpreting a change in a Hubble estimate.
 
 1. Hold the ray, emitter and receiver fixed. For photon momentum $`p^a`$ write $`E_u=-p_a u^a`$. Factor the physical ratio as
 
@@ -54,4 +54,4 @@ Changing the intermediate threading must leave the product invariant. Replacing 
 
 2. Use the conserved constant-$`\Lambda`$ reference first. Vary angular and radial selection at fixed dynamics. Then compare any independently justified effective source to that reference using the same sample, optical distance, endpoint prescription and estimator. A fitted $`H_0`$ needs this finite-depth information. The local formula alone cannot decide a change in $`q`$, an effective exchange current or a trace-free acceleration mechanism.
 
-The restricted linear example in Paper 6 is outside the evolution model. These controls neither supply the missing E3 stress response nor close the field equations.
+The restricted linear example in [Gebbie (2026b)](https://doi.org/10.5281/zenodo.25784272) is outside the evolution model. These controls neither supply the missing E3 stress response nor close the field equations.

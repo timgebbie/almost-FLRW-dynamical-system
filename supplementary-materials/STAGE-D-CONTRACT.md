@@ -4,20 +4,20 @@
 
 ## 1. Physical state, target and domain
 
-Take a regular connected Einstein–Liouville region with separately conserved positive comoving dust and collisionless photons, constant $\Lambda$, and $H=\Theta/3>0$. The physical dust velocity $u^a$ is geodesic ($A_a=0$), not the radiation energy frame. Use $c=1$, $\kappa=8\pi G$, signature $(-+++)$, $h_{ab}=g_{ab}+u_a u_b$, and Riemann sign of Paper 5 Eq. (1): $R^a{}_{bcd}=\partial_c\Gamma^a_{bd}-\partial_d\Gamma^a_{bc}+\cdots$. Preserve its orientation $\varepsilon_{abc}=\eta_{abcd}u^d$ and
+Take a regular connected Einstein–Liouville region with separately conserved positive comoving dust and collisionless photons, constant $\Lambda$, and $H=\Theta/3>0$. The physical dust velocity $u^a$ is geodesic ($A_a=0$), not the radiation energy frame. Use $c=1$, $\kappa=8\pi G$, signature $(-+++)$, $h_{ab}=g_{ab}+u_a u_b$, and Riemann sign of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Eq. (1): $R^a{}_{bcd}=\partial_c\Gamma^a_{bd}-\partial_d\Gamma^a_{bc}+\cdots$. Preserve its orientation $\varepsilon_{abc}=\eta_{abcd}u^d$ and
 $$
 \nabla_b u_a=Hh_{ab}+\sigma_{ab}+K_{ab},\qquad K_{ab}=\varepsilon_{abc}\omega^c,\qquad
 \omega_a=-\tfrac12(\mathrm{curl}\,u)_a .
 $$
-Projected dots, spatial derivatives and PSTF brackets include every free index. $[X,Y]_a=\varepsilon_{abc}X^bY^c$, and for symmetric tensors $[S,T]_a=\varepsilon_{abc}S^b{}_dT^{cd}$. Curl conventions are those of Paper 5. Denote magnetic Weyl by $\mathcal H_{ab}$, distinct from $H$; $E_{ab}=C_{acbd}u^cu^d$ and $\mathcal H_{ab}=\varepsilon_{acd}C^{cd}{}_{be}u^e/2$. Use Frobenius tensor norms, $\sigma^2=\sigma_{ab}\sigma^{ab}/2$, $\omega^2=\omega_a\omega^a$.
+Projected dots, spatial derivatives and PSTF brackets include every free index. $[X,Y]_a=\varepsilon_{abc}X^bY^c$, and for symmetric tensors $[S,T]_a=\varepsilon_{abc}S^b{}_dT^{cd}$. Curl conventions are those of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391). Denote magnetic Weyl by $\mathcal H_{ab}$, distinct from $H$; $E_{ab}=C_{acbd}u^cu^d$ and $\mathcal H_{ab}=\varepsilon_{acd}C^{cd}{}_{be}u^e/2$. Use Frobenius tensor norms, $\sigma^2=\sigma_{ab}\sigma^{ab}/2$, $\omega^2=\omega_a\omega^a$.
 
 Covariant variables are $(\rho_m,\mu,H,\sigma_{ab},\omega_a,E_{ab},\mathcal H_{ab},F(e))$, plus metric/frame and projected connection defining derivatives and curvature; use the full nonnegative distribution $f(x,p)$ when spectral information is needed. Define $I=\int E_\gamma^3 f\,dE_\gamma$, $\mu=\int I\,d\Omega$, $F=4\pi I/\mu$, and sphere expectations $\langle Z\rangle_I=\int FZ\,d\Omega/(4\pi)$. Physical dipole through rank four are $v_a,P_{ab},R_{abc},U_{abcd}=\langle e_a,e_{\langle ab\rangle},e_{\langle abc\rangle},e_{\langle abcd\rangle}\rangle_I$. Total non-vacuum sources:
 $$
 \rho=\rho_m+\mu,\quad p=\mu/3,\quad q_a=\mu v_a,\quad \pi_{ab}=\mu P_{ab}.
 $$
-Here $q_a$ is a **flux**, not scalar deceleration $q$. Distinguish physical brightness moments from multipole amplitudes and temperature multipoles. No imposed closure of $F$; require positivity, unit mean, regularity and spectral endpoint decay. A rotating region has no orthogonal dust slicing; $D$ is a projected derivative, not an intrinsic derivative on such slices. Gradients/curls are dependent differential quantities, not free ODE coordinates. Specify a positive constant $H_*$ and regular region $1\le H/H_*\le h_*$ for the Paper 5 bounds; ordered derivatives use the fixed scale.
+Here $q_a$ is a **flux**, not scalar deceleration $q$. Distinguish physical brightness moments from multipole amplitudes and temperature multipoles. No imposed closure of $F$; require positivity, unit mean, regularity and spectral endpoint decay. A rotating region has no orthogonal dust slicing; $D$ is a projected derivative, not an intrinsic derivative on such slices. Gradients/curls are dependent differential quantities, not free ODE coordinates. Specify a positive constant $H_*$ and regular region $1\le H/H_*\le h_*$ for the almost-EGS bounds; ordered derivatives use the fixed scale.
 
-The invariant target $\mathcal F_{\rm iso}$ has fully isotropic radiation, homogeneous densities and expansion, vanishing shear, rotation and Weyl. $\mathcal F_{\rm geom}$ also admits higher angular structure compatible with RW geometry and FL stress-energy throughout the evolution (Paper 5 Sec. VI). Vanishing $v,P,R$ on one sky is not the regional hypothesis. Near-flatness remains independent of transverse geometry. Conserved trace-free gravity with matched constant $\Lambda$ gives the same local equations; no new source is added in D1.
+The invariant target $\mathcal F_{\rm iso}$ has fully isotropic radiation, homogeneous densities and expansion, vanishing shear, rotation and Weyl. $\mathcal F_{\rm geom}$ also admits higher angular structure compatible with RW geometry and FL stress-energy throughout the evolution ([Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Sec. VI). Vanishing $v,P,R$ on one sky is not the regional hypothesis. Near-flatness remains independent of transverse geometry. Conserved trace-free gravity with matched constant $\Lambda$ gives the same local equations; no new source is added in D1.
 
 ## 2. Exact evolution contract
 
@@ -66,7 +66,7 @@ At fixed direction under horizontal projected derivatives, with $L_e=h-ee$,
 $$
 0=\dot I+e\cdot DI+4(H+\sigma:ee)I-L_e(\sigma e+Ke)\cdot\nabla_S I .
 $$
-This is Paper 5 Eq. (2); no collision, blackbody or temperature approximation. Its monopole and mean-zero equation are, with $g_\mu=D\ln\mu$,
+This is [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Eq. (2); no collision, blackbody or temperature approximation. Its monopole and mean-zero equation are, with $g_\mu=D\ln\mu$,
 $$
 \dot{\ln\mu}=-4H-S,\qquad S=\mathrm{div}\,v+v\cdot g_\mu+P:\sigma ,
 $$
@@ -83,7 +83,7 @@ $$
 $$
 (MX)_{ab}=\tfrac8{15}X_{ab}+\tfrac{10}7P_{c\langle a}X_{b\rangle}{}^c-U_{abcd}X^{cd}-P_{ab}(P:X).
 $$
-Paper 5 Eqs. (8)–(9) then give
+[Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Eqs. (8)–(9) then give
 $$
 \begin{aligned}
 \dot v&=-\mathrm{div}\,P+v\,\mathrm{div}\,v-Cg_\mu-N\sigma-Kv,\\
@@ -108,7 +108,7 @@ $$
 +[\sigma,E]_a+\tfrac\kappa2[\sigma,\pi]_a-3E_{ab}\omega^b+\tfrac\kappa2\pi_{ab}\omega^b .
 \end{aligned}
 $$
-Electric divergence uses Paper 5 Eq. (19): when solved for $\mathrm{div}\,E$, its rotation-flux term is **positive** $3\kappa[\omega,q]/2$. Do not commute projected derivatives or set div curl to zero for arbitrary tensors.
+Electric divergence uses [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Eq. (19): when solved for $\mathrm{div}\,E$, its rotation-flux term is **positive** $3\kappa[\omega,q]/2$. Do not commute projected derivatives or set div curl to zero for arbitrary tensors.
 
 These projected relations alone are not free Cauchy data (MGE notes an additional Einstein constraint). Include metric/frame, connection and embedding geometry. In the irrotational geodesic class, preserved by vorticity propagation, a dust-orthogonal slice has intrinsic metric $\gamma=h$, extrinsic curvature $\mathcal B_{ab}=-H h_{ab}-\sigma_{ab}$, and matter data $\rho_m,f$. The Einstein initial constraints include
 $$
@@ -124,13 +124,13 @@ The spacetime-curvature contraction gives $E+\kappa\pi/2$ and the extrinsic cont
 
 | Contract | Source and decision |
 |---|---|
-| Projectors, gradients, vorticity | MGE Sec. II Eqs. (1)–(5), Paper 5 Eq. (1); ordered projected derivatives and the source orientation. |
-| Conservation, Raychaudhuri, shear and rotation | MGE Eqs. (6)–(10), (86)–(87) with collisions off, geodesic physical dust; restore $\kappa$, constant $\Lambda$. Paper 5 Eqs. (15)–(16). |
-| Weyl | MGE Eqs. (11)–(17); Paper 5 Eqs. (17)–(19), App. C. App. C's component uses $K_{ba}q^b=[\omega,q]_a$ and momentum propagation's positive rotation term: $\kappa[\omega,q]+\kappa[\omega,q]/2$. Test this component, not a rederivation of all contracted Bianchi identities. |
-| Brightness | Paper 5 Eqs. (2)–(9), (21), App. A; if $I=\sum\Pi_{A_\ell}e^{A_\ell}$, then $b_{A_\ell}=4\pi\Pi_{A_\ell}/\mu$ for $\ell>0$, physical moments $w_\ell b_{A_\ell}$, $w_\ell=\ell!/[(2\ell+1)(2\ell-1)!!]$. No approximate temperature equations. |
-| Shear coefficients | MGE printed Eq. (89) has $2/7$ for $\sigma_{c\langle a}\pi_{b\rangle}{}^c$, versus $10/7$ from projection before monopole normalisation. MGE Eq. (90) has $-(\ell+2)$ for input $\ell-2$ on its LHS. Paper 5 App. A gives the unrescaled PSTF coefficients for input ranks $\ell-2,\ell,\ell+2$: $\ell+2$, $5\ell/(2\ell+3)$, $-(\ell-1)(\ell+1)(\ell+2)/[(2\ell+3)(2\ell+5)]$. Normalisation adds $-P(P:\sigma)$. The actual printed equations were inspected; D1 tests the independent projections, not a published erratum. |
+| Projectors, gradients, vorticity | MGE Sec. II Eqs. (1)–(5), [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Eq. (1); ordered projected derivatives and the source orientation. |
+| Conservation, Raychaudhuri, shear and rotation | MGE Eqs. (6)–(10), (86)–(87) with collisions off, geodesic physical dust; restore $\kappa$, constant $\Lambda$. [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Eqs. (15)–(16). |
+| Weyl | MGE Eqs. (11)–(17); [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Eqs. (17)–(19), App. C. App. C's component uses $K_{ba}q^b=[\omega,q]_a$ and momentum propagation's positive rotation term: $\kappa[\omega,q]+\kappa[\omega,q]/2$. Test this component, not a rederivation of all contracted Bianchi identities. |
+| Brightness | [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Eqs. (2)–(9), (21), App. A; if $I=\sum\Pi_{A_\ell}e^{A_\ell}$, then $b_{A_\ell}=4\pi\Pi_{A_\ell}/\mu$ for $\ell>0$, physical moments $w_\ell b_{A_\ell}$, $w_\ell=\ell!/[(2\ell+1)(2\ell-1)!!]$. No approximate temperature equations. |
+| Shear coefficients | MGE printed Eq. (89) has $2/7$ for $\sigma_{c\langle a}\pi_{b\rangle}{}^c$, versus $10/7$ from projection before monopole normalisation. MGE Eq. (90) has $-(\ell+2)$ for input $\ell-2$ on its LHS. [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) App. A gives the unrescaled PSTF coefficients for input ranks $\ell-2,\ell,\ell+2$: $\ell+2$, $5\ell/(2\ell+3)$, $-(\ell-1)(\ell+1)(\ell+2)/[(2\ell+3)(2\ell+5)]$. Normalisation adds $-P(P:\sigma)$. The actual printed equations were inspected; D1 tests the independent projections, not a published erratum. |
 | Geometry | GE Eq. (2.2), supplement Secs. 3, 4.6; Gauss trace and trace-free identities; $\Omega_k=-k/(a^2H^2)$. |
-| Trace-free gravity | Paper 5 Eq. (25), $J_b=0$, constant $\Lambda$, matched GR solution set. Stage F awaits identifiable physical closure. |
+| Trace-free gravity | [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Eq. (25), $J_b=0$, constant $\Lambda$, matched GR solution set. Stage F awaits identifiable physical closure. |
 
 ## 4. What must propagate?
 
@@ -160,9 +160,9 @@ $$
 \int_{N_0}^N e^{2\int_s^N q}
 \frac{\sigma:{}^{(3)}S+\kappa\mathrm{div}\,q}{3H^3}(s)\,ds .
 $$
-With the regional Paper 5 controls retained, trace-free Gauss gives $\|{}^{(3)}S\|/H^2=O(\epsilon)$, so the shear source is $O(\epsilon^2)$. The flux divergence can be $O(\epsilon)$ under the stated photon and derivative budgets. This gives a conditional finite-interval curvature estimate with bounded $q$, not propagation of the budgets themselves, nor an estimate near $H=0$. This identity does not extend the hypersurface scalar to rotating regions. Both identities are checked by symbolic substitution in D1.
+With the regional almost-EGS controls retained, trace-free Gauss gives $\|{}^{(3)}S\|/H^2=O(\epsilon)$, so the shear source is $O(\epsilon^2)$. The flux divergence can be $O(\epsilon)$ under the stated photon and derivative budgets. This gives a conditional finite-interval curvature estimate with bounded $q$, not propagation of the budgets themselves, nor an estimate near $H=0$. This identity does not extend the hypersurface scalar to rotating regions. Both identities are checked by symbolic substitution in D1.
 
-| Paper 5 hypothesis | Diagnostic and evolution dependency | D1 status |
+| Almost-EGS hypothesis | Diagnostic and evolution dependency | D1 status |
 |---|---|---|
 | Smooth regular expanding solution, $H_*>0$, $1\le H/H_*\le h_*$ | $H$, constraint residuals, positivity of dust, radiation and $F$ | Raychaudhuri and conservation; no caustic/regularity proof. |
 | Small $v,P,R$, ordered derivatives through 3 | Fixed-$H_*$ norms; first two moment derivatives and full angular transport | Pointwise moment checks; higher derivatives need higher moments, connection and commutators. |
@@ -171,7 +171,7 @@ With the regional Paper 5 controls retained, trace-free Gauss gives $\|{}^{(3)}S
 | $d/H_*\ge d_0$ and spatial derivative bound $d_s$ | $d=4H+S$, $Dd=4DH+DS$ | Not guaranteed by expansion; monitor along exact evolution. |
 | Bounded second ordered spatial derivative of $\omega/H_*$ | Curl commutator and vorticity evolution | Requires ordered derivative estimates; identically zero in the first irrotational sector. |
 | $m=\lambda_{\min}(Q)>0$, $c_0=\lambda_{\min}(C)>0$, $\delta=m-\|B\|\|N\|/c_0>0$ | Matrix norms in orthonormal PSTF basis, Schur complement $M-BC^{-1}N$ | Pointwise verified for manufactured jets; no uniform future margins. |
-| $\rho(A_s)<1$ in Paper 5 Eq. (14) | Derivatives of inverse $\mathsf L^{-1}$, $f,V$, redshift and $W_{DD}$ | Not evaluated without regional derivative data; irrotational case removes absorption step, not other hypotheses. |
+| $\rho(A_s)<1$ in [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Eq. (14) | Derivatives of inverse $\mathsf L^{-1}$, $f,V$, redshift and $W_{DD}$ | Not evaluated without regional derivative data; irrotational case removes absorption step, not other hypotheses. |
 
 Differentiating $\mathsf L Y=-r-\mathsf W\omega$ with the unscaled pair $Y=(g_\mu,\sigma)$ gives $D Y=-\mathsf L^{-1}[Dr+(D\mathsf L)Y+(D\mathsf W)\omega+\mathsf W D\omega]$ (similarly projected time derivative). This is why positivity of inverse margins is not a stability theorem. Higher derivatives of residuals and the angular distribution are needed. A homogeneous test cannot establish the inhomogeneous absorption estimates.
 

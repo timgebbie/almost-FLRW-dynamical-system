@@ -21,14 +21,14 @@ For rotation divided by positive $H$, the logarithmic rate per local e-fold is $
 
 ## Where almost-EGS enters
 
-Use the regional assumptions of [Paper 5](../source/README.md) before invoking any smallness. In the notation of D1 let $H_*$ be a fixed positive reference with $1\le H/H_*\le h_*$. Each ordered derivative below is either a projected time derivative or a projected spatial derivative, scaled by $H_*^{-1}$. Include order zero. On the chosen region require
+Use the regional assumptions of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) before invoking any smallness. In the notation of D1 let $H_*$ be a fixed positive reference with $1\le H/H_*\le h_*$. Each ordered derivative below is either a projected time derivative or a projected spatial derivative, scaled by $H_*^{-1}$. Include order zero. On the chosen region require
 
 ```math
 \max_{X\in\{v,P,R\}}\max_{|J|\le3}\sup\|\mathcal D_J X\|=O(\epsilon),
 \qquad \max_{|J|\le2}\sup\|\mathcal D_J U\|=O(1).
 ```
 
-Here $v$ is the brightness dipole. Keep a uniform bound on $\kappa\mu/H_*^2$, a strictly positive lower bound on $d/H_*$ for $d=-\dot{\ln\mu}$, and a bound on its scaled spatial derivative. Require bounded second ordered spatial derivatives of $\omega/H_*$ independently. Retain the inverse margins and the absorption condition of Paper 5 Eq. (14). Multipole derivatives cannot be commuted freely. If the resulting bound gives $\|\sigma\|_{\rm op}/H\le C\epsilon<2$, the estimate above follows with $\eta=C\epsilon$. The experiment supplies neither that regional constant nor the absorption margin. The bound assumes the hypotheses persist on the region. Proving their propagation is a separate problem.
+Here $v$ is the brightness dipole. Keep a uniform bound on $\kappa\mu/H_*^2$, a strictly positive lower bound on $d/H_*$ for $d=-\dot{\ln\mu}$, and a bound on its scaled spatial derivative. Require bounded second ordered spatial derivatives of $\omega/H_*$ independently. Retain the inverse margins and the absorption condition of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Eq. (14). Multipole derivatives cannot be commuted freely. If the resulting bound gives $\|\sigma\|_{\rm op}/H\le C\epsilon<2$, the estimate above follows with $\eta=C\epsilon$. The experiment supplies neither that regional constant nor the absorption margin. The bound assumes the hypotheses persist on the region. Proving their propagation is a separate problem.
 
 ## Restricted response
 
@@ -59,6 +59,8 @@ W\cdot R=-I_1 l^2 V^2 A B^2/4 .
 The parallel correction changes sign with the first phase. The transverse component changes direction. At zeros of $W$ the maps show zero response by continuity. Reversing both input signs preserves the quadratic vector and reverses its signed projection. The positive response along the marked line is about 1.15% of the linear magnitude for the early toy and 0.45% for the present anchor after one e-fold. Both accompany net dilution in this approximation.
 
 ![F9](../figures/Stretch-panel.png)
+
+[Fig. 9](../README.md#f9--vorticity-along-dust-worldlines). Shear can stretch or compress a rotating dust congruence. The sign of $`\sigma_{ab}n^an^b`$ sets the correction to expansion dilution, while growth of the magnitude requires that projection to exceed $`2H`$.
 
 ## Scope of the checks
 

@@ -25,9 +25,9 @@ where the numerator means $(|\omega|/H)(N)$. A positive upper bound on the expon
 
 ## 2. The nonlinear almost-EGS issue
 
-Paper 5 v1.0.0 controls geometric amplitudes conditionally on a spacetime region. The instantaneous inverse of the dipole–quadrupole block controls $g_\mu=D\ln\mu$ and shear conditional on the rotation contribution. At isotropy rotations of the sky are invisible. Higher ranks may improve identifiability for particular anisotropic skies. The equal-rank rotation generator is skew in the invariant angular norm, so its isolated action preserves that norm even when coefficients grow with rank.
+[Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391), Sec. III, controls geometric amplitudes conditionally on a spacetime region. The instantaneous inverse of the dipole–quadrupole block controls $g_\mu=D\ln\mu$ and shear conditional on the rotation contribution. At isotropy rotations of the sky are invisible. Higher ranks may improve identifiability for particular anisotropic skies. The equal-rank rotation generator is skew in the invariant angular norm, so its isolated action preserves that norm even when coefficients grow with rank.
 
-The exact scalar commutator supplies $\mathrm{curl}\,g_\mu=2d\omega$, with $d=-\dot{\ln\mu}$. Consequently $|\omega|\le\sqrt2 |Dg_\mu|/(2d)$ for positive $d$. For $H_*$ fixed, use Paper 5 Eq. (14) with its separate derivative envelopes,
+The exact scalar commutator supplies $\mathrm{curl}\,g_\mu=2d\omega$, with $d=-\dot{\ln\mu}$. Consequently $|\omega|\le\sqrt2 |Dg_\mu|/(2d)$ for positive $d$. For $H_*$ fixed, use [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) Eq. (14) with its separate derivative envelopes,
 $$
 \binom{W_0}{W_D}\le A_s\binom{W_0}{W_D}+z_s,\quad
 A_s=\begin{pmatrix}aV_D&aV_0\\ b_s+aV_{DD}&2aV_D\end{pmatrix},
@@ -61,6 +61,8 @@ These follow by evaluating the axial unit vector and either transverse unit vect
 ## 4. Evidence
 
 ![Fig. 7](../figures/Regularity-panel.png)
+
+[Fig. 7](../README.md#f7--vorticity-and-nonlinear-almost-egs-stability). A positive shear inversion margin leaves the spatial derivative bounds open. In the passive test, $`q-1+\sigma_{ab}n^an^b/H<0`$ gives decay of $`|\omega|/H`$ along the sampled worldlines.
 
 Fig. 7. (a) Time-directed projections of pressure-crest worldlines, $\eta=0.02$. The cross denotes the FL projection. Hidden angular and spatial variables preclude a closed two-dimensional flow. (b) Maximum over space and time for each family. (c) Inversion margin over the slice. (d) Axial gains at the crest. Open circles indicate Hubble normalisation. Panels (c) and (d) use $k=8,\eta=0.02$.
 

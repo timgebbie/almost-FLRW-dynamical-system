@@ -61,7 +61,7 @@ Use upper right derivatives at zeros. Here $r_1,r_2$ bound the curvature action 
 
 ## 3. A computable conditional test
 
-Use [Paper 5](../source/README.md), Eqs. (13)–(14). The normalised gradient–shear pair is $Y=f+Vw$ after inversion of the low-moment equations. The subscripts on $f,V$ indicate suprema of ordered scaled derivatives over the region. These quantities describe the differentiated inverse. The symbol $V$ here has no connection to the D7 tilt. Require the inversion margins first. Let $d/H_*\ge d_0>0$ and $|D(d/H_*)|/H_*\le d_s$ in physical derivative notation. Write $a=1/(\sqrt2 d_0)$ and $b_s=d_s/d_0$.
+Use [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391), Eqs. (13)–(14). The normalised gradient–shear pair is $Y=f+Vw$ after inversion of the low-moment equations. The subscripts on $f,V$ indicate suprema of ordered scaled derivatives over the region. These quantities describe the differentiated inverse. The symbol $V$ here has no connection to the D7 tilt. Require the inversion margins first. Let $d/H_*\ge d_0>0$ and $|D(d/H_*)|/H_*\le d_s$ in physical derivative notation. Write $a=1/(\sqrt2 d_0)$ and $b_s=d_s/d_0$.
 
 ```math
 A_s=\begin{pmatrix}aV_D & aV_0\\ b_s+aV_{DD} & 2aV_D\end{pmatrix},
@@ -81,7 +81,9 @@ For nonnegative entries the equivalence follows by squaring with $2-3x>0$. Both 
 
 ![F10](../figures/Absorption-panel.png)
 
-**Fig. 10.** Left, contours of the conditional comparison on synthetic inputs. Right, the exact [D3 family](STAGE-D3-REGIONAL.md) sampled at streaming phase one. The third derivative is comoving. Its physical scaled value includes the factor $(a_{\rm FL} H_*)^{-3}$, uniformly bounded above and away from zero on the regular interval.
+[Fig. 10](../README.md#f10--what-does-the-rotation-bound-control). The condition $`\rho(A_s)<1`$ allows the coupled inequalities for $`\omega`$ and $`D\omega`$ to be solved for given source bounds. Even zero coupling leaves the octopole derivative condition independent.
+
+Left, contours of the conditional comparison on synthetic inputs. Right, the exact [D3 family](STAGE-D3-REGIONAL.md) sampled at streaming phase one. The third derivative is comoving. Its physical scaled value includes the factor $(a_{\rm FL} H_*)^{-3}$, uniformly bounded above and away from zero on the regular interval.
 
 The D3 azimuthal harmonic has order three. It annihilates dipole and quadrupole projections identically. The octopole carries only transverse indices and depends on the longitudinal coordinate, so its divergence vanishes. The rotation source in the first two anisotropic equations is proportional to $Kv$ and $K_{\langle a}{}^cP_{b\rangle c}$. Thus $V=0$ wherever the inverse exists. Here $C_{\rm dipole}=h/3$ and the lower-right shear block is invertible by the directional support bound, with vanishing lower-left coupling. The free source also vanishes. The homogeneous redshift has $d_s=0$, so $A_s=0$ throughout. Yet the peak third derivative scales as $k^2 K(1)$ with $K(1)>0$. This is a loss of uniform control over a family. Every finite member is smooth. The example remains exactly FL and satisfies the geometric conclusion. It rules out promoting the absorption test to a proof of radiation regularity.
 

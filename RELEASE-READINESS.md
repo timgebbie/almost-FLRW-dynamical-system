@@ -19,7 +19,7 @@ The accepted scientific baseline is [D8 at 23e277d](https://github.com/timgebbie
 ## Public disclosure review
 
 - Through D8, the GitHub connector returned 18 commits and 140 distinct changed paths. The PDF paths were generated figures only. A limited scan of the returned diffs found no matching access-token or private-key patterns. Some patches were unavailable. This check does not certify every historical byte.
-- The [APS draft](preprint/main.tex) contains the author's institutional contact and a dated verification statement. [Source provenance](source/README.md) identifies the unpublished Paper 5 and all three source fingerprints. The README links to related research repositories which may be private. The supplied scripts do not require access to these links.
+- The [APS draft](preprint/main.tex) contains the author's institutional contact and a dated verification statement. [Source provenance](source/README.md) identifies the original nonlinear almost-EGS preprint and all three source fingerprints. The README links to related research repositories which may be private. The supplied scripts do not require access to these links.
 - Public visibility would expose reachable history, including earlier versions of those disclosures and commit metadata. Confirm their suitability before changing visibility. Removing a file from the latest snapshot alone would leave its earlier content in history.
 - Use only the curated repository archive for distribution. The separate research archive contains the source papers and must remain private.
 

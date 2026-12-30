@@ -6,7 +6,7 @@ The [D8 comparison](STAGE-D8-ABSORPTION.md) constrains rotation if the radiation
 
 ## 1. Projection in the dust frame
 
-Use the [D1 conventions](STAGE-D-CONTRACT.md) and [Paper 5](../source/README.md), Eq. (21). The congruence is geodesic dust with arbitrary vorticity. Assume smooth collisionless brightness and positive radiation density on a regular flow tube. Spatial derivatives are horizontal, with every free index projected. No orthogonal foliation is assumed. Write $`g=D\ln\mu`$, $`S=\mathrm{div}\,v+v\cdot g+P:\sigma`$ and $`K_{ab}=\varepsilon_{abc}\omega^c`$. Denote the normalised rank-five PSTF moment by $`M`$. For the flux $`L_{dabc}=\langle e_d e_{\langle abc\rangle}\rangle_I`$ one has
+Use the [D1 conventions](STAGE-D-CONTRACT.md) and [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391), Eq. (21). The congruence is geodesic dust with arbitrary vorticity. Assume smooth collisionless brightness and positive radiation density on a regular flow tube. Spatial derivatives are horizontal, with every free index projected. No orthogonal foliation is assumed. Write $`g=D\ln\mu`$, $`S=\mathrm{div}\,v+v\cdot g+P:\sigma`$ and $`K_{ab}=\varepsilon_{abc}\omega^c`$. Denote the normalised rank-five PSTF moment by $`M`$. For the flux $`L_{dabc}=\langle e_d e_{\langle abc\rangle}\rangle_I`$ one has
 
 ```math
 L_{dabc}=U_{dabc}+\frac37 h_{d\langle a}P_{bc\rangle}.
@@ -110,7 +110,9 @@ Thus $`A_k k^3=O(\epsilon)`$ is necessary for the required order on a common non
 
 ![Integrated flux and amplitude scaling](../figures/Octopole-panel.png)
 
-**Fig. 11.** Left, the source and response rescaled by $`K(1)`$. Circles give independent phase integration. Right, the comoving third derivative divided by $`\epsilon K(1)`$ at phase one. The reference parameter is the same for all three curves.
+[Fig. 11](../README.md#f11--when-is-a-bounded-derivative-small). For this streaming family, the required derivative scales as $`A_k k^3`$. A bounded value can still exceed every fixed multiple of $`\epsilon=1/k`$ along the family.
+
+Left, the source and response rescaled by $`K(1)`$. Circles give independent phase integration. Right, the comoving third derivative divided by $`\epsilon K(1)`$ at phase one. The reference parameter is the same for all three curves.
 
 | Amplitude | Third derivative at phase one | Interpretation |
 |---|---|---|

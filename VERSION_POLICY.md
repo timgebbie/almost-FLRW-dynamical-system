@@ -155,7 +155,7 @@ For D9–D16 the version column uses reconciled project labels. The [original id
 | Version / stage | Scope or milestone | Evidence source | Status | Commit / tag | Verification |
 |---|---|---|---|---|---|
 | 0.1.0 | Initial proposal and two references | Local v0.1.0 archive | Source-evidenced | None asserted | Planning |
-| 0.2.0 | Refined plan, Paper 5 added | Local v0.2.0 archive | Source-evidenced | None asserted | Planning |
+| 0.2.0 | Refined plan, [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) added | Local v0.2.0 archive | Source-evidenced | None asserted | Planning |
 | 0.3.0 | Python-first plan and draft policy | Local v0.3.0 archive | Accepted planning baseline | None asserted | Planning review |
 | 0.3.1 | UV/IR future direction | Local v0.3.1 archive | Source-evidenced | None asserted | Documentation |
 | 0.3.2 | P1 first working portrait | Local v0.3.2 archive | Delivered; positively reviewed | None asserted | P1 checks |
@@ -600,11 +600,15 @@ A direction to proceed with a scientific stage does not authorise a change to th
 
 ### Current situation
 
-The first software baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). GitHub published the release on 28 December 2026. The maintainer accepted [D18 at 28a17704aaf25e50fd02e3d542e813c627a626b4](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/28a17704aaf25e50fd02e3d542e813c627a626b4). The [reconciliation](AUDIT.md#version-reconciliation) preserves the original identifiers. The [planning amendment](AUDIT.md#project-plan-triage) uses Sec. 2.5. The [D17 study](AUDIT.md#d17-review) adds a compatible method for comparing trajectories under Sec. 2.2. The [D18 study](AUDIT.md#d18-review) adds a restricted estimate and new comparison under the same provision. The acceptance record, README framework and workshop brief are [documentation amendments](AUDIT.md#d18-acceptance) under Sec. 2.5. The maintainer accepted [D19 at f815c235c2db23d60f004e7b7184cd72a7cfcdbb](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/f815c235c2db23d60f004e7b7184cd72a7cfcdbb). E1 and E2 are compatible physical comparisons under Sec. 2.2. The maintainer [accepted both](AUDIT.md#e1-and-e2-acceptance). The maintainer [accepted E3](AUDIT.md#e3-acceptance) including the documentation amendment. E4 is under review under Sec. 2.2. No candidate is active.
+| Record | Status |
+|---|---|
+| Latest release | [v1.0.0](RELEASE-NOTES.md), 28 December 2026. The tag is fixed. |
+| Accepted science | [v1.7.0](AUDIT.md#e3-acceptance), evolution of the photon flux response. |
+| Work on main | [v1.8.0](AUDIT.md#e4-review), stress response and initial octopole bound, under review. No release candidate. |
 
 ### Evidence accepted
 
-The [release audit](AUDIT.md#release-review) covers eleven checks, two additional audits and 65 outputs. D9 passed twelve check scripts, two additional audits and a 70-output reconstruction. D10 passed thirteen check scripts, two further audits and a 76-output reconstruction. D11 passed fourteen check scripts, two further audits and an 82-output reconstruction. D12 passed fifteen check scripts, two further audits and an 87-output reconstruction. D13 passed sixteen check scripts, two further audits and a 93-output reconstruction. D14 passed seventeen check scripts, two further audits and a 99-output reconstruction. D15 passed eighteen check scripts, two further audits and a 106-output reconstruction. D16 passed nineteen check scripts, two further audits and a 111-output reconstruction. Its accepted claim is local shear recovery on the cubic family. D17 passed twenty check scripts, two further audits and a 115-output reconstruction. Its accepted claim concerns projection losses in matched states. D18 passed twenty-one checks, two further audits and a 118-output reconstruction. Acceptance covers conditional finite-time control in the smooth irrotational plane class. D19 passed 22 checks, two further audits and a 122-output reconstruction. The [acceptance](AUDIT.md#d19-acceptance) concerns the restricted linked representation and its interpretation.
+The ledger in Sec. 4 records the checkpoints. The [audit](AUDIT.md#audit-index) retains the checks, numerical qualifications and review decisions. The [figure evidence](supplementary-materials/FIGURE-EVIDENCE.md) links them to the physical argument.
 
 ### Future situation
 
@@ -614,7 +618,7 @@ The [release audit](AUDIT.md#release-review) covers eleven checks, two additiona
 
 **Review** E4 under review. E3 is accepted. The octopole gradient determines the initial rate of the stress response in the paired test.
 
-The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule of proposed versions, questions and acceptance tests. The ledger in Sec. 4 records actual work. The [v1.5.0 comparison](AUDIT.md#e1-review) adds a compatible physical window operator and reproducible tests under Sec. 2.2. The [planning audit](AUDIT.md#radiation-diagnostic-and-plan-audit) separates the prediction question from certification of the regional radiation bounds. The [v1.6.0 comparison](AUDIT.md#e2-review) tests prediction from instantaneous profiles. [E3](AUDIT.md#e3-review) tests the evolution of the missing width information in v1.7.0. [E4](AUDIT.md#e4-review) tests the stress response in v1.8.0. The proposed next test concerns a finite-time estimate. The [release milestone](PROJECT-PLAN.md#next-release-milestone) has no assigned tag or date.
+The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule. The proposed v1.9.0 asks whether the bound persists over a common interval. No release date or tag is assigned.
 
 | Change | Apply the convention |
 |---|---|

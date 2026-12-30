@@ -6,7 +6,7 @@
 
 ## 1. Exact transport in the physical frame
 
-Use the [D1 sign conventions](STAGE-D-CONTRACT.md) and [Paper 5](../source/README.md), Eqs. (2)–(3). Take the physical geodesic dust velocity $`u`$, collisionless radiation, positive energy density and regular fields. The projected connection defines horizontal derivatives on the direction sphere bundle. Use path length $`s`$ measured by the local dust so that $`dx^a/ds=u^a+e^a`$. With $`L_e=h-ee`$ and $`K_{ab}=\varepsilon_{abc}\omega^c`$, the direction and brightness satisfy
+Use the [D1 sign conventions](STAGE-D-CONTRACT.md) and [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391), Eqs. (2)–(3). Take the physical geodesic dust velocity $`u`$, collisionless radiation, positive energy density and regular fields. The projected connection defines horizontal derivatives on the direction sphere bundle. Use path length $`s`$ measured by the local dust so that $`dx^a/ds=u^a+e^a`$. With $`L_e=h-ee`$ and $`K_{ab}=\varepsilon_{abc}\omega^c`$, the direction and brightness satisfy
 
 ```math
 \frac{\mathcal D^\perp e}{ds}=-L_e\sigma e-Ke,\qquad
@@ -68,7 +68,7 @@ L_n=\frac{Q_n+\sum_{i=1}^n\binom ni M_i L_{n-i}}{m_*},
 
 Thus $`v,P,R`$ and all 15 ordered words including the identity are $`O(\epsilon)`$. For $`U`$ use $`M_n`$ in place of $`Q_n`$ in the numerator. This gives $`O(1)`$ through order two as required, and here also at order three. No angular hierarchy has been truncated. The [calculator](../functions/characteristics.py) implements the positive bounds for the first three ranks.
 
-This route controls the moments directly. It does not bound the pointwise fourth derivative in the D9 source by three derivatives, or imply that the stronger separate D9 source assumptions hold. It provides the radiation derivative hypothesis of Paper 5 under additional conditions. The energy, redshift, rotation, inversion and absorption conditions still require their own checks.
+This route controls the moments directly. It does not bound the pointwise fourth derivative in the D9 source by three derivatives, or imply that the stronger separate D9 source assumptions hold. It provides the radiation derivative hypothesis of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391) under additional conditions. The energy, redshift, rotation, inversion and absorption conditions still require their own checks.
 
 ## 3. What the geometry must supply
 
@@ -110,7 +110,9 @@ Thus the lifted intersection is unique, smooth and uniformly transverse. The sam
 
 ![Rays from the curved section and the received response](../figures/Characteristics-panel.png)
 
-**Fig. 12.** Left, seven longitudinal projections ending at one event. Right, a sequence of receiving events at $`Z=0`$ with $`k=32`$. The sky integral follows the actual intersection at each received direction. The analytic line follows from the D3 kernel. With $`u=k\eta`$,
+[Fig. 12](../README.md#f12--what-does-the-received-sky-retain). The received sky depends on both the ray entry map $`\Phi`$ and the integrated directional expansion $`H+\sigma_{ab}e^ae^b`$. A finite fourth moment can remain invisible in the lower moments when the symmetry is preserved.
+
+Left, seven longitudinal projections ending at one event. Right, a sequence of receiving events at $`Z=0`$ with $`k=32`$. The sky integral follows the actual intersection at each received direction. The analytic line follows from the D3 kernel. With $`u=k\eta`$,
 
 ```math
 K(u)=\frac14\int_{-1}^1(1-z^2)^3g(z)\cos(uz)\,dz

@@ -38,7 +38,7 @@ This argument uses a consistent primitive along each characteristic. Changing th
 
 ## 2. Exact quadrupole identity
 
-Put $`S_{ab}=e_{\langle a}e_{b\rangle}`$ and denote the unnormalised PSTF moments of the **centred log residual** by $`R_\ell=\langle e_{\langle A_\ell\rangle}\rho\rangle`$. These moments differ from the normalised brightness moments of Paper 5. Let
+Put $`S_{ab}=e_{\langle a}e_{b\rangle}`$ and denote the unnormalised PSTF moments of the **centred log residual** by $`R_\ell=\langle e_{\langle A_\ell\rangle}\rho\rangle`$. These moments differ from the normalised brightness moments of [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391). Let
 
 ```math
 \begin{aligned}
@@ -125,7 +125,9 @@ The sky norms use the normalised measure. In particular the regional D10 residua
 
 ![Loss of accuracy when angular terms are removed and the effect of axial symmetry](../figures/Residual-panel.png)
 
-**Fig. 16.** Left, the error in the inferred shear as the incoming plane is moved in the rotating test frame. Each derivative uses a fixed plane. Right, two orientations of a prescribed quadrupole in the algebraic equation. Rates and offsets use the respective test units. Neither panel measures a cosmological growth rate.
+[Fig. 16](../README.md#f16--when-does-rotation-affect-the-shear-estimate). Recovering shear from a logarithmic brightness residual requires angular transport. The commutator $`KR_2-R_2K`$ vanishes for an aligned symmetry axis and can remain finite for a shrinking, misaligned quadrupole.
+
+Left, the error in the inferred shear as the incoming plane is moved in the rotating test frame. Each derivative uses a fixed plane. Right, two orientations of a prescribed quadrupole in the algebraic equation. Rates and offsets use the respective test units. Neither panel measures a cosmological growth rate.
 
 ### Angular projection
 

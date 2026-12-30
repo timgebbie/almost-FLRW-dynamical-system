@@ -126,3 +126,17 @@ For a separate preview, run `tectonic --keep-logs main.tex` from a disposable co
     latexmk -pdf -bibtex -outdir=artifacts main.tex
 
 See preprint/README.md. Do not treat the template as a submitted preprint.
+
+
+## Repository map
+
+| Path | Contents |
+|---|---|
+| [config](config/CONFIGURATION-POLICY.md) | Physical inputs, solver settings and verification criteria |
+| [functions](functions/) · [tests](tests/) | Covariant reductions, analytic checks and numerical comparisons |
+| [scripts](scripts/) | Reproduction commands and figure generation |
+| [diagnostics](diagnostics/) · [outputs](outputs/) · [figures](figures/) | Test records, numerical histories and figures |
+| [supplementary-materials](supplementary-materials/README.md) | Derivations, conventions and limits of the models |
+| [source](source/README.md) · [preprint](preprint/README.md) | Source fingerprints and historical APS template |
+
+[Figure evidence and numerical limits](supplementary-materials/FIGURE-EVIDENCE.md) · [Verification history](AUDIT.md#audit-index)
