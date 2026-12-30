@@ -2,6 +2,10 @@
 
 [Latest review](#e3-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
 
+## Source amendment for Stages E and F
+
+**30 December 2026 · v1.7.0 · documentation only.** Following [Sec. 2.5](VERSION_POLICY.md#25-documentation-only-amendments), record the author's two Zenodo references in [source provenance](source/README.md). The supplied Paper 5 agrees with the frozen SHA-256 digest. Paper 6 supplies a [local angular control and a fixed-endpoint comparison](supplementary-materials/LOCAL-REDSHIFT.md). The proposed tests leave the stress question first. Neither manuscript has been copied into the repository. No change to the accepted data, equations of motion, figure files, review status or release record.
+
 ## E3 review
 
 **v1.7.0 · 30 December 2026 · under review.** Starting from [E2 at 7c7461919277fb1b671d5f05a70e0cff8f4754f8](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/7c7461919277fb1b671d5f05a70e0cff8f4754f8), this compatible investigation follows [Sec. 2.2](VERSION_POLICY.md#22-minor-versions). No candidate or tag.
@@ -454,7 +458,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[Source amendment](#source-amendment-for-stages-e-and-f) · [v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

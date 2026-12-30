@@ -2,6 +2,7 @@
 
 ## v1.7.0 — 30 December 2026 · E3 under review
 
+- Documentation amendment under Sec. 2.5. Record the two Zenodo references and separate angular selection from physical resolution and survey depth. No change to the calculations.
 - Record acceptance of E1 and E2 at their reviewed commits. Preserve both reference studies.
 - Differentiate the proper-window momentum balance. Test initial reconstruction against independent evolution, including a hidden stress pair. Add Fig. 22 and supplementary edition v0.27.0.
 - Preserve the coarse onset discrepancy and its refinement. The new result concerns prediction in the plane sector. No regional estimate or release is added.

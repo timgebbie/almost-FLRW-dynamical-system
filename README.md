@@ -535,6 +535,8 @@ At fixed resolution we follow the exact 1+3 flow along matter worldlines. The [c
 
 The constant-$`\Lambda`$ FLRW history in Fig. 2 is the null benchmark. The preferred future investigation of late-time reacceleration is through the trace-free gravitational formulation of Paper 5, Sec. V. With conserved physical sources it is dynamically equivalent to GR with constant $`\Lambda`$; a distinct effective acceleration mechanism requires independent physics, e.g. an additional stress or a justified integrable effective exchange current $`J_b=\nabla^a T_{ab}`$ with $`\nabla_b\Lambda_{\mathrm{eff}}=\kappa J_b`$. A time-dependent trace reassignment alone changes neither geometry nor observables. The linked Stage E–F programme will examine whether covariant coarse-graining supplies such a physical closure, holding fixed the null benchmark and the geometric controls. It will compare $`H(z)`$, $`q(z)`$, transition epochs and geometric/radiation diagnostics; a successful closure must also propagate constraints. No varying-$`\Lambda`$ model, new acceleration prediction or observational discrimination is claimed yet. See [project plan](PROJECT-PLAN.md#future-situation) and [supplement](supplementary-materials/README.md#44-trace-free-gravity-and-late-time-acceleration).
 
+[Local expansion and observational selection](supplementary-materials/LOCAL-REDSHIFT.md) gives the comparison proposed for Stages E and F. A sky window can change the measured directional rate at fixed geometry. The proper length in Figs. 20–22 and the depth of a distance survey are independent choices.
+
 ## Related projects
 
 - [1+3 covariant CMBR / nonlinear shear research](https://github.com/timgebbie/NonlinearShear): the manuscript programme studies exact radiation transport and the nonlinear kinematic couplings, including the almost-EGS geometric control problem. This project develops the dynamical-systems counterpart, using the exact covariant equations as the starting point; it does not duplicate the anisotropy calculations.
@@ -547,7 +549,8 @@ The constant-$`\Lambda`$ FLRW history in Fig. 2 is the null benchmark. The prefe
 
 - Maartens, Gebbie and Ellis (1999), [Phys. Rev. D 59, 083506](https://doi.org/10.1103/PhysRevD.59.083506): exact nonlinear radiation and geometric equations.
 - Goliath and Ellis (1999), [Phys. Rev. D 60, 023502](https://doi.org/10.1103/PhysRevD.60.023502): FLRW and homogeneous dynamical-systems reference.
-- Gebbie (2026), *Nonlinear almost-Ehlers–Geren–Sachs limits*, working preprint v1.0.0: conditional transverse geometric bounds.
+- Gebbie (2026), *Nonlinear almost-Ehlers–Geren–Sachs limits*, Paper 5, [10.5281/zenodo.24919391](https://doi.org/10.5281/zenodo.24919391). Conditional regional bounds on the geometry.
+- Gebbie (2026), *Frame covariance and angular selection of the local Hubble rate*, Paper 6, [10.5281/zenodo.25784272](https://doi.org/10.5281/zenodo.25784272). Local redshift and angular selection.
 
 See [source provenance](source/README.md) for the frozen inputs and distribution boundary.
 
