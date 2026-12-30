@@ -96,7 +96,7 @@ for l in range(2,cfg["maximum_shear_rank_checked"]+1):
         else: want=-beta(l+2)*S.Rational((l-1)*(l+1)*(l+2),(2*l+3)*(2*l+5))
         assert S.simplify(got-want)==0,(l,j,got,want)
         nr+=1
-# Symbolic Weyl sign component (Paper 5 App. C), not a rederivation of all Bianchi terms.
+# Symbolic Weyl sign component (Gebbie (2026a), Nonlinear almost-Ehlers–Geren–Sachs limits, App. C), not a rederivation of all Bianchi terms.
 om=S.Matrix(S.symbols("w0:3"));qv=S.Matrix(S.symbols("q0:3"));kap=S.symbols("kappa")
 K=S.Matrix(3,3,lambda a,b:sum(int(EPS[a,b,c])*om[c] for c in range(3)))
 assert K.T*qv==om.cross(qv)
@@ -159,7 +159,7 @@ write("D1-initial-states.csv",rows)
 lines=["AlmostFLRW-DS — D1 local and initial-data consistency checks",
        f"PASS: {cfg['angular_cases']} positive manufactured angular jets; direct primitive brightness vs monopole, dipole, quadrupole and momentum laws.",
        f"PASS: {nr} exact rational zonal shear coefficient checks, output ranks 2–{cfg['maximum_shear_rank_checked']}.",
-       "PASS: signed rotation/flux component of Paper 5 Appendix C, FL density restriction, sourced irrotational curvature identity, symbolic Bianchi I Hamiltonian propagation and electric Weyl residual.",
+       "PASS: signed rotation/flux component of Gebbie (2026a), Nonlinear almost-Ehlers–Geren–Sachs limits, Appendix C, FL density restriction, sourced irrotational curvature identity, symbolic Bianchi I Hamiltonian propagation and electric Weyl residual.",
        f"PASS: {len(rows)} homogeneous axisymmetric Bianchi I initial states, including exact flat FL control.",
        "Manufactured jets are pointwise identities, NOT evolved Einstein-Liouville solutions. No general constraint propagation or transverse stability proved.",
        "Maximum absolute numerical residuals:"]

@@ -250,6 +250,10 @@ An unresolved spatial octopole gradient drives the stress response at a node. At
 
 [Derivation](STAGE-E4-STRESS-RESPONSE.md) · [Histories](../outputs/E4-histories.csv) · [Balance](../diagnostics/E4-balance.csv) · [Initial derivatives](../diagnostics/E4-onset.csv)
 
+### Time evolution at the two lengths
+
+The [table after Fig. 23](../README.md#does-the-bound-persist) gives the signed third derivative at the initial crest. Read the rows with amplitude 0.015 at the three indicated times in the [histories](../outputs/E5-histories.csv), column `third_at_crest`. The [interval proof](STAGE-E5-RESOLVED-DIPOLE.md) gives the separate conditional estimate.
+
 ## Transverse equations
 
 Twelve manufactured angular jets, 21 rational shear coefficient projections, symbolic curvature and restricted Gauss/Weyl identities, and 15 constraint-compatible homogeneous initial states pass. The maximum direct angular pressure check error is $`3.41\times10^{-15}`$. [Check report](../diagnostics/D1-checks.txt) · [Angular evidence](../diagnostics/D1-angular.csv) · [Initial states](../diagnostics/D1-initial-states.csv). The [transverse equations](STAGE-D-CONTRACT.md) specify the first homogeneous model.

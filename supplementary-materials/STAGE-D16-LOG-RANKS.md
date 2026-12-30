@@ -101,7 +101,7 @@ The full equation still contains the rotation term. Omitting it from the forward
 
 ![Rank gains and minimum singular values for the cubic log sky](../figures/Log-ranks-panel.png)
 
-[Fig. 18](../README.md#f18--where-do-the-missing-shear-components-go). On the cubic family, adding rank four gives $`\|A_{\{2,4\}}\sigma\|\geq\sqrt{288/2555}\,|\sigma|`$. This restores sensitivity to all five shear components even where the logarithmic quadrupole alone fails.
+[Fig. 18](../README.md#f18--where-do-the-missing-shear-components-go). At $`a=7`$ the rank-two signal vanishes for a diagonal shear mode in (a), while rank four still responds. The [lower bound for the combined projection](STAGE-D16-LOG-RANKS.md#3-sharp-uniform-estimates) in (b) stays positive for all five shear modes. On this cubic family the missing shear information is recoverable from higher angular ranks, provided the required brightness derivatives are available.
 
 Left, the RMS response of a unit diagonal mode. Right, the smallest singular value across all five directions for each selection of ranks. Circles mark the missing quadrupole signals and the two sharp joint minima. Dotted horizontal lines show the uniform bounds.
 

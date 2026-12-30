@@ -1,6 +1,6 @@
 # E2 — What information survives averaging?
 
-**v1.6.0 · 30 December 2026 · under review**
+**v1.6.0 · 30 December 2026 · [accepted](../AUDIT.md#e1-and-e2-acceptance)**
 
 [Fig. 21](../figures/Window-prediction-panel.pdf) · [Predictors](../functions/window_prediction.py) · [Reproduction](../tests/check_windows_prediction.py) · [Radiation inventory](../diagnostics/E2-inventory.csv) · [Precision](../diagnostics/E2-resolution.csv)
 

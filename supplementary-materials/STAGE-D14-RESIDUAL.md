@@ -125,7 +125,7 @@ The sky norms use the normalised measure. In particular the regional D10 residua
 
 ![Loss of accuracy when angular terms are removed and the effect of axial symmetry](../figures/Residual-panel.png)
 
-[Fig. 16](../README.md#f16--when-does-rotation-affect-the-shear-estimate). Recovering shear from a logarithmic brightness residual requires angular transport. The commutator $`KR_2-R_2K`$ vanishes for an aligned symmetry axis and can remain finite for a shrinking, misaligned quadrupole.
+[Fig. 16](../README.md#f16--when-does-rotation-affect-the-shear-estimate). Omitting angular transport biases the inferred shear in (a). The [projected quadrupole equation](STAGE-D14-RESIDUAL.md#2-exact-quadrupole-identity) contains $`KR_2-R_2K`$, which vanishes for rotation about the symmetry axis in (b). For a misaligned quadrupole of order $`\epsilon`$, rotation of order $`1/\epsilon`$ leaves a finite term. Small quadrupole amplitude by itself cannot bound this contribution.
 
 Left, the error in the inferred shear as the incoming plane is moved in the rotating test frame. Each derivative uses a fixed plane. Right, two orientations of a prescribed quadrupole in the algebraic equation. Rates and offsets use the respective test units. Neither panel measures a cosmological growth rate.
 

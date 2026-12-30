@@ -125,7 +125,7 @@ To conclude $`r_{ab}=O(\epsilon)`$ on a uniformly finite tube, it suffices to su
 
 ![Curved entry redshift and the projected direction commutator](../figures/Second-panel.png)
 
-[Fig. 14](../README.md#f14--does-the-order-of-variation-matter). The projected connection acts on a photon direction, so interchanging two variations measures $`\mathcal R^\perp(T_a,T_b)e_i`$. The corresponding scalar redshift variations commute even in this rotating frame.
+[Fig. 14](../README.md#f14--does-the-order-of-variation-matter). Interchanging the two ray variations in (b) changes the projected direction by the [projected curvature term](STAGE-D12-SECOND.md#1-two-variations-within-one-solution) $`\mathcal R^\perp(T_a,T_b)e_i`$, whereas the scalar log-redshift variations commute. Even in flat spacetime the observer rest spaces can have a curved projected connection. A scalar redshift calculation alone therefore misses a term in the ordered angular derivatives.
 
 Left, the entry time term dominates the angular second derivative in this FL example. Right, the bars give the curvature prediction for the difference between derivative orders. The circles in both panels use direct intersections. The repeated angular derivative gives the zero control. Ray numbers on the plot start at one.
 

@@ -112,7 +112,7 @@ A second variation differentiates the curvature action and the gradient of $`B`$
 
 ![Sensitivity of the entry point and angular transfer](../figures/Variation-panel.png)
 
-[Fig. 13](../README.md#f13--how-do-neighbouring-rays-separate). Vorticity can give a connecting vector a time component through $`2e^aK_{ab}\xi^b`$. The separate sky example shows how a direction-dependent remapping can transfer power between angular ranks.
+[Fig. 13](../README.md#f13--how-do-neighbouring-rays-separate). The displacement of the entry event in (a) has both spatial and temporal parts. The [ray separation equation](STAGE-D11-VARIATION.md#1-separation-in-the-dust-frame) shows how vorticity can also generate a time component along a ray. In the separate angular example (b), only the direction-dependent remapping generates an octopole from rank four. A rigid rotation of the sky preserves angular rank.
 
 Left, changing the received longitudinal direction cosine shifts both the position and time of entry in the D10 family. The circles use independently intersected rays. Right, two prescribed maps of the same sky. A common rotation preserves the angular rank. A direction-dependent angle can mix ranks. The right panel is a test of the projection, separate from the rotating congruence below.
 

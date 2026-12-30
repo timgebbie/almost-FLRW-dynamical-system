@@ -42,7 +42,7 @@ The frame used for the contraction is spatially parallel. The sign of the third 
 
 ![Fig. 5. Streaming kernel and comoving amplitude comparison](../figures/FL-streaming-panel.png)
 
-[Fig. 5](../README.md#f5--can-initial-almost-egs-bounds-propagate). Free streaming can make $`\|\mathcal D^3R\|`$ large even with an exactly FL stress tensor. Small initial low moments alone cannot guarantee the almost-EGS derivative bound throughout a region.
+[Fig. 5](../README.md#f5--can-initial-almost-egs-bounds-propagate). At fixed streaming phase the octopole decreases as $`1/k`$, while its third spatial derivative grows as $`k^2`$ up to the common expansion factor. The [exact collisionless distribution](STAGE-D3-REGIONAL.md#2-a-distribution-with-spatial-structure-and-exactly-fl-stress) preserves an FL stress tensor throughout. This is a counterexample to propagating the regional radiation bounds from the initial low moments alone, even with exactly FL geometry.
 
 Fig. 5. The orange point selects phase one. Right panel maxima are over comoving position at a different time for each $k$. Multiplication by $(aH_*)^{-3}$ converts the derivative to the physical budget. No amplitude has been fitted to CMB data.
 

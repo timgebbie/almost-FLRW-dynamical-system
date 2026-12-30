@@ -1,6 +1,6 @@
 # E3 — Evolution of the photon flux response to proper width
 
-**v1.7.0 · supplementary edition v0.27.0 · 30 December 2026 · under review**
+**v1.7.0 · supplementary edition v0.27.0 · 30 December 2026 · [accepted](../AUDIT.md#e3-acceptance)**
 
 [Fig. 22](../README.md#f22--the-pressure-gradient-hidden-by-a-window) · [E1 balance](STAGE-E1-PROPER-WINDOWS.md) · [E2 predictors](STAGE-E2-WINDOW-PREDICTION.md) · [Audit](../AUDIT.md#e3-review)
 

@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v1.8.0 · 30 December 2026 · under review**
+**Tim Gebbie · University of Cape Town · v1.9.0 · 30 December 2026 · under review**
 
 **Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
 
@@ -14,9 +14,9 @@
 \underbrace{\text{FLRW}}_{\text{Proposed IR limit}}
 ```
 
-The arrows ask whether coarse-grained evolution retains the radiation bounds needed for almost-RW geometry and recovers the FL equations at large length. The two windows used here act directly on the same underlying solution. Their composition has yet to be justified. We study [proposed coarse-graining](PROJECT-PLAN.md#connection-to-the-covariant-rg-project) at increasing physical lengths $`L<L'`$. At each fixed resolution we ask whether evolution along the matter worldlines preserves the almost-EGS bounds. [Fig. 19](#f19--from-the-fl-orbit-to-local-departures) follows the dust flow. [Fig. 20](#f20--one-radiation-field-at-two-proper-lengths) compares the same events at two proper lengths. [Fig. 21](#f21--what-information-survives-averaging) tests whether those profiles predict the next flux rate. The infrared test asks separately whether RW symmetry emerges and whether the effective sources give the specified FL dynamics.
+At fixed proper length $`L`$ we follow the dust flow and ask whether the almost-EGS bounds persist. At different lengths we compare the same solution and ask which information survives [coarse-graining](PROJECT-PLAN.md#connection-to-the-covariant-rg-project). The arrows describe a proposed relation between theories. Composition of these maps and the infrared limit remain open.
 
-[Current situation](#current-situation) · [Physical frame and smallness](#physical-frame-and-almost-egs-smallness) · [Linked phase space](#f19--from-the-fl-orbit-to-local-departures) · [Future situation](#future-situation) · [Version policy](#version-control-policy)
+[Latest figure and interval estimate](#f23--how-a-hidden-octopole-reaches-the-dipole) · [Current situation](#current-situation) · [Physical frame and smallness](#physical-frame-and-almost-egs-smallness) · [Linked phase space](#f19--from-the-fl-orbit-to-local-departures) · [Future situation](#future-situation) · [Version policy](#version-control-policy)
 
 ## Robertson–Walker geometry and Friedmann–Lemaître dynamics
 
@@ -26,19 +26,21 @@ We follow the [covariant CMBR conventions](https://github.com/timgebbie/frame-co
 - **Friedmann–Lemaître (FL)** adds the Friedmann constraint and Raychaudhuri evolution for specified sources.
 - **FLRW** denotes the combined model. The phase flow here follows from the exact covariant equations.
 
-Almost-RW is a question of controlled departures in geometry; almost-FL concerns the additional dynamical and constraint conditions governing their evolution. The almost-EGS argument establishes conditional geometric bounds, not a dynamical stability theorem, and does not imply spatial flatness. The present project uses the exact FL sector as the tangential benchmark and asks whether almost-RW bounds are propagated by the exact dynamics. Near-flatness is a separate smallness requirement.
+Almost-RW bounds the departures from spatial homogeneity and isotropy. Almost-FL also requires control of the dynamics and constraints. The almost-EGS argument gives conditional geometric bounds. Whether evolution preserves them is a further question. Observational near-flatness is a separate condition.
 
 ## Current situation
 
 **Central question.** For which constraint-compatible data does an almost-FLRW universe remain close to the geometric FL subset as it expands? The [Planck-normalised orbit](#f1--flrw-from-first-principles) is a reference within that subset. The transverse problem concerns shear, rotation, both Weyl tensors, matter gradients and radiation. A trajectory may move away from the reference orbit while remaining exactly FL.
 
+**What the results establish.** [Free streaming](#f5--can-initial-almost-egs-bounds-propagate) can destroy a radiation derivative bound while the geometry remains exactly FL. The [plane estimate](#d18--which-bounds-persist) recovers finite-time control with stronger initial bounds on the frame and full radiation distribution. [Fig. 23](#f23--how-a-hidden-octopole-reaches-the-dipole) asks how much of that information survives at a fixed proper length.
+
 | Physical question | Result | Where to start |
 |---|---|---|
-| What evolves within FL? | Density conservation fixes the invariant faces. Raychaudhuri’s equation fixes the acceleration transition. | [Figs. 1–3](#f1--flrw-from-first-principles) |
-| What can drive a departure? | Photon stress sources shear. Spatial gradients source flux and intrinsic curvature. Shear can stretch vorticity. | [Figs. 4–9](#f4--exact-axisymmetric-bianchi-i-trajectories) |
-| Which observations constrain geometry? | Regional radiation bounds and invertibility matter. A single sky can hide essential derivatives or shear components. | [Figs. 10–18](#f10--what-does-the-rotation-bound-control) |
+| What survives a change of length? | The resolved dipole can have opposite third derivatives at two lengths. Stronger initial bounds control both magnitudes for finite time. | [Fig. 23](#f23--how-a-hidden-octopole-reaches-the-dipole) and [interval estimate](#does-the-bound-persist) |
 | When do the bounds persist? | Smooth, constraint-compatible plane solutions admit a conditional finite-time estimate. General rotating stability remains open. | [Estimate](#d18--which-bounds-persist) and [Fig. 19](#f19--from-the-fl-orbit-to-local-departures) |
-| What survives a change of length? | Means and their width responses can hide the next radiation source. Independent spatial information still bounds an initial time derivative. | [Figs. 20–23](#f20--one-radiation-field-at-two-proper-lengths) |
+| Which observations constrain geometry? | Regional radiation bounds and invertibility matter. A single sky can hide essential derivatives or shear components. | [Figs. 10–18](#f10--what-does-the-rotation-bound-control) |
+| What can drive a departure? | Photon stress sources shear. Spatial gradients source flux and intrinsic curvature. Shear can stretch vorticity. | [Figs. 4–9](#f4--exact-axisymmetric-bianchi-i-trajectories) |
+| What evolves within FL? | Density conservation fixes the invariant faces. Raychaudhuri’s equation fixes the acceleration transition. | [Figs. 1–3](#f1--flrw-from-first-principles) |
 
 ## Physical frame and almost-EGS smallness
 
@@ -55,362 +57,151 @@ The fourth moment and its derivatives through degree two need separate uniform b
 
 **What does $`\epsilon`$ control?** For a family of solutions on a common region, each of the [45 radiation norms](supplementary-materials/STAGE-D18-BOUNDS.md#1-what-is-being-counted) is required to obey a bound $`C_i\epsilon`$, with $`C_i`$ independent of the family member. This includes the values and every ordered spatial and projected time derivative through order three in units of a fixed expansion scale $`H_*`$. The initial brightness amplitude $`\eta`$ fixes one profile. It gives no numerical value for $`\epsilon`$.
 
-The [proposed regional diagnostic](PROJECT-PLAN.md#radiation-smallness-at-each-length) takes the maximum of those norms after resolving the fields at proper length $`L`$. A sampled subset has to identify its missing entries. Its largest value alone cannot certify the almost-EGS hypotheses.
+At a [fixed proper length](PROJECT-PLAN.md#radiation-smallness-at-each-length) the question is whether the resolved moments still satisfy these bounds. Averaging a moment can make it small while leaving a large spatial gradient or time derivative.
 
-The equations below start with the 1+3 split of Einstein’s equations and photon transport. A metric can represent a solution or provide a separate check of its embedding.
+For the argument from first principles, start with [density flow](#f1--flrw-from-first-principles), then [departures](#f4--exact-axisymmetric-bianchi-i-trajectories), [regional bounds](#d18--which-bounds-persist) and [proper lengths](#f20--one-radiation-field-at-two-proper-lengths).
 
-## F1 — FLRW from first principles
+## F23 — How a hidden octopole reaches the dipole
 
-![F1 — invariant FLRW geometry and selected exact trajectories](figures/FLRW-baseline-panel.png)
+![Opposite octopoles drive the stress response at a node and the third dipole derivative at a crest](figures/Stress-response-panel.png)
 
-**Fig. 1.** Separate conservation keeps an absent component absent. In the expanding FL sector $`x_i'=({\bar n}-n_i)x_i`$ directs orbits with positive vacuum density towards de Sitter. This describes evolution within the FL subset.
+**[Fig. 23.](supplementary-materials/FIGURE-EVIDENCE.md#fig-23)** At the node in A, both octopoles vanish, yet their opposite gradients give opposite [initial rates of the stress response](supplementary-materials/STAGE-E4-STRESS-RESPONSE.md#3-equal-inputs-unequal-rates) in B. At the crest in D the gradient vanishes, but the [third derivative of the resolved dipole](supplementary-materials/STAGE-E4-STRESS-RESPONSE.md#4-which-almost-egs-derivative-is-affected) samples $`\mathcal D_1^2R_{111}`$ at the moving ends. Thus the mean moments and the initial flux and stress responses at both widths fail to determine even the sign of $`\mathcal T^3v_L`$.
 
-The shaded face is flat. The six edges follow increasing expansion time in the expanding flat and open sector. Radiation is a source, dust and Milne are saddles and de Sitter is a sink within this sector. Squares mark reference events. The dashed blue orbit uses the Planck projection below.
+We compare the photon flux divided by photon energy, $`v_L=j_L/r_L`$, in two windows of fixed proper length centred on a dust worldline. Here $`j_L`$ and $`r_L`$ are proper-volume means in the same dust frame. The initial radiation fields differ by the sign of a spatially varying octopole.
 
-The exact flow follows from the separately conserved density laws and the Friedmann constraint. With $`N=\ln(a/a_0)`$, $`x=(\Omega_m,\Omega_r,\Omega_k,\Omega_\Lambda)`$ and $`n=(3,4,2,0)`$,
+The two windows initially span one and two wavelengths, $`L=\pi/8`$ and $`\pi/4`$ in units of $`H_{\rm ref}^{-1}`$. Their mean radiation moments coincide with the FL values. In C, $`K_L=\partial_{\ln L}\Pi_L`$ measures how the mean longitudinal anisotropic stress changes with proper length. Panel D follows a different worldline. There the first two time derivatives of $`v_L`$ vanish initially.
 
-```math
-x'_i=(\bar n-n_i)x_i,\qquad \bar n=n\cdot x,\qquad \sum_i x_i=1.
-```
+For these periodic initial data with $`\nu=H_*/H_{\rm ref}=1/2`$, the initial momentum balance gives
 
 ```math
-x_i(N)=\frac{x_{i0}e^{-n_i(N-N_0)}}{\sum_j x_{j0}e^{-n_j(N-N_0)}}.
+\mathcal T^3 v_L(0,x)=-\frac{3}{\nu}\,
+\mathcal D_1^2 R_{111}(0,x+L/2).
 ```
 
-**Planck reference.** The dashed trajectory uses the identical neutrino-free CMBR comparison model: $`h=0.6736`$, $`\Omega_b h^2=0.02237`$, $`\Omega_c h^2=0.1200`$, $`T_0=2.7255`$ K; $`(\Omega_m,\Omega_r,\Omega_k,\Omega_\Lambda)=(0.31377210,0.00005450,0,0.68617339)`$. This is the dust–photon projection of Planck 2018, not the full neutrino-inclusive Planck fit. $`N=0`$ is today for this curve. [Reference stamp](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/main/reference/REFERENCE-STAMP-v1.2.0.md).
+The two endpoints sample the same phase. Open circles show half the initial amplitude. Reversing the phase reverses the sign, while halving the amplitude halves the initial magnitude. The right-hand side uses the underlying octopole. Its resolved mean vanishes at both widths.
 
-[Fig. 1 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-1)
+### Does the bound persist?
 
-### F1b — Invariant faces
+**The same dust worldline can have opposite signs of $`\mathcal T^3v_L`$ at two proper lengths.** The table follows the initial positive octopole crest in Fig. 23D. Both signs reverse by $`\tau=0.12`$. The window ends move through the dust as it expands, so the initial cancellation of a full wavelength need not persist.
 
-![FL orbits and invariant faces](figures/FL-invariant-faces.png)
+| Proper length in units of $`H_{\rm ref}^{-1}`$ | $`\tau=0`$ | $`\tau=0.12`$ | $`\tau=0.24`$ |
+|---|---:|---:|---:|
+| $`\pi/8`$ | −5.266 | +4.469 | +1.774 |
+| $`\pi/4`$ | +5.266 | −4.734 | +0.562 |
 
-**Fig. 1b.** Each face $`x_i=0`$ is invariant under the density equation in Fig. 1. During the matter era, the orbit passes near the dust saddle.
+Entries give the signed third derivative for initial brightness amplitude $`\eta=0.015`$, with $`\tau`$ the elapsed dust proper time in reference units. The sign refers to the third derivative. The photon flux itself vanishes initially.
 
-Following the arrangement of [Ehlers & Rindler (1989), Fig. 2](https://academic.oup.com/mnras/article/238/2/503/1113997), panel (i) projects the expanding density tetrahedron. Dashed edges meet the projected Milne vertex K. R is radiation, M dust and D de Sitter. Arrows point towards increasing scale factor. Blue marks the flat Planck projection and its present point. Apparent crossings in projection do not imply intersecting orbits.
-
-Panels (ii)–(v) show the exact radiation-free, dust-free, zero-vacuum and flat faces. In Ehlers and Rindler (1989) $`(\Omega,\omega,\lambda,\kappa)`$ correspond to $`(\Omega_m,\Omega_r,\Omega_\Lambda,-\Omega_k)`$ here. Their $`\omega`$ denotes radiation density. Our $`\omega_a`$ is vorticity. Their wider phase space includes families outside this simplex. The closed, bouncing and recollapsing sectors and global dividing surfaces remain outside this figure.
-[Fig. 1b · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-1b)
-
-## F2 — Density and acceleration histories
-
-![F2 — FLRW exact density histories and raw numerical samples](figures/FLRW-history-panel.png)
-
-**Fig. 2.** Raychaudhuri’s equation gives acceleration once $`\Omega_\Lambda>\Omega_m/2+\Omega_r`$. The constant-$`\Lambda`$ reference already makes this transition.
-
-The three histories share the radiation and de Sitter limits, with different intermediate matter and curvature fractions. The diamond marks $`q=0`$. For the flat Planck projection the transition occurs at $`N_{\rm acc}=-0.49168`$, or $`z_{\rm acc}\simeq0.635`$. The other two histories illustrate alternative compositions.
-
-For geodesic dust, photons and constant vacuum energy, the FL deceleration parameter is
+For a smooth, constraint-compatible irrotational plane family satisfying the [stronger initial regularity condition](#d18--which-bounds-persist), the [fixed-length estimate](supplementary-materials/STAGE-E5-RESOLVED-DIPOLE.md) gives
 
 ```math
-q=-\frac{a\ddot a}{\dot a^2}=-1-\frac{\dot H}{H^2}
-=-1-\frac{H'}{H}
-=\frac{1}{2}\Omega_m+\Omega_r-\Omega_\Lambda ,
+\sup_{0\le\tau\le T,\,x}|\mathcal T^3v_L|
+\le C_T E(0)\le C_T C_0\epsilon
+\quad\text{at both lengths}.
 ```
 
-where $`H=\dot a/a`$, prime denotes $`\mathrm{d}/\mathrm{d}N`$, and the final equality holds for the present dust–photon–constant-$`\Lambda`$ FLRW model. Positive $`q`$ denotes deceleration, negative $`q`$ acceleration, and $`q=-1`$ corresponds to $`\dot H=0`$ (the flat de Sitter limit has $`q=-1`$ identically). For the Planck-projected reference, $`q_0\simeq-0.5292`$ and $`q\to-1`$ in the future. The curves in Fig. 2 model the late-time return to accelerated expansion, not a primordial inflationary epoch, nor do they constitute evidence of an additional gravitational mechanism.
+Here $`E(0)`$ controls the initial frame, dust and full radiation distribution through third derivatives. The estimate bounds the magnitude of one longitudinal component over a common regular interval. It supplies neither its sign nor a decay law. The example illustrates the sign change. Its amplitude alone cannot establish almost-EGS smallness.
 
-[Fig. 2 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-2)
+## F22 — The pressure gradient hidden by a window
 
-## F3 — Signed near-flatness within FLRW
+![Opposite quadrupole phases at the same centre give opposite flux responses and dipole derivatives](figures/Width-evolution-panel.png)
 
-![F3 — signed curvature and sensitivity](figures/FLRW-near-flat-panel.png)
+**[Fig. 22.](supplementary-materials/FIGURE-EVIDENCE.md#fig-22)** The two stresses in A average to zero over each window. Their opposite slopes at the marked node give opposite rates in B through the [stress gradient in the flux balance](supplementary-materials/STAGE-E3-WIDTH-EVOLUTION.md#2-a-pair-invisible-to-both-means-and-the-initial-flux-response) $`-D\partial_{\ln L}\Pi_L`$. The separation in D shows why the initial mean flux and its width response cannot determine $`\mathcal T^2v_L`$ once an independent quadrupole is admitted.
 
-**Fig. 3.** Within FL, $`\Omega_k'=2q\Omega_k`$ places the maximum of $`|\Omega_k|`$ at the change from deceleration to acceleration. Small curvature constrains the FL orbit independently of the almost-EGS radiation bounds.
-
-Fixed Planck-projected dust, photon and $`H_0`$ reference; vary $`\delta=\Omega_{k0}`$ and compensate with $`\Omega_{\Lambda0}=\Omega_{\Lambda0}^{\mathrm{flat}}-\delta`$. Negative $`\delta`$ means positive spatial curvature. The outer curves have $`|\delta|=0.002`$ and inner curves $`|\delta|=0.001`$; these are illustrative offsets, not posterior samples. (a) Signed curvature; diamonds mark its extremal magnitude at $`q=0`$. (b) Difference in deceleration from the flat solution. (c) Fractional squared expansion-rate difference. (d) Errors of centred difference estimates relative to exact first derivatives. Open circles on (a)–(c) show independent numerical samples.
-
-For the illustrative shifts $`\delta=\pm0.002`$, $`|\Omega_k|`$ peaks near 0.0026. These histories remain exactly homogeneous and isotropic even as their expansion rates separate.
-
-[Fig. 3 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-3)
-
-## From FL evolution to inhomogeneous geometry
-
-The FL equilibrium spectra concern motion tangent to the invariant subset. The transverse question is whether radiation anisotropy and its spatial variation generate appreciable shear, Weyl curvature or rotation.
-
-### What sources intrinsic curvature?
-
-The [covariant Einstein–Liouville equations](supplementary-materials/STAGE-D-CONTRACT.md) couple the physical radiation flux and stress to the geometry. This distinguishes isotropy of the full distribution from isotropy of its stress tensor.
-
-For geodesic irrotational dust, let $`R^{(3)}`$ and $`S_{ab}^{(3)}`$ be the scalar and trace-free intrinsic spatial Ricci curvature, and $`\mathcal{K}=-R^{(3)}/(6H^2)`$. The local exact evolution is
+Both windows cover whole periods of the initial anisotropic stress. The blue line in A is the common mean. At the marked dust worldline the two local stresses also vanish, but their gradients have opposite signs. B shows the consequence for the rate of change of the flux response $`G_L=\partial_{\ln L}j_L`$. For either width at the initial event,
 
 ```math
-\mathcal{K}'=2q\mathcal{K}+
-\frac{\sigma^{ab}S_{ab}^{(3)}+\kappa\,D^a q_a}{3H^3}.
+G_L=0,\qquad \partial_\tau j_L=0,\qquad
+\partial_\tau G_L=-D\left(\partial_{\ln L}\Pi_L\right).
 ```
 
-Here prime denotes expansion time along a dust worldline and $`q_a`$ is the radiation flux, distinct from scalar deceleration $`q`$. The FL equation is recovered when the two sources vanish. This exhibits the coupling of the independent scalar-curvature budget to shear and radiation transport beyond FLRW; it is not a general smallness propagation theorem.
+C and D follow the same worldline at $`L=\pi/8`$. The blue forecast uses the initial means and flux response. The circles include the initial stress response and track the two signed histories. Both forecasts reconstruct initial fields and evolve the full plane system without later measurements. This identifies missing information in the reduced state. The opposite signs alone imply no growth of an almost-EGS norm.
 
-## F4 — Exact axisymmetric Bianchi I trajectories
+## F21 — What information survives averaging?
 
-![F4 — signed transverse trajectories](figures/Bianchi-I-transverse-panel.png)
+![Two opposite dipoles have equal resolved flux and opposite initial rates. Predictions on two independent profiles improve with nearby widths. The largest measured radiation norm changes on profile B.](figures/Window-prediction-panel.png)
 
-**Fig. 4.** An initially shear-free Bianchi I model develops shear when the photon quadrupole is nonzero, since $`S'|_{S=0}=3\Omega_r P`$. Conversely, shear creates a quadrupole from initially isotropic radiation.
+**[Fig. 21.](supplementary-materials/FIGURE-EVIDENCE.md#fig-21)** The coincident means in A give opposite initial flux rates in B. The [moving-boundary term](supplementary-materials/STAGE-E2-WINDOW-PREDICTION.md#2-two-indistinguishable-states) is proportional to $`\cos(kL/2)`$ and retains the phase erased by the mean. This pair rules out a unique instantaneous flux evolution on the two mean profiles alone. The width response carries the missing information at this event.
 
-Solid curves start with $`s_0/H_{\rm ref}=\pm0.01`$ and isotropic photons. Dashed curves start with zero shear and angular amplitude $`\eta=\pm0.02`$. Grey denotes flat FL. The two rows compare a present reference with an independently initialised radiation-rich collisionless model. The latter illustrates kinetic coupling before any interpretation in terms of recombination.
+Can the same resolved state evolve in two different ways? **A** shows two signs of a photon dipole at a marked dust worldline. The orange and teal curves are the initial local fluxes across one period. A window of width $`L_1=\pi/8`$ covers a complete period and $`L_2=\pi/4`$ covers two. Both means lie on the blue line for every centre. The expansion and dust data satisfy both constraints. Their resolved profiles also agree.
 
-The exact reduction retains the full angular distribution via conserved Killing momenta. With $`S=s/H`$, $`P=P_{zz}`$, $`U=U_{zzzz}`$ and $`\Omega_r=\kappa\mu/(3H^2)`$,
+**B** shows why the sign matters. For the longitudinal flux $`j`$ at the initial event,
 
 ```math
-S'=(q-2)S+3\Omega_r P,\qquad
-P'=-S\left(\frac{8}{15}+\frac{5}{7}P-\frac{3}{2} U-\frac{3}{2}P^2\right).
+j_{\pm,L}=0,\qquad
+\partial_\tau j_{\pm,L}=\mp j_0\cos(kx)\cos(kL/2),
+\qquad k=16,\quad L\in\{L_1,L_2\}.
 ```
 
-The present backward family reaches $`|S|\simeq0.352`$ despite small present values; the forward geometry approaches the flat null while photon anisotropy can persist. In the radiation-rich model, the photon stress can reverse the shear; at the formal radiation vertex the homogeneous transverse tangent eigenvalues are $`(-1\pm i\sqrt{27/5})/2`$. This is not a general inhomogeneous stability result.
+Here $`j_0>0`$ is the local amplitude. At the wider length the rates have opposite signs to the local fluxes. Expansion moves dust through the ends of the fixed proper window. Open circles use means at four nearby lengths to estimate the signed width derivative in Fig. 20.
 
-[Fig. 4 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-4)
+**C** compares two independent quadrupole profiles. Nearby lengths improve the instantaneous prediction by sampling the change with width. Their later values require an evolution law.
 
-## F5 — Can initial almost-EGS bounds propagate?
+**D** samples nine of the 45 radiation conditions, comprising the three moments and their first spatial and time derivatives. The largest sampled contribution on profile B shifts from the quadrupole gradient to the dipole time derivative. A smaller sampled maximum cannot establish a uniform bound on the missing derivatives.
 
-![F5 — Free streaming and the octupole derivative](figures/FL-streaming-panel.png)
+## F20 — One radiation field at two proper lengths
 
-**Fig. 5.** Free streaming can make $`\|\mathcal D^3R\|`$ large even with an exactly FL stress tensor. Small initial low moments alone cannot guarantee the almost-EGS derivative bound throughout a region.
+![Signed quadrupole, difference of stress divergences, photon flux rate error and the remaining error after the width correction. The same dust labels span one initial period in all four panels.](figures/Proper-window-panel.png)
 
-A degree-seven mode of azimuthal order three initially leaves the low moments and their required ordered derivatives at the FL values. Its stress tensor stays isotropic. At fixed streaming phase $`k\Delta\eta=1`$ the octopole amplitude falls as its third spatial derivative grows.
+**[Fig. 20.](supplementary-materials/FIGURE-EVIDENCE.md#fig-20)** Increasing the proper width reduces the quadrupole amplitude in A while increasing the stress-divergence difference in B. The [projected divergence identity](supplementary-materials/STAGE-E1-PROPER-WINDOWS.md#2-spatial-commutator) leaves the covariance of stress with the spatial variation of transverse area. A smaller resolved quadrupole therefore need not reduce the error in the force driving the photon flux.
+
+The solid and dashed curves compare the same dust worldlines as Fig. 19, now over a full period at $`\tau=0.20`$. The windows span one quarter and one half of the initial proper wavelength. Their proper lengths stay fixed as the dust expands. Each field is compared in the longitudinal dust triad and weighted by proper volume. Blue marks the FL value. The orange and teal lines mark the original quadrupole crest and trough.
+
+**Does the radiation stress commute with this averaging procedure?** Write $`\Pi=rP`$ for physical longitudinal anisotropic stress in anchor units and $`b`$ for the spatial rate of change of the transverse log stretch. For the [specified transport and resolved connection](supplementary-materials/STAGE-E1-PROPER-WINDOWS.md#2-spatial-commutator), the answer is given by
 
 ```math
-\max |R_T|=K(1)/k,\qquad
-\max |D_{\hat{Z}}^3R_T|/H_{\ast}^3=k^2K(1)/(aH_{\ast})^3.
+\mathcal R_{\pi,L}=(D\Pi+3b\Pi)_L-(D\Pi_L+3b_L\Pi_L)
+=\mathrm{Cov}_L(b,\Pi).
 ```
 
-The [regional theorem](https://doi.org/10.5281/zenodo.24919391) assumes small derivatives throughout the region. Here the geometry stays exactly FL even when the family loses that uniform control.
-[Fig. 5 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-5)
+**A** shows a smaller quadrupole in the wider window. **B** shows a larger divergence difference. Reflection makes that difference vanish at the original extrema. The intermediate sites are essential.
 
-## F6 — Spatial photon stress and the local geometry
-
-![F6 — Plane-symmetric response](figures/Plane-response-panel.png)
-
-**Fig. 6.** In the plane solution, anisotropic stress sources shear immediately through $`\dot s(0)=r_0P`$. Its spatial variation drives flux and changes intrinsic curvature at second order in dust time.
-
-An initially flat dust slice has homogeneous energy density, zero photon flux and a spatial quadrupole $`P=2\eta\cos(kx)/15`$. The initial shear rate and curvature response in anchor Hubble units are
+**What changes in the dynamics?** In **C**, $`M_L`$ measures the error in the longitudinal photon flux rate when the local equation is evaluated on the means. The dominant term arises because dust crosses the boundaries. For mean longitudinal expansion $`X_L`$ and energy flux $`j_L`$, **D** shows the remainder
 
 ```math
-\dot s(0)=r_0P,\qquad \ddot{\mathcal{K}}(0)=k^2r_0P/3,
-\qquad r_0=\kappa\mu_0/H_{\mathrm{ref}}^2 .
+Q_L=M_L+X_L\,\partial_{\ln L}j_L .
 ```
 
-The pressure gradient generates a photon flux whose divergence sources intrinsic curvature. The left panels follow the crest of the initial longitudinal radiation quadrupole, where the pressure along the axis is greatest. The right panels show one wavelength at the final time. Each row uses its own scale. The radiation-rich example and the present reference start at different epochs. The change in local deceleration has no direct interpretation as a fitted or averaged acceleration.
+The width derivative depends on fields at both ends. The two mean values alone cannot determine it.
 
-[Fig. 6 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-6)
+For the smooth near-FL families in the [finite-time estimate](#d18--which-bounds-persist), the width term can be $`O(\epsilon)`$ while the remaining correlations are $`O(\epsilon^2)`$ at fixed lengths.
 
-## F7 — Vorticity and nonlinear almost-EGS stability
+## F19 — From the FL orbit to local departures
 
-![Projected orbits, derivative control, inverse margin and rotation](figures/Regularity-panel.png)
+![The FL reference and two views of the same plane solution. Positive initial quadrupole gives positive shear and a negative radiation fraction offset. The negative extremum gives the reverse signs.](figures/AlmostFLRW-Linked-Views.png)
 
-**Fig. 7.** A positive shear inversion margin leaves the spatial derivative bounds open. In the passive test, $`q-1+\sigma_{ab}n^an^b/H<0`$ gives decay of $`|\omega|/H`$ along the sampled worldlines.
+**[Fig. 19.](supplementary-materials/FIGURE-EVIDENCE.md#fig-19)** The crest and trough in B leave the shear-free orbit in opposite directions although they have the same initial $`|P|`$. The [shear equation](supplementary-materials/STAGE-D19-LINKED-VIEWS.md#1-the-initial-data-and-their-signs) gives $`\partial_\tau S(0)=r_0P`$. Thus the almost-EGS norm measures the size of the departure, while the signed quadrupole fixes the initial direction in phase space. Panels B and C project the same family of dust worldlines at one resolution.
 
-Arrows track the projected worldlines starting at a crest of the longitudinal radiation quadrupole. The cross locates the FL projection. At right below, open circles indicate expansion-normalised passive rotation. The plane-symmetric dust itself remains irrotational.
+The principal representation uses the normalised expansion, radiation quadrupole and longitudinal shear in the geodesic dust frame. The blue trajectory denotes the Planck-normalised FL reference with Robertson–Walker geometry. The coloured surfaces join neighbouring dust worldlines in one plane-symmetric solution of the coupled nonlinear Einstein–Liouville equations. **A** marks the interval compared in **B** and **C**. Arrows follow the dust flow. Dashed coloured curves project the same worldlines onto the common $`(h,P)`$ plane.
 
-For geodesic dust with nonzero vorticity and $`n^a=\omega^a/|\omega|`$,
+**Crest and trough refer to the initial quadrupole.** The two sites start with equal radiation density and zero shear. At the orange crest the longitudinal radiation pressure exceeds $`\mu/3`$. At the teal trough it lies below $`\mu/3`$. In the geodesic dust frame,
 
 ```math
-\frac{d\ln|\omega|}{dN}=-2+\frac{\sigma_{ab}n^an^b}{H},\qquad
-\frac{d\ln(|\omega|/H)}{dN}=q-1+\frac{\sigma_{ab}n^an^b}{H}.
+P(0,x)=P_0\cos(4x),\qquad P_0=\frac{2\eta}{15},\qquad
+\left.\frac{dS}{d\tau}\right|_0=r_0P(0,x).
 ```
 
-Both gains decay on the sampled backgrounds. Nonlinear almost-EGS bounds require ordered regional derivatives and, with rotation, a separate absorption estimate.
-[Fig. 7 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-7)
+| Worldline | Initial $`P`$ | B. Initial shear rate | C. Radiation fraction relative to FL at $`\tau=0.6`$ |
+|---|---:|---:|---:|
+| Crest, orange | $`+P_0`$ | $`+4.36\times10^{-7}`$ | $`-2.85\times10^{-8}`$ |
+| Trough, teal | $`-P_0`$ | $`-4.36\times10^{-7}`$ | $`+2.85\times10^{-8}`$ |
 
-## F8 — Dust tilt, vorticity and magnetic Weyl curvature
+The ordering reverses in C because the initial pressure variation drives radiation away from the crest and towards the trough. Both offsets start at zero. Here $`r_0=\kappa\mu_0/H_{\rm ref}^2`$ and $`\tau`$ measures elapsed dust proper time in anchor units. The [energy balance](supplementary-materials/STAGE-D19-LINKED-VIEWS.md#2-why-the-radiation-fraction-has-the-opposite-ordering) explains why they first separate at second order in elapsed proper time.
 
-![F8 vector trajectories and derivative tests](figures/Tilted-vector-panel.png)
+**What does the figure establish about almost-EGS stability?** The two extrema contribute equally to the initial quadrupole norm. At the [nodes](#d17--which-local-states-evolve-differently), $`P=0`$ but $`|D_1P|`$ is greatest. The [regional bounds](#d18--which-bounds-persist) test both kinds of information. The amplitude $`\eta=0.02`$ specifies this initial sky. The smallness parameter $`\epsilon`$ controls a family of norms. Membership of the almost-FLRW class requires independent control of the regional almost-EGS conditions. The surface gives no threshold for $`\epsilon`$. [The streaming solution](supplementary-materials/STAGE-D3-REGIONAL.md) can follow the blue curve even when a uniform radiation derivative bound fails. Vorticity vanishes in this plane solution by symmetry.
 
-**Fig. 8.** In the linear vector response the dust vorticity decays as $`a^{-2}`$, while the initial third spatial derivative of the photon dipole scales as $`k^3|V|`$. Short wavelengths still matter for almost-EGS regularity.
+<a id="d18--which-bounds-persist"></a>
 
-A transverse dust velocity varies along the periodic slice. The initial data satisfy both Einstein constraints at finite amplitude. The curves follow the **linear vector response** about FL. Filled circles mark initial values in the projection. The radiation-rich example appears in (a), (c) and (d). Panel (b) compares the two anchor epochs.
+## Which bounds persist?
 
-With $`a=1`$ initially, wave number $`k`$ and tilt amplitude $`V`$, the dust rotation and initial radiation dipole derivative obey
+The almost-EGS inequalities define a region of sufficient control. To decide whether a solution stays there, we need both the evolving fields and the margins in those inequalities. The [almost-EGS inventory](supplementary-materials/STAGE-D18-BOUNDS.md#1-what-is-being-counted) counts 45 small radiation norms, seven bounded ones and ten further diagnostics including the rotating comparison. Even a complete list of their values would lose signs, directions and spatial information. The exact state is a constrained set of fields. A finite dimension for a closed effective description remains to be determined.
+
+For smooth, constrained, irrotational plane solutions near the expanding flat FL reference, let $`E`$ measure departures of the frame variables, dust and full brightness through three derivatives in the dust labels and photon direction. On a common regular interval the [estimate](supplementary-materials/STAGE-D18-BOUNDS.md) is
 
 ```math
-|\widehat{\omega}_z|=\frac{k|V|}{2a^2},\qquad
-|D^3\widehat{v}_y|_{a=1}=\frac{4}{3} k^3|V| .
+E(\tau)\le E(0)\exp(C_T\tau),\qquad 0\le\tau\le T .
 ```
 
-The magnetic Weyl response accompanies the vector mode. Shear stretching first enters the vorticity propagation at quadratic order.
-[Fig. 8 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-8)
-
-## F9 — Vorticity along dust worldlines
-
-![F9 shear and rotation](figures/Stretch-panel.png)
-
-**Fig. 9.** Shear can stretch or compress a rotating dust congruence. The sign of $`\sigma_{ab}n^an^b`$ sets the correction to expansion dilution, while growth of the magnitude requires that projection to exceed $`2H`$.
-
-In the geodesic dust frame the exact propagation equation is
-
-```math
-\dot{\omega}_{\langle a\rangle}=-2H\omega_a+\sigma_{ab}\omega^b .
-```
-
-For one transverse mode the quadratic stretching vanishes. Two non-collinear modes give both signs of the correction to the magnitude and also change the direction. The maps show material phase labels at the present anchor after one background e-fold. The circles select the worldline used below for both anchors. The response factors out linear dilution. A positive correction can accompany continued decay.
-
-[Fig. 9 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-9)
-
-## F10 — What does the rotation bound control?
-
-![Comparison margin and streaming control](figures/Absorption-panel.png)
-
-**Fig. 10.** The condition $`\rho(A_s)<1`$ allows the coupled inequalities for $`\omega`$ and $`D\omega`$ to be solved for given source bounds. Even zero coupling leaves the octopole derivative condition independent.
-
-[Gebbie (2026a), Eq. (14)](https://doi.org/10.5281/zenodo.24919391) couples the rotation and gradient bounds. The left panel shows where the [comparison matrix](supplementary-materials/STAGE-D8-ABSORPTION.md#3-a-computable-conditional-test) has spectral radius below unity. With the two combinations of source bounds labelled $`x,y`$,
-
-```math
-\rho(A_s)=\frac{3x+\sqrt{x^2+4y}}{2}.
-```
-
-In the streaming family of Fig. 5 the dipole and quadrupole vanish throughout, so the rotation coupling is zero. The right panel shows why this does not settle almost-EGS regularity. As the wavelength decreases, the octopole amplitude falls while its third derivative grows. The geometry remains FL.
-
-[Fig. 10 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-10)
-
-## F11 — When is a bounded derivative small?
-
-![Octopole response to free streaming and the third derivative relative to the smallness parameter](figures/Octopole-panel.png)
-
-**Fig. 11.** For this streaming family, the required derivative scales as $`A_k k^3`$. A bounded value can still exceed every fixed multiple of $`\epsilon=1/k`$ along the family.
-
-Left, the rank-four photon flux generates the octopole by free streaming. Integrating the source gives the circles on the response curve. Right, the same angular profile is assigned three amplitudes $`A_k`$. All three use $`\epsilon=1/k`$ as the comparison parameter. At streaming phase one,
-
-```math
-\frac{\max_Z|\partial_Z^3 R_T|}{\epsilon K(1)}
-=\frac{A_k k^3}{\epsilon}.
-```
-
-The orange curve is the family in Fig. 5. On the blue curve the third derivative has a fixed nonzero peak, so it stays bounded as the required smallness tends to zero. The green curve meets the required order. These are comoving derivatives in the exact FL example. Physical normalisation adds $`(aH_*)^{-3}`$ on the common regular interval.
-
-In the general dust frame the direct rotation terms preserve the norm. Spatial derivatives of rotation, shear coupling to the fifth moment and projected curvature still enter the estimate. The threshold in Fig. 11 is specific to this family.
-
-[Fig. 11 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-11)
-
-## F12 — What does the received sky retain?
-
-![Photon paths from a curved entry section and a comparison of the received octopole with the analytic solution](figures/Characteristics-panel.png)
-
-**Fig. 12.** The received sky depends on both the ray entry map $`\Phi`$ and the integrated directional expansion $`H+\sigma_{ab}e^ae^b`$. A finite fourth moment can remain invisible in the lower moments when the symmetry is preserved.
-
-Left, photons reaching one event cross the entry surface at different times. Right, the octopole obtained by transporting the full brightness agrees with the analytic solution at successive receiving events. The fourth moment has a fixed nonzero component throughout. It cancels from the first three moments by azimuthal symmetry in this exact FL example.
-
-The geodesic dust frame gives the exact transport law along each photon path. With $`s`$ the path length measured by the dust and $`e`$ the local photon direction,
-
-```math
-I(x,e)=I_{\rm in}(\Phi(x,e))
-\exp\left[-4\int_{\rm in}^x(H+\sigma_{ab}e^ae^b)\,ds\right].
-```
-
-The entry map $`\Phi`$ returns both position and direction. Rotation changes the path on the sky. The redshift integral weights the brightness received along it. The [characteristic estimate](supplementary-materials/STAGE-D10-CHARACTERISTICS.md) keeps these two effects separate. It bounds three ordered derivatives under explicit conditions on the data, the map, the redshift and the received mean. A cancellation present on entry needs independent justification throughout the region.
-
-[Fig. 12 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-12)
-
-## F13 — How do neighbouring rays separate?
-
-![Motion of the entry event and angular mixing under two sky maps](figures/Variation-panel.png)
-
-**Fig. 13.** Vorticity can give a connecting vector a time component through $`2e^aK_{ab}\xi^b`$. The separate sky example shows how a direction-dependent remapping can transfer power between angular ranks.
-
-Left, a change in the received direction shifts both the position and time at which a photon crossed the curved surface in Fig. 12. The circles come from independently traced rays. Right, rotating the entire sky through one angle leaves the octopole zero for the chosen fourth harmonic. A prescribed direction-dependent angle generates an octopole.
-
-In the physical geodesic dust frame let $`X=\tau u+\xi`$ connect neighbouring rays at fixed dust length $`s`$. With spatial direction $`e`$ and rotation tensor $`K_{ab}=\varepsilon_{abc}\omega^c`$,
-
-```math
-\frac{d\tau}{ds}=2e^a K_{ab}\xi^b .
-```
-
-The separation can acquire a time component even when initially spatial. The full first variation also involves the curvature of the projected connection and the change in travel length. The right panel illustrates possible angular mixing. It does not estimate a cosmological vorticity growth rate.
-
-[Fig. 13 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-13)
-
-## F14 — Does the order of variation matter?
-
-![Log redshift at a curved FL entry and the commutator in a rotating geodesic frame](figures/Second-panel.png)
-
-**Fig. 14.** The projected connection acts on a photon direction, so interchanging two variations measures $`\mathcal R^\perp(T_a,T_b)e_i`$. The corresponding scalar redshift variations commute even in this rotating frame.
-
-Left, the change in entry time accounts for most of the second angular derivative of the logarithmic redshift in this flat FL example. Right, horizontal marks give the curvature prediction for eight rays in a rotating geodesic frame. The circles in both panels come from independent ray intersections.
-
-Let $`a,b`$ label commuting variations, $`T_a,T_b`$ their displacements at entry and $`A=\ln(E_i/E_o)`$. The measured direction $`e_i`$ belongs to the local rest space. Its projected derivatives obey
-
-```math
-\mathcal D_a\mathcal D_b e_i-\mathcal D_b\mathcal D_a e_i
-=\mathcal R^\perp(T_a,T_b)e_i,\qquad
-\partial_a\partial_b A-\partial_b\partial_a A=0 .
-```
-
-The rest spaces vary between events. Their connection can have curvature even in flat spacetime, as in the right panel. The difference between derivative orders measures this geometric effect. It supplies no growth rate for vorticity.
-
-[Fig. 14 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-14)
-
-## F15 — What must remain small?
-
-![Third angular derivative of log redshift and a spatial derivative of the normalised dipole](figures/Third-panel.png)
-
-**Fig. 15.** A small brightness residual can still violate $`\|\mathcal D^3 v\|=O(\epsilon)`$. Its local quadrupole already contains the shear, so imposing smallness on that integrand would assume part of the desired geometric conclusion.
-
-Left, the third derivative of the entry time accounts for most of the angular response in the flat FL control. Right, a prescribed log brightness residual of amplitude $`k^{-p}`$ varies along a spatial direction with wavenumber $`k`$. For $`\epsilon=1/k`$, only the $`p=4`$ example keeps the third dipole derivative of order $`\epsilon`$ among the three cases shown. The right panel tests a regularity assumption.
-
-A common brightness factor cancels on normalising the received sky. The directional part needs separate control. In the geodesic dust frame the local integrand $`P`$ of the log brightness residual has an exact quadrupole,
-
-```math
-P=-4(H+\sigma_{ab}e^ae^b)-(u+e)^a\nabla_a\ln J,\qquad
-\langle e_{\langle a}e_{b\rangle}P\rangle=-\frac{8}{15}\sigma_{ab}.
-```
-
-Here $`J`$ is a positive, direction-independent reference brightness. A uniform smallness assumption on $`P`$ already bounds the shear. This matters when deciding which hypotheses can support a nonlinear almost-EGS argument.
-
-[Fig. 15 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-15)
-
-## F16 — When does rotation affect the shear estimate?
-
-![Shear errors when angular transport is omitted and the response of two quadrupoles to rotation](figures/Residual-panel.png)
-
-**Fig. 16.** Recovering shear from a logarithmic brightness residual requires angular transport. The commutator $`KR_2-R_2K`$ vanishes for an aligned symmetry axis and can remain finite for a shrinking, misaligned quadrupole.
-
-Left, the full angular transport recovers the known shear in a rotating geodesic frame for two different tilts of the entry plane. One tilt is shown. Right, in a separate algebraic test, rotation about a symmetry axis leaves the quadrupole unchanged. For the other quadrupole a rotation rate growing as $`1/\epsilon`$ offsets its decreasing amplitude.
-
-Let $`\rho=r-\langle r\rangle`$ be the integrated log brightness residual with its sky mean removed. Write $`R_2`$ for its quadrupole, $`T`$ for the quadrupole of its horizontal derivative along the photon and $`K_{ab}=\varepsilon_{abc}\omega^c`$. If the shear operator has lower eigenvalue bound $`m>0`$, then
-
-```math
-\|\sigma\|\le\frac{\|T\|+\|K R_2-R_2 K\|}{m}.
-```
-
-With bounded rotation, regional smallness of the residual and its first horizontal derivatives already implies small shear. A single sky lacks this derivative information. The rotation term measures how the quadrupole changes with orientation. The calculation gives no dynamical instability rate.
-
-[Fig. 16 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-16)
-
-## F17 — What can the logarithmic quadrupole miss?
-
-![Eigenvalues of the two shear operators and angular mixing from a fourth harmonic](figures/Log-brightness-panel.png)
-
-**Fig. 17.** At $`a=7`$ the logarithmic quadrupole loses sensitivity to two shear components. The positive lower bound for the normalised brightness inverse shows that this degeneracy depends on the observable.
-
-Left, the shear operators for a positive cubic-symmetric sky. Right, a fourth harmonic in normalised brightness generates a quadrupole in its logarithm. Starting with a fourth harmonic in log brightness also generates a quadrupole on exponentiation. The dashed curves show the quadratic terms.
-
-In a local orthonormal dust frame let $`C_4=e_1^4+e_2^4+e_3^4-3/5`$. For the normalised brightness $`F_a`$ below, the first three angular moments of both the brightness and its centred logarithm vanish. The log shear operator on the two trace-free diagonal modes has eigenvalue
-
-```math
-F_a=\frac{\exp(aC_4)}{\langle\exp(aC_4)\rangle},\qquad
-\lambda_{\rm diag}=\frac8{15}\left(1-\frac a7\right).
-```
-
-At $`a=7`$ both modes disappear from the logarithmic quadrupole equation. The normalised shear operator in [Gebbie (2026a), Sec. III](https://doi.org/10.5281/zenodo.24919391) retains a lower bound of $`1/3`$ on this family. The sky is compatible with exact flat FL evolution. The zero eigenvalue indicates a loss of information in one projection and carries no implication of dynamical instability.
-
-[Fig. 17 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-17)
-
-## F18 — Where do the missing shear components go?
-
-![RMS response by rank and smallest singular values across five shear components](figures/Log-ranks-panel.png)
-
-**Fig. 18.** On the cubic family, adding rank four gives $`\|A_{\{2,4\}}\sigma\|\geq\sqrt{288/2555}\,|\sigma|`$. This restores sensitivity to all five shear components even where the logarithmic quadrupole alone fails.
-
-Left, the two diagonal modes missed at $`a=7`$ each produce a rank-four signal and a larger rank-six signal. Right, the quadrupole also loses three off-diagonal modes at $`a=-21/2`$. The dotted lines give the sharp lower bounds for the combined projections.
-
-Let $`A_J`$ project the local log shear response onto the angular ranks in $`J`$. Measure the shear in the spatial Frobenius norm and each angular signal by its RMS over the sphere. For every real amplitude of the cubic family in Fig. 17,
-
-```math
-\|A_{\{2,4\}}\sigma\|\ge\sqrt{\frac{288}{2555}}\,|\sigma|,\qquad
-\|A_{\{2,4,6\}}\sigma\|\ge\sqrt{\frac{3712}{3885}}\,|\sigma| .
-```
-
-Cubic symmetry makes the rotation signal orthogonal to the shear response. It remains visible in the rank-four residual. The estimate requires horizontal derivatives of the log brightness. Small low moments alone do not provide these data.
-
-[Fig. 18 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-18)
+Sufficiently small initial data in this stronger norm preserve the regional bounds over that interval. The constant is uniform in the family. No decay or numerical threshold follows. [The streaming example](supplementary-materials/STAGE-D3-REGIONAL.md) shows why a test using only the initial low moments can fail even with exact FL geometry. Rotation remains open.
 
 <a id="d17--which-local-states-evolve-differently"></a>
 
@@ -437,134 +228,324 @@ The signs use one oriented spatial frame. Even the magnitude of the rate disting
 
 **Closure may change the phase space.** At physical resolution $`L`$, the effective state may include correlations, additional fields or information carried by past evolution. This pair gives a test for any proposed closure that aims to predict the dipole. It leaves the covariant RG programme and the stability question open. See [effective phase space and reconstruction](PROJECT-PLAN.md#effective-phase-space-and-reconstruction).
 
-<a id="d18--which-bounds-persist"></a>
+## F18 — Where do the missing shear components go?
 
-## Which bounds persist?
+![RMS response by rank and smallest singular values across five shear components](figures/Log-ranks-panel.png)
 
-The almost-EGS inequalities define a region of sufficient control. To decide whether a solution stays there, we need both the evolving fields and the margins in those inequalities. The [almost-EGS inventory](supplementary-materials/STAGE-D18-BOUNDS.md#1-what-is-being-counted) counts 45 small radiation norms, seven bounded ones and ten further diagnostics including the rotating comparison. Even a complete list of their values would lose signs, directions and spatial information. The exact state is a constrained set of fields. A finite dimension for a closed effective description remains to be determined.
+**[Fig. 18.](supplementary-materials/FIGURE-EVIDENCE.md#fig-18)** At $`a=7`$ the rank-two signal vanishes for a diagonal shear mode in (a), while rank four still responds. The [lower bound for the combined projection](supplementary-materials/STAGE-D16-LOG-RANKS.md#3-sharp-uniform-estimates) in (b) stays positive for all five shear modes. On this cubic family the missing shear information is recoverable from higher angular ranks, provided the required brightness derivatives are available.
 
-For smooth, constrained, irrotational plane solutions near the expanding flat FL reference, let $`E`$ measure departures of the frame variables, dust and full brightness through three derivatives in the dust labels and photon direction. On a common regular interval the [estimate](supplementary-materials/STAGE-D18-BOUNDS.md) is
+Left, the two diagonal modes missed at $`a=7`$ each produce a rank-four signal and a larger rank-six signal. Right, the quadrupole also loses three off-diagonal modes at $`a=-21/2`$. The dotted lines give the sharp lower bounds for the combined projections.
 
-```math
-E(\tau)\le E(0)\exp(C_T\tau),\qquad 0\le\tau\le T .
-```
-
-Sufficiently small initial data in this stronger norm preserve the regional bounds over that interval. The constant is uniform in the family. No decay or numerical threshold follows. [The streaming example](supplementary-materials/STAGE-D3-REGIONAL.md) shows why a test using only the initial low moments can fail even with exact FL geometry. Rotation remains open.
-
-## F19 — From the FL orbit to local departures
-
-![The FL reference and two views of the same plane solution. Positive initial quadrupole gives positive shear and a negative radiation fraction offset. The negative extremum gives the reverse signs.](figures/AlmostFLRW-Linked-Views.png)
-
-**Fig. 19.** The sign of $`P=\pi_{11}/\mu`$ determines the initial direction of the shear response. Equal quadrupole norms at the crest and trough allow opposite motions away from the shear-free FL orbit.
-
-The principal representation uses the normalised expansion, radiation quadrupole and longitudinal shear in the geodesic dust frame. The blue trajectory denotes the Planck-normalised FL reference with Robertson–Walker geometry. The coloured surfaces join neighbouring dust worldlines in one plane-symmetric solution of the coupled nonlinear Einstein–Liouville equations. **A** marks the interval compared in **B** and **C**. Arrows follow the dust flow. Dashed coloured curves project the same worldlines onto the common $`(h,P)`$ plane.
-
-**Crest and trough refer to the initial quadrupole.** The two sites start with equal radiation density and zero shear. At the orange crest the longitudinal radiation pressure exceeds $`\mu/3`$. At the teal trough it lies below $`\mu/3`$. In the geodesic dust frame,
+Let $`A_J`$ project the local log shear response onto the angular ranks in $`J`$. Measure the shear in the spatial Frobenius norm and each angular signal by its RMS over the sphere. For every real amplitude of the cubic family in Fig. 17,
 
 ```math
-P(0,x)=P_0\cos(4x),\qquad P_0=\frac{2\eta}{15},\qquad
-\left.\frac{dS}{d\tau}\right|_0=r_0P(0,x).
+\|A_{\{2,4\}}\sigma\|\ge\sqrt{\frac{288}{2555}}\,|\sigma|,\qquad
+\|A_{\{2,4,6\}}\sigma\|\ge\sqrt{\frac{3712}{3885}}\,|\sigma| .
 ```
 
-| Worldline | Initial $`P`$ | B. Initial shear rate | C. Radiation fraction relative to FL at $`\tau=0.6`$ |
-|---|---:|---:|---:|
-| Crest, orange | $`+P_0`$ | $`+4.36\times10^{-7}`$ | $`-2.85\times10^{-8}`$ |
-| Trough, teal | $`-P_0`$ | $`-4.36\times10^{-7}`$ | $`+2.85\times10^{-8}`$ |
+Cubic symmetry makes the rotation signal orthogonal to the shear response. It remains visible in the rank-four residual. The estimate requires horizontal derivatives of the log brightness. Small low moments alone do not provide these data.
 
-The ordering reverses in C because the initial pressure variation drives radiation away from the crest and towards the trough. Both offsets start at zero. Here $`r_0=\kappa\mu_0/H_{\rm ref}^2`$ and $`\tau`$ measures elapsed dust proper time in anchor units. The [energy balance](supplementary-materials/STAGE-D19-LINKED-VIEWS.md#2-why-the-radiation-fraction-has-the-opposite-ordering) explains why they first separate at second order in elapsed proper time.
+## F17 — What can the logarithmic quadrupole miss?
 
-**What does the figure establish about almost-EGS stability?** The two extrema contribute equally to the initial quadrupole norm. At the [nodes](#d17--which-local-states-evolve-differently), $`P=0`$ but $`|D_1P|`$ is greatest. The [regional bounds](#d18--which-bounds-persist) test both kinds of information. The amplitude $`\eta=0.02`$ specifies this initial sky. The smallness parameter $`\epsilon`$ controls a family of norms. Membership of the almost-FLRW class requires independent control of the regional almost-EGS conditions. The surface gives no threshold for $`\epsilon`$. [The streaming solution](supplementary-materials/STAGE-D3-REGIONAL.md) can follow the blue curve even when a uniform radiation derivative bound fails. Vorticity vanishes in this plane solution by symmetry.
+![Eigenvalues of the two shear operators and angular mixing from a fourth harmonic](figures/Log-brightness-panel.png)
 
-[Fig. 19 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-19)
+**[Fig. 17.](supplementary-materials/FIGURE-EVIDENCE.md#fig-17)** The sky remains positive at $`a=7`$, where two eigenvalues of the logarithmic quadrupole response vanish in (a). The [two shear equations](supplementary-materials/STAGE-D15-LOG-BRIGHTNESS.md#3-a-singular-log-projection-at-finite-brightness) explain why normalised brightness still detects those modes. A small logarithmic quadrupole residual alone can therefore hide shear even when the brightness inversion in [Gebbie (2026a), Sec. III](https://doi.org/10.5281/zenodo.24919391) remains regular.
 
-## F20 — One radiation field at two proper lengths
+Left, the shear operators for a positive cubic-symmetric sky. Right, a fourth harmonic in normalised brightness generates a quadrupole in its logarithm. Starting with a fourth harmonic in log brightness also generates a quadrupole on exponentiation. The dashed curves show the quadratic terms.
 
-![Signed quadrupole, difference of stress divergences, photon flux rate error and the remaining error after the width correction. The same dust labels span one initial period in all four panels.](figures/Proper-window-panel.png)
-
-**Fig. 20.** A wider window reduces the quadrupole here, yet the stress-divergence error grows. The commutator $`\mathcal R_{\pi,L}=\mathrm{Cov}_L(b,\Pi)`$ measures the correlation that the mean stress omits.
-
-The solid and dashed curves compare the same dust worldlines as Fig. 19, now over a full period at $`\tau=0.20`$. The windows span one quarter and one half of the initial proper wavelength. Their proper lengths stay fixed as the dust expands. Each field is compared in the longitudinal dust triad and weighted by proper volume. Blue marks the FL value. The orange and teal lines mark the original quadrupole crest and trough.
-
-**Does the radiation stress commute with this averaging procedure?** Write $`\Pi=rP`$ for physical longitudinal anisotropic stress in anchor units and $`b`$ for the spatial rate of change of the transverse log stretch. For the [specified transport and resolved connection](supplementary-materials/STAGE-E1-PROPER-WINDOWS.md#2-spatial-commutator), the answer is given by
+In a local orthonormal dust frame let $`C_4=e_1^4+e_2^4+e_3^4-3/5`$. For the normalised brightness $`F_a`$ below, the first three angular moments of both the brightness and its centred logarithm vanish. The log shear operator on the two trace-free diagonal modes has eigenvalue
 
 ```math
-\mathcal R_{\pi,L}=(D\Pi+3b\Pi)_L-(D\Pi_L+3b_L\Pi_L)
-=\mathrm{Cov}_L(b,\Pi).
+F_a=\frac{\exp(aC_4)}{\langle\exp(aC_4)\rangle},\qquad
+\lambda_{\rm diag}=\frac8{15}\left(1-\frac a7\right).
 ```
 
-**A** shows a smaller quadrupole in the wider window. **B** shows a larger divergence difference. Reflection makes that difference vanish at the original extrema. The intermediate sites are essential.
+At $`a=7`$ both modes disappear from the logarithmic quadrupole equation. The normalised shear operator in [Gebbie (2026a), Sec. III](https://doi.org/10.5281/zenodo.24919391) retains a lower bound of $`1/3`$ on this family. The sky is compatible with exact flat FL evolution. The zero eigenvalue indicates a loss of information in one projection and carries no implication of dynamical instability.
 
-**What changes in the dynamics?** In **C**, $`M_L`$ measures the error in the longitudinal photon flux rate when the local equation is evaluated on the means. The dominant term arises because dust crosses the boundaries. For mean longitudinal expansion $`X_L`$ and energy flux $`j_L`$, **D** shows the remainder
+## F16 — When does rotation affect the shear estimate?
+
+![Shear errors when angular transport is omitted and the response of two quadrupoles to rotation](figures/Residual-panel.png)
+
+**[Fig. 16.](supplementary-materials/FIGURE-EVIDENCE.md#fig-16)** Omitting angular transport biases the inferred shear in (a). The [projected quadrupole equation](supplementary-materials/STAGE-D14-RESIDUAL.md#2-exact-quadrupole-identity) contains $`KR_2-R_2K`$, which vanishes for rotation about the symmetry axis in (b). For a misaligned quadrupole of order $`\epsilon`$, rotation of order $`1/\epsilon`$ leaves a finite term. Small quadrupole amplitude by itself cannot bound this contribution.
+
+Left, the full angular transport recovers the known shear in a rotating geodesic frame for two different tilts of the entry plane. One tilt is shown. Right, in a separate algebraic test, rotation about a symmetry axis leaves the quadrupole unchanged. For the other quadrupole a rotation rate growing as $`1/\epsilon`$ offsets its decreasing amplitude.
+
+Let $`\rho=r-\langle r\rangle`$ be the integrated log brightness residual with its sky mean removed. Write $`R_2`$ for its quadrupole, $`T`$ for the quadrupole of its horizontal derivative along the photon and $`K_{ab}=\varepsilon_{abc}\omega^c`$. If the shear operator has lower eigenvalue bound $`m>0`$, then
 
 ```math
-Q_L=M_L+X_L\,\partial_{\ln L}j_L .
+\|\sigma\|\le\frac{\|T\|+\|K R_2-R_2 K\|}{m}.
 ```
 
-The width derivative depends on fields at both ends. The two mean values alone cannot determine it.
+With bounded rotation, regional smallness of the residual and its first horizontal derivatives already implies small shear. A single sky lacks this derivative information. The rotation term measures how the quadrupole changes with orientation. The calculation gives no dynamical instability rate.
 
-For the smooth near-FL families in the [finite-time estimate](#d18--which-bounds-persist), the width term can be $`O(\epsilon)`$ while the remaining correlations are $`O(\epsilon^2)`$ at fixed lengths.
+## F15 — What must remain small?
 
-[Fig. 20 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-20)
+![Third angular derivative of log redshift and a spatial derivative of the normalised dipole](figures/Third-panel.png)
 
-## F21 — What information survives averaging?
+**[Fig. 15.](supplementary-materials/FIGURE-EVIDENCE.md#fig-15)** The residual in (b) tends to zero in all three families. Only the $`k^{-4}`$ example keeps the [third dipole derivative](supplementary-materials/STAGE-D13-THIRD.md#5-controls-and-counterexample-to-an-amplitude-only-estimate) of order $`\epsilon=1/k`$. The distinction matters for almost-EGS because the local redshift integrand already contains the shear. Assuming that integrand small would assume part of the geometric conclusion.
 
-![Two opposite dipoles have equal resolved flux and opposite initial rates. Predictions on two independent profiles improve with nearby widths. The largest measured radiation norm changes on profile B.](figures/Window-prediction-panel.png)
+Left, the third derivative of the entry time accounts for most of the angular response in the flat FL control. Right, a prescribed log brightness residual of amplitude $`k^{-p}`$ varies along a spatial direction with wavenumber $`k`$. For $`\epsilon=1/k`$, only the $`p=4`$ example keeps the third dipole derivative of order $`\epsilon`$ among the three cases shown. The right panel tests a regularity assumption.
 
-**Fig. 21.** The same two mean profiles admit opposite values of $`\partial_\tau j_L`$. Expansion carries radiation through the ends of a fixed proper window, so predicting the flux rate requires additional information.
-
-Can the same resolved state evolve in two different ways? **A** shows two signs of a photon dipole at a marked dust worldline. The orange and teal curves are the initial local fluxes across one period. A window of width $`L_1=\pi/8`$ covers a complete period and $`L_2=\pi/4`$ covers two. Both means lie on the blue line for every centre. The expansion and dust data satisfy both constraints. Their resolved profiles also agree.
-
-**B** shows why the sign matters. For the longitudinal flux $`j`$ at the initial event,
+A common brightness factor cancels on normalising the received sky. The directional part needs separate control. In the geodesic dust frame the local integrand $`P`$ of the log brightness residual has an exact quadrupole,
 
 ```math
-j_{\pm,L}=0,\qquad
-\partial_\tau j_{\pm,L}=\mp j_0\cos(kx)\cos(kL/2),
-\qquad k=16,\quad L\in\{L_1,L_2\}.
+P=-4(H+\sigma_{ab}e^ae^b)-(u+e)^a\nabla_a\ln J,\qquad
+\langle e_{\langle a}e_{b\rangle}P\rangle=-\frac{8}{15}\sigma_{ab}.
 ```
 
-Here $`j_0>0`$ is the local amplitude. At the wider length the rates have opposite signs to the local fluxes. Expansion moves dust through the ends of the fixed proper window. The two profiles alone do not determine the rate. Open circles use means at four nearby lengths to estimate the signed width derivative in Fig. 20.
+Here $`J`$ is a positive, direction-independent reference brightness. A uniform smallness assumption on $`P`$ already bounds the shear. This matters when deciding which hypotheses can support a nonlinear almost-EGS argument.
 
-**C** compares two independent quadrupole profiles. Nearby lengths improve the instantaneous prediction by sampling the change with width. Their later values require an evolution law.
+## F14 — Does the order of variation matter?
 
-**D** samples nine of the 45 radiation conditions, comprising the three moments and their first spatial and time derivatives. The largest sampled contribution on profile B shifts from the quadrupole gradient to the dipole time derivative. A smaller sampled maximum cannot establish a uniform bound on the missing derivatives.
+![Log redshift at a curved FL entry and the commutator in a rotating geodesic frame](figures/Second-panel.png)
 
-[Fig. 21 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-21)
+**[Fig. 14.](supplementary-materials/FIGURE-EVIDENCE.md#fig-14)** Interchanging the two ray variations in (b) changes the projected direction by the [projected curvature term](supplementary-materials/STAGE-D12-SECOND.md#1-two-variations-within-one-solution) $`\mathcal R^\perp(T_a,T_b)e_i`$, whereas the scalar log-redshift variations commute. Even in flat spacetime the observer rest spaces can have a curved projected connection. A scalar redshift calculation alone therefore misses a term in the ordered angular derivatives.
 
-## F22 — The pressure gradient hidden by a window
+Left, the change in entry time accounts for most of the second angular derivative of the logarithmic redshift in this flat FL example. Right, horizontal marks give the curvature prediction for eight rays in a rotating geodesic frame. The circles in both panels come from independent ray intersections.
 
-![Opposite quadrupole phases at the same centre give opposite flux responses and dipole derivatives](figures/Width-evolution-panel.png)
-
-**Fig. 22.** Even with $`G_L=\partial_{\ln L}j_L`$ supplied initially, the stress gradient $`-D\partial_{\ln L}\Pi_L`$ can give opposite rates of change. This affects the second time derivative of the normalised dipole.
-
-Both windows cover whole periods of the initial anisotropic stress. The blue line in A is the common mean. At the marked dust worldline the two local stresses also vanish, but their gradients have opposite signs. B shows the consequence for the rate of change of the flux response $`G_L=\partial_{\ln L}j_L`$. For either width at the initial event,
+Let $`a,b`$ label commuting variations, $`T_a,T_b`$ their displacements at entry and $`A=\ln(E_i/E_o)`$. The measured direction $`e_i`$ belongs to the local rest space. Its projected derivatives obey
 
 ```math
-G_L=0,\qquad \partial_\tau j_L=0,\qquad
-\partial_\tau G_L=-D\left(\partial_{\ln L}\Pi_L\right).
+\mathcal D_a\mathcal D_b e_i-\mathcal D_b\mathcal D_a e_i
+=\mathcal R^\perp(T_a,T_b)e_i,\qquad
+\partial_a\partial_b A-\partial_b\partial_a A=0 .
 ```
 
-C and D follow the same worldline at $`L=\pi/8`$. The blue forecast uses the initial means and flux response. The circles include the initial stress response and track the two signed histories. Both forecasts reconstruct initial fields and evolve the full plane system without later measurements. This identifies missing information in the reduced state. The opposite signs alone imply no growth of an almost-EGS norm.
+The rest spaces vary between events. Their connection can have curvature even in flat spacetime, as in the right panel. The difference between derivative orders measures this geometric effect. It supplies no growth rate for vorticity.
 
-[Fig. 22 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-22)
+## F13 — How do neighbouring rays separate?
 
-## F23 — How a hidden octopole reaches the dipole
+![Motion of the entry event and angular mixing under two sky maps](figures/Variation-panel.png)
 
-![Opposite octopoles drive the stress response at a node and the third dipole derivative at a crest](figures/Stress-response-panel.png)
+**[Fig. 13.](supplementary-materials/FIGURE-EVIDENCE.md#fig-13)** The displacement of the entry event in (a) has both spatial and temporal parts. The [ray separation equation](supplementary-materials/STAGE-D11-VARIATION.md#1-separation-in-the-dust-frame) shows how vorticity can also generate a time component along a ray. In the separate angular example (b), only the direction-dependent remapping generates an octopole from rank four. A rigid rotation of the sky preserves angular rank.
 
-**Fig. 23.** An unresolved spatial octopole gradient drives the stress response at a node. At a crest, the second spatial derivative of that octopole controls $`\mathcal T^3v_L`$ initially, linking two of the ordered almost-EGS derivatives.
+Left, a change in the received direction shifts both the position and time at which a photon crossed the curved surface in Fig. 12. The circles come from independently traced rays. Right, rotating the entire sky through one angle leaves the octopole zero for the chosen fourth harmonic. A prescribed direction-dependent angle generates an octopole.
 
-Both phases have the same initial mean radiation moments and the same flux and stress responses as the FL control at the two chosen widths. A shows the underlying normalised octopole component $`R_{111}`$. At its node the gradient distinguishes the phases. B and C show how this drives the stress response $`K_L=\partial_{\ln L}\Pi_L`$. D follows a different worldline at the crest of the positive phase. There the first two time derivatives of the resolved dipole vanish initially. The third is sensitive to the curvature of the octopole profile.
-
-For these periodic initial data, let $`\nu=H_*/H_{\rm ref}`$ and use the fixed expansion scale for both derivative operators. At the anchor,
+In the physical geodesic dust frame let $`X=\tau u+\xi`$ connect neighbouring rays at fixed dust length $`s`$. With spatial direction $`e`$ and rotation tensor $`K_{ab}=\varepsilon_{abc}\omega^c`$,
 
 ```math
-\mathcal T^3 v_L(0,x)=-\frac{3}{\nu}\,
-\mathcal D_1^2 R_{111}(0,x+L/2).
+\frac{d\tau}{ds}=2e^a K_{ab}\xi^b .
 ```
 
-The two endpoints sample the same phase. Open circles show half the initial amplitude. Reversing the phase reverses the sign, while halving the amplitude halves the initial magnitude. The right-hand side uses the underlying octopole. Its resolved mean vanishes at both widths.
+The separation can acquire a time component even when initially spatial. The full first variation also involves the curvature of the projected connection and the change in travel length. The right panel illustrates possible angular mixing. It does not estimate a cosmological vorticity growth rate.
 
-[Fig. 23 · derivation and evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-23)
+## F12 — What does the received sky retain?
+
+![Photon paths from a curved entry section and a comparison of the received octopole with the analytic solution](figures/Characteristics-panel.png)
+
+**[Fig. 12.](supplementary-materials/FIGURE-EVIDENCE.md#fig-12)** Rays reaching the same observer in (a) sample different entry events. In (b) a finite fourth moment leaves the lower moments unchanged because [azimuthal symmetry cancels its projection](supplementary-materials/STAGE-D10-CHARACTERISTICS.md#4-an-exact-family-with-a-finite-fourth-moment) along the transported sky. The observed octopole therefore cannot determine the independent fourth-moment bound.
+
+Left, photons reaching one event cross the entry surface at different times. Right, the octopole obtained by transporting the full brightness agrees with the analytic solution at successive receiving events. The fourth moment has a fixed nonzero component throughout. It cancels from the first three moments by azimuthal symmetry in this exact FL example.
+
+The geodesic dust frame gives the exact transport law along each photon path. With $`s`$ the path length measured by the dust and $`e`$ the local photon direction,
+
+```math
+I(x,e)=I_{\rm in}(\Phi(x,e))
+\exp\left[-4\int_{\rm in}^x(H+\sigma_{ab}e^ae^b)\,ds\right].
+```
+
+The entry map $`\Phi`$ returns both position and direction. Rotation changes the path on the sky. The redshift integral weights the brightness received along it. The [characteristic estimate](supplementary-materials/STAGE-D10-CHARACTERISTICS.md) keeps these two effects separate. It bounds three ordered derivatives under explicit conditions on the data, the map, the redshift and the received mean. A cancellation present on entry needs independent justification throughout the region.
+
+## F11 — When is a bounded derivative small?
+
+![Octopole response to free streaming and the third derivative relative to the smallness parameter](figures/Octopole-panel.png)
+
+**[Fig. 11.](supplementary-materials/FIGURE-EVIDENCE.md#fig-11)** The rank-four flux in (a) sources an octopole whose [third spatial derivative](supplementary-materials/STAGE-D9-OCTOPOLE.md#3-sharp-test-in-the-d3-family) scales as $`A_k k^3`$ at fixed streaming phase. On the blue curve in (b) that derivative stays bounded while its ratio to $`\epsilon=1/k`$ diverges. A uniform bound of order unity falls short of the almost-EGS hypothesis.
+
+Left, the rank-four photon flux generates the octopole by free streaming. Integrating the source gives the circles on the response curve. Right, the same angular profile is assigned three amplitudes $`A_k`$. All three use $`\epsilon=1/k`$ as the comparison parameter. At streaming phase one,
+
+```math
+\frac{\max_Z|\partial_Z^3 R_T|}{\epsilon K(1)}
+=\frac{A_k k^3}{\epsilon}.
+```
+
+The orange curve is the family in Fig. 5. On the blue curve the third derivative has a fixed nonzero peak, so it stays bounded as the required smallness tends to zero. The green curve meets the required order. These are comoving derivatives in the exact FL example. Physical normalisation adds $`(aH_*)^{-3}`$ on the common regular interval.
+
+In the general dust frame the direct rotation terms preserve the norm. Spatial derivatives of rotation, shear coupling to the fifth moment and projected curvature still enter the estimate. The threshold in Fig. 11 is specific to this family.
+
+## F10 — What does the rotation bound control?
+
+![Comparison margin and streaming control](figures/Absorption-panel.png)
+
+**[Fig. 10.](supplementary-materials/FIGURE-EVIDENCE.md#fig-10)** The [comparison matrix](supplementary-materials/STAGE-D8-ABSORPTION.md#3-a-computable-conditional-test) permits absorption of the coupled rotation and gradient terms when $`\rho(A_s)<1`$, in the coupled inequalities of [Gebbie (2026a), Eq. (14)](https://doi.org/10.5281/zenodo.24919391). Panel (b) exhibits a separate obstruction. Even at zero rotation coupling, the third octopole derivative grows as its amplitude falls. The rotation margin alone cannot establish regional smallness.
+
+[Gebbie (2026a), Eq. (14)](https://doi.org/10.5281/zenodo.24919391) couples the rotation and gradient bounds. The left panel shows where the [comparison matrix](supplementary-materials/STAGE-D8-ABSORPTION.md#3-a-computable-conditional-test) has spectral radius below unity. With the two combinations of source bounds labelled $`x,y`$,
+
+```math
+\rho(A_s)=\frac{3x+\sqrt{x^2+4y}}{2}.
+```
+
+In the streaming family of Fig. 5 the dipole and quadrupole vanish throughout, so the rotation coupling is zero. The right panel shows why this does not settle almost-EGS regularity. As the wavelength decreases, the octopole amplitude falls while its third derivative grows. The geometry remains FL.
+
+## F9 — Vorticity along dust worldlines
+
+![F9 shear and rotation](figures/Stretch-panel.png)
+
+**[Fig. 9.](supplementary-materials/FIGURE-EVIDENCE.md#fig-9)** Shear increases the vorticity magnitude relative to pure expansion dilution in one part of (a) and decreases it in another. The [dust vorticity equation](supplementary-materials/STAGE-D7-STRETCH.md#exact-statement) requires $`\sigma_{ab}n^an^b>2H`$ for absolute growth. The positive correction in (d) is measured relative to dilution. It does not establish a rotational instability.
+
+In the geodesic dust frame the exact propagation equation is
+
+```math
+\dot{\omega}_{\langle a\rangle}=-2H\omega_a+\sigma_{ab}\omega^b .
+```
+
+For one transverse mode the quadratic stretching vanishes. Two non-collinear modes give both signs of the correction to the magnitude and also change the direction. The maps show material phase labels at the present anchor after one background e-fold. The circles mark the worldline in panels (c) and (d) for both anchors. The response factors out linear dilution.
+
+## F8 — Dust tilt, vorticity and magnetic Weyl curvature
+
+![F8 vector trajectories and derivative tests](figures/Tilted-vector-panel.png)
+
+**[Fig. 8.](supplementary-materials/FIGURE-EVIDENCE.md#fig-8)** Expansion damps the linear dust vorticity as $`a^{-2}`$ in (b). At fixed initial tilt, increasing $`k`$ from 1 to 8 multiplies the [third spatial derivative of the photon dipole](supplementary-materials/STAGE-D6-VECTOR.md#4-ordered-derivative-inventory) in (d) by 512. Decay of rotation on each worldline therefore gives no uniform almost-EGS derivative bound across wavelengths.
+
+A transverse dust velocity varies along the periodic slice. The initial data satisfy both Einstein constraints at finite amplitude. The curves follow the **linear vector response** about FL. Filled circles mark initial values in the projection. The radiation-rich example appears in (a), (c) and (d). Panel (b) compares the two anchor epochs.
+
+With $`a=1`$ initially, wave number $`k`$ and tilt amplitude $`V`$, the dust rotation and initial radiation dipole derivative obey
+
+```math
+|\widehat{\omega}_z|=\frac{k|V|}{2a^2},\qquad
+|D^3\widehat{v}_y|_{a=1}=\frac{4}{3} k^3|V| .
+```
+
+The magnetic Weyl response accompanies the vector mode. Shear stretching first enters the vorticity propagation at quadratic order.
+
+## F7 — Vorticity and nonlinear almost-EGS stability
+
+![Projected orbits, derivative control, inverse margin and rotation](figures/Regularity-panel.png)
+
+**[Fig. 7.](supplementary-materials/FIGURE-EVIDENCE.md#fig-7)** The shear inversion remains regular in (c) even as the photon gradient in (b) grows with wavenumber. The [normalised vorticity equation](supplementary-materials/STAGE-D5-REGULARITY.md#1-what-can-grow) explains the decay in (d) when $`q-1+\sigma_{ab}n^an^b/H<0`$. This is passive transport on an irrotational solution. It leaves the feedback of rotation on the radiation gradients undetermined.
+
+Arrows track the projected worldlines starting at a crest of the longitudinal radiation quadrupole. The cross locates the FL projection. At right below, open circles indicate expansion-normalised passive rotation. The plane-symmetric dust itself remains irrotational.
+
+For geodesic dust with nonzero vorticity and $`n^a=\omega^a/|\omega|`$,
+
+```math
+\frac{d\ln|\omega|}{dN}=-2+\frac{\sigma_{ab}n^an^b}{H},\qquad
+\frac{d\ln(|\omega|/H)}{dN}=q-1+\frac{\sigma_{ab}n^an^b}{H}.
+```
+
+Both gains decay on the sampled backgrounds. Nonlinear almost-EGS bounds require ordered regional derivatives and, with rotation, a separate absorption estimate.
+
+## F6 — Spatial photon stress and the local geometry
+
+![F6 — Plane-symmetric response](figures/Plane-response-panel.png)
+
+**[Fig. 6.](supplementary-materials/FIGURE-EVIDENCE.md#fig-6)** Starting with flat spatial geometry, the [plane propagation equations](supplementary-materials/STAGE-D4-PLANE.md#3-checked-balances) give $`\dot s(0)=r_0P`$ and $`\ddot{\mathcal K}(0)=k^2r_0P/3`$. The first response depends on the local quadrupole, the second on its spatial variation through the flux divergence. Equal initial stress amplitudes can consequently generate different curvature responses at different wavelengths.
+
+An initially flat dust slice has homogeneous energy density, zero photon flux and a spatial quadrupole $`P=2\eta\cos(kx)/15`$. The initial shear rate and curvature response in anchor Hubble units are
+
+```math
+\dot s(0)=r_0P,\qquad \ddot{\mathcal{K}}(0)=k^2r_0P/3,
+\qquad r_0=\kappa\mu_0/H_{\mathrm{ref}}^2 .
+```
+
+The pressure gradient generates a photon flux whose divergence sources intrinsic curvature. The left panels follow the crest of the initial longitudinal radiation quadrupole, where the pressure along the axis is greatest. The right panels show one wavelength at the final time. Each row uses its own scale. The radiation-rich example and the present reference start at different epochs. The change in local deceleration has no direct interpretation as a fitted or averaged acceleration.
+
+## F5 — Can initial almost-EGS bounds propagate?
+
+![F5 — Free streaming and the octopole derivative](figures/FL-streaming-panel.png)
+
+**[Fig. 5.](supplementary-materials/FIGURE-EVIDENCE.md#fig-5)** At fixed streaming phase the octopole decreases as $`1/k`$, while its third spatial derivative grows as $`k^2`$ up to the common expansion factor. The [exact collisionless distribution](supplementary-materials/STAGE-D3-REGIONAL.md#2-a-distribution-with-spatial-structure-and-exactly-fl-stress) preserves an FL stress tensor throughout. This is a counterexample to propagating the regional radiation bounds from the initial low moments alone, even with exactly FL geometry.
+
+A degree-seven mode of azimuthal order three initially leaves the low moments and their required ordered derivatives at the FL values. Its stress tensor stays isotropic. At fixed streaming phase $`k\Delta\eta=1`$ the octopole amplitude falls as its third spatial derivative grows.
+
+```math
+\max |R_T|=K(1)/k,\qquad
+\max |D_{\hat{Z}}^3R_T|/H_{\ast}^3=k^2K(1)/(aH_{\ast})^3.
+```
+
+The [regional theorem](https://doi.org/10.5281/zenodo.24919391) assumes small derivatives throughout the region. Here the geometry stays exactly FL even when the family loses that uniform control.
+
+## F4 — Exact axisymmetric Bianchi I trajectories
+
+![F4 — signed transverse trajectories](figures/Bianchi-I-transverse-panel.png)
+
+**[Fig. 4.](supplementary-materials/FIGURE-EVIDENCE.md#fig-4)** The dashed trajectories develop shear from a photon quadrupole, whereas the solid trajectories develop a quadrupole from shear. In the [coupled shear and radiation equations](supplementary-materials/STAGE-D2-BIANCHI-I.md#1-exact-reduction-and-angular-closure), $`S'=3\Omega_rP`$ at $`S=0`$ and $`P'=-8S/15`$ for initially isotropic radiation. Either departure can drive the other away from the FL subset.
+
+Solid curves start with $`s_0/H_{\rm ref}=\pm0.01`$ and isotropic photons. Dashed curves start with zero shear and angular amplitude $`\eta=\pm0.02`$. Grey denotes flat FL. The two rows compare a present reference with an independently initialised radiation-rich collisionless model. The latter illustrates kinetic coupling before any interpretation in terms of recombination.
+
+The exact reduction retains the full angular distribution via conserved Killing momenta. With $`S=s/H`$, $`P=P_{zz}`$, $`U=U_{zzzz}`$ and $`\Omega_r=\kappa\mu/(3H^2)`$,
+
+```math
+S'=(q-2)S+3\Omega_r P,\qquad
+P'=-S\left(\frac{8}{15}+\frac{5}{7}P-\frac{3}{2} U-\frac{3}{2}P^2\right).
+```
+
+The present backward family reaches $`|S|\simeq0.352`$ despite small present values; the forward geometry approaches the flat null while photon anisotropy can persist. In the radiation-rich model, the photon stress can reverse the shear; at the formal radiation vertex the homogeneous transverse tangent eigenvalues are $`(-1\pm i\sqrt{27/5})/2`$. This is not a general inhomogeneous stability result.
+
+## From FL evolution to inhomogeneous geometry
+
+The FL equilibrium spectra concern motion tangent to the invariant subset. The transverse question is whether radiation anisotropy and its spatial variation generate appreciable shear, Weyl curvature or rotation.
+
+### What sources intrinsic curvature?
+
+The [covariant Einstein–Liouville equations](supplementary-materials/STAGE-D-CONTRACT.md) couple the physical radiation flux and stress to the geometry. This distinguishes isotropy of the full distribution from isotropy of its stress tensor.
+
+For geodesic irrotational dust, let $`R^{(3)}`$ and $`S_{ab}^{(3)}`$ be the scalar and trace-free intrinsic spatial Ricci curvature, and $`\mathcal{K}=-R^{(3)}/(6H^2)`$. The local exact evolution is
+
+```math
+\mathcal{K}'=2q\mathcal{K}+
+\frac{\sigma^{ab}S_{ab}^{(3)}+\kappa\,D^a q_a}{3H^3}.
+```
+
+Here prime denotes expansion time along a dust worldline and $`q_a`$ is the radiation flux, distinct from scalar deceleration $`q`$. The FL equation is recovered when the two sources vanish. This exhibits the coupling of the independent scalar-curvature budget to shear and radiation transport beyond FLRW; it is not a general smallness propagation theorem.
+
+## F3 — Signed near-flatness within FLRW
+
+![F3 — signed curvature and sensitivity](figures/FLRW-near-flat-panel.png)
+
+**[Fig. 3.](supplementary-materials/FIGURE-EVIDENCE.md#fig-3)** Both signs of the curvature offset in (a) reach their largest magnitude at the acceleration transition because the [curvature evolution law](supplementary-materials/README.md#31-matter-model-and-autonomous-system) gives $`\Omega_k'=2q\Omega_k`$. The [signed family](supplementary-materials/README.md#65-signed-near-flatness-validation) stays exactly FL throughout. Near-flatness thus constrains the reference orbit independently of the almost-EGS bounds.
+
+Keep the Planck-projected dust and photon densities and $`H_0`$ fixed. Vary $`\delta=\Omega_{k0}`$ and compensate with $`\Omega_{\Lambda0}=\Omega_{\Lambda0}^{\mathrm{flat}}-\delta`$. Negative $`\delta`$ means positive spatial curvature. The illustrative offsets $`|\delta|=0.001,0.002`$ shift both the deceleration in (b) and the expansion rate in (c).
+
+For the illustrative shifts $`\delta=\pm0.002`$, $`|\Omega_k|`$ peaks near 0.0026. These histories remain exactly homogeneous and isotropic even as their expansion rates separate.
+
+## F2 — Density and acceleration histories
+
+![F2 — FLRW exact density histories and raw numerical samples](figures/FLRW-history-panel.png)
+
+**[Fig. 2.](supplementary-materials/FIGURE-EVIDENCE.md#fig-2)** In each column the sign change of $`q`$ occurs when the vacuum fraction overtakes $`\Omega_m/2+\Omega_r`$ in the [Raychaudhuri equation](supplementary-materials/README.md#31-matter-model-and-autonomous-system). The Planck-normalised example already accelerates with constant $`\Lambda`$, so this transition alone cannot distinguish an additional source of acceleration.
+
+The diamond marks $`q=0`$. For the flat Planck projection the transition occurs at $`N_{\rm acc}=-0.49168`$, or $`z_{\rm acc}\simeq0.635`$. The other two histories illustrate how the intervening matter and curvature fractions change the transition epoch.
+
+For geodesic dust, photons and constant vacuum energy, the FL deceleration parameter is
+
+```math
+q=-\frac{a\ddot a}{\dot a^2}=-1-\frac{\dot H}{H^2}
+=-1-\frac{H'}{H}
+=\frac{1}{2}\Omega_m+\Omega_r-\Omega_\Lambda ,
+```
+
+where $`H=\dot a/a`$, prime denotes $`\mathrm{d}/\mathrm{d}N`$, and the final equality holds for the present dust–photon–constant-$`\Lambda`$ FLRW model. Positive $`q`$ denotes deceleration, negative $`q`$ acceleration, and $`q=-1`$ corresponds to $`\dot H=0`$ (the flat de Sitter limit has $`q=-1`$ identically). For the Planck-projected reference, $`q_0\simeq-0.5292`$ and $`q\to-1`$ in the future. This is the late-time return to accelerated expansion.
+
+## F1b — Invariant faces
+
+![FL orbits and invariant faces](figures/FL-invariant-faces.png)
+
+**[Fig. 1b.](supplementary-materials/FIGURE-EVIDENCE.md#fig-1b)** The [invariant-face equations](supplementary-materials/README.md#33-domain-equilibria-and-invariant-sets) keep a vanishing density fraction zero. Panels (ii)–(v) therefore show actual lower-dimensional solutions of the same system. The construction follows [Ehlers and Rindler (1989), Fig. 2](https://academic.oup.com/mnras/article/238/2/503/1113997).
+
+Panel (i) projects the expanding density tetrahedron. Dashed edges meet the projected Milne vertex K. R is radiation, M dust and D de Sitter. Arrows point towards increasing scale factor. Blue marks the flat Planck projection and its present point. Apparent crossings in projection do not imply intersecting orbits.
+
+Panels (ii)–(v) show the exact radiation-free, dust-free, zero-vacuum and flat faces. In Ehlers and Rindler (1989) $`(\Omega,\omega,\lambda,\kappa)`$ correspond to $`(\Omega_m,\Omega_r,\Omega_\Lambda,-\Omega_k)`$ here. Their $`\omega`$ denotes radiation density. Our $`\omega_a`$ is vorticity. Their wider phase space includes families outside this simplex. The closed, bouncing and recollapsing sectors and global dividing surfaces remain outside this figure.
+
+## F1 — FLRW from first principles
+
+![F1 — invariant FLRW geometry and selected exact trajectories](figures/FLRW-baseline-panel.png)
+
+**[Fig. 1.](supplementary-materials/FIGURE-EVIDENCE.md#fig-1)** The [density equations](supplementary-materials/README.md#31-matter-model-and-autonomous-system) make every face in (a) invariant because $`x_i'=(\bar n-n_i)x_i`$. For positive vacuum density the expanding orbits in (b) approach de Sitter as matter and radiation dilute. This establishes attraction within the displayed FL sector. It leaves the stability of transverse shear and radiation modes to be determined.
+
+The shaded face is flat. The six edges follow increasing expansion time in the expanding flat and open sector. Radiation is a source, dust and Milne are saddles and de Sitter is a sink within this sector. Squares mark reference events. The dashed blue orbit uses the Planck projection below.
+
+The exact flow follows from the separately conserved density laws and the Friedmann constraint. With $`N=\ln(a/a_0)`$, $`x=(\Omega_m,\Omega_r,\Omega_k,\Omega_\Lambda)`$ and $`n=(3,4,2,0)`$,
+
+```math
+x'_i=(\bar n-n_i)x_i,\qquad \bar n=n\cdot x,\qquad \sum_i x_i=1.
+```
+
+```math
+x_i(N)=\frac{x_{i0}e^{-n_i(N-N_0)}}{\sum_j x_{j0}e^{-n_j(N-N_0)}}.
+```
+
+**Planck reference.** The dashed trajectory uses the neutrino-free CMBR comparison model with $`h=0.6736`$, $`\Omega_b h^2=0.02237`$, $`\Omega_c h^2=0.1200`$, $`T_0=2.7255`$ K and $`(\Omega_m,\Omega_r,\Omega_k,\Omega_\Lambda)=(0.31377210,0.00005450,0,0.68617339)`$. This is the dust–photon projection of Planck 2018, not the full neutrino-inclusive Planck fit. $`N=0`$ is today for this curve. [Reference stamp](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/main/reference/REFERENCE-STAMP-v1.2.0.md).
 
 ## Future situation
 
@@ -572,11 +553,11 @@ The two endpoints sample the same phase. Open circles show half the initial ampl
 
 **Milestone** A single phase-space representation of the stability argument.
 
-The immediate question is whether the initial derivative bound in Fig. 23 persists along the dust flow at fixed proper length. General rotation and an infrared limit require separate arguments.
+The next question is whether $`\mathcal T\mathcal D v_L`$ and $`\mathcal D\mathcal T v_L`$ remain controlled when the window moves. Their difference tests how spatial transport and expansion enter the resolved description. The full set of regional bounds, general rotation and the infrared limit remain open.
 
 ### Physical time and scale
 
-At fixed resolution we follow the exact 1+3 flow along matter worldlines. The [covariant RG question](PROJECT-PLAN.md#connection-to-the-covariant-rg-project) compares the same physical solution at different resolutions. An almost-FLRW effective description may retain unresolved stress even when the resolved shear is small. Test for RW geometry first, then ask whether the specified FL source dynamics follow. The existence of the exact FL subset alone establishes neither infrared limit.
+At fixed resolution we follow the exact 1+3 flow along matter worldlines. The [covariant RG question](PROJECT-PLAN.md#connection-to-the-covariant-rg-project) compares the same physical solution at different resolutions. An almost-FLRW effective description may retain unresolved stress even when the resolved shear is small. Test for RW geometry first, then ask whether the specified FL source dynamics follow. The exact FL subset provides a reference for both tests.
 
 [Proper length, angular rank, redshift and conformal time](PROJECT-PLAN.md#time-scale-and-observation) · [Comparison with Buchert averaging](PROJECT-PLAN.md#buchert-comparison)
 
@@ -588,14 +569,13 @@ The constant-$`\Lambda`$ orbit in Fig. 2 already accelerates. In the trace-free 
 
 ## Related projects
 
-- [1+3 covariant CMBR / nonlinear shear research](https://github.com/timgebbie/NonlinearShear): the manuscript programme studies exact radiation transport and the nonlinear kinematic couplings, including the almost-EGS geometric control problem. This project develops the dynamical-systems counterpart, using the exact covariant equations as the starting point; it does not duplicate the anisotropy calculations.
-- [Frame-covariant CMB reproducibility](https://github.com/timgebbie/frame-covariant-cmb-reproducibility): computational evidence for the radiation hierarchy and observable CMB effects. The present project examines geometry, invariant sets and the evolution of departures rather than reproducing the angular spectrum.
-- [CMBR Lean certification](https://github.com/timgebbie/frame-covariant-cmb-lean): formal certification of specified mathematical statements for the CMBR manuscript under explicit hypotheses. The present Python baseline is computationally checked, not Lean-certified; potential shared conventions or later proofs are complementary.
+- [Nonlinear shear and the covariant CMBR hierarchy](https://github.com/timgebbie/NonlinearShear) supplies the radiation transport equations and almost-EGS hypotheses whose propagation is studied here.
+- [Frame-covariant CMB reproducibility](https://github.com/timgebbie/frame-covariant-cmb-reproducibility) supplies the dust–photon Planck reference and independent calculations of angular observables.
+- [CMBR Lean](https://github.com/timgebbie/frame-covariant-cmb-lean) formalises selected statements about the hierarchy. Its proofs do not certify the evolution or estimates in this project.
 
 ## Key references
 
 - J. Ehlers and W. Rindler (1989), *A phase-space representation of Friedmann–Lemaître universes containing both dust and radiation and the inevitability of a big bang*, [MNRAS 238, 503–521](https://academic.oup.com/mnras/article/238/2/503/1113997), Fig. 2.
-
 - R. Maartens, T. Gebbie and G. F. R. Ellis (1999), [Cosmic microwave background anisotropies: Nonlinear dynamics](https://doi.org/10.1103/PhysRevD.59.083506), Phys. Rev. D **59**, 083506.
 - M. Goliath and G. F. R. Ellis (1999), [Homogeneous cosmologies with a cosmological constant](https://doi.org/10.1103/PhysRevD.60.023502), Phys. Rev. D **60**, 023502.
 - T. Gebbie (2026a), [Nonlinear almost-Ehlers–Geren–Sachs limits](https://doi.org/10.5281/zenodo.24919391), Sec. III on regional geometric bounds and Sec. V on trace-free gravity.
@@ -609,9 +589,13 @@ See [source provenance](source/README.md) for the frozen inputs and distribution
 
 ## Version-control policy
 
-**Review** E4 under review. E3 is accepted. The octopole gradient determines the initial rate of the stress response in the paired test.
+**Review** E5 under review. E4 is accepted. The third time derivative of the resolved longitudinal dipole is conditionally bounded at both lengths.
 
-The latest release is [v1.0.0](RELEASE-NOTES.md). The accepted scientific checkpoint is v1.7.0. Development uses `vX.Y.Z`. The suffix `-rc.N` is reserved for final review before an intended release.
+| Released | Accepted science | Under review on main | Proposed next |
+|---|---|---|---|
+| [v1.0.0](RELEASE-NOTES.md) | [v1.8.0](AUDIT.md#e4-acceptance) | [v1.9.0](AUDIT.md#e5-review) | [v1.10.0](PROJECT-PLAN.md#next-gate) |
+
+In `vX.Y.Z`, X changes the scientific baseline, Y adds compatible work and Z corrects it. Reserve `-rc.N` for final review immediately before an intended release.
 
 [Project plan](PROJECT-PLAN.md#version-roadmap) · [Version policy](VERSION_POLICY.md) · [Audit](AUDIT.md) · [Resume](NEXT.md) · [Change log](CHANGELOG.md)
 

@@ -113,7 +113,7 @@ Solve the tangent system independently on the accepted FL history and compare it
 
 ![F4 — signed transverse histories](../figures/Bianchi-I-transverse-panel.png)
 
-[Fig. 4](../README.md#f4--exact-axisymmetric-bianchi-i-trajectories). An initially shear-free Bianchi I model develops shear when the photon quadrupole is nonzero, since $`S'|_{S=0}=3\Omega_r P`$. Conversely, shear creates a quadrupole from initially isotropic radiation.
+[Fig. 4](../README.md#f4--exact-axisymmetric-bianchi-i-trajectories). The dashed trajectories develop shear from a photon quadrupole, whereas the solid trajectories develop a quadrupole from shear. In the [coupled shear and radiation equations](STAGE-D2-BIANCHI-I.md#1-exact-reduction-and-angular-closure), $`S'=3\Omega_rP`$ at $`S=0`$ and $`P'=-8S/15`$ for initially isotropic radiation. Either departure can drive the other away from the FL subset.
 
 Fig. 4. Solid curves: signed initial shear $\pm0.01$ with isotropic photons. Dashed curves: signed initial quadrupole amplitude $\pm0.02$ with zero initial shear. Select independent-system B samples for the shear and deceleration panels. Grey reference line is exact isotropic null. Left signed symmetric-log axes resolve the large backward response and small late response; right axes linear (different scales). Dotted verticals: anchor today and toy photon-only equality. Other cross-combinations and smaller shears are retained in the data.
 

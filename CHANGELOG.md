@@ -1,6 +1,11 @@
 # Change log
 
-## v1.8.0 — 30 December 2026 · E4 under review
+## v1.9.0 — 30 December 2026 · E5 under review
+
+- Record E4 acceptance. Present results in reverse order in the README, retaining the original figure identifiers. Complete the source citation in the D1 report and its generator.
+- Bound the third projected time derivative of the resolved dipole on a common regular interval. Add supplementary edition v0.29.0, the fixed-offset comparison and the FL control.
+
+## v1.8.0 — 30 December 2026 · E4 accepted
 
 - Documentation amendment. Lead each figure with its physical conclusion, consolidate numerical evidence in the supplement and identify sources by author and title.
 - Record acceptance of v1.7.0, including the almost-EGS and local Hubble rate documentation amendment.

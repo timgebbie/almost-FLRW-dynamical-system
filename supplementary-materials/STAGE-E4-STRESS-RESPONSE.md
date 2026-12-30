@@ -1,6 +1,6 @@
 # E4 — The octopole contribution to the stress response
 
-**v1.8.0 · supplementary edition v0.28.0 · 30 December 2026 · under review**
+**v1.8.0 · supplementary edition v0.28.0 · 30 December 2026 · [accepted](../AUDIT.md#e4-acceptance)**
 
 [Fig. 23](../README.md#f23--how-a-hidden-octopole-reaches-the-dipole) · [E3](STAGE-E3-WIDTH-EVOLUTION.md) · [Initial derivatives](../diagnostics/E4-onset.csv) · [Audit](../AUDIT.md#e4-review)
 

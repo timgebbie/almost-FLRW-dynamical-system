@@ -81,7 +81,7 @@ For nonnegative entries the equivalence follows by squaring with $2-3x>0$. Both 
 
 ![F10](../figures/Absorption-panel.png)
 
-[Fig. 10](../README.md#f10--what-does-the-rotation-bound-control). The condition $`\rho(A_s)<1`$ allows the coupled inequalities for $`\omega`$ and $`D\omega`$ to be solved for given source bounds. Even zero coupling leaves the octopole derivative condition independent.
+[Fig. 10](../README.md#f10--what-does-the-rotation-bound-control). The [comparison matrix](STAGE-D8-ABSORPTION.md#3-a-computable-conditional-test) permits absorption of the coupled rotation and gradient terms when $`\rho(A_s)<1`$, in the coupled inequalities of [Gebbie (2026a), Eq. (14)](https://doi.org/10.5281/zenodo.24919391). Panel (b) exhibits a separate obstruction. Even at zero rotation coupling, the third octopole derivative grows as its amplitude falls. The rotation margin alone cannot establish regional smallness.
 
 Left, contours of the conditional comparison on synthetic inputs. Right, the exact [D3 family](STAGE-D3-REGIONAL.md) sampled at streaming phase one. The third derivative is comoving. Its physical scaled value includes the factor $(a_{\rm FL} H_*)^{-3}$, uniformly bounded above and away from zero on the regular interval.
 

@@ -148,7 +148,7 @@ The first tends to $`-6/5`$. The second diverges as $`-\pi/(4\sqrt d)`$. This is
 
 ![Cubic eigenvalues and an induced quadrupole from a fourth harmonic](../figures/Log-brightness-panel.png)
 
-[Fig. 17](../README.md#f17--what-can-the-logarithmic-quadrupole-miss). At $`a=7`$ the logarithmic quadrupole loses sensitivity to two shear components. The positive lower bound for the normalised brightness inverse shows that this degeneracy depends on the observable.
+[Fig. 17](../README.md#f17--what-can-the-logarithmic-quadrupole-miss). The sky remains positive at $`a=7`$, where two eigenvalues of the logarithmic quadrupole response vanish in (a). The [two shear equations](STAGE-D15-LOG-BRIGHTNESS.md#3-a-singular-log-projection-at-finite-brightness) explain why normalised brightness still detects those modes. A small logarithmic quadrupole residual alone can therefore hide shear even when the brightness inversion in [Gebbie (2026a), Sec. III](https://doi.org/10.5281/zenodo.24919391) remains regular.
 
 Left, the smallest signed eigenvalues on the same cubic sky. The log operator has a two-dimensional kernel at seven. Right, conversion in either direction generates a quadrupole for the two axial examples. Dashed curves are the quadratic terms.
 

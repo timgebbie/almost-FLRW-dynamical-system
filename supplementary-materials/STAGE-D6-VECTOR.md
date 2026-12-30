@@ -59,7 +59,7 @@ At the initial time $|D^3v_y|=4|V|k^3/3$ in these units. At fixed tilt the deriv
 
 ![Fig. 8](../figures/Tilted-vector-panel.png)
 
-[Fig. 8](../README.md#f8--dust-tilt-vorticity-and-magnetic-weyl-curvature). In the linear vector response the dust vorticity decays as $`a^{-2}`$, while the initial third spatial derivative of the photon dipole scales as $`k^3|V|`$. Short wavelengths still matter for almost-EGS regularity.
+[Fig. 8](../README.md#f8--dust-tilt-vorticity-and-magnetic-weyl-curvature). Expansion damps the linear dust vorticity as $`a^{-2}`$ in (b). At fixed initial tilt, increasing $`k`$ from 1 to 8 multiplies the [third spatial derivative of the photon dipole](STAGE-D6-VECTOR.md#4-ordered-derivative-inventory) in (d) by 512. Decay of rotation on each worldline therefore gives no uniform almost-EGS derivative bound across wavelengths.
 
 Fig. 8. The filled circles are initial values. Arrows show increasing expansion time. Panels (a), (c) and (d) use the early toy at positive tilt 0.01. Panel (b) uses $k=4$ and the gain is independent of $k$. The physical gain is $a^{-2}$ and its expansion-normalised counterpart is $1/(a^2H)$ in anchor units. The projected curves do not define an autonomous two-dimensional system.
 

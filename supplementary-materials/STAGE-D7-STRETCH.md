@@ -60,7 +60,7 @@ The parallel correction changes sign with the first phase. The transverse compon
 
 ![F9](../figures/Stretch-panel.png)
 
-[Fig. 9](../README.md#f9--vorticity-along-dust-worldlines). Shear can stretch or compress a rotating dust congruence. The sign of $`\sigma_{ab}n^an^b`$ sets the correction to expansion dilution, while growth of the magnitude requires that projection to exceed $`2H`$.
+[Fig. 9](../README.md#f9--vorticity-along-dust-worldlines). Shear increases the vorticity magnitude relative to pure expansion dilution in one part of (a) and decreases it in another. The [dust vorticity equation](STAGE-D7-STRETCH.md#exact-statement) requires $`\sigma_{ab}n^an^b>2H`$ for absolute growth. The positive correction in (d) is measured relative to dilution. It does not establish a rotational instability.
 
 ## Scope of the checks
 

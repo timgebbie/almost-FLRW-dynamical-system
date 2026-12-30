@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v1.8.0 under review on main, untagged · v1.0.0 released on 28 December 2026.
+**Status:** v1.9.0 under review on main, untagged · v1.0.0 released on 28 December 2026.
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `1.8.0`
+**Version identifier:** `1.9.0`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -187,7 +187,8 @@ For D9–D16 the version column uses reconciled project labels. The [original id
 | 1.5.0 | E1 proper windows | [E1 review](AUDIT.md#e1-review) | Accepted checkpoint | a094e1314a6e29de41e42244ff189686527fcf4d, no tag | Spatial and temporal commutators at two physical lengths |
 | 1.6.0 | E2 flux prediction | [E2 review](AUDIT.md#e2-review) | Accepted checkpoint | 7c7461919277fb1b671d5f05a70e0cff8f4754f8, no tag | Conditional prediction and partial radiation inventory |
 | 1.7.0 | E3 width evolution | [E3 review](AUDIT.md#e3-review) | Accepted checkpoint | 2208339875b55e4f6d0b5e8a94f98b5c359e58f1, no tag | Initial prediction and stress obstruction |
-| 1.8.0 | E4 stress response | [E4 review](AUDIT.md#e4-review) | Under review | main, no tag | Spatial octopole term and initial component bound |
+| 1.8.0 | E4 stress response | [E4 acceptance](AUDIT.md#e4-acceptance) | Accepted checkpoint | 1864b930e15c0da47679d83c54551a9c63002a7b, no tag | Spatial octopole term and initial component bound |
+| 1.9.0 | E5 resolved dipole | [E5 review](AUDIT.md#e5-review) | Under review | main, no tag | Conditional interval estimate at two proper lengths |
 
 For every established historical milestone, record:
 
@@ -603,8 +604,8 @@ A direction to proceed with a scientific stage does not authorise a change to th
 | Record | Status |
 |---|---|
 | Latest release | [v1.0.0](RELEASE-NOTES.md), 28 December 2026. The tag is fixed. |
-| Accepted science | [v1.7.0](AUDIT.md#e3-acceptance), evolution of the photon flux response. |
-| Work on main | [v1.8.0](AUDIT.md#e4-review), stress response and initial octopole bound, under review. No release candidate. |
+| Accepted science | [v1.8.0](AUDIT.md#e4-acceptance), initial octopole contribution to the third dipole derivative. |
+| Work on main | [v1.9.0](AUDIT.md#e5-review), conditional interval estimate under review. No release candidate. |
 
 ### Evidence accepted
 
@@ -616,14 +617,14 @@ The ledger in Sec. 4 records the checkpoints. The [audit](AUDIT.md#audit-index) 
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** E4 under review. E3 is accepted. The octopole gradient determines the initial rate of the stress response in the paired test.
+**Review** E5 under review. E4 is accepted. The third time derivative of the resolved longitudinal dipole is conditionally bounded at both lengths.
 
-The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule. The proposed v1.9.0 asks whether the bound persists over a common interval. No release date or tag is assigned.
+The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule. The proposed v1.10.0 tests the order of time and space derivatives at fixed proper length. No release date or tag is assigned.
 
 | Change | Apply the convention |
 |---|---|
 | Clarify planning or record acceptance | Sec. 2.5 permits the same version. Update the audit and manifest. |
-| Correct an existing result without extending its scope | Next patch, for example v1.8.1 after v1.8.0. Identify any numerical change and rerun affected checks. |
+| Correct an existing result without extending its scope | Next patch, for example v1.9.1 after v1.9.0. Identify any numerical change and rerun affected checks. |
 | Add a compatible method, investigation or substantive comparison | Next minor with patch zero. State its scientific question, product, comparator and stopping condition. A new experiment cannot be hidden in a patch. |
 | Introduce an incompatible or materially different accepted baseline | Sec. 2.1 requires a separate decision and reproducible old and new baselines. The importance of a milestone alone does not select v2.0.0. |
 

@@ -110,7 +110,7 @@ Thus the lifted intersection is unique, smooth and uniformly transverse. The sam
 
 ![Rays from the curved section and the received response](../figures/Characteristics-panel.png)
 
-[Fig. 12](../README.md#f12--what-does-the-received-sky-retain). The received sky depends on both the ray entry map $`\Phi`$ and the integrated directional expansion $`H+\sigma_{ab}e^ae^b`$. A finite fourth moment can remain invisible in the lower moments when the symmetry is preserved.
+[Fig. 12](../README.md#f12--what-does-the-received-sky-retain). Rays reaching the same observer in (a) sample different entry events. In (b) a finite fourth moment leaves the lower moments unchanged because [azimuthal symmetry cancels its projection](STAGE-D10-CHARACTERISTICS.md#4-an-exact-family-with-a-finite-fourth-moment) along the transported sky. The observed octopole therefore cannot determine the independent fourth-moment bound.
 
 Left, seven longitudinal projections ending at one event. Right, a sequence of receiving events at $`Z=0`$ with $`k=32`$. The sky integral follows the actual intersection at each received direction. The analytic line follows from the D3 kernel. With $`u=k\eta`$,
 

@@ -1,0 +1,3 @@
+PASS. Two fixed proper lengths, FL and three octopole amplitudes.
+Checked moving ends, positive energy, two integration variables, constraint identities, E4 onset, quotient recursion and time sampling.
+The envelope uses sampled derivatives only. The interval estimate requires D18 regularity.

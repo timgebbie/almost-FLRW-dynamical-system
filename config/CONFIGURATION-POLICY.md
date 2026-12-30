@@ -1,4 +1,4 @@
-# Configuration policy — v1.8.0
+# Configuration policy — v1.9.0
 
 The [project policy](../VERSION_POLICY.md#2-version-conventions) governs the three-part version. The [control check](../scripts/check_control.py) runs before reproduction and checks current metadata, the objective, priority and review state. Preserve the original label and commit when reconciling history. Document a maintainer-approved change of convention or scientific objective before updating a protected reference. A successful check cannot authorise that change.
 
@@ -68,3 +68,5 @@ E2 uses [e2.json](e2.json) with the D4 and E1 inputs. Keep the E1 proper lengths
 E3 adds [e3.json](e3.json) to the D4, D18, E1 and E2 controls. Keep the anchor class, input band, sampling, amplitudes, initial width difference, onset refinement and error limits fixed for comparison. [The forecast](../functions/width_evolution.py) can use the two initial profiles and their specified responses only. The extra stress response is a separate control. Later widths and the independent D4 history enter [scoring](../tests/check_width_evolution.py) only. Preserve both onset resolutions.
 
 E4 adds [e4.json](e4.json). Preserve the E1 lengths, E2 centres, expansion scale and mode, and the flat D4 anchor. The octopole pair, half amplitude, FL and mixed controls share the same [stress calculation](../functions/stress_response.py). The [test](../tests/check_stress_response.py) checks angular projection against the local equation, tracks area and constraints, and compares time and width differences. The isolated contribution at the anchor is the target. Use the mixed case to exercise the other terms.
+
+E5 reuses the D4 reference spatial and angular grids, E1 proper lengths and quadrature, E2 expansion scale and mode, and E4 interval and amplitude. [The comparison](../tests/check_resolved_dipole.py) samples 16 equispaced sites over one wavelength at zero, full, half and quarter amplitude. It compares two integration variables, two time strides and the analytic initial value. The input amplitude does not specify the regional smallness parameter.

@@ -1,7 +1,7 @@
 AlmostFLRW-DS — D1 local and initial-data consistency checks
 PASS: 12 positive manufactured angular jets; direct primitive brightness vs monopole, dipole, quadrupole and momentum laws.
 PASS: 21 exact rational zonal shear coefficient checks, output ranks 2–8.
-PASS: signed rotation/flux component of Paper 5 Appendix C, FL density restriction, sourced irrotational curvature identity, symbolic Bianchi I Hamiltonian propagation and electric Weyl residual.
+PASS: signed rotation/flux component of Gebbie (2026a), Nonlinear almost-Ehlers–Geren–Sachs limits, Appendix C, FL density restriction, sourced irrotational curvature identity, symbolic Bianchi I Hamiltonian propagation and electric Weyl residual.
 PASS: 15 homogeneous axisymmetric Bianchi I initial states, including exact flat FL control.
 Manufactured jets are pointwise identities, NOT evolved Einstein-Liouville solutions. No general constraint propagation or transverse stability proved.
 Maximum absolute numerical residuals:

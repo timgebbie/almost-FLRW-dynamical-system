@@ -1,10 +1,10 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.28.0 · 30 December 2026 · E4 under review with v1.8.0. E3 was accepted with edition v0.27.0. E1 and E2 were accepted with editions v0.25.0 and v0.26.0. D19 was accepted with edition v0.24.0. D18 was accepted with edition v0.23.0. D17 was accepted with edition v0.22.0. D16 was accepted with edition v0.21.0. D15 was accepted with edition v0.20.0. D14 was accepted with edition v0.19.0. D13 was accepted with edition v0.18.0. D12 was accepted with edition v0.17.0. D11 was accepted with edition v0.16.0. D10 was accepted with edition v0.15.0. D9 was accepted with edition v0.14.0. Edition v0.13.0 remains with the v1.0.0 release. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
+**Edition:** v0.29.0 · 30 December 2026 · E5 under review with v1.9.0. E4 was accepted with edition v0.28.0. E3 was accepted with edition v0.27.0. E1 and E2 were accepted with editions v0.25.0 and v0.26.0. D19 was accepted with edition v0.24.0. D18 was accepted with edition v0.23.0. D17 was accepted with edition v0.22.0. D16 was accepted with edition v0.21.0. D15 was accepted with edition v0.20.0. D14 was accepted with edition v0.19.0. D13 was accepted with edition v0.18.0. D12 was accepted with edition v0.17.0. D11 was accepted with edition v0.16.0. D10 was accepted with edition v0.15.0. D9 was accepted with edition v0.14.0. Edition v0.13.0 remains with the v1.0.0 release. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
 
 The [version reconciliation](../AUDIT.md#version-reconciliation) applies to the D9–D16 project labels. The independent supplementary editions and the calculations are unchanged.
 
-[Physics and numerical evidence by figure](FIGURE-EVIDENCE.md) · [Source provenance](../source/README.md)
+[Resolved dipole estimate](STAGE-E5-RESOLVED-DIPOLE.md) · [Physics and numerical evidence by figure](FIGURE-EVIDENCE.md) · [Source provenance](../source/README.md)
 
 ## 1. Scope
 
@@ -16,7 +16,7 @@ Adopt the RW/FL distinction of the [CMBR supplementary conventions](https://gith
 
 ## 2. Source hierarchy and conventions
 
-Three frozen source PDFs are supplied in the private archive’s `source/`; their hashes are recorded in `source/SHA256SUMS`.
+The abbreviations MGE and GE refer to Maartens, Gebbie and Ellis (1999) and Goliath and Ellis (1999), respectively. Three frozen source PDFs are supplied in the private archive’s `source/`; their hashes are recorded in `source/SHA256SUMS`.
 
 | Source | Role and required use |
 |---|---|
@@ -321,7 +321,7 @@ The [D2 supplement](STAGE-D2-BIANCHI-I.md) gives the exact collisionless charact
 
 ![F4 — signed transverse histories](../figures/Bianchi-I-transverse-panel.png)
 
-[Fig. 4](../README.md#f4--exact-axisymmetric-bianchi-i-trajectories). An initially shear-free Bianchi I model develops shear when the photon quadrupole is nonzero, since $`S'|_{S=0}=3\Omega_r P`$. Conversely, shear creates a quadrupole from initially isotropic radiation.
+[Fig. 4](../README.md#f4--exact-axisymmetric-bianchi-i-trajectories). The dashed trajectories develop shear from a photon quadrupole, whereas the solid trajectories develop a quadrupole from shear. In the [coupled shear and radiation equations](STAGE-D2-BIANCHI-I.md#1-exact-reduction-and-angular-closure), $`S'=3\Omega_rP`$ at $`S=0`$ and $`P'=-8S/15`$ for initially isotropic radiation. Either departure can drive the other away from the FL subset.
 
 Fig. 4. Signed inputs and two separately anchored ensembles; the finite model is spatially flat and homogeneous. The present backward sample can leave the smallness region while the forward geometry decays and photon anisotropy persists. The toy clarifies stronger radiation coupling without implying pre-decoupling physics. [D2 report](../diagnostics/D2-checks.txt). No regional almost-EGS propagation theorem claimed.
 
@@ -329,7 +329,7 @@ Fig. 4. Signed inputs and two separately anchored ensembles; the finite model is
 
 ![F1: exact FLRW invariant geometry and trajectories](../figures/FLRW-baseline-panel.png)
 
-[Fig. 1](../README.md#f1--flrw-from-first-principles). Separate conservation keeps an absent component absent. In the expanding FL sector $`x_i'=({\bar n}-n_i)x_i`$ directs orbits with positive vacuum density towards de Sitter. This describes evolution within the FL subset.
+[Fig. 1](../README.md#f1--flrw-from-first-principles). The [density equations](README.md#31-matter-model-and-autonomous-system) make every face in (a) invariant because $`x_i'=(\bar n-n_i)x_i`$. For positive vacuum density the expanding orbits in (b) approach de Sitter as matter and radiation dilute. This establishes attraction within the displayed FL sector. It leaves the stability of transverse shear and radiation modes to be determined.
 
 The two panels share the same camera, axes and equilibrium labels. Muted edges show the invariant geometry. The highlighted trajectories show selected solutions of the FL equations.
 
@@ -415,7 +415,7 @@ The largest raw drift occurs on the matter/radiation edge towards positive $N$. 
 
 ![F2: density and deceleration histories](../figures/FLRW-history-panel.png)
 
-[Fig. 2](../README.md#f2--density-and-acceleration-histories). Raychaudhuri’s equation gives acceleration once $`\Omega_\Lambda>\Omega_m/2+\Omega_r`$. The constant-$`\Lambda`$ reference already makes this transition.
+[Fig. 2](../README.md#f2--density-and-acceleration-histories). In each column the sign change of $`q`$ occurs when the vacuum fraction overtakes $`\Omega_m/2+\Omega_r`$ in the [Raychaudhuri equation](README.md#31-matter-model-and-autonomous-system). The Planck-normalised example already accelerates with constant $`\Lambda`$, so this transition alone cannot distinguish an additional source of acceleration.
 
 Fig. 2 displays exact density and $q$ curves with raw DOP853-tight numerical samples. Since $q'=-\mathrm{Var}_x(n)/2$ on the nonnegative simplex, $q$ decreases along a nontrivial trajectory. The open and curvature-dominated illustrative models show a finite curvature peak at the acceleration transition, as expected from $\Omega_k'=2q\Omega_k$. The exact transition epochs are $N_{\rm acc}=-0.491681$, $-0.365613$, and $-0.229878$ respectively for the three main cases. The first translates to $z_{\rm acc}=0.635062$ relative to the Planck-projected present epoch. The other reference epochs are arbitrary and their transitions are not observational determinations. P2 stays within the expanding flat/open sector; the independent signed control is given in Sec. 6.5.
 
@@ -485,7 +485,7 @@ The flat reference agrees with P1 at $6.9944\times10^{-15}$ maximum absolute err
 
 ![F3 — signed near-flat FLRW response](../figures/FLRW-near-flat-panel.png)
 
-[Fig. 3](../README.md#f3--signed-near-flatness-within-flrw). Within FL, $`\Omega_k'=2q\Omega_k`$ places the maximum of $`|\Omega_k|`$ at the change from deceleration to acceleration. Small curvature constrains the FL orbit independently of the almost-EGS radiation bounds.
+[Fig. 3](../README.md#f3--signed-near-flatness-within-flrw). Both signs of the curvature offset in (a) reach their largest magnitude at the acceleration transition because the [curvature evolution law](README.md#31-matter-model-and-autonomous-system) gives $`\Omega_k'=2q\Omega_k`$. The [signed family](README.md#65-signed-near-flatness-validation) stays exactly FL throughout. Near-flatness thus constrains the reference orbit independently of the almost-EGS bounds.
 
 Fig. 3 displays the signed reference and selected numerical samples, flat-reference differences, and centred sensitivity convergence. See [configuration](../config/near-flat.json), [checks](../diagnostics/near-flat-checks.txt), [per-case evidence](../diagnostics/near-flat-cases.csv), [summary](../diagnostics/near-flat-summary.csv), [model extrema](../diagnostics/near-flat-models.csv) and [derivatives](../diagnostics/near-flat-sensitivity.csv). The [history data](../outputs/near-flat-histories.csv) includes the independently evolved raw and physical states.
 
@@ -569,3 +569,7 @@ The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and G
 ## E4 — The octopole contribution to the stress response
 
 [Fig. 23](../figures/Stress-response-panel.pdf) follows the stress response at an initial octopole node and the third dipole derivative at a crest. The [derivation](STAGE-E4-STRESS-RESPONSE.md) relates the latter to a spatial derivative of the unaveraged octopole. The bound applies at the anchor in this class.
+
+## E5 — The resolved dipole at fixed proper length
+
+The [interval estimate](STAGE-E5-RESOLVED-DIPOLE.md) controls the third time derivative of the longitudinal dipole from stronger initial data. [The two windows](../README.md#does-the-bound-persist) give different signs on the same dust worldline. The [numerical checks](../diagnostics/E5-bounds.csv) follow their moving ends and compare two ways of integrating the radiation moments.

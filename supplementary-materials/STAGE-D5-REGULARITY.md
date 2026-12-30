@@ -62,7 +62,7 @@ These follow by evaluating the axial unit vector and either transverse unit vect
 
 ![Fig. 7](../figures/Regularity-panel.png)
 
-[Fig. 7](../README.md#f7--vorticity-and-nonlinear-almost-egs-stability). A positive shear inversion margin leaves the spatial derivative bounds open. In the passive test, $`q-1+\sigma_{ab}n^an^b/H<0`$ gives decay of $`|\omega|/H`$ along the sampled worldlines.
+[Fig. 7](../README.md#f7--vorticity-and-nonlinear-almost-egs-stability). The shear inversion remains regular in (c) even as the photon gradient in (b) grows with wavenumber. The [normalised vorticity equation](STAGE-D5-REGULARITY.md#1-what-can-grow) explains the decay in (d) when $`q-1+\sigma_{ab}n^an^b/H<0`$. This is passive transport on an irrotational solution. It leaves the feedback of rotation on the radiation gradients undetermined.
 
 Fig. 7. (a) Time-directed projections of pressure-crest worldlines, $\eta=0.02$. The cross denotes the FL projection. Hidden angular and spatial variables preclude a closed two-dimensional flow. (b) Maximum over space and time for each family. (c) Inversion margin over the slice. (d) Axial gains at the crest. Open circles indicate Hubble normalisation. Panels (c) and (d) use $k=8,\eta=0.02$.
 

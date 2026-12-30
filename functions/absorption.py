@@ -1,4 +1,4 @@
-"""Conditional comparison bounds from Paper 5 Eq. (14). No fitted data."""
+"""Conditional comparison bounds from Gebbie (2026a), Nonlinear almost-Ehlers–Geren–Sachs limits, Eq. (14). No fitted data."""
 from math import sqrt, isfinite
 import numpy as np
 

@@ -175,7 +175,7 @@ The last coefficient follows from the isotropic fourth angular moment and trace 
 
 ![Third redshift derivative and the regularity threshold for a prescribed residual](../figures/Third-panel.png)
 
-[Fig. 15](../README.md#f15--what-must-remain-small). A small brightness residual can still violate $`\|\mathcal D^3 v\|=O(\epsilon)`$. Its local quadrupole already contains the shear, so imposing smallness on that integrand would assume part of the desired geometric conclusion.
+[Fig. 15](../README.md#f15--what-must-remain-small). The residual in (b) tends to zero in all three families. Only the $`k^{-4}`$ example keeps the [third dipole derivative](STAGE-D13-THIRD.md#5-controls-and-counterexample-to-an-amplitude-only-estimate) of order $`\epsilon=1/k`$. The distinction matters for almost-EGS because the local redshift integrand already contains the shear. Assuming that integrand small would assume part of the geometric conclusion.
 
 Left, the third angular derivative of log redshift in the Planck-normalised FL control. Right, the normalised third derivative of a dipole for prescribed sky weights. The right panel tests the smallness assumption independently of the FL solution.
 

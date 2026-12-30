@@ -1,6 +1,38 @@
-# Almost-FLRW dynamical systems · v1.8.0
+# Almost-FLRW dynamical systems · v1.9.0
 
-[Latest review](#e4-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#e5-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## E5 review
+
+**v1.9.0 · 30 December 2026 · under review.** This compatible investigation under [Sec. 2.2](VERSION_POLICY.md#22-minor-versions) tests whether control at the initial event persists. The [estimate](supplementary-materials/STAGE-E5-RESOLVED-DIPOLE.md) and [comparison](tests/check_resolved_dipole.py) form the new result. No candidate or tag.
+
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** E5 under review. E4 is accepted. The third time derivative of the resolved longitudinal dipole is conditionally bounded at both lengths.
+
+**Physics.** D18 provides mixed derivatives through total order three on a common smooth interval. The proper-offset map and area weight have bounded derivatives of that order. The flux vanishes in FL and the area-weighted photon energy has a positive lower bound. The quotient therefore inherits the smallness order in the longitudinal third time derivative. This relies on the full initial norm. The test is insufficient for general rotation, a closed scale flow or certification of all 45 resolved norms.
+
+**Numerical audit.** The [eight comparisons](diagnostics/E5-bounds.csv) use 97 times and 16 sites per wavelength. Across both widths the largest discrepancy with the E4 onset is below $`3\times10^{-6}`$. The two routes to the third derivative agree within $`4\times10^{-7}`$ and doubling the output stride changes it by less than $`10^{-5}`$. The FL third difference is below $`2\times10^{-6}`$. The [histories](outputs/E5-histories.csv) show sign changes while halving the amplitude approximately halves the sampled peak. A sampled triangle estimate cannot establish a continuum supremum. See the [check record](diagnostics/E5-checks.txt).
+
+**Reproduction and reading order.** The [build](BUILD.md) now expects 151 files, comprising the 148 prior outputs and three E5 records. The only earlier output changes are the P1 version stamp and the D1 source wording. The [README](README.md#current-situation) presents the newest results first, retains the original figure numbers and links the numerical records from the [supplement](supplementary-materials/FIGURE-EVIDENCE.md). The first table after Fig. 23 samples the same crest at both lengths. The proposed next comparison concerns mixed derivative order.
+
+### Does the development still address nonlinear almost-EGS stability?
+
+| Step | What follows | What would overstate the result |
+|---|---|---|
+| [Exact streaming example](README.md#f5--can-initial-almost-egs-bounds-propagate) | A regional derivative hypothesis can fail even with FL geometry. | Equating loss of that sufficient condition with geometric instability. |
+| [Plane estimate](supplementary-materials/STAGE-D18-BOUNDS.md#3-finite-time-estimate) | Full initial regularity controls a restricted family for a common finite interval. | Deducing this from one sky, from low initial moments or for rotating families. |
+| [Two proper lengths](README.md#f23--how-a-hidden-octopole-reaches-the-dipole) | The mean state misses a spatial source. The underlying solution still bounds one time derivative. | Treating sampled peaks as a stability boundary or the means as a closed effective geometry. |
+
+The earlier captions separated the observation from its physical warrant. Rechecked 24 panels or panel groups and 19 repeated placements against their equations. The caption now links directly to the governing derivation. The figure number links to the numerical record. Preserved original numbering while reversing the order of presentation. Legacy stage headings D19 and E1–E4 now point to their acceptance decisions. Earlier audit entries retain their original dates and review states.
+
+Further work on mixed derivatives must explain how the choice of projected connection enters the regional hypothesis. If the required information is missing, record the obstruction before expanding the numerical inventory.
+
+## E4 acceptance
+
+**30 December 2026.** The maintainer accepted v1.8.0 at [1864b930e15c0da47679d83c54551a9c63002a7b](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/1864b930e15c0da47679d83c54551a9c63002a7b). Acceptance covers the stress balance, paired initial obstruction and spatial control of the initial third dipole derivative in the stated class. The [figure and citation amendment](#physics-and-figure-audit) at [a24ac61c84666d1d2972284a00e922fe4360bb2f](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a24ac61c84666d1d2972284a00e922fe4360bb2f) leaves the physics and all 148 outputs intact. The earlier [review](#e4-review) is retained.
 
 ## Physics and figure audit
 
@@ -469,7 +501,8 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
-| Stress response and third dipole derivative | [E4 under review](#e4-review) | A spatial octopole derivative controls an initial component. |
+| Third time derivative of the resolved longitudinal dipole | [E5 under review](#e5-review) | Conditional bound on a common interval under D18 hypotheses. |
+| Stress response and third dipole derivative | [E4 accepted](#e4-acceptance) | A spatial octopole derivative controls an initial component. |
 | Evolution of the flux response | [E3 accepted](#e3-acceptance) | A hidden stress changes the rate at fixed initial flux response. |
 | Resolved prediction and radiation norms | [E2 accepted](#e1-and-e2-acceptance) | Opposite rates are possible at equal retained profiles. Nine smallness entries sampled. |
 | Proper-window comparison | [E1 accepted](#e1-and-e2-acceptance) | Endpoint information explains the leading flux rate correction. Closure remains open. |
@@ -493,7 +526,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[Figure audit](#physics-and-figure-audit) · [v1.8.0 review](#e4-review) · [E3 acceptance](#e3-acceptance) · [Source amendment](#source-amendment-for-stages-e-and-f) · [v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.9.0 review](#e5-review) · [E4 acceptance](#e4-acceptance) · [Figure audit](#physics-and-figure-audit) · [v1.8.0 review](#e4-review) · [E3 acceptance](#e3-acceptance) · [Source amendment](#source-amendment-for-stages-e-and-f) · [v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

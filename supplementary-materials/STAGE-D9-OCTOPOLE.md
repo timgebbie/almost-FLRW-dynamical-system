@@ -110,7 +110,7 @@ Thus $`A_k k^3=O(\epsilon)`$ is necessary for the required order on a common non
 
 ![Integrated flux and amplitude scaling](../figures/Octopole-panel.png)
 
-[Fig. 11](../README.md#f11--when-is-a-bounded-derivative-small). For this streaming family, the required derivative scales as $`A_k k^3`$. A bounded value can still exceed every fixed multiple of $`\epsilon=1/k`$ along the family.
+[Fig. 11](../README.md#f11--when-is-a-bounded-derivative-small). The rank-four flux in (a) sources an octopole whose [third spatial derivative](STAGE-D9-OCTOPOLE.md#3-sharp-test-in-the-d3-family) scales as $`A_k k^3`$ at fixed streaming phase. On the blue curve in (b) that derivative stays bounded while its ratio to $`\epsilon=1/k`$ diverges. A uniform bound of order unity falls short of the almost-EGS hypothesis.
 
 Left, the source and response rescaled by $`K(1)`$. Circles give independent phase integration. Right, the comoving third derivative divided by $`\epsilon K(1)`$ at phase one. The reference parameter is the same for all three curves.
 

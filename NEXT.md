@@ -2,9 +2,9 @@
 
 ## Current situation
 
-**v1.8.0 · E4 under review.** The last accepted scientific checkpoint is [E3 at 2208339875b55e4f6d0b5e8a94f98b5c359e58f1](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/2208339875b55e4f6d0b5e8a94f98b5c359e58f1).
+**v1.9.0 · E5 under review.** Last accepted science at E4, [1864b930e15c0da47679d83c54551a9c63002a7b](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/1864b930e15c0da47679d83c54551a9c63002a7b). The [figure and citation amendment](AUDIT.md#physics-and-figure-audit) is at [a24ac61c84666d1d2972284a00e922fe4360bb2f](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a24ac61c84666d1d2972284a00e922fe4360bb2f).
 
-The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [triage](AUDIT.md#project-plan-triage), [scientific deliverables](PROJECT-PLAN.md#scientific-deliverables), [version roadmap](PROJECT-PLAN.md#version-roadmap) and [policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 148 outputs on main and 65 at the tag. Keep the private research archive separate.
+The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [triage](AUDIT.md#project-plan-triage), [scientific deliverables](PROJECT-PLAN.md#scientific-deliverables), [version roadmap](PROJECT-PLAN.md#version-roadmap) and [policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 151 outputs on main and 65 at the tag. Keep the private research archive separate.
 
 ### Resume from a fresh checkout
 
@@ -35,15 +35,15 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** E4 under review. E3 is accepted. The octopole gradient determines the initial rate of the stress response in the paired test.
+**Review** E5 under review. E4 is accepted. The third time derivative of the resolved longitudinal dipole is conditionally bounded at both lengths.
 
-**Current task — [scientific review of E4](PROJECT-PLAN.md#next-gate).** Read the [acceptance](AUDIT.md#e3-acceptance), [stress balance](supplementary-materials/STAGE-E4-STRESS-RESPONSE.md) and [review](AUDIT.md#e4-review).
+**Current task — [scientific review of E5](PROJECT-PLAN.md#next-gate).** Start with [Fig. 23 and the signed comparison](README.md#f23--how-a-hidden-octopole-reaches-the-dipole). Read [E4 acceptance](AUDIT.md#e4-acceptance) and [E5 evidence](AUDIT.md#e5-review).
 
-1. Reproduce [Fig. 23](README.md#f23--how-a-hidden-octopole-reaches-the-dipole). Keep the node and the crest distinct. Check both widths and the sign of the octopole divergence.
-2. Compare the [onset estimates](diagnostics/E4-onset.csv), including half amplitude. Inspect the [mixed control](diagnostics/E4-balance.csv) for volume transport, covariance and constraint errors.
-3. Check the factor of three from the moving ends. The estimate links two components at the initial event. The [regional requirements](PROJECT-PLAN.md#radiation-smallness-at-each-length) remain unchanged.
+1. Check the [estimate](supplementary-materials/STAGE-E5-RESOLVED-DIPOLE.md) against D18. Identify the stronger initial norm and the common interval.
+2. Reproduce the [two integration methods](diagnostics/E5-bounds.csv) at both lengths. Check endpoint motion, constraint identities, positive energy and the FL zero.
+3. Distinguish the signed [histories](outputs/E5-histories.csv) from the conditional bound. The remaining ordered norms require separate arguments.
 
-**Proposed v1.9.0 after review.** Test whether the D18 hypotheses control the resolved third dipole derivative throughout a common interval at both lengths. Include motion of the ends and division by photon energy. Identify any missing estimate before adding variables.
+**Proposed v1.10.0 after review.** Derive the two mixed first space and time derivatives of the resolved dipole in the central frame. Recover the commutator and the FL limit. Record any missing connection data before extending the claim.
 
 Keep the [effective phase space](PROJECT-PLAN.md#effective-phase-space-and-reconstruction) open. D17 tests one instantaneous projection. Record which observables a candidate state predicts and what correlations or memory are missing. Delay reconstruction under uncertainty and possible KAM barriers are conditional research questions. Neither is a conclusion of D17.
 

@@ -1,6 +1,6 @@
 # E1 — Does resolving the radiation stress commute with its divergence?
 
-**v1.5.0 · 30 December 2026 · under review**
+**v1.5.0 · 30 December 2026 · [accepted](../AUDIT.md#e1-and-e2-acceptance)**
 
 [Fig. 20](../figures/Proper-window-panel.pdf) · [Operator](../functions/proper_window.py) · [Checks](../diagnostics/E1-checks.txt) · [Resolution comparisons](../diagnostics/E1-resolution.csv)
 

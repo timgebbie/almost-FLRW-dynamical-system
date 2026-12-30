@@ -1,6 +1,6 @@
 # D19 — What do the linked views tell us about stability?
 
-**v1.4.0 · 29 December 2026 · under review**
+**v1.4.0 · 29 December 2026 · [accepted](../AUDIT.md#d19-acceptance)**
 
 [Fig. 19](../README.md#f19--from-the-fl-orbit-to-local-departures) · [Vector figure](../figures/AlmostFLRW-Linked-Views.pdf) · [Signed fields](../outputs/D19-views.csv) · [Checks](../diagnostics/D19-checks.txt)
 
