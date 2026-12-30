@@ -1,5 +1,12 @@
 # Change log
 
+## v1.6.0 — 30 December 2026 · E2 under review
+
+- Exhibit two phases with identical resolved inputs at both E1 lengths and opposite photon flux rates. Test joining adjacent windows and adding nearby resolved profiles on independent data.
+- Sample nine of the 45 smallness norms and the rank-four value separately. Record missing evidence, the area and constraint checks, Fig. 21 and supplementary edition v0.26.0.
+- Allow compatible initial data in D4 and extra transported moments in E1. No evolution equation or dependency changes. Preserve all earlier outputs apart from the P1 version heading.
+- Check the first live review record and reject duplicate roadmap numbers. Keep both scale studies under scientific review. No tag.
+
 ## v1.5.0 — 30 December 2026 · E1 under review
 
 - Clarify the family parameter, proposed regional diagnostic and sampled entries in the plan. Specify what the prediction test may use. This documentation amendment changes no results.

@@ -63,10 +63,16 @@ def validate(files):
     require(status, 'Missing checkpoint status')
     for name in LIVE:
         for record in (PRIORITY, MILESTONE, status):
-            require(record in files[name].splitlines(), 'Scope or review mismatch in '+name)
+            prefix = record.split(' ', 1)[0]+' '
+            live = next((s for s in files[name].splitlines() if s.startswith(prefix)), '')
+            require(live == record, 'Scope or review mismatch in '+name)
     plan = files['PROJECT-PLAN.md']
     roadmap = plan.partition('### Version roadmap\n')[2].partition('\n## ')[0]
     rows = re.findall(r'^\| v([^ ]+) · ([^|]+?) \|', roadmap, re.M)
+    numbers = [number for number, _ in rows]
+    require(len(set(numbers)) == len(numbers), 'Duplicate roadmap number')
+    require([number for number, label in rows if label != 'proposed'][-1:] == [v],
+            'Current checkpoint must be the latest opened roadmap entry')
     labels = [label for number, label in rows if number == v]
     require(len(labels) == 1 and status.split('.')[0].endswith(' '+labels[0]),
             'Current version or review status missing from roadmap')
@@ -95,6 +101,13 @@ def self_test(files):
         except ValueError:
             continue
         raise RuntimeError('Accepted invalid version or candidate state '+ver)
+    audit = files['AUDIT.md']
+    try:
+        validate({**files, 'AUDIT.md': '**Review** stale record\n'+audit})
+    except ValueError:
+        pass
+    else:
+        raise RuntimeError('An old audit entry masked a stale current review')
     for path, token in [('CITATION.cff', '\nversion:'), ('NEXT.md', MILESTONE),
                         ('PROJECT-PLAN.md', '### Version roadmap'),
                         ('README.md', PRIORITY), ('PROJECT-PLAN.md', '## Scientific objective'),

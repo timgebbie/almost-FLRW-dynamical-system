@@ -43,7 +43,7 @@ class Periodic:
         return evaluate
 
 
-def resolve(data, centres, widths, order, lam):
+def resolve(data, centres, widths, order, lam, *, extra=None):
     """Evaluate all windows at one proper time. First axis is width, second site."""
     A, B, X, Y, b0, m, r, j, stress, jt, ht = data
     series = Periodic(A)
@@ -142,6 +142,12 @@ def resolve(data, centres, widths, order, lam):
     hrate = mean(doth)+cov(theta, h)+boundary(u*centred(h))
     ray = hrate+hb**2+(mean(dust)+2*rb-2*lam)/6
     friedmann = 3*hb**2-2*db-3*bb**2-mean(dust)-rb-lam
+    # Extra physical moments follow the same transport and quadrature.
+    additional = {}
+    if extra:
+        for name, f in extra.items():
+            f0 = np.mean(f)
+            additional[name] = f0+mean((xyz@series.coefficients(f-f0)).real)
     return dict(volume=volume, m=mean(dust), h=hb, S=2*(xb-yb)/(3*hb), P=ab/rb, v=jb/rb,
                 grad_P=(da-ab*dr/rb)/rb, b=bb, a=ab, r=rb, j=jb,
                 div_before=div, div_after=div_resolved, pi_cov=pi_cov,
@@ -156,7 +162,7 @@ def resolve(data, centres, widths, order, lam):
                 pi_check=div-div_resolved-pi_cov,
                 iso_check=(mean(d[6])-dr)/3-iso_gap,
                 gradient_check=mean(d[8])-da+2*pi_cov,
-                P_ratio_bias=ab/rb-mean(a/energy))
+                P_ratio_bias=ab/rb-mean(a/energy), **additional)
 
 
 def snapshot(y, D, W, z, r0, rhs, m0):

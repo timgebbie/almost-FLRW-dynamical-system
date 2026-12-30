@@ -1,0 +1,16 @@
+E2 | Photon momentum prediction from resolved fields at fixed proper lengths
+Exact FL control passed. Instantaneous predictors use no endpoints or time samples.
+Opposite dipoles: maximum difference in retained input fields 2.220446e-16
+Absolute rate at paired antinodes 6.540288e-07, separation 1.3080576e-06
+Common scalar constraint correction -6.26592292e-16
+Independent profiles | peak absolute errors, coarse log step, half step and extrapolation
+A L=0.3926991  1.525959e-08 1.3536e-11 3.383799e-12 1.092164e-15
+Largest of nine sampled entries ('P', 'D'), 0.02082766
+A L=0.7853982  5.129205e-08 2.140557e-11 5.354995e-12 7.68705e-15
+Largest of nine sampled entries ('P', 'D'), 0.0150721
+B L=0.3926991  1.017119e-07 4.401289e-11 1.101133e-11 1.292725e-14
+Largest of nine sampled entries ('P', 'D'), 0.0308472
+B L=0.7853982  2.009701e-07 3.1531e-10 7.883186e-11 5.251874e-14
+Largest of nine sampled entries ('v', 'T'), 0.0131475
+Each width: 9 of 45 smallness entries and 1 of 7 rank-four entries sampled.
+No missing bound is filled by zero. No closed evolution or uniform estimate inferred.

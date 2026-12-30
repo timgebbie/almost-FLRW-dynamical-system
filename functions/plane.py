@@ -2,7 +2,11 @@
 import numpy as np
 from bianchi import Model
 
-def evolve(anchor, k, eta, duration, samples, resolution, observer=None):
+def evolve(anchor, k, eta, duration, samples, resolution, observer=None, *, initial_data=None):
+    """Evolve D4. Optional data supply X, Y, dust and brightness at A=B=0.
+
+    The caller must check constraint compatibility and regularity for its data.
+    """
     nx,nz,steps=resolution
     assert steps%(samples-1)==0 and nx%2==0
     m0,r0,L=Model(anchor,0,eta).densities
@@ -19,8 +23,13 @@ def evolve(anchor, k, eta, duration, samples, resolution, observer=None):
     def dx(a):
         return np.fft.irfft(freq*np.fft.rfft(a))
     y=np.zeros((4+nz,nx))
-    y[2:4]=1
-    y[4:]=1+eta*np.cos(k*x)*(3*z*z-1)/2
+    if initial_data is None:
+        y[2:4]=1
+        y[4:]=1+eta*np.cos(k*x)*(3*z*z-1)/2
+    else:
+        y[2],y[3],m0,y[4:]=initial_data(x,z,m0,r0,L)
+        if not np.all(np.isfinite(m0)) or np.min(m0)<=0:
+            raise ValueError('Invalid initial dust density')
     def eval_state(y,record=False):
         a,c,X,Y=y[:4]
         F=y[4:]

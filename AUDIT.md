@@ -1,6 +1,30 @@
-# Almost-FLRW dynamical systems · v1.5.0
+# Almost-FLRW dynamical systems · v1.6.0
 
-[Latest review](#e1-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#e2-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## E2 review
+
+**v1.6.0 · 30 December 2026 · under review.** The [planning amendment](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/c9bd3d3f39f26ea83aea68ac397c1d4fe5498420) precedes this compatible prediction study under [Sec. 2.2](VERSION_POLICY.md#22-minor-versions). The instruction to proceed covers the investigation. No release, candidate or acceptance is inferred.
+
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** E2 under review. E1 and E2 await scientific acceptance. D19 remains the last accepted checkpoint.
+
+**Result for review.** The [derivation](supplementary-materials/STAGE-E2-WINDOW-PREDICTION.md) distinguishes joining adjacent proper windows from predicting their time derivatives. Two phases of a constraint-compatible mode give identical retained profiles at both widths. Their initial photon flux rates at a marked antinode differ by 1.30806 × 10⁻⁶ in model units. The distinct signs are physically relevant at a fixed centre. The phases are related by translation. No claim about inequivalent global spacetimes follows.
+
+**Independent tests.** [Fig. 21](README.md#f21--what-information-survives-averaging) shows the two phases and two independent initial profiles. The [predictor](functions/window_prediction.py) takes resolved fields and the central distance measure. It receives no original endpoint values or later samples. Four extra resolved profiles are supplied at each instant. The [precision report](diagnostics/E2-resolution.csv) tests the rate, area, spatial reconstruction and both constraints. The flux and area comparisons improve, but the direct gravitational residuals still exceed the covariance corrections.
+
+**Almost-EGS interpretation.** The [inventory](diagnostics/E2-inventory.csv) retains all 62 D18 rows per profile and width. Nine of the 45 smallness entries and the separate rank-four value are sampled. On profile B the largest sampled entry switches from the spatial quadrupole derivative to the dipole time derivative. The latter is computed from histories for diagnosis. It is unavailable to the predictors. No numerical family parameter, regional supremum, stability boundary or autonomous scale evolution has been established.
+
+**Additional checks outside the standard build.** Repeat the two E2 profiles at 13 equally spaced times on the same 64 centres, varying one resolution at a time. Relative to 128 spatial labels, 32 angular nodes and 960 steps, the maximum absolute change in the prediction was below 5.3 × 10⁻¹⁹ at 256 labels, 5.0 × 10⁻¹⁹ at 40 angular nodes and 7.1 × 10⁻¹⁸ at 1,920 steps. A separate Cartesian component calculation rotated the axial tensors of ranks one to three along two transverse directions. The combined squared derivatives for unit longitudinal amplitude were 2, 9 and 30 to within 10⁻⁹, as used in the diagnostic.
+
+**Failures and repairs.** A first replay grid of 192 labels did not contain the 128 requested centres. Using 256 labels restored exact matching. Direct time differentiation of the log area missed the 10⁻¹² tolerance by up to a factor of 5.49. Removing the common expansion before taking the logarithm helped but the first integration still missed the tolerance. Doubling the E2 step counts, retaining the original tolerance and checking increments independently brought the maximum derivative discrepancy below 4.28 × 10⁻¹³. Independent time differences do not measure the smallest corrected residuals reliably. The examples stay in the irrotational plane class.
+
+**Configuration.** E1 at [a094e13](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a094e1314a6e29de41e42244ff189686527fcf4d) reproduced 128 files. Its live figure and 369 mathematical expressions across four pages passed the rendering check. E2 adds seven files to the reference output set, bringing the total to 135. The [build](BUILD.md) runs 24 check scripts, 23 data and figure scripts and two additional audits. The previous output changes only in the P1 version heading. The preflight now checks the first review entry so that an older audit record cannot mask a stale current decision. It also rejects duplicate roadmap numbers. The objective and version convention retain their protected digests.
+
+**Decision ahead.** Review [E1](#e1-review) and [E2](#e2-review) with the [next gate](PROJECT-PLAN.md#next-gate). Withhold later neighbouring profiles before claiming that the added information can be predicted. A reconstruction failure concerns the specified projection. It does not rule out an enlarged effective state.
 
 ## Radiation diagnostic and plan audit
 
@@ -387,6 +411,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
+| Resolved prediction and radiation norms | [E2 under review](#e2-review) | Opposite rates are possible at equal retained profiles. Nine smallness entries sampled. |
 | Proper-window comparison | [E1 under review](#e1-review) | Endpoint information explains the leading flux rate correction. Closure remains open. |
 | Linked projections | [D19 accepted](#d19-acceptance) | Signed pressure and its gradient have different roles. The mesh gives no boundary of the almost-EGS region. |
 | Regional persistence | [Accepted conditional plane estimate](#d18-acceptance) | [D18](#d18-review) requires stronger data and common smooth existence. |
@@ -408,7 +433,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 
