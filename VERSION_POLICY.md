@@ -609,7 +609,7 @@ A direction to proceed with a scientific stage does not authorise a change to th
 
 ### Evidence accepted
 
-The ledger in Sec. 4 records the checkpoints. The [audit](AUDIT.md#audit-index) retains the checks, numerical qualifications and review decisions. The [figure evidence](supplementary-materials/FIGURE-EVIDENCE.md) links them to the physical argument.
+The [README summary](README.md#version-control-and-release-policy) lists one version or stage per row, newest first, with the verified change, evidence or status and release reference. Keep proposals in Future situation. The ledger in Sec. 4 records the checkpoints. The [audit](AUDIT.md#audit-index) retains the checks, numerical qualifications and review decisions. The [figure evidence](supplementary-materials/FIGURE-EVIDENCE.md) links them to the physical argument.
 
 ### Future situation
 

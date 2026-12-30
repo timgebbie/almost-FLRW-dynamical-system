@@ -16,7 +16,7 @@
 
 At fixed proper length $`L`$ we follow the dust flow and ask whether the almost-EGS bounds persist. At different lengths we compare the same solution and ask which information survives [coarse-graining](PROJECT-PLAN.md#connection-to-the-covariant-rg-project). The arrows describe a proposed relation between theories. Composition of these maps and the infrared limit remain open.
 
-[Latest figure and interval estimate](#f23--how-a-hidden-octopole-reaches-the-dipole) · [Current situation](#current-situation) · [Physical frame and smallness](#physical-frame-and-almost-egs-smallness) · [Linked phase space](#f19--from-the-fl-orbit-to-local-departures) · [Future situation](#future-situation) · [Version policy](#version-control-policy)
+[Latest figure and interval estimate](#f23--how-a-hidden-octopole-reaches-the-dipole) · [Current situation](#current-situation) · [Physical frame and smallness](#physical-frame-and-almost-egs-smallness) · [Linked phase space](#f19--from-the-fl-orbit-to-local-departures) · [Future situation](#future-situation) · [Version policy](#version-control-and-release-policy)
 
 ## Robertson–Walker geometry and Friedmann–Lemaître dynamics
 
@@ -553,7 +553,7 @@ x_i(N)=\frac{x_{i0}e^{-n_i(N-N_0)}}{\sum_j x_{j0}e^{-n_j(N-N_0)}}.
 
 **Milestone** A single phase-space representation of the stability argument.
 
-The next question is whether $`\mathcal T\mathcal D v_L`$ and $`\mathcal D\mathcal T v_L`$ remain controlled when the window moves. Their difference tests how spatial transport and expansion enter the resolved description. The full set of regional bounds, general rotation and the infrared limit remain open.
+[Proposed v1.10.0](PROJECT-PLAN.md#next-gate) asks whether $`\mathcal T\mathcal D v_L`$ and $`\mathcal D\mathcal T v_L`$ remain controlled when the window moves. Their difference tests how spatial transport and expansion enter the resolved description. The full set of regional bounds, general rotation and the infrared limit remain open.
 
 ### Physical time and scale
 
@@ -587,17 +587,30 @@ See [source provenance](source/README.md) for the frozen inputs and distribution
 
 [Figure data, numerical checks and assumptions](supplementary-materials/FIGURE-EVIDENCE.md) · [Build instructions](BUILD.md) · [Derivations](supplementary-materials/README.md)
 
-## Version-control policy
+<a id="version-control-policy"></a>
+
+## Version-control and release policy
+
+The [version policy](VERSION_POLICY.md) governs `vX.Y.Z`, release candidates and immutable tags. [VERSION](VERSION) identifies the working tree. Only v1.0.0 has been released.
 
 **Review** E5 under review. E4 is accepted. The third time derivative of the resolved longitudinal dipole is conditionally bounded at both lengths.
 
-| Released | Accepted science | Under review on main | Proposed next |
+| Version or stage | Verified change | Evidence / status | Release reference |
 |---|---|---|---|
-| [v1.0.0](RELEASE-NOTES.md) | [v1.8.0](AUDIT.md#e4-acceptance) | [v1.9.0](AUDIT.md#e5-review) | [v1.10.0](PROJECT-PLAN.md#next-gate) |
+| v1.9.0 | Finite-time bound on the resolved dipole derivative | [Under review](AUDIT.md#e5-review) | [`0f2b32f3`](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/0f2b32f33b41bb74224f25877b31c284dcb5afab) |
+| v1.8.0 | Octopole source of the initial dipole response | [Accepted](AUDIT.md#e4-acceptance) | [`1864b930`](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/1864b930e15c0da47679d83c54551a9c63002a7b) |
+| v1.7.0 | Evolution of the flux response to window width | [Accepted](AUDIT.md#e3-acceptance) | [`22083398`](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/2208339875b55e4f6d0b5e8a94f98b5c359e58f1) |
+| v1.6.0 | Indistinguishable mean profiles with opposite flux rates | [Accepted](AUDIT.md#e1-and-e2-acceptance) | [`7c746191`](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/7c7461919277fb1b671d5f05a70e0cff8f4754f8) |
+| v1.5.0 | Photon momentum at two proper lengths | [Accepted](AUDIT.md#e1-and-e2-acceptance) | [`a094e131`](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a094e1314a6e29de41e42244ff189686527fcf4d) |
+| v1.4.0 | Linked projections of the FL orbit and transverse motion | [Accepted](AUDIT.md#d19-acceptance) | [`f815c235`](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/f815c235c2db23d60f004e7b7184cd72a7cfcdbb) |
+| v1.3.0 | Conditional regional bounds in plane symmetry | [Accepted](AUDIT.md#d18-acceptance) | [`28a17704`](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/28a17704aaf25e50fd02e3d542e813c627a626b4) |
+| v1.2.0 | Local states with different spatial sources | [Accepted](AUDIT.md#d17-review) | [`e1c1abda`](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/e1c1abda6e9115d694e4a98559b968525ee6555c) |
+| v1.1.0–v1.1.7 | Radiation transport, ordered derivatives and shear recovery | [Reconciled](AUDIT.md#version-reconciliation) | [`97e52efb`](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/97e52efbe4dd2a46ac3a2931ebaded8b6c124811)–[`016c49d1`](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/016c49d1995c288882a7529c5c2e6e48d594b067) |
+| v1.0.0 | FL dynamics, restricted departures and rotation bounds | [Published](AUDIT.md#release-review) | [Release v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) |
 
-In `vX.Y.Z`, X changes the scientific baseline, Y adds compatible work and Z corrects it. Reserve `-rc.N` for final review immediately before an intended release.
+Commit links identify untagged checkpoints. The [full ledger](VERSION_POLICY.md#4-historical-version-ledger) includes earlier versions and the individual v1.1 entries. The suffix `-rc.N` is reserved for final review before an intended release.
 
-[Project plan](PROJECT-PLAN.md#version-roadmap) · [Version policy](VERSION_POLICY.md) · [Audit](AUDIT.md) · [Resume](NEXT.md) · [Change log](CHANGELOG.md)
+[Project plan](PROJECT-PLAN.md#version-roadmap) · [Audit](AUDIT.md) · [Resume](NEXT.md) · [Change log](CHANGELOG.md)
 
 ## Citation and licence
 
