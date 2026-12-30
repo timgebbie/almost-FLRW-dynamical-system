@@ -4,6 +4,8 @@
 
 ## E5 review
 
+**31 December 2026 · Display amendment under Sec. 2.5.** GitHub displayed the 24 figures in reverse order and rendered 236 expressions in the [README](README.md). Following the links from Figs. 5 and 23 exposed literal TeX on older supplementary pages. Converted the supplementary overview and D1–D8 to the same inline and display conventions. Compared the mathematical content before and after the conversion. No inputs, equations of motion or numerical results changed. All 151 outputs of the [scientific checkpoint](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/0f2b32f33b41bb74224f25877b31c284dcb5afab) reproduced byte for byte.
+
 **v1.9.0 · 30 December 2026 · under review.** This compatible investigation under [Sec. 2.2](VERSION_POLICY.md#22-minor-versions) tests whether control at the initial event persists. The [estimate](supplementary-materials/STAGE-E5-RESOLVED-DIPOLE.md) and [comparison](tests/check_resolved_dipole.py) form the new result. No candidate or tag.
 
 **Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.

@@ -2,6 +2,7 @@
 
 ## v1.9.0 — 30 December 2026 · E5 under review
 
+- 31 December 2026. Repair equation display in nine supplementary documents linked from the captions. Scientific version unchanged.
 - Record E4 acceptance. Present results in reverse order in the README, retaining the original figure identifiers. Complete the source citation in the D1 report and its generator.
 - Bound the third projected time derivative of the resolved dipole on a common regular interval. Add supplementary edition v0.29.0, the fixed-offset comparison and the FL control.
 
