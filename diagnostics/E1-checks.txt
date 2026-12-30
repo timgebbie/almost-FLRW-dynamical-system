@@ -1,0 +1,34 @@
+E1 | Fixed proper widths in H_ref units, D4 present reference, 31 times and 32 centres
+FL preserved, homogeneous D2 shear retained, D3 higher moment hidden by FL stress
+Peak manufactured relabelling difference 3.10862e-15
+Direct divergence minus covariance identity, peak residual 1.71387e-21
+Time identity residual 1.78671e-22, flux balance residual 7.52455e-20
+Independent log-width derivative difference 9.28188e-20
+Nine-sample interior flux-rate difference 7.10482e-16
+Relative onset errors, stress and time terms 0.00436056 2.52347e-06
+Full / half amplitude peak ratios (stress, time, remainder) 4.000001 2 4
+Peak absolute values over sampled centres and times, quarter then half wavelength
+P 0.0024069696 0.0017826955
+S 4.9687734e-08 4.212893e-08
+v 0.0027667407 0.0024728004
+grad_P 0.009603374 0.0067906109
+P_ratio_bias 3.0228982e-07 1.0070976e-06
+div_before 1.5702208e-06 1.1103138e-06
+pi_cov 9.7928091e-17 2.7503364e-16
+iso_gap 4.2534269e-17 1.3448154e-16
+time_gap 1.7997315e-08 6.2250596e-08
+transport_cov 4.2518364e-16 1.220452e-15
+scale_j 1.9054308e-08 6.6231526e-08
+time_remainder 5.4740437e-16 1.5709484e-15
+rate 1.5702208e-06 1.1103138e-06
+rate_gap 1.7997315e-08 6.2250596e-08
+after_scale 1.085245e-15 3.1180198e-15
+C_mean 2.1411866e-12 2.1278139e-12
+C_gap 1.9010543e-16 5.964346e-16
+J_mean 7.1485106e-14 3.046798e-14
+J_gap 5.5354491e-17 1.7835883e-16
+B_rate_gap 5.8536792e-10 2.1715232e-09
+FL_constraint 2.1409541e-12 2.1289637e-12
+FL_rate 4.4346071e-10 1.6502806e-09
+Covariance corrections to the constraints are below the raw residuals.
+No closed effective dynamics or regional almost-EGS certification follows.

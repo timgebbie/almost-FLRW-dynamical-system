@@ -1,0 +1,24 @@
+{
+  "wavelength_fractions": [0.25, 0.5],
+  "quadrature_orders": [12, 24, 36],
+  "centre_count": 32,
+  "replay_substeps": 10,
+  "log_width_step": 0.001,
+  "figure_time": 0.2,
+  "tolerances": {
+    "geometry": 1e-13,
+    "relabel": 1e-12,
+    "homogeneous": 1e-10,
+    "divergence_identity": 1e-20,
+    "flux_balance": 1e-17,
+    "time_identity": 1e-20,
+    "constraint_identity": 5e-15,
+    "scale_difference": 1e-17,
+    "flux_difference": 1e-14,
+    "onset_relative": 0.01,
+    "amplitude_relative": 0.001,
+    "pi_refinement": 1e-21,
+    "time_refinement": 1e-15,
+    "resolved_fields": 1e-10
+  }
+}

@@ -1,6 +1,6 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.24.0 · 29 December 2026 · D19 under review with v1.4.0. D18 was accepted with edition v0.23.0. D17 was accepted with edition v0.22.0. D16 was accepted with edition v0.21.0. D15 was accepted with edition v0.20.0. D14 was accepted with edition v0.19.0. D13 was accepted with edition v0.18.0. D12 was accepted with edition v0.17.0. D11 was accepted with edition v0.16.0. D10 was accepted with edition v0.15.0. D9 was accepted with edition v0.14.0. Edition v0.13.0 remains with the v1.0.0 release. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
+**Edition:** v0.25.0 · 30 December 2026 · E1 under review with v1.5.0. D19 was accepted with edition v0.24.0. D18 was accepted with edition v0.23.0. D17 was accepted with edition v0.22.0. D16 was accepted with edition v0.21.0. D15 was accepted with edition v0.20.0. D14 was accepted with edition v0.19.0. D13 was accepted with edition v0.18.0. D12 was accepted with edition v0.17.0. D11 was accepted with edition v0.16.0. D10 was accepted with edition v0.15.0. D9 was accepted with edition v0.14.0. Edition v0.13.0 remains with the v1.0.0 release. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
 
 The [version reconciliation](../AUDIT.md#version-reconciliation) applies to the D9–D16 project labels. The independent supplementary editions and the calculations are unchanged.
 
@@ -237,6 +237,8 @@ The project distinguishes three levels of description:
 | UV (resolved classical theory) | Exact, nonlinear 1+3 covariant Einstein–matter equations, retaining the resolved geometrical and matter degrees of freedom. |
 | Intermediate scales | A scale-dependent almost-FLRW effective description, retaining resolved deviations and the effects of unresolved correlations. |
 | IR (large-scale effective theory) | FLRW as a candidate limiting description, subject to a demonstrated closure and suitable scale-separation and stability conditions. |
+
+The [E1 comparison](STAGE-E1-PROPER-WINDOWS.md) now supplies a restricted calculation of the spatial and temporal residuals for the longitudinal photon flux. The full effective dynamics remain open.
 
 Here UV refers to resolution within the classical theory, not to a claim about a fundamental quantum theory of gravity. The exact geometrical FLRW invariant subset is already a solution sector of the UV equations. This fact alone does not imply that generic coarse-grained inhomogeneous solutions approach that subset; it is necessary to distinguish the exact symmetry reduction from an emergent effective FLRW limit.
 
@@ -537,3 +539,7 @@ The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and G
 ## D19 — Linked views of the same solution
 
 [Fig. 19](../figures/AlmostFLRW-Linked-Views.pdf) compares the Planck-normalised reference, signed shear and radiation fraction. [D19](STAGE-D19-LINKED-VIEWS.md) derives the two initial responses and relates the extrema and nodes to the almost-EGS bounds. The [signed period](../outputs/D19-views.csv) retains the gradient and dipole omitted by the figure.
+
+## E1 — Physical resolution of the radiation momentum balance
+
+[Fig. 20](../figures/Proper-window-panel.pdf) compares two proper lengths at the same events. [E1](STAGE-E1-PROPER-WINDOWS.md) derives the stress covariance and the change in the flux rate when the window boundaries move through the dust. The [checks](../diagnostics/E1-checks.txt) retain the numerical limits on the constraint comparison.

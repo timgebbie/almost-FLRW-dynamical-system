@@ -1,6 +1,28 @@
-# Almost-FLRW dynamical systems · v1.4.0
+# Almost-FLRW dynamical systems · v1.5.0
 
-[Latest review](#d19-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#e1-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## E1 review
+
+**v1.5.0 · 30 December 2026 · under review.** The maintainer accepted [D19](#d19-acceptance) and authorised the two-length investigation. E1 begins the planned scale comparison under [Sec. 2.2](VERSION_POLICY.md#22-minor-versions). The objective, numbering convention and original evolution equations are unchanged.
+
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** E1 under review. The fixed-resolution milestone was accepted at D19. The first scale comparison tests the photon momentum balance.
+
+**Question and choices.** Can the resolved stress predict the resolved photon flux rate? The [operator](functions/proper_window.py) uses projected longitudinal parallel transport, plane symmetry and the proper volume per unit transverse coordinate area in the D4 dust frame. The two fixed full widths are one quarter and one half of the initial model wavelength. This choice and the instantaneous comparison connection are part of the experiment. They have no unique observational status.
+
+**Result for review.** [E1](supplementary-materials/STAGE-E1-PROPER-WINDOWS.md) gives a stress covariance and an independent contribution from relative motion at the ends of the window. [Fig. 20](README.md#f20--one-radiation-field-at-two-proper-lengths) shows their different spatial dependence. At the larger width the maximum absolute photon flux rate error drops from 6.23 × 10⁻⁸ to 3.12 × 10⁻¹⁵ when the leading width term is retained. Its evaluation uses the original boundary data. Under the D18 assumptions the width term may be first order in the smallness parameter, with second-order residual correlations at these fixed lengths. The statement concerns this projected balance only.
+
+**Checks.** The [test](tests/check_windows.py) preserves FL and homogeneous shear and keeps the D3 stress degeneracy. A manufactured relabelling initially compared different physical centres. Matching the mapped centres gave a maximum difference below 3.11 × 10⁻¹⁵. The [comparisons](diagnostics/E1-resolution.csv) cover D4 refinement, independent D18 evolution and three integration orders. Analytic onset, an amplitude check and independent time and width differences support the [reported identities](diagnostics/E1-checks.txt). The reference build has 23 checks, 22 data and plotting scripts, two further audits and 128 outputs. Live rendering is checked separately from the build.
+
+**Limits and stopping condition.** The two means alone do not provide the width derivative. The comparison area need not evolve with the mean transverse rate. In the direct constraints numerical residuals exceed the covariance corrections. No effective constraint propagation, almost-EGS threshold, rotating extension or autonomous scale flow is inferred. The [next proposed test](PROJECT-PLAN.md#version-roadmap) withholds the underlying endpoint data. Scientific acceptance and publication are separate decisions.
+
+## D19 acceptance
+
+**v1.4.0 · 30 December 2026 · accepted.** The maintainer accepted [D19 at f815c235c2db23d60f004e7b7184cd72a7cfcdbb](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/f815c235c2db23d60f004e7b7184cd72a7cfcdbb) with the [scope of the review](#d19-review). This covers Fig. 19, its signed interpretation and derivation in the stated irrotational class. A clean reconstruction matched all 122 files. GitHub displayed the figure and 178 README expressions without a rendering error. The plan, D19 supplement and audit also passed the live rendering check. The conditional D18 assumptions remain in force. No release candidate or tag.
 
 ## D19 review
 
@@ -352,7 +374,8 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
-| Linked projections | [D19 under review](#d19-review) | Signed pressure and its gradient have different roles. The mesh gives no boundary of the almost-EGS region. |
+| Proper-window comparison | [E1 under review](#e1-review) | Endpoint information explains the leading flux rate correction. Closure remains open. |
+| Linked projections | [D19 accepted](#d19-acceptance) | Signed pressure and its gradient have different roles. The mesh gives no boundary of the almost-EGS region. |
 | Regional persistence | [Accepted conditional plane estimate](#d18-acceptance) | [D18](#d18-review) requires stronger data and common smooth existence. |
 | Common local state | Accepted restricted comparison | [D17](#d17-review) identifies the missing stress gradient. Closure remains open. |
 | Higher angular ranks | Accepted cubic estimate | [D16](supplementary-materials/STAGE-D16-LOG-RANKS.md) and [checks](diagnostics/D16-checks.txt) |
@@ -372,7 +395,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

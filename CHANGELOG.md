@@ -1,6 +1,14 @@
 # Change log
 
-## v1.4.0 — 29 December 2026 · D19 under review
+## v1.5.0 — 30 December 2026 · E1 under review
+
+- Compare the same D4 events at two proper lengths. Derive the spatial covariance, motion of the boundaries and the width derivative in the normalised volume integral.
+- Check the photon flux rate, constraint and area corrections, almost-EGS orders and numerical limitations. Retain the FL, homogeneous shear and D3 controls.
+- Add Fig. 20, two tables, two diagnostics and supplementary edition v0.25.0. Earlier outputs retain their contents apart from the P1 version heading. The existing evolution code and software dependencies are unchanged.
+
+## v1.4.0 — 29 December 2026 · D19 accepted
+
+- Record scientific acceptance on 30 December 2026. The release decision remains separate.
 
 - Close the visual workshop. Reproduce the linked density, shear and radiation fraction views in Python as Fig. 19. Label the worldlines by the sign of their initial radiation quadrupole.
 - Derive the initial radiation fraction response and compare both signs with the plane solution. Preserve the missing node, full period and the distinction between a signed component and a regional bound.
