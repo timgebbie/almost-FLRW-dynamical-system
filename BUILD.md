@@ -17,7 +17,7 @@ sha256sum -c FILE-MANIFEST-SHA256.txt
 
 The [control check](scripts/check_control.py) uses the standard library. It also runs inside the verifier. It checks the version, current documents, scientific objective, current roadmap entry, forward numbering and declared priority before running any calculations. Use `python scripts/check_control.py --self-test` to exercise rejection cases. The check covers recorded decisions and textual consistency. A reviewer must assess scientific relevance. For an explicitly authorised final candidate only, record a standalone line of the form `Final candidate for tag vX.Y.Z` in NEXT.md with the actual intended tag and record the decision in the audit. Remove the line when the candidate phase ends.
 
-The verifier checks file digests and package versions before copying code and inputs into temporary storage. It runs twenty-four check scripts, twenty-three data and plotting scripts, the historical accuracy pilot and the separate tilted embedding audit. Assertions must be enabled. It sets one OpenBLAS thread and uses a fresh Matplotlib cache. The final line should read `135 outputs matched byte for byte`. These comprise 48 figure files, 47 diagnostic files and 40 output tables.
+The verifier checks file digests and package versions before copying code and inputs into temporary storage. It runs twenty-five check scripts, twenty-four data and plotting scripts, the historical accuracy pilot and the separate tilted embedding audit. Assertions must be enabled. It sets one OpenBLAS thread and uses a fresh Matplotlib cache. The final line should read `142 outputs matched byte for byte`. These comprise 50 figure files, 51 diagnostic files and 41 output tables.
 
 No source-paper PDFs are needed. Internet access is needed only to obtain the software and its dependencies. A different Python patch level changes the P1 report. System fonts and numerical libraries can also affect file identity. Inspect any differences before interpreting them scientifically. The manifest verifies the supplied snapshot. It does not authenticate the origin of a download.
 
@@ -49,6 +49,7 @@ These commands regenerate files in place. Use a disposable copy and set `OPENBLA
     python tests/check_views.py
     python tests/check_windows.py
     python tests/check_windows_prediction.py
+    python tests/check_width_evolution.py
     python scripts/explore_flrw.py
     python scripts/make_panel.py
     python scripts/make_histories.py
@@ -72,6 +73,7 @@ These commands regenerate files in place. Use a disposable copy and set `OPENBLA
     python scripts/make_linked_views.py
     python scripts/make_proper_window.py
     python scripts/make_window_prediction.py
+    python scripts/make_width_evolution.py
 
 For the D4 reference files set OPENBLAS_NUM_THREADS=1 before running Python. The plane test uses the existing P1 and D2 modules.
 
@@ -79,6 +81,7 @@ D7 uses the D6 source histories generated in memory. The additional command `pyt
 
 Expected outputs:
 
+- `diagnostics/E3-{checks.txt,balance.csv,scores.csv,refinement.csv}`, `outputs/E3-histories.csv` and `figures/Width-evolution-panel.{png,pdf}`. Run `tests/check_width_evolution.py` before `scripts/make_width_evolution.py`. The stress pair must fail prediction with the flux response alone. The test verifies the size of the discrepancy and the separate control.
 - `diagnostics/E2-{checks.txt,inventory.csv,resolution.csv}`, `outputs/E2-{pair,time}.csv` and `figures/Window-prediction-panel.{png,pdf}`. Run `tests/check_windows_prediction.py` after `tests/check_window.py` has built the D18 inventory. Then run `scripts/make_window_prediction.py`. The prediction uses resolved profiles. The independent comparison uses D4 histories and the E1 endpoint formula. Empty inventory cells denote unavailable evidence.
 - `diagnostics/E1-{checks.txt,resolution.csv}`, `outputs/E1-{quarter,half}.csv` and `figures/Proper-window-panel.{png,pdf}`. Run `tests/check_windows.py` after D17 and D19, then `scripts/make_proper_window.py`. Each table contains all 32 centres at 31 proper times.
 - `diagnostics/D19-checks.txt`, `outputs/D19-views.csv` and `figures/AlmostFLRW-Linked-Views.{png,pdf}`. Run `tests/check_views.py` after D9 and D17, then `scripts/make_linked_views.py`. The Python renderer reads the full period and the matched FL history. No workshop files or additional dependencies are required.

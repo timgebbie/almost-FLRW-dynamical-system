@@ -2,9 +2,9 @@
 
 ## Current situation
 
-**v1.6.0 · E2 under review.** The last accepted scientific checkpoint is [D19 at f815c235c2db23d60f004e7b7184cd72a7cfcdbb](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/f815c235c2db23d60f004e7b7184cd72a7cfcdbb).
+**v1.7.0 · E3 under review.** The last accepted scientific checkpoint is [E2 at 7c7461919277fb1b671d5f05a70e0cff8f4754f8](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/7c7461919277fb1b671d5f05a70e0cff8f4754f8).
 
-The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [triage](AUDIT.md#project-plan-triage), [scientific deliverables](PROJECT-PLAN.md#scientific-deliverables), [version roadmap](PROJECT-PLAN.md#version-roadmap) and [policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 135 outputs on main and 65 at the tag. Keep the private research archive separate.
+The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [triage](AUDIT.md#project-plan-triage), [scientific deliverables](PROJECT-PLAN.md#scientific-deliverables), [version roadmap](PROJECT-PLAN.md#version-roadmap) and [policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 142 outputs on main and 65 at the tag. Keep the private research archive separate.
 
 ### Resume from a fresh checkout
 
@@ -35,15 +35,15 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** E2 under review. E1 and E2 await scientific acceptance. D19 remains the last accepted checkpoint.
+**Review** E3 under review. E1 and E2 are accepted. The stress response limits prediction of the dipole.
 
-**Current task — [scientific review of E2 and E1](PROJECT-PLAN.md#next-gate).** Read the [planning audit](AUDIT.md#radiation-diagnostic-and-plan-audit), [E2 derivation](supplementary-materials/STAGE-E2-WINDOW-PREDICTION.md) and [E1 balance](supplementary-materials/STAGE-E1-PROPER-WINDOWS.md). The unmodified E1 study is at [a094e13](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a094e1314a6e29de41e42244ff189686527fcf4d).
+**Current task — [scientific review of E3](PROJECT-PLAN.md#next-gate).** Read the [acceptance record](AUDIT.md#e1-and-e2-acceptance), [derivation](supplementary-materials/STAGE-E3-WIDTH-EVOLUTION.md) and [audit](AUDIT.md#e3-review).
 
-1. Reproduce [Fig. 21](README.md#f21--what-information-survives-averaging) and the two signs on the paired data. Verify that the predictors have no access to endpoints or later observations. The joined profile is a spatial reconstruction.
-2. Recheck the [precision report](diagnostics/E2-resolution.csv), especially the separate area and constraint errors. Keep the D4 and E1 controls.
-3. Compare [the inventory](diagnostics/E2-inventory.csv) with the [definition](PROJECT-PLAN.md#radiation-smallness-at-each-length). Nine of the 45 smallness entries were sampled. No uniform bound, numerical threshold or rotating result follows.
+1. Check the window identity and the factor of two in the initial flux acceleration on both widths. Reproduce [Fig. 22](README.md#f22--the-pressure-gradient-hidden-by-a-window).
+2. Inspect the [balance](diagnostics/E3-balance.csv), [scores](diagnostics/E3-scores.csv) and [refinements](diagnostics/E3-refinement.csv). Separate the initial reconstruction from the two instantaneous E2 benchmarks.
+3. Check the signed second derivative against the [regional requirements](PROJECT-PLAN.md#radiation-smallness-at-each-length). Retain the nine sampled E2 entries. No new regional bound follows.
 
-**Proposed v1.7.0 after review.** Derive the evolution of the signed flux response to width. Withhold later neighbouring profiles. Test the dipole time derivative, area and constraints. Record the first missing correlation or higher derivative before extending the state.
+**Proposed v1.8.0 after review.** Derive the stress response balance. Test whether the supplied initial information determines its rate or provides a controlled error estimate. Stop at the first independent source.
 
 Keep the [effective phase space](PROJECT-PLAN.md#effective-phase-space-and-reconstruction) open. D17 tests one instantaneous projection. Record which observables a candidate state predicts and what correlations or memory are missing. Delay reconstruction under uncertainty and possible KAM barriers are conditional research questions. Neither is a conclusion of D17.
 

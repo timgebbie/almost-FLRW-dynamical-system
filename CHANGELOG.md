@@ -1,5 +1,11 @@
 # Change log
 
+## v1.7.0 — 30 December 2026 · E3 under review
+
+- Record acceptance of E1 and E2 at their reviewed commits. Preserve both reference studies.
+- Differentiate the proper-window momentum balance. Test initial reconstruction against independent evolution, including a hidden stress pair. Add Fig. 22 and supplementary edition v0.27.0.
+- Preserve the coarse onset discrepancy and its refinement. The new result concerns prediction in the plane sector. No regional estimate or release is added.
+
 ## v1.6.0 — 30 December 2026 · E2 under review
 
 - Exhibit two phases with identical resolved inputs at both E1 lengths and opposite photon flux rates. Test joining adjacent windows and adding nearby resolved profiles on independent data.

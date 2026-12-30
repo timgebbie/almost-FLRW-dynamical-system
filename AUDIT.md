@@ -1,6 +1,26 @@
-# Almost-FLRW dynamical systems · v1.6.0
+# Almost-FLRW dynamical systems · v1.7.0
 
-[Latest review](#e2-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#e3-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## E3 review
+
+**v1.7.0 · 30 December 2026 · under review.** Starting from [E2 at 7c7461919277fb1b671d5f05a70e0cff8f4754f8](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/7c7461919277fb1b671d5f05a70e0cff8f4754f8), this compatible investigation follows [Sec. 2.2](VERSION_POLICY.md#22-minor-versions). No candidate or tag.
+
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** E3 under review. E1 and E2 are accepted. The stress response limits prediction of the dipole.
+
+**Finding.** The [balance](supplementary-materials/STAGE-E3-WIDTH-EVOLUTION.md) eliminates a second width derivative for the proper top hat when the volume response is known. The two stress phases agree on the retained profiles, the initial flux rate and the flux response. Their initial response rates differ by 1.04644608 × 10⁻⁵ at a marked node. The second dipole time derivatives have opposite signs and equal magnitude. This obstructs deterministic prediction from those inputs. It does not disprove a norm bound or the possibility of an enlarged effective phase space.
+
+**Independent checks.** Compare the [initial-only replays](diagnostics/E3-scores.csv) to the full D4 solution. The added stress input is a control on a restricted initial family. Compare the [grid and width refinements](diagnostics/E3-refinement.csv). The initial nine-point time differences at spacing 0.01 missed the relative targets of 10⁻⁸ and 10⁻⁶. Reducing the spacing to 0.0025 brought errors below 1.8 × 10⁻¹¹ and 4 × 10⁻⁹ respectively. [Both results](diagnostics/E3-balance.csv) remain visible. The 61-event histories are unchanged.
+
+**Scope.** See [Fig. 22](README.md#f22--the-pressure-gradient-hidden-by-a-window) and the [next gate](PROJECT-PLAN.md#next-gate). E2 sampled nine of 45 radiation smallness entries. This onset calculation adds no regional certification. Check [142 outputs](BUILD.md) on a fresh tree. Local equation checks and live GitHub rendering are separate.
+
+## E1 and E2 acceptance
+
+**30 December 2026.** The maintainer accepted [E1 at a094e1314a6e29de41e42244ff189686527fcf4d](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a094e1314a6e29de41e42244ff189686527fcf4d) and [E2 at 7c7461919277fb1b671d5f05a70e0cff8f4754f8](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/7c7461919277fb1b671d5f05a70e0cff8f4754f8) and authorised the next investigation. This covers the two proper lengths, balance, instantaneous prediction and partial inventory in the restricted plane sector. The original review entries below record the position at each commit. No general closure, rotating stability, release or change to the scientific objective follows.
 
 ## E2 review
 
@@ -411,8 +431,9 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
-| Resolved prediction and radiation norms | [E2 under review](#e2-review) | Opposite rates are possible at equal retained profiles. Nine smallness entries sampled. |
-| Proper-window comparison | [E1 under review](#e1-review) | Endpoint information explains the leading flux rate correction. Closure remains open. |
+| Evolution of the flux response | [E3 under review](#e3-review) | A hidden stress changes the rate at fixed initial flux response. |
+| Resolved prediction and radiation norms | [E2 accepted](#e1-and-e2-acceptance) | Opposite rates are possible at equal retained profiles. Nine smallness entries sampled. |
+| Proper-window comparison | [E1 accepted](#e1-and-e2-acceptance) | Endpoint information explains the leading flux rate correction. Closure remains open. |
 | Linked projections | [D19 accepted](#d19-acceptance) | Signed pressure and its gradient have different roles. The mesh gives no boundary of the almost-EGS region. |
 | Regional persistence | [Accepted conditional plane estimate](#d18-acceptance) | [D18](#d18-review) requires stronger data and common smooth existence. |
 | Common local state | Accepted restricted comparison | [D17](#d17-review) identifies the missing stress gradient. Closure remains open. |
@@ -433,7 +454,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

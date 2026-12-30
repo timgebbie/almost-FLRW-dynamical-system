@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v1.6.0 under review on main, untagged · v1.0.0 released on 28 December 2026.
+**Status:** v1.7.0 under review on main, untagged · v1.0.0 released on 28 December 2026.
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `1.6.0`
+**Version identifier:** `1.7.0`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -184,8 +184,9 @@ For D9–D16 the version column uses reconciled project labels. The [original id
 | 1.2.0 | D17 matched states | [D17 review](AUDIT.md#d17-review) | Accepted checkpoint | e1c1abda6e9115d694e4a98559b968525ee6555c, no tag | Common clock, constrained FL limit, spatial projection and D3 control |
 | 1.3.0 | D18 finite-time estimate | [D18 acceptance](AUDIT.md#d18-acceptance) | Accepted checkpoint | 28a17704aaf25e50fd02e3d542e813c627a626b4, no tag | Smooth plane solutions and independent numerical replay |
 | 1.4.0 | D19 linked phase portrait | [D19 acceptance](AUDIT.md#d19-acceptance) | Accepted checkpoint | f815c235c2db23d60f004e7b7184cd72a7cfcdbb, no tag | Signed trajectories and the initial radiation fraction balance |
-| 1.5.0 | E1 proper windows | [E1 review](AUDIT.md#e1-review) | Under review | main, no tag | Spatial and temporal commutators at two physical lengths |
-| 1.6.0 | E2 flux prediction | [E2 review](AUDIT.md#e2-review) | Under review | main, no tag | Conditional prediction and partial radiation inventory |
+| 1.5.0 | E1 proper windows | [E1 review](AUDIT.md#e1-review) | Accepted checkpoint | a094e1314a6e29de41e42244ff189686527fcf4d, no tag | Spatial and temporal commutators at two physical lengths |
+| 1.6.0 | E2 flux prediction | [E2 review](AUDIT.md#e2-review) | Accepted checkpoint | 7c7461919277fb1b671d5f05a70e0cff8f4754f8, no tag | Conditional prediction and partial radiation inventory |
+| 1.7.0 | E3 width evolution | [E3 review](AUDIT.md#e3-review) | Under review | main, no tag | Initial prediction and stress obstruction |
 
 For every established historical milestone, record:
 
@@ -598,7 +599,7 @@ A direction to proceed with a scientific stage does not authorise a change to th
 
 ### Current situation
 
-The first software baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). GitHub published the release on 28 December 2026. The maintainer accepted [D18 at 28a17704aaf25e50fd02e3d542e813c627a626b4](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/28a17704aaf25e50fd02e3d542e813c627a626b4). The [reconciliation](AUDIT.md#version-reconciliation) preserves the original identifiers. The [planning amendment](AUDIT.md#project-plan-triage) uses Sec. 2.5. The [D17 study](AUDIT.md#d17-review) adds a compatible method for comparing trajectories under Sec. 2.2. The [D18 study](AUDIT.md#d18-review) adds a restricted estimate and new comparison under the same provision. The acceptance record, README framework and workshop brief are [documentation amendments](AUDIT.md#d18-acceptance) under Sec. 2.5. The maintainer accepted [D19 at f815c235c2db23d60f004e7b7184cd72a7cfcdbb](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/f815c235c2db23d60f004e7b7184cd72a7cfcdbb). E1 and E2 are compatible physical comparisons under Sec. 2.2. Both await scientific review. No candidate is active.
+The first software baseline is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). GitHub published the release on 28 December 2026. The maintainer accepted [D18 at 28a17704aaf25e50fd02e3d542e813c627a626b4](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/28a17704aaf25e50fd02e3d542e813c627a626b4). The [reconciliation](AUDIT.md#version-reconciliation) preserves the original identifiers. The [planning amendment](AUDIT.md#project-plan-triage) uses Sec. 2.5. The [D17 study](AUDIT.md#d17-review) adds a compatible method for comparing trajectories under Sec. 2.2. The [D18 study](AUDIT.md#d18-review) adds a restricted estimate and new comparison under the same provision. The acceptance record, README framework and workshop brief are [documentation amendments](AUDIT.md#d18-acceptance) under Sec. 2.5. The maintainer accepted [D19 at f815c235c2db23d60f004e7b7184cd72a7cfcdbb](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/f815c235c2db23d60f004e7b7184cd72a7cfcdbb). E1 and E2 are compatible physical comparisons under Sec. 2.2. The maintainer [accepted both](AUDIT.md#e1-and-e2-acceptance). E3 is under review under Sec. 2.2. No candidate is active.
 
 ### Evidence accepted
 
@@ -610,14 +611,14 @@ The [release audit](AUDIT.md#release-review) covers eleven checks, two additiona
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** E2 under review. E1 and E2 await scientific acceptance. D19 remains the last accepted checkpoint.
+**Review** E3 under review. E1 and E2 are accepted. The stress response limits prediction of the dipole.
 
-The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule of proposed versions, questions and acceptance tests. The ledger in Sec. 4 records actual work. The [v1.5.0 comparison](AUDIT.md#e1-review) adds a compatible physical window operator and reproducible tests under Sec. 2.2. The [planning audit](AUDIT.md#radiation-diagnostic-and-plan-audit) separates the prediction question from certification of the regional radiation bounds. The [v1.6.0 comparison](AUDIT.md#e2-review) tests prediction from instantaneous profiles. The next question concerns evolution of the missing width information. The [release milestone](PROJECT-PLAN.md#next-release-milestone) has no assigned tag or date.
+The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule of proposed versions, questions and acceptance tests. The ledger in Sec. 4 records actual work. The [v1.5.0 comparison](AUDIT.md#e1-review) adds a compatible physical window operator and reproducible tests under Sec. 2.2. The [planning audit](AUDIT.md#radiation-diagnostic-and-plan-audit) separates the prediction question from certification of the regional radiation bounds. The [v1.6.0 comparison](AUDIT.md#e2-review) tests prediction from instantaneous profiles. [E3](AUDIT.md#e3-review) tests the evolution of the missing width information in v1.7.0. The next proposed test concerns the stress response. The [release milestone](PROJECT-PLAN.md#next-release-milestone) has no assigned tag or date.
 
 | Change | Apply the convention |
 |---|---|
 | Clarify planning or record acceptance | Sec. 2.5 permits the same version. Update the audit and manifest. |
-| Correct an existing result without extending its scope | Next patch, for example v1.6.1 after v1.6.0. Identify any numerical change and rerun affected checks. |
+| Correct an existing result without extending its scope | Next patch, for example v1.7.1 after v1.7.0. Identify any numerical change and rerun affected checks. |
 | Add a compatible method, investigation or substantive comparison | Next minor with patch zero. State its scientific question, product, comparator and stopping condition. A new experiment cannot be hidden in a patch. |
 | Introduce an incompatible or materially different accepted baseline | Sec. 2.1 requires a separate decision and reproducible old and new baselines. The importance of a milestone alone does not select v2.0.0. |
 

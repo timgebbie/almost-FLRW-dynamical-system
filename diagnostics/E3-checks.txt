@@ -1,0 +1,8 @@
+E3 | Initial-only prediction in the constrained D4 plane class
+Peak difference of enlarged initial observations in stress pair 1.07824e-20
+Absolute initial width-response rate at a quadrupole node 5.2322304e-06
+Absolute initial flux second derivative at a node 1.04644608e-05
+Absolute initial TT v at a node in H_star units 0.256
+E2 columns score instantaneous rates with fresh data. E3 replays receive initial data only.
+Independent time differences and width identities are scoring checks.
+The extra initial pressure observation is a control. No resolved closure is inferred.
