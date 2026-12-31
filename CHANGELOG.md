@@ -1,6 +1,13 @@
 # Change log
 
-## v1.9.0 — 30 December 2026 · E5 under review
+## v1.10.0 — 31 December 2026 · E6 under review
+
+- Record acceptance of the finite-time estimate in v1.9.0, including the caption, equation display and version summary amendments.
+- Derive the two longitudinal mixed derivatives in the central dust frame. Compare differentiation of a resolved dipole with resolution of a differentiated dipole.
+- Add Fig. 24 and supplementary edition v0.30.0. Test both proper lengths with opposite phases, a fixed initial longitudinal expansion, half amplitude, the FL limit and spatial, angular, quadrature and time refinement.
+- Record the project audit and scientific pause. Add [CUSTODY](CUSTODY.md) and update the [existing handoff](NEXT.md) with the test for resuming the phase-space work.
+
+## v1.9.0 — 30 December 2026 · E5 accepted
 
 - 31 December 2026. Restore the vertical version summary from the README template. Keep proposed work in Future situation.
 - 31 December 2026. Repair equation display in nine supplementary documents linked from the captions. Scientific version unchanged.

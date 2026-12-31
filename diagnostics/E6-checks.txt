@@ -1,0 +1,3 @@
+PASS. Both mixed derivatives of the resolved longitudinal dipole, two fixed lengths.
+Tested the moving ends, the central frame commutator, independent time histories, the local derivatives before resolving, constraints, FL, phase reversal, half amplitude, fixed longitudinal expansion at the anchor and a finer evolution.
+A component estimate in the irrotational plane class only.

@@ -1,6 +1,36 @@
-# Almost-FLRW dynamical systems · v1.9.0
+# Almost-FLRW dynamical systems · v1.10.0
 
-[Latest review](#e5-review) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#e6-review) · [Project audit](#project-audit-and-pause) · [Responsibilities](CUSTODY.md) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## E6 review
+
+**v1.10.0 · 31 December 2026 · under review.** The [mixed dipole calculation](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md) completes the current comparison at two proper lengths. Scientific development pauses here for review. No new line, candidate or release has been opened.
+
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** E6 under review. E5 is accepted. Development is paused. The two mean profiles leave the direction of motion undetermined.
+
+### Project audit and pause
+
+**Finding.** The physical objective is intact. The risk is that a succession of correct component calculations never establishes what can be inferred about a trajectory. The [linked views](README.md#f19--from-the-fl-orbit-to-local-departures) describe a restricted solution. The sign pairs in [E2](supplementary-materials/STAGE-E2-WINDOW-PREDICTION.md#2-two-indistinguishable-states) and [E6](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md#3-equal-means-and-opposite-mixed-derivatives) already decide a substantive question. Two sets of instantaneous mean profiles can agree while the physical flow assigns different velocities to them. A plot of these means cannot carry a unique vector field for this class.
+
+| Question | Evidence | Limit |
+|---|---|---|
+| Are the physics and scope consistent? | [D3](supplementary-materials/STAGE-D3-REGIONAL.md) defeats propagation from the initial low moments alone, even in FL. [D18](supplementary-materials/STAGE-D18-BOUNDS.md#3-finite-time-estimate) controls a smooth plane family from stronger initial data. | Different hypotheses explain the difference. A radiation bound can fail while the geometry stays FL. General rotating stability remains open. |
+| What has been verified mathematically? | For the fixed longitudinal expansion in E6, Eq. (4) satisfies the initial constraints. The momentum constraint gives $`D\theta=j`$. The nonzero $`D^2\theta`$ fixes both signed slopes at the marked node. Eq. (8) bounds these longitudinal components conditionally. | A common smooth interval and the stronger full initial norm are assumed. The 45 resolved smallness norms and seven fourth-moment bounds have no collective proof here. The count is not a phase-space dimension. |
+| What is implemented? | [Plane evolution](functions/plane.py) and [moving proper windows](functions/proper_window.py) use the same solution at both lengths. The [test](tests/check_mixed_dipole.py) evaluates a derivative from the moving ends and the other from spatial changes of the resolved rate. | The two evaluations share the underlying solver. They test differentiation, without constituting independent solutions of the field equations. |
+| What is seen? | [Fig. 24](README.md#f24--what-a-vanishing-dipole-can-conceal) distinguishes the exact initial profiles in A and B from computed histories in C and D. [Fig. 19](README.md#f19--from-the-fl-orbit-to-local-departures) remains the fixed-resolution reference. | Neither a vanishing commutator nor an apparently narrow projected trajectory establishes regional smallness. No fitted stability surface is justified. |
+| What has been validated? | The FL control, phase reversal, amplitude change, constraint residuals and finer calculations check the implementation against analytic predictions. [Figure evidence](supplementary-materials/FIGURE-EVIDENCE.md#fig-24) identifies each comparison. | The Planck projection supplies reference parameters. There is no observational validation of the inferred stability or of a closure. A repeatable run cannot supply a continuum estimate. |
+
+**Checks.** Recomputed the signed initial magnitude $`\eta k/(3\nu^2)=32/125`$ from the inputs and checked both orders for all twelve stored combinations of initial data and length. In the [eight comparisons](diagnostics/E6-comparison.csv) the initial error is below $`4\times10^{-14}`$, the largest constraint residual below $`3\times10^{-12}`$ and both disagreements with time differencing below $`1.5\times10^{-10}`$. In the finer fixed-expansion run the commutator residual is $`4.02\times10^{-14}`$. Substituting the mean expansion changes the prediction by up to $`1.27\times10^{-9}`$. The refinement changes several resolutions together. It establishes consistency at those settings, without measuring a separate convergence order for each. The [clean rebuild](BUILD.md) reproduced all 156 outputs byte for byte, comprising 54 figure files, 58 diagnostics and 44 result tables.
+
+**Decision for the next investigation.** Pause additions to the component series. The [division of responsibilities](CUSTODY.md) keeps the analytical Letter in a separate theory stream. Reconsider [v1.11.0](PROJECT-PLAN.md#next-gate) when a checkable argument gives the tensor bounds in a specified connection or identifies the obstruction and its bearing on the displayed state. A concrete obstruction is sufficient. Publication is unnecessary. The first repository task will be to verify the consequence for the linked phase space, with an FL control and the indistinguishable initial means. Preserve the existing failures. No assumption of a closed resolved Einstein–Liouville system, a scale flow or infrared attraction enters this checkpoint.
+
+## E5 acceptance
+
+**v1.9.0 · accepted 31 December 2026.** The maintainer accepted the [conditional interval estimate](supplementary-materials/STAGE-E5-RESOLVED-DIPOLE.md) and the display and version-summary amendments. The scientific calculation is at [0f2b32f33b41bb74224f25877b31c284dcb5afab](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/0f2b32f33b41bb74224f25877b31c284dcb5afab) and the accepted tree at [c88f177f59e26bd4f325a7bba002d165f1655592](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/c88f177f59e26bd4f325a7bba002d165f1655592). No tag. The original review follows.
 
 ## E5 review
 
@@ -505,7 +535,8 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
-| Third time derivative of the resolved longitudinal dipole | [E5 under review](#e5-review) | Conditional bound on a common interval under D18 hypotheses. |
+| Mixed longitudinal dipole derivatives | [E6 under review](#e6-review) | Conditional finite-time control. Equal mean profiles can conceal different mixed derivatives at a node. |
+| Third time derivative of the resolved longitudinal dipole | [E5 accepted](#e5-acceptance) | Conditional bound on a common interval under D18 hypotheses. |
 | Stress response and third dipole derivative | [E4 accepted](#e4-acceptance) | A spatial octopole derivative controls an initial component. |
 | Evolution of the flux response | [E3 accepted](#e3-acceptance) | A hidden stress changes the rate at fixed initial flux response. |
 | Resolved prediction and radiation norms | [E2 accepted](#e1-and-e2-acceptance) | Opposite rates are possible at equal retained profiles. Nine smallness entries sampled. |
@@ -530,7 +561,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[v1.9.0 review](#e5-review) · [E4 acceptance](#e4-acceptance) · [Figure audit](#physics-and-figure-audit) · [v1.8.0 review](#e4-review) · [E3 acceptance](#e3-acceptance) · [Source amendment](#source-amendment-for-stages-e-and-f) · [v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.10.0 review](#e6-review) · [E5 acceptance](#e5-acceptance) · [v1.9.0 review](#e5-review) · [E4 acceptance](#e4-acceptance) · [Figure audit](#physics-and-figure-audit) · [v1.8.0 review](#e4-review) · [E3 acceptance](#e3-acceptance) · [Source amendment](#source-amendment-for-stages-e-and-f) · [v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

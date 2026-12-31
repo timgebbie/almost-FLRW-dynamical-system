@@ -1,6 +1,6 @@
 # E5 — The resolved dipole along a dust worldline
 
-**v1.9.0 · supplementary edition v0.29.0 · 30 December 2026 · under review**
+**v1.9.0 · supplementary edition v0.29.0 · 30 December 2026 · [accepted](../AUDIT.md#e5-acceptance)**
 
 **Question.** The [octopole example](STAGE-E4-STRESS-RESPONSE.md#4-which-almost-egs-derivative-is-affected) fixes the initial third derivative of a resolved dipole from spatial information absent in the means. Can its magnitude be controlled on an interval even when those means leave its sign undetermined?
 

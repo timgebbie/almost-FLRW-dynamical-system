@@ -2,9 +2,11 @@
 
 ## Current situation
 
-**v1.9.0 · E5 under review.** Last accepted science at E4, [1864b930e15c0da47679d83c54551a9c63002a7b](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/1864b930e15c0da47679d83c54551a9c63002a7b). The [figure and citation amendment](AUDIT.md#physics-and-figure-audit) is at [a24ac61c84666d1d2972284a00e922fe4360bb2f](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/a24ac61c84666d1d2972284a00e922fe4360bb2f).
+**Paused for scientific review.** Read the [project audit](AUDIT.md#project-audit-and-pause) and [responsibilities](CUSTODY.md) before changing anything. The separate theory stream owns the Letter. Keep this repository focused on the constrained phase space. No new simulations, figure series or release work are scheduled.
 
-The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [triage](AUDIT.md#project-plan-triage), [scientific deliverables](PROJECT-PLAN.md#scientific-deliverables), [version roadmap](PROJECT-PLAN.md#version-roadmap) and [policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 151 outputs on main and 65 at the tag. Keep the private research archive separate.
+**v1.10.0 · E6 under review.** The last accepted checkpoint is v1.9.0 at [c88f177f59e26bd4f325a7bba002d165f1655592](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/c88f177f59e26bd4f325a7bba002d165f1655592). See [E5 acceptance](AUDIT.md#e5-acceptance) for the scientific result and documentation amendments.
+
+The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [triage](AUDIT.md#project-plan-triage), [scientific deliverables](PROJECT-PLAN.md#scientific-deliverables), [version roadmap](PROJECT-PLAN.md#version-roadmap) and [policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 156 outputs on main and 65 at the tag. Keep the private research archive separate.
 
 ### Resume from a fresh checkout
 
@@ -35,17 +37,25 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** E5 under review. E4 is accepted. The third time derivative of the resolved longitudinal dipole is conditionally bounded at both lengths.
+**Review** E6 under review. E5 is accepted. Development is paused. The two mean profiles leave the direction of motion undetermined.
 
-**Current task — [scientific review of E5](PROJECT-PLAN.md#next-gate).** Start with [Fig. 23 and the signed comparison](README.md#f23--how-a-hidden-octopole-reaches-the-dipole). Read [E4 acceptance](AUDIT.md#e4-acceptance) and [E5 evidence](AUDIT.md#e5-review).
+**Current task — [scientific review of E6](PROJECT-PLAN.md#next-gate).** Start with [Fig. 24](README.md#f24--what-a-vanishing-dipole-can-conceal), the [derivation](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md) and the [audit](AUDIT.md#e6-review).
 
-1. Check the [estimate](supplementary-materials/STAGE-E5-RESOLVED-DIPOLE.md) against D18. Identify the stronger initial norm and the common interval.
-2. Reproduce the [two integration methods](diagnostics/E5-bounds.csv) at both lengths. Check endpoint motion, constraint identities, positive energy and the FL zero.
-3. Distinguish the signed [histories](outputs/E5-histories.csv) from the conditional bound. The remaining ordered norms require separate arguments.
+1. Verify the scalar and momentum constraints of the fixed-expansion pair. Use Eq. (6) to explain the signs from the second spatial derivative of the expansion.
+2. Compare the [node histories](outputs/E6-node.csv) with the [checks](diagnostics/E6-comparison.csv). Separate the order of the two derivatives from the order of differentiation and resolution.
+3. Review the conditional estimate in Eq. (8). Keep the central connection distinct from the connection reconstructed from the window area.
 
-**Proposed v1.10.0 after review.** Derive the two mixed first space and time derivatives of the resolved dipole in the central frame. Recover the commutator and the FL limit. Record any missing connection data before extending the claim.
+### When to resume
 
-Keep the [effective phase space](PROJECT-PLAN.md#effective-phase-space-and-reconstruction) open. D17 tests one instantaneous projection. Record which observables a candidate state predicts and what correlations or memory are missing. Delay reconstruction under uncertainty and possible KAM barriers are conditional research questions. Neither is a conclusion of D17.
+**v1.11.0 is proposed and unopened.** Resume the scientific sequence when the theory stream returns a precise statement for review. A conditional estimate or a definite obstruction is sufficient. Publication is unnecessary.
+
+1. Record the source revision and equation, the allowed data, frame, connection, two proper lengths, interval and norm. Identify what is inherited from the underlying solution and what is predictable from the retained state.
+2. Check the argument against [D18](supplementary-materials/STAGE-D18-BOUNDS.md), including the transverse term in [E6, Sec. 6](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md#6-which-geometry-enters). A bound on a component does not settle the full tensor or close an effective field equation.
+3. Test the implication for [Fig. 19](README.md#f19--from-the-fl-orbit-to-local-departures) using the FL control and the [matched profiles](README.md#f21--what-information-survives-averaging). State which directions of motion are determined and which need extra data. Stop if the result changes no physical inference. Record a failure in the audit.
+
+Keep routine reproduction and correction of documented errors available during the pause.
+
+Keep the [effective phase space](PROJECT-PLAN.md#effective-phase-space-and-reconstruction) open. The number of bounded derivatives does not determine its dimension.
 
 New derivative surveys and angular extensions remain deferred. Keep the rotating question visible. Preserve the two [reference windows](config/e1.json) and the signed stress. Keep angular rank, null-cone observations, proper resolution and grid refinement distinct.
 

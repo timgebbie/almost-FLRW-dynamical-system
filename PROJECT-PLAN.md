@@ -1,6 +1,6 @@
 # Project plan — Almost-FLRW dynamical systems
 
-**Version:** v1.9.0 · 30 December 2026 · E5 under review
+**Version:** v1.10.0 · 31 December 2026 · E6 under review
 
 ## Scientific objective
 
@@ -16,9 +16,9 @@ RW denotes geometrical symmetry; FL adds the field equations and dynamics. The a
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** E5 under review. E4 is accepted. The third time derivative of the resolved longitudinal dipole is conditionally bounded at both lengths.
+**Review** E6 under review. E5 is accepted. Development is paused. The two mean profiles leave the direction of motion undetermined.
 
-The [FL reference](README.md#f1--flrw-from-first-principles) fixes the background flow. The [plane estimate](supplementary-materials/STAGE-D18-BOUNDS.md) controls a restricted family at fixed resolution. [Fig. 23](README.md#f23--how-a-hidden-octopole-reaches-the-dipole) links the resolved third dipole derivative to an underlying spatial derivative at the initial event. The [fixed-length estimate](supplementary-materials/STAGE-E5-RESOLVED-DIPOLE.md) controls that longitudinal component on the same regular interval. Mixed resolved derivatives and general rotation remain open.
+The [FL reference](README.md#f1--flrw-from-first-principles) fixes the background flow. The [plane estimate](supplementary-materials/STAGE-D18-BOUNDS.md) controls a restricted family at fixed resolution. [Fig. 23](README.md#f23--how-a-hidden-octopole-reaches-the-dipole) links the resolved third dipole derivative to an underlying spatial derivative at the initial event. The [fixed-length estimate](supplementary-materials/STAGE-E5-RESOLVED-DIPOLE.md) controls that longitudinal component on the same regular interval. [Fig. 24](README.md#f24--what-a-vanishing-dipole-can-conceal) gives a longitudinal mixed derivative bound and an example where the mean profiles fail to determine the signed values. Extending the argument to all tensor components requires a specified connection.
 
 [Next gate](#next-gate) · [Version roadmap](#version-roadmap) · [Evidence by stage](#programme)
 
@@ -31,19 +31,19 @@ The [FL reference](README.md#f1--flrw-from-first-principles) fixes the backgroun
 | What keeps a solution close, or allows departure? | For a stated class and interval, bound transverse geometric quantities from independent data or demonstrate exactly where the argument fails. Test the radiation hypotheses and the geometry separately. | [D3](supplementary-materials/STAGE-D3-REGIONAL.md) gives an exact obstruction to propagation from initial low moments alone. D9–D16 inform the assumptions. [D18](supplementary-materials/STAGE-D18-BOUNDS.md) uses stronger initial data. A general nonlinear stability result remains open. |
 | How is the argument seen in phase space? | **One reproducible representation** connecting the FL reference, transverse trajectories, domain of control and failures. Every curve must identify its equations, initial data, constraints and limitations. | Use the [linked views](#accepted-fixed-resolution-representation) with the D17 comparison, D18 estimate and D3 counterexample. A view of the fields alone cannot decide membership of the almost-FLRW class. |
 | What remains after coarse-graining? | A matched description at more than one physical resolution. Test separately whether RW geometry emerges and whether the surviving sources give the specified FL dynamics. | [E1](README.md#f20--one-radiation-field-at-two-proper-lengths) tests the momentum equation at two lengths. In [E2](README.md#f21--what-information-survives-averaging) the two sets of means can hide opposite flux rates. [E3](README.md#f22--the-pressure-gradient-hidden-by-a-window) exposes a hidden stress even with the initial flux response. [E4](README.md#f23--how-a-hidden-octopole-reaches-the-dipole) identifies an independent spatial octopole contribution. A closed scale flow and infrared attraction remain open. |
-| Can resolved radiation still support an almost-EGS argument? | Compare the same [ordered norms and margins](#radiation-smallness-at-each-length) and the geometric response on a common region. Identify which variables must be added to predict them. | The [D18 inventory](diagnostics/D18-inventory.csv) gives the requirements. [E2](diagnostics/E2-inventory.csv) samples nine of the 45 smallness entries. [E5](README.md#does-the-bound-persist) bounds one third-order time component from stronger data. The effective transport and constraints still need justification. |
+| Can resolved radiation still support an almost-EGS argument? | Compare the same [ordered norms and margins](#radiation-smallness-at-each-length) and the geometric response on a common region. Identify which variables must be added to predict them. | The [D18 inventory](diagnostics/D18-inventory.csv) gives the requirements. [E2](diagnostics/E2-inventory.csv) samples nine of the 45 smallness entries. [E5](README.md#does-the-bound-persist) bounds one third-order time component from stronger data. [E6](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md) separates mixed longitudinal components from the full tensor norms. Effective transport and constraints still need justification. |
 
 **How to advance the physical argument.** Each new result should identify which 1+3 equation propagates a stated almost-EGS condition, which independent data it needs, or which counterexample prevents that inference. State what changes for the geometric response. A calculation of a resolved moment alone cannot settle geometric stability.
 
 In the README, put the latest result first. A caption should identify the physical contrast in the panels, link the governing equation or hypothesis and explain the inference and its limit. Use a table when a few signed values make the comparison more directly. Keep numerical precision, run details and decisions with the supporting evidence.
 
-For each result supply the mathematical argument in the [supplement](supplementary-materials/README.md), reproducible Python inputs, histories, checks and figures where applicable, and a statement of scope in the [audit](AUDIT.md#claim-status). The [preprint](preprint/README.md) remains a dated P1 draft. A later synthesis must link its equations and figures to the accepted calculation.
+The [division of responsibilities](CUSTODY.md) separates physical assumptions, mathematical verification, numerical implementation, visualisation and validation. Keep derivations in the [supplement](supplementary-materials/README.md), histories and checks with the calculation and claim limits in the [audit](AUDIT.md#claim-status). The [preprint](preprint/README.md) is a dated P1 draft. The analytical Letter belongs to a separate stream.
 
 ## Future situation
 
 ### Version roadmap
 
-This is the single forward plan under [Secs. 2 and 13 of the version policy](VERSION_POLICY.md#13-current-and-future-situation). **v1.8.0 is the latest accepted scientific checkpoint.** The v1.9.0 study is under review. Proposed versions indicate a possible sequence of compatible contributions. No future version, tag or candidate is authorised by this table.
+This is the single forward plan under [Secs. 2 and 13 of the version policy](VERSION_POLICY.md#13-current-and-future-situation). **v1.9.0 is the latest accepted scientific checkpoint.** The v1.10.0 study is under review. Scientific development is [paused](AUDIT.md#project-audit-and-pause) at this point. Proposed versions indicate a possible sequence of compatible contributions. No future version, tag or candidate is authorised by this table.
 
 | Version | Decision | Evidence required before advancing |
 |---|---|---|
@@ -55,24 +55,29 @@ This is the single forward plan under [Secs. 2 and 13 of the version policy](VER
 | v1.6.0 · accepted | Can a resolved state predict the photon flux rate without consulting the underlying solution at the window ends? | Compare a single-length prediction with one retaining additional spatial or scale information on independent initial data. Test area evolution, constraints and the measured part of the radiation inventory. |
 | v1.7.0 · accepted | Does the extra information required for prediction itself evolve in a controlled way? | Follow the first missing variable on independent data. Test its balance and the constraint and area residuals. Establish an estimate for the affected ordered radiation derivatives or isolate the next missing term. |
 | v1.8.0 · accepted | Does the stress response admit a predictive balance? | Test a matched pair with the stress response supplied. Bound the next source or exhibit its independent effect on the ordered dipole derivatives. |
-| v1.9.0 · under review | Does a bound on the resolved third dipole derivative persist on a common interval? | Use the D18 assumptions and both proper lengths. Control motion of the ends, area, energy and the constraints or identify the first missing estimate. |
-| v1.10.0 · proposed | How does the order of spatial and time differentiation affect the resolved dipole? | Use the central dust frame. Derive both orders, test the commutator at the same lengths and recover FL. Identify any additional connection data needed. |
+| v1.9.0 · accepted | Does a bound on the resolved third dipole derivative persist on a common interval? | Use the D18 assumptions and both proper lengths. Control motion of the ends, area, energy and the constraints or identify the first missing estimate. |
+| v1.10.0 · under review | How does the order of spatial and time differentiation affect the resolved dipole? | Use the central dust frame. Derive both orders, test the commutator at the same lengths and recover FL. Identify any additional connection data needed. |
+| v1.11.0 · proposed | What part of a resolved trajectory is controlled and what determines its velocity? | Verify the returned tensor estimate or obstruction for this model. Confront the linked views with the FL control and the paired profiles. Identify which directions need more state information. |
 
-Use the next patch on the active line for corrections, for example v1.9.1 after v1.9.0. An unforeseen compatible investigation can take the next minor number if it resolves a named obstruction. Record the reason, test and affected proposals in [AUDIT](AUDIT.md), then move only unopened proposals. A major scientific milestone does not by itself warrant v2.0.0. A different accepted baseline requires a separate decision. The RG project has its own version sequence.
+Use the next patch on the active line for corrections, for example v1.10.1 after v1.10.0. An unforeseen compatible investigation can take the next minor number if it resolves a named obstruction. Record the reason, test and affected proposals in [AUDIT](AUDIT.md), then move only unopened proposals. A major scientific milestone does not by itself warrant v2.0.0. A different accepted baseline requires a separate decision. The RG project has its own version sequence.
 
 ## Next gate
 
-**Review v1.9.0.** Does the initial bound in [Fig. 23](README.md#f23--how-a-hidden-octopole-reaches-the-dipole) extend to a common regular interval? Read the [estimate](supplementary-materials/STAGE-E5-RESOLVED-DIPOLE.md) after [E4 acceptance](AUDIT.md#e4-acceptance).
+**Review v1.10.0.** Which derivatives can be recovered from a dipole that vanishes on a dust worldline? Read [Fig. 24](README.md#f24--what-a-vanishing-dipole-can-conceal) with the [derivation](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md) and [E5 acceptance](AUDIT.md#e5-acceptance).
 
-| Question | Evidence to review |
+| Physical test | Evidence to review |
 |---|---|
-| Which data are sufficient? | Check constraint propagation, the common interval, positive photon energy and the full initial regularity norm. |
-| What does fixed proper length entail? | Verify the end velocities, derivatives of the transverse area and the quotient rule through order three. Check dependence on the upper width and energy floor. |
-| Does the comparison recover the known limits? | Recover the FL zero and E4 signs. Compare the [two integration methods](diagnostics/E5-bounds.csv) and the [same worldline](README.md#does-the-bound-persist) at both lengths. Distinguish sampled values from the uniform bound. |
+| Can either mixed derivative be inferred from the means and their commutator? | Check the constraints of Eq. (4) at fixed longitudinal expansion. Recover the opposite signs in Eq. (6), the FL zero and the short-wavelength example. |
+| What changes with the order of operations? | Compare Eq. (3) with a spatial derivative of the time rate. Test Eq. (1) and the independent local averages in Eq. (7) at both lengths. |
+| What does the estimate assume? | Check Eq. (8) against the common smooth interval, positive radiation energy and full D18 norm. The two components do not exhaust the tensor conditions. |
 
-**Proposed v1.10.0.** Compare $`\mathcal T\mathcal D v_L`$ with $`\mathcal D\mathcal T v_L`$ in the central frame at fixed proper length. Distinguish differentiation of the resolved quantity from resolution of a derivative. Check the longitudinal commutator and identify what is needed for tensor components. Stop at the first unsupported connection or constraint assumption. Do not infer an effective geometry from means alone.
+**Paused after E6.** The separate theory stream addresses the 45 ordered smallness norms of the resolved dipole, quadrupole and octopole and the seven bounded fourth-moment norms together. The question requires a stated comparison connection acting on every index, including [the transverse term](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md#6-which-geometry-enters). The two mean profiles already fail to determine the evolution. No further component survey is needed to decide that issue.
+
+**Proposed v1.11.0.** Reopen with an explicit argument or obstruction as described in [NEXT](NEXT.md#when-to-resume). Check its hypotheses in the plane model. Determine the effect on the [linked phase-space representation](#accepted-fixed-resolution-representation) at the two lengths. Identify the controlled departures and distinguish a projection with multiple possible velocities from a state with a determined evolution law. Use one comparison with the FL control and paired solutions. Preserve any missing term and its geometric consequence. A closed effective system requires consistent transport and constraints as well as the radiation bounds.
 
 ### Prediction test
+
+These criteria apply to a specified proposed state. The [two mean profiles](supplementary-materials/STAGE-E2-WINDOW-PREDICTION.md#2-two-indistinguishable-states) already admit different rates under criterion 2. The criteria below are retained for comparison if the state changes.
 
 1. Fix the D4 dust frame, the two E1 lengths, the domain and the units. Give the predictor only instantaneous resolved fields and the central distance measure. Keep the original endpoint fields, time derivatives and later samples for evaluation. Compare substitution at one length with prediction using additional resolved means at nearby lengths.
 2. Seek distinct constraint-compatible data with equal retained fields and unequal rates. Also test independent spatial profiles. Use the resolved area and the scalar and momentum constraints to check whether the proposed fields can describe one geometry.
@@ -189,6 +194,7 @@ Preserve the [accepted evidence](AUDIT.md) and use [NEXT.md](NEXT.md) for the li
 | v1.7.0 evolution | Withhold later neighbouring profiles and test evolution of the signed width response. | Check the first missing term against the dipole time derivative and area evolution. |
 | v1.8.0 stress response | Match both initial responses and vary the octopole. | Separate the signed prediction problem from an estimate in terms of spatial derivative bounds. |
 | v1.9.0 interval estimate | Keep the same dust centre and physical lengths. | Control the moving window and energy denominator from stronger initial data. |
+| v1.10.0 mixed derivatives | Fix the initial longitudinal expansion and vary the sign of the dipole. | Compare the two orders after resolution and the means of both local derivatives. Identify the geometric datum hidden by the means. |
 
 [Delay reconstruction under uncertainty](supplementary-materials/STAGE-D17-STATE-COMPARISON.md#5-reconstruction-and-closure) is a possible way to identify predictive variables. A [KAM interpretation](supplementary-materials/STAGE-D17-STATE-COMPARISON.md#6-which-boundary) requires a suitable dynamical sector and evidence for invariant tori and their role in transport. Both are deferred. No new milestone is assigned.
 
@@ -240,7 +246,7 @@ Stages E and F may inform one another, but the closure and physical source ident
 
 ## Programme
 
-Record through the review of v1.9.0. The [roadmap](#version-roadmap) governs proposed work. Earlier experiment specifications below are retained for reproducibility.
+Record through the review of v1.10.0. The [roadmap](#version-roadmap) governs proposed work. Earlier experiment specifications below are retained for reproducibility.
 
 | Stage | Scope | Evidence at the checkpoint |
 |---|---|---|
@@ -274,7 +280,8 @@ Record through the review of v1.9.0. The [roadmap](#version-roadmap) governs pro
 | E2 | Predicting flux and testing the sampled radiation norms | v1.6.0 accepted, [paired phases](supplementary-materials/STAGE-E2-WINDOW-PREDICTION.md) |
 | E3 | Evolution of the flux response and hidden stress | v1.7.0 accepted, [width evolution](supplementary-materials/STAGE-E3-WIDTH-EVOLUTION.md) |
 | E4 | Stress response and the ordered third dipole derivative | v1.8.0 accepted, [octopole control](supplementary-materials/STAGE-E4-STRESS-RESPONSE.md) |
-| E5 | Resolved longitudinal dipole on a common regular interval | v1.9.0 under review, [finite-time bound](supplementary-materials/STAGE-E5-RESOLVED-DIPOLE.md) |
+| E5 | Resolved longitudinal dipole on a common regular interval | v1.9.0 accepted, [finite-time bound](supplementary-materials/STAGE-E5-RESOLVED-DIPOLE.md) |
+| E6 | Derivative order and longitudinal expansion | v1.10.0 under review, [mixed dipole derivatives](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md) |
 
 ## P2 — numerical cross-check and diagnostic histories (accepted)
 

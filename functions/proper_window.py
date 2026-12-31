@@ -43,7 +43,7 @@ class Periodic:
         return evaluate
 
 
-def resolve(data, centres, widths, order, lam, *, extra=None):
+def resolve(data, centres, widths, order, lam, *, extra=None, energy_rate=None):
     """Evaluate all windows at one proper time. First axis is width, second site."""
     A, B, X, Y, b0, m, r, j, stress, jt, ht = data
     series = Periodic(A)
@@ -148,6 +148,23 @@ def resolve(data, centres, widths, order, lam, *, extra=None):
         for name, f in extra.items():
             f0 = np.mean(f)
             additional[name] = f0+mean((xyz@series.coefficients(f-f0)).real)
+    if energy_rate is not None:
+        # The longitudinal triad is parallel along e_1. Differentiate the
+        # endpoint expression for D(j_L/r_L) at fixed proper width. This
+        # calculation never uses a commutator or a history of the means.
+        base = np.mean(energy_rate)
+        dotr = base+(xyz@series.coefficients(energy_rate-base)).real
+        r_rate = mean(dotr)+cov(theta, energy)+boundary(u*centred(energy))
+        v = jb/rb
+        v_rate = (rate-v*r_rate)/rb
+        residual = flux-v[..., None]*energy
+        grad_v = boundary(residual)/rb
+        area_rate = 2*(yy+u*b)
+        edge_rate = (area_rate*residual+dotj+u*d[7]
+                     -v_rate[..., None]*energy-v[..., None]*(dotr+u*d[6]))
+        grad_rate = boundary(edge_rate)/rb-grad_v*(mean(area_rate)+r_rate/rb)
+        additional.update(grad_v=grad_v, v_rate=v_rate, grad_rate=grad_rate,
+                          r_rate=r_rate)
     return dict(volume=volume, m=mean(dust), h=hb, S=2*(xb-yb)/(3*hb), P=ab/rb, v=jb/rb,
                 grad_P=(da-ab*dr/rb)/rb, b=bb, a=ab, r=rb, j=jb,
                 div_before=div, div_after=div_resolved, pi_cov=pi_cov,

@@ -254,6 +254,20 @@ An unresolved spatial octopole gradient drives the stress response at a node. At
 
 The [table after Fig. 23](../README.md#does-the-bound-persist) gives the signed third derivative at the initial crest. Read the rows with amplitude 0.015 at the three indicated times in the [histories](../outputs/E5-histories.csv), column `third_at_crest`. The [interval proof](STAGE-E5-RESOLVED-DIPOLE.md) gives the separate conditional estimate.
 
+## Fig. 24
+
+[Physical interpretation](../README.md#f24--what-a-vanishing-dipole-can-conceal) · [Derivation](STAGE-E6-MIXED-DIPOLE.md) · [PDF](../figures/Mixed-dipole-panel.pdf) · [PNG](../figures/Mixed-dipole-panel.png)
+
+A zero dipole at a marked dust event leaves the spatial gradient of its time rate undetermined. The positive phase of the fixed longitudinal expansion pair gives opposite signs at the two proper lengths.
+
+| Panel | Source of curve | Physical check |
+|---|---|---|
+| A, B | Exact initial profiles from [Eqs. (4)–(6)](STAGE-E6-MIXED-DIPOLE.md#3-equal-means-and-opposite-mixed-derivatives) | The means agree everywhere. At the purple node both rates vanish with opposite slopes. |
+| C | Computed [histories](../outputs/E6-node.csv), `fixed_X_plus`, $`L=\pi/8`$ | Compare the gradient of the resolved rate with the mean of the local rate gradient. Eq. (7) gives zero initially for the latter. |
+| D | Same worldline at both lengths. Curves are the difference of the two ordered derivatives. Circles are the expansion term in [Eq. (1)](STAGE-E6-MIXED-DIPOLE.md#2-the-central-commutator). | The central expansion controls the difference. It does not determine either derivative separately. |
+
+The [inputs](../config/e2.json) specify the mode, amplitude and fixed expansion scale. The [configuration](../config/CONFIGURATION-POLICY.md) identifies the remaining inputs. The [window calculation](../functions/proper_window.py) supplies the moving-end terms. The [test](../tests/check_mixed_dipole.py) also differences the measured quotient in time and checks the FL control, both phases, half amplitude and the two refined runs. The [plot script](../scripts/make_mixed_dipole.py) reads the histories for C and D. Compare the [errors](../diagnostics/E6-comparison.csv) and [check record](../diagnostics/E6-checks.txt) with the separate [finite-time argument](STAGE-E6-MIXED-DIPOLE.md#5-finite-time-control). All numerical routes share the plane evolution.
+
 ## Transverse equations
 
 Twelve manufactured angular jets, 21 rational shear coefficient projections, symbolic curvature and restricted Gauss/Weyl identities, and 15 constraint-compatible homogeneous initial states pass. The maximum direct angular pressure check error is $`3.41\times10^{-15}`$. [Check report](../diagnostics/D1-checks.txt) · [Angular evidence](../diagnostics/D1-angular.csv) · [Initial states](../diagnostics/D1-initial-states.csv). The [transverse equations](STAGE-D-CONTRACT.md) specify the first homogeneous model.

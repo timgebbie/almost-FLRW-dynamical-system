@@ -1,10 +1,10 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.29.0 · 30 December 2026 · E5 under review with v1.9.0. E4 was accepted with edition v0.28.0. E3 was accepted with edition v0.27.0. E1 and E2 were accepted with editions v0.25.0 and v0.26.0. D19 was accepted with edition v0.24.0. D18 was accepted with edition v0.23.0. D17 was accepted with edition v0.22.0. D16 was accepted with edition v0.21.0. D15 was accepted with edition v0.20.0. D14 was accepted with edition v0.19.0. D13 was accepted with edition v0.18.0. D12 was accepted with edition v0.17.0. D11 was accepted with edition v0.16.0. D10 was accepted with edition v0.15.0. D9 was accepted with edition v0.14.0. Edition v0.13.0 remains with the v1.0.0 release. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
+**Edition:** v0.30.0 · 31 December 2026 · E6 under review with v1.10.0. E5 was accepted with edition v0.29.0. E4 was accepted with edition v0.28.0. E3 was accepted with edition v0.27.0. E1 and E2 were accepted with editions v0.25.0 and v0.26.0. D19 was accepted with edition v0.24.0. D18 was accepted with edition v0.23.0. D17 was accepted with edition v0.22.0. D16 was accepted with edition v0.21.0. D15 was accepted with edition v0.20.0. D14 was accepted with edition v0.19.0. D13 was accepted with edition v0.18.0. D12 was accepted with edition v0.17.0. D11 was accepted with edition v0.16.0. D10 was accepted with edition v0.15.0. D9 was accepted with edition v0.14.0. Edition v0.13.0 remains with the v1.0.0 release. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
 
 The [version reconciliation](../AUDIT.md#version-reconciliation) applies to the D9–D16 project labels. The independent supplementary editions and the calculations are unchanged.
 
-[Resolved dipole estimate](STAGE-E5-RESOLVED-DIPOLE.md) · [Physics and numerical evidence by figure](FIGURE-EVIDENCE.md) · [Source provenance](../source/README.md)
+[Mixed derivatives](STAGE-E6-MIXED-DIPOLE.md) · [Resolved dipole estimate](STAGE-E5-RESOLVED-DIPOLE.md) · [Physics and numerical evidence by figure](FIGURE-EVIDENCE.md) · [Source provenance](../source/README.md)
 
 ## 1. Scope
 
@@ -613,3 +613,7 @@ The P1 crosswalk uses MGE Eqs. (6)–(7) for conservation and Raychaudhuri and G
 ## E5 — The resolved dipole at fixed proper length
 
 The [interval estimate](STAGE-E5-RESOLVED-DIPOLE.md) controls the third time derivative of the longitudinal dipole from stronger initial data. [The two windows](../README.md#does-the-bound-persist) give different signs on the same dust worldline. The [numerical checks](../diagnostics/E5-bounds.csv) follow their moving ends and compare two ways of integrating the radiation moments.
+
+## E6 — Mixed derivatives at a dipole node
+
+The [momentum constraint](STAGE-E6-MIXED-DIPOLE.md#3-equal-means-and-opposite-mixed-derivatives) relates the gradient of the resolved dipole rate to a second derivative of the dust expansion for the initial data of [Fig. 24](../README.md#f24--what-a-vanishing-dipole-can-conceal). A vanishing first derivative of the expansion at the node leaves this information free. The [interval estimate](STAGE-E6-MIXED-DIPOLE.md#5-finite-time-control) uses the stronger D18 initial norm. See the [numerical comparisons](FIGURE-EVIDENCE.md#fig-24).
