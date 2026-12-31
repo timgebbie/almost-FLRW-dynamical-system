@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v1.10.0 under review on main, untagged · v1.0.0 released on 28 December 2026.
+**Status:** v1.10.1 under review on main, untagged · v1.0.0 released on 28 December 2026.
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
-**Scope:** Almost-FLRW dynamical systems; exact FLRW baseline and future covariant extensions.
+**Scope:** Almost-FLRW dynamical systems; exact FL reference, constrained departures and physical resolution.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `1.10.0`
+**Version identifier:** `1.10.1`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -189,7 +189,8 @@ For D9–D16 the version column uses reconciled project labels. The [original id
 | 1.7.0 | E3 width evolution | [E3 review](AUDIT.md#e3-review) | Accepted checkpoint | 2208339875b55e4f6d0b5e8a94f98b5c359e58f1, no tag | Initial prediction and stress obstruction |
 | 1.8.0 | E4 stress response | [E4 acceptance](AUDIT.md#e4-acceptance) | Accepted checkpoint | 1864b930e15c0da47679d83c54551a9c63002a7b, no tag | Spatial octopole term and initial component bound |
 | 1.9.0 | E5 resolved dipole | [E5 acceptance](AUDIT.md#e5-acceptance) | Accepted checkpoint | c88f177f59e26bd4f325a7bba002d165f1655592, no tag | Conditional interval estimate at two proper lengths |
-| 1.10.0 | E6 mixed derivatives | [E6 review](AUDIT.md#e6-review) | Under review | main, no tag | Central commutator, fixed-expansion pair and Fig. 24 |
+| 1.10.0 | E6 mixed derivatives | [E6 review](AUDIT.md#e6-review) | Under review | 069eb5e07619370ffd05eeafabac00c5d131ba84, no tag | Central commutator, fixed-expansion pair and Fig. 24 |
+| 1.10.1 | Proper-window domain correction | [Maintenance review](AUDIT.md#maintenance-review) | Under review | main, no tag | Window checks and current audit validation. Physical outputs unchanged. |
 
 For every established historical milestone, record:
 
@@ -606,7 +607,7 @@ A direction to proceed with a scientific stage does not authorise a change to th
 |---|---|
 | Latest release | [v1.0.0](RELEASE-NOTES.md), 28 December 2026. The tag is fixed. |
 | Accepted science | [v1.9.0](AUDIT.md#e5-acceptance), conditional interval bound on the third dipole derivative. |
-| Work on main | [v1.10.0](AUDIT.md#e6-review), mixed derivatives at a dipole node, under review. No release candidate. |
+| Work on main | [v1.10.1](AUDIT.md#maintenance-review), correction to the window calculation. [E6](AUDIT.md#e6-review) remains under review. No release candidate. |
 
 ### Evidence accepted
 
@@ -620,12 +621,12 @@ The [README summary](README.md#version-control-and-release-policy) lists one ver
 
 **Review** E6 under review. E5 is accepted. Development is paused. The two mean profiles leave the direction of motion undetermined.
 
-The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule. Scientific work pauses at v1.10.0 under review. The proposed v1.11.0 remains unopened pending a checkable result for the [phase-space comparison](NEXT.md#when-to-resume). The separate theory manuscript has its own version history. No release date or tag is assigned.
+The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule. Scientific work is paused. The v1.10.1 maintenance patch preserves the v1.10.0 calculation. The proposed v1.11.0 remains unopened pending a checkable result for the [phase-space comparison](NEXT.md#when-to-resume). The separate theory manuscript has its own version history. No release date or tag is assigned.
 
 | Change | Apply the convention |
 |---|---|
 | Clarify planning or record acceptance | Sec. 2.5 permits the same version. Update the audit and manifest. |
-| Correct an existing result without extending its scope | Next patch, for example v1.10.1 after v1.10.0. Identify any numerical change and rerun affected checks. |
+| Correct an existing result without extending its scope | Use the next patch on the active line. Identify any numerical change and rerun affected checks. |
 | Add a compatible method, investigation or substantive comparison | Next minor with patch zero. State its scientific question, product, comparator and stopping condition. A new experiment cannot be hidden in a patch. |
 | Introduce an incompatible or materially different accepted baseline | Sec. 2.1 requires a separate decision and reproducible old and new baselines. The importance of a milestone alone does not select v2.0.0. |
 
@@ -636,6 +637,8 @@ If an intervening minor is needed, record which open question requires it and wh
 The [MIT licence](LICENSE.md) applies to original Python code only. Text and figures are reserved. GitHub reports the repository as public. The maintainer controls visibility and any new manuscript distribution. Do not attach the private research archive to a release.
 
 ### Next gate
+
+Use the [standing audit procedure](AUDIT-PLAN.md) and [division of responsibilities](CUSTODY.md). Scientific correspondence under [stream](stream/README.md) uses channel numbers, independently of `vX.Y.Z`. A message alone carries no change to the version or status.
 
 Review the [comparison criteria](PROJECT-PLAN.md#next-gate) before commissioning any additional computation. Run the [control check](scripts/check_control.py) before the reference build. Keep [NEXT.md](NEXT.md) as the sole live handoff. Its current situation records the accepted source, evidence and any failed or deferred checks. Its future situation records the next objective and the criterion for accepting it. Prepend the detailed review to [AUDIT.md](AUDIT.md) and update its descending index.
 

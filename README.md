@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v1.10.0 · 31 December 2026 · under review**
+**Tim Gebbie · University of Cape Town · v1.10.1 · 31 December 2026 · under review**
 
 **Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
 
@@ -32,7 +32,9 @@ Almost-RW bounds the departures from spatial homogeneity and isotropy. Almost-FL
 
 **Central question.** For which constraint-compatible data does an almost-FLRW universe remain close to the geometric FL subset as it expands? The [Planck-normalised orbit](#f1--flrw-from-first-principles) is a reference within that subset. The transverse problem concerns shear, rotation, both Weyl tensors, matter gradients and radiation. A trajectory may move away from the reference orbit while remaining exactly FL.
 
-**What the results establish.** [Free streaming](#f5--can-initial-almost-egs-bounds-propagate) can destroy a radiation derivative bound while the geometry remains exactly FL. The [plane estimate](#d18--which-bounds-persist) recovers finite-time control with stronger initial bounds on the frame and full radiation distribution. [Fig. 24](#f24--what-a-vanishing-dipole-can-conceal) shows why even a vanishing dipole and a vanishing commutator leave two of the required derivatives undetermined.
+**What keeps a solution close?** [Free streaming](#f5--can-initial-almost-egs-bounds-propagate) can destroy a radiation derivative bound while the geometry remains exactly FL. Conversely, [the plane estimate](#d18--which-bounds-persist) gives finite-time control if the initial frame and full radiation distribution obey stronger bounds on a common smooth interval.
+
+**What does the phase portrait retain?** [Fig. 19](#f19--from-the-fl-orbit-to-local-departures) follows signed departures along one solution. Two admissible solutions can have the same mean profiles at both proper lengths and opposite flux rates at a marked crest. [Fig. 21](#f21--what-information-survives-averaging) shows this for the flux rate. [Fig. 24](#f24--what-a-vanishing-dipole-can-conceal) traces the hidden spatial variation to the dust expansion. The conditional estimate bounds the magnitude of the mixed derivatives while the means leave their signs undetermined.
 
 | Physical question | Result | Where to start |
 |---|---|---|
@@ -612,7 +614,7 @@ See [source provenance](source/README.md) for the frozen inputs and distribution
 
 ## Reproduce
 
-[Figure data, numerical checks and assumptions](supplementary-materials/FIGURE-EVIDENCE.md) · [Build instructions](BUILD.md) · [Derivations](supplementary-materials/README.md) · [Responsibilities](CUSTODY.md) · [Resume](NEXT.md)
+[Figure data, numerical checks and assumptions](supplementary-materials/FIGURE-EVIDENCE.md) · [Build instructions](BUILD.md) · [Derivations](supplementary-materials/README.md) · [Responsibilities](CUSTODY.md) · [Theory Letter](stream/B-T.md) · [Resume](NEXT.md)
 
 <a id="version-control-policy"></a>
 
@@ -624,7 +626,8 @@ The [version policy](VERSION_POLICY.md) governs `vX.Y.Z`, release candidates and
 
 | Version or stage | Verified change | Evidence / status | Release reference |
 |---|---|---|---|
-| v1.10.0 | Mixed dipole derivatives and the expansion gradient | [Under review](AUDIT.md#e6-review) | [Working tree](VERSION), untagged |
+| v1.10.1 | Correct the proper-window input checks. The physical results are unchanged. | [Under review](AUDIT.md#maintenance-review) | [Working tree](VERSION), untagged |
+| v1.10.0 | Mixed dipole derivatives and the expansion gradient | [Under review](AUDIT.md#e6-review) | [069eb5e0](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/069eb5e07619370ffd05eeafabac00c5d131ba84) |
 | v1.9.0 | Finite-time bound on the resolved dipole derivative | [Accepted](AUDIT.md#e5-acceptance) | [`c88f177f`](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/c88f177f59e26bd4f325a7bba002d165f1655592) |
 | v1.8.0 | Octopole source of the initial dipole response | [Accepted](AUDIT.md#e4-acceptance) | [`1864b930`](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/1864b930e15c0da47679d83c54551a9c63002a7b) |
 | v1.7.0 | Evolution of the flux response to window width | [Accepted](AUDIT.md#e3-acceptance) | [`22083398`](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/2208339875b55e4f6d0b5e8a94f98b5c359e58f1) |

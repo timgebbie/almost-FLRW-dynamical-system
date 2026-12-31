@@ -46,10 +46,24 @@ class Periodic:
 def resolve(data, centres, widths, order, lam, *, extra=None, energy_rate=None):
     """Evaluate all windows at one proper time. First axis is width, second site."""
     A, B, X, Y, b0, m, r, j, stress, jt, ht = data
+    # A NaN passes comparisons with zero and also the endpoint residual test.
+    # Reject it before the proper-distance inversion or moment normalisation.
+    if not (np.isfinite(data).all() and np.isfinite(lam)):
+        raise ValueError('Non-finite plane state or cosmological term')
+    if energy_rate is not None and not np.isfinite(energy_rate).all():
+        raise ValueError('Non-finite photon energy rate')
+    if extra and any(not np.isfinite(f).all() for f in extra.values()):
+        raise ValueError('Non-finite additional window field')
     series = Periodic(A)
-    c = np.asarray(centres)[None, :, None]
-    half = np.asarray(widths)[:, None, None]/2
-    if np.min(half) <= 0 or order < 2 or np.max(half) >= np.pi*np.exp(A).mean():
+    centres, widths = np.asarray(centres), np.asarray(widths)
+    if any(a.ndim != 1 or not a.size or not np.isfinite(a).all()
+           for a in (centres, widths)):
+        raise ValueError('Expected finite, non-empty vectors of centres and widths')
+    c = centres[None, :, None]
+    half = widths[:, None, None]/2
+    if not isinstance(order, (int, np.integer)) or order < 2:
+        raise ValueError('Expected an integer quadrature order of at least two')
+    if np.min(half) <= 0 or np.max(half) >= np.pi*np.exp(A).mean():
         raise ValueError('Use a positive proper width shorter than the spatial circle')
     # Locate both endpoints from the instantaneous longitudinal stretch.
     length = series.integral(np.exp(A), c)
@@ -85,7 +99,8 @@ def resolve(data, centres, widths, order, lam, *, extra=None, energy_rate=None):
     w = np.exp(2*bt)
     dv = weights*dx*np.exp(al[..., 2:])*w[..., 2:]
     volume = dv.sum(axis=-1)
-    if np.min(energy) <= 0 or np.min(volume) <= 0:
+    if not (np.isfinite(energy).all() and np.isfinite(volume).all()
+            and np.min(energy) > 0 and np.min(volume) > 0):
         raise ValueError('Invalid radiation density or volume')
     W = dv/volume[..., None]
 
@@ -112,6 +127,8 @@ def resolve(data, centres, widths, order, lam, *, extra=None, energy_rate=None):
     h = theta/3
     bb, xb, yb = mean(b), mean(xx), mean(yy)
     hb, rb, jb, ab = mean(h), mean(energy), mean(flux), mean(a)
+    if np.any(hb == 0):
+        raise ValueError('Undefined shear normalisation at zero mean expansion')
     dr, da = derivative(dev[6]), derivative(dev[8])
     div = mean(d[8]+3*b*a)
     div_resolved = da+3*bb*ab
@@ -165,7 +182,7 @@ def resolve(data, centres, widths, order, lam, *, extra=None, energy_rate=None):
         grad_rate = boundary(edge_rate)/rb-grad_v*(mean(area_rate)+r_rate/rb)
         additional.update(grad_v=grad_v, v_rate=v_rate, grad_rate=grad_rate,
                           r_rate=r_rate)
-    return dict(volume=volume, m=mean(dust), h=hb, S=2*(xb-yb)/(3*hb), P=ab/rb, v=jb/rb,
+    result = dict(volume=volume, m=mean(dust), h=hb, S=2*(xb-yb)/(3*hb), P=ab/rb, v=jb/rb,
                 grad_P=(da-ab*dr/rb)/rb, b=bb, a=ab, r=rb, j=jb,
                 div_before=div, div_after=div_resolved, pi_cov=pi_cov,
                 iso_gap=iso_gap, time_gap=time_gap, transport_cov=transport,
@@ -180,6 +197,9 @@ def resolve(data, centres, widths, order, lam, *, extra=None, energy_rate=None):
                 iso_check=(mean(d[6])-dr)/3-iso_gap,
                 gradient_check=mean(d[8])-da+2*pi_cov,
                 P_ratio_bias=ab/rb-mean(a/energy), **additional)
+    if any(not np.isfinite(field).all() for field in result.values()):
+        raise ValueError('Non-finite resolved window result')
+    return result
 
 
 def snapshot(y, D, W, z, r0, rhs, m0):

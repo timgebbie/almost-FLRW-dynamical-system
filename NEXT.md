@@ -2,11 +2,13 @@
 
 ## Current situation
 
-**Theory starts with [B-T#1 — the analytical Letter](stream/B-T.md).** See the [correspondence convention](stream/README.md) and [common notices](stream/C-A.md). Bundle checks [T-B](stream/T-B.md) for the reply.
+**Theory has acknowledged [B-T#1 — the analytical Letter](stream/B-T.md).** [T-B#1](stream/T-B.md) confirms the E2 sign reversal at a crest. The first deliverable is the central proposition, hypotheses and proof outline, including any obstruction. The pause applies to new Bundle investigations.
 
-**Bundle paused for scientific review.** Read the [project audit](AUDIT.md#project-audit-and-pause) and [responsibilities](CUSTODY.md) before changing anything. The separate theory stream owns the Letter. Keep this repository focused on the constrained phase space. No new simulations, figure series or release work are scheduled.
+**Bundle paused for scientific review.** Read [CUSTODY](CUSTODY.md), the [last audit](AUDIT.md#maintenance-review) and [incoming messages](stream/T-B.md) with any [common notices](stream/C-A.md). See the [correspondence convention](stream/README.md).
 
-**v1.10.0 · E6 under review.** The last accepted checkpoint is v1.9.0 at [c88f177f59e26bd4f325a7bba002d165f1655592](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/c88f177f59e26bd4f325a7bba002d165f1655592). See [E5 acceptance](AUDIT.md#e5-acceptance) for the scientific result and documentation amendments.
+**When asked for a project audit**, follow [AUDIT-PLAN.md](AUDIT-PLAN.md). Check alignment first. Review the physics and mathematical narrative, the current records and the software independently. Record evidence and limits before classifying any correction. Maintenance does not reopen scientific development.
+
+**v1.10.1 · E6 under review.** The patch guards against invalid window inputs and checks the current audit entry independently of earlier reviews. The science remains at [v1.10.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/069eb5e07619370ffd05eeafabac00c5d131ba84). The last accepted checkpoint is v1.9.0 at [c88f177f59e26bd4f325a7bba002d165f1655592](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/c88f177f59e26bd4f325a7bba002d165f1655592). See [E5 acceptance](AUDIT.md#e5-acceptance) for the scientific result and documentation amendments.
 
 The last verified release is [v1.0.0](https://github.com/timgebbie/almost-FLRW-dynamical-system/releases/tag/v1.0.0) at [da8a99ed4494786e18e060fbec30714d86005ddd](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/da8a99ed4494786e18e060fbec30714d86005ddd). The tag is fixed. Read the [triage](AUDIT.md#project-plan-triage), [scientific deliverables](PROJECT-PLAN.md#scientific-deliverables), [version roadmap](PROJECT-PLAN.md#version-roadmap) and [policy](VERSION_POLICY.md#13-current-and-future-situation). Expect 156 outputs on main and 65 at the tag. Keep the private research archive separate.
 
@@ -41,7 +43,7 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 **Review** E6 under review. E5 is accepted. Development is paused. The two mean profiles leave the direction of motion undetermined.
 
-**Current task — [scientific review of E6](PROJECT-PLAN.md#next-gate).** Start with [Fig. 24](README.md#f24--what-a-vanishing-dipole-can-conceal), the [derivation](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md) and the [audit](AUDIT.md#e6-review).
+**Review material.** Read the [decision criteria](PROJECT-PLAN.md#next-gate), [Fig. 24](README.md#f24--what-a-vanishing-dipole-can-conceal), its [derivation](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md) and the [scientific review](AUDIT.md#e6-review).
 
 1. Verify the scalar and momentum constraints of the fixed-expansion pair. Use Eq. (6) to explain the signs from the second spatial derivative of the expansion.
 2. Compare the [node histories](outputs/E6-node.csv) with the [checks](diagnostics/E6-comparison.csv). Separate the order of the two derivatives from the order of differentiation and resolution.
@@ -49,7 +51,7 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 ### When to resume
 
-**v1.11.0 is proposed and unopened.** Resume the scientific sequence when the theory stream returns a precise statement for review. A conditional estimate or a definite obstruction is sufficient. Publication is unnecessary.
+**v1.11.0 is proposed and unopened.** Check [T-B](stream/T-B.md) for a result beyond the E2 sign check. Review the tensor estimate or obstruction and its implication for the retained state. A conditional estimate or a definite obstruction is sufficient. Publication is unnecessary.
 
 1. Record the source revision and equation, the allowed data, frame, connection, two proper lengths, interval and norm. Identify what is inherited from the underlying solution and what is predictable from the retained state.
 2. Check the argument against [D18](supplementary-materials/STAGE-D18-BOUNDS.md), including the transverse term in [E6, Sec. 6](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md#6-which-geometry-enters). A bound on a component does not settle the full tensor or close an effective field equation.

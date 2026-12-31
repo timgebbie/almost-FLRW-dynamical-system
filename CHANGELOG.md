@@ -1,5 +1,12 @@
 # Change log
 
+## v1.10.1 — 31 December 2026 · E6 under review
+
+- Reject non-finite inputs and results in the [proper-window calculation](functions/proper_window.py). Check invalid data and undefined normalisation alongside the FL control. The valid numerical results are unchanged.
+- Prevent earlier audit entries from supplying missing current fields in the [control check](scripts/check_control.py). Exercise each field independently.
+- Correct the scope and reproduction instructions in the [supplement](supplementary-materials/README.md) and connect the physical inferences in the [README](README.md#current-situation).
+- Document the [audit procedure](AUDIT-PLAN.md) and the [findings](AUDIT.md#maintenance-review). Define the [three correspondence channels](stream/README.md). The scientific pause remains in place.
+
 ## v1.10.0 — 31 December 2026 · E6 under review
 
 - Record acceptance of the finite-time estimate in v1.9.0, including the caption, equation display and version summary amendments.

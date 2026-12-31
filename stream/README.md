@@ -1,6 +1,6 @@
 # Scientific correspondence
 
-[Roles and boundaries](../CUSTODY.md) · [Where to resume](../NEXT.md)
+[Roles and boundaries](../CUSTODY.md) · [Where to resume](../NEXT.md) · [Audit procedure](../AUDIT-PLAN.md)
 
 Read the relevant incoming file and [C-A](C-A.md) when starting a session. This is a shared written record. A commit does not notify another stream or start work automatically.
 

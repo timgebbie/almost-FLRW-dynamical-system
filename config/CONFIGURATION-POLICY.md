@@ -1,19 +1,20 @@
-# Configuration policy — v1.10.0
+# Configuration policy — v1.10.1
 
 The [project policy](../VERSION_POLICY.md#2-version-conventions) governs the three-part version. The [control check](../scripts/check_control.py) runs before reproduction and checks current metadata, the objective, priority and review state. Preserve the original label and commit when reconciling history. Document a maintainer-approved change of convention or scientific objective before updating a protected reference. A successful check cannot authorise that change.
 
 | Controlled item | Authoritative path |
 |---|---|
 | Version and scientific scope | VERSION; PROJECT-PLAN.md |
-| Exact equations, order, domain | functions/flrw.py; functions/p2.py; functions/near_flat.py; functions/transverse.py; functions/bianchi.py; supplementary-materials/README.md; supplementary-materials/STAGE-D-CONTRACT.md; supplementary-materials/STAGE-D2-BIANCHI-I.md |
-| Illustrative initial states, sampled N range, solver settings | config/p1.json; config/p2.json; config/near-flat.json; config/d1.json; config/d2.json |
+| Exact equations, order, domain | [Supplementary derivations](../supplementary-materials/README.md) and [implementation](../functions) |
+| Initial data, domain and numerical settings | Stage JSON files in this directory. The stage descriptions below identify shared inputs. |
 | Runtime dependencies | requirements-lock.txt (reference environment), requirements.txt (direct pins), diagnostics/P1-checks.txt |
-| Verification and outputs | tests/check_flrw.py; tests/check_p2.py; tests/check_near_flat.py; tests/check_transverse.py; tests/check_bianchi.py; diagnostics/; outputs/ |
-| Camera, colours, arrows and layout | scripts/explore_flrw.py; scripts/make_panel.py; scripts/make_histories.py; scripts/make_near_flat.py; scripts/make_bianchi.py |
-| Reproduced scientific figure | figures/FLRW-baseline-panel.{png,pdf}; figures/FLRW-history-panel.{png,pdf}; figures/FLRW-near-flat-panel.{png,pdf}; figures/Bianchi-I-transverse-panel.{png,pdf} |
+| Verification and outputs | [Tests](../tests), [diagnostics](../diagnostics), [output tables](../outputs) and [the reference build](../BUILD.md) |
+| Camera, colours, arrows and layout | [Figure scripts](../scripts) and the [linked-view conventions](../PROJECT-PLAN.md#accepted-fixed-resolution-representation) |
+| Reproduced figures | [Rendered files](../figures) and [evidence by figure](../supplementary-materials/FIGURE-EVIDENCE.md) |
 | Preprint source and artefact provenance | preprint/ |
 | Frozen source fingerprints | source/SHA256SUMS |
 | Snapshot integrity | FILE-MANIFEST-SHA256.txt |
+| Project audits and correspondence | [Audit plan](../AUDIT-PLAN.md), [custody](../CUSTODY.md), [channel identifiers and checksums](../stream/README.md) |
 
 The density order is always m,r,k,Lambda; N=ln(a/a0), with N0=0. The dilution exponents are a mathematical constant, not a tunable parameter. The flat setting agrees with the CMBR repository’s stamped Planck-normalised photon-only model; open settings are illustrative. The background is not a new cosmological fit. The portrait and smoke-test inputs are now read from config/p1.json. The camera and figure text remain in the plotting scripts; captions must be checked whenever these inputs change. Do not clip or project numerical densities to conceal drift. The P2 tolerances, gates and physical unit scale are explicit in config/p2.json; the common exponential scale is chosen from the active dilution exponents and direction only. Independent physical and raw normalised states are compared before any interpretation.
 
@@ -72,3 +73,5 @@ E4 adds [e4.json](e4.json). Preserve the E1 lengths, E2 centres, expansion scale
 E5 reuses the D4 reference spatial and angular grids, E1 proper lengths and quadrature, E2 expansion scale and mode, and E4 interval and amplitude. [The comparison](../tests/check_resolved_dipole.py) samples 16 equispaced sites over one wavelength at zero, full, half and quarter amplitude. It compares two integration variables, two time strides and the analytic initial value. The input amplitude does not specify the regional smallness parameter.
 
 E6 uses the D4 reference grid and E2 finer grid, E1 lengths and quadrature orders 24 and 36, the E2 dipole amplitude, wavenumber, anchor and expansion scale, and the E4 duration and output intervals. [The test](../tests/check_mixed_dipole.py) evaluates every grid centre. It checks the original E2 family and an independent constraint-compatible choice with initially uniform longitudinal expansion. [Fig. 24](../figures/Mixed-dipole-panel.pdf) uses the latter with positive amplitude. The physical coefficients, tests and figure must use the same node and derivative order.
+
+The v1.10.1 correction rejects non-finite window inputs and results, empty centre or width vectors, invalid quadrature orders and undefined shear normalisation at zero mean expansion. [Regression checks](../tests/check_windows.py) exercise the physical domain. No solver, tolerance, valid initial state or proper length changed.

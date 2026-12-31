@@ -1,6 +1,6 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.30.0 · 31 December 2026 · E6 under review with v1.10.0. E5 was accepted with edition v0.29.0. E4 was accepted with edition v0.28.0. E3 was accepted with edition v0.27.0. E1 and E2 were accepted with editions v0.25.0 and v0.26.0. D19 was accepted with edition v0.24.0. D18 was accepted with edition v0.23.0. D17 was accepted with edition v0.22.0. D16 was accepted with edition v0.21.0. D15 was accepted with edition v0.20.0. D14 was accepted with edition v0.19.0. D13 was accepted with edition v0.18.0. D12 was accepted with edition v0.17.0. D11 was accepted with edition v0.16.0. D10 was accepted with edition v0.15.0. D9 was accepted with edition v0.14.0. Edition v0.13.0 remains with the v1.0.0 release. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
+**Edition:** v0.30.0 · 31 December 2026 · E6 under review at v1.10.0. The [v1.10.1 maintenance patch](../AUDIT.md#maintenance-review) leaves the derivations unchanged. E5 was accepted with edition v0.29.0. E4 was accepted with edition v0.28.0. E3 was accepted with edition v0.27.0. E1 and E2 were accepted with editions v0.25.0 and v0.26.0. D19 was accepted with edition v0.24.0. D18 was accepted with edition v0.23.0. D17 was accepted with edition v0.22.0. D16 was accepted with edition v0.21.0. D15 was accepted with edition v0.20.0. D14 was accepted with edition v0.19.0. D13 was accepted with edition v0.18.0. D12 was accepted with edition v0.17.0. D11 was accepted with edition v0.16.0. D10 was accepted with edition v0.15.0. D9 was accepted with edition v0.14.0. Edition v0.13.0 remains with the v1.0.0 release. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
 
 The [version reconciliation](../AUDIT.md#version-reconciliation) applies to the D9–D16 project labels. The independent supplementary editions and the calculations are unchanged.
 
@@ -8,7 +8,9 @@ The [version reconciliation](../AUDIT.md#version-reconciliation) applies to the 
 
 ## 1. Scope
 
-The exact 1+3 covariant Einstein–matter equations define the physical starting point. The initial computation is an exact FLRW restriction, not a perturbative truncation. The figures describe its invariant density sector and give a reference against which transverse departures may later be investigated.
+The exact 1+3 covariant Einstein–matter equations determine the flow on the constrained state space. The FL restriction supplies the density reference. [D3](STAGE-D3-REGIONAL.md) distinguishes failure of a radiation bound from a departure of the geometry from FL. [D18](STAGE-D18-BOUNDS.md#3-finite-time-estimate) controls a restricted plane family on a common smooth interval under stronger initial assumptions.
+
+At fixed proper length the [mean profiles](STAGE-E2-WINDOW-PREDICTION.md#2-two-indistinguishable-states) can coincide while their instantaneous flux rates differ. The [mixed derivatives](STAGE-E6-MIXED-DIPOLE.md) identify information lost at a dipole node. A bound inherited from the underlying solution and an evolution equation on the retained state answer different questions.
 
 ### Geometry versus dynamics
 
@@ -530,25 +532,11 @@ The flat reference agrees with P1 at $`6.9944\times10^{-15}`$ maximum absolute e
 
 Fig. 3 displays the signed reference and selected numerical samples, flat-reference differences, and centred sensitivity convergence. See [configuration](../config/near-flat.json), [checks](../diagnostics/near-flat-checks.txt), [per-case evidence](../diagnostics/near-flat-cases.csv), [summary](../diagnostics/near-flat-summary.csv), [model extrema](../diagnostics/near-flat-models.csv) and [derivatives](../diagnostics/near-flat-sensitivity.csv). The [history data](../outputs/near-flat-histories.csv) includes the independently evolved raw and physical states.
 
-Near-flatness within the exact FL set and almost-RW geometry remain distinct. Stage D must specify exact transverse state and constraints rather than equating $`\delta`$ with [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391)'s almost-EGS smallness parameter. The scalar Gauss relation in Sec. 4.6 provides the future regional curvature budget; its evolution with the other geometric controls is not established here.
+Near-flatness within the exact FL set and almost-RW geometry remain distinct. [D1](STAGE-D-CONTRACT.md) specifies the transverse state and constraints. Do not equate $`\delta`$ with [Gebbie (2026a)](https://doi.org/10.5281/zenodo.24919391)'s almost-EGS smallness parameter. The scalar Gauss relation in Sec. 4.6 provides the future regional curvature budget; its evolution with the other geometric controls is not established here.
 
 ## 7. Reproduction
 
-Run from the extracted project root with Python 3.12 (tested 3.12.16):
-
-    python -m pip install -r requirements.txt
-    python tests/check_flrw.py
-    python tests/check_p2.py
-    python tests/check_near_flat.py
-    python tests/check_transverse.py
-    python tests/check_bianchi.py
-    python scripts/explore_flrw.py
-    python scripts/make_panel.py
-    python scripts/make_histories.py
-    python scripts/make_near_flat.py
-    python scripts/make_bianchi.py
-
-Tested NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0, Matplotlib 3.10.8. The scripts flrw.py, check_flrw.py and explore_flrw.py respectively provide the kernel, verification and renderer/CSV exporter. The renderer regenerates the individual figures and CSV; the final command produces the combined panel.
+Follow the [reference build](../BUILD.md#reference-build) from a clean checkout with CPython 3.12.16 and the [locked dependencies](../requirements-lock.txt). Check the manifest before and after running `python scripts/reproduce.py`. The verifier regenerates all 156 files in temporary storage, including the [mixed dipole comparisons](../diagnostics/E6-comparison.csv) and [Fig. 24](../figures/Mixed-dipole-panel.pdf). The [individual commands](../BUILD.md#individual-steps) write in place. Use a disposable copy for those steps.
 
 ## 8. Spatial radiation and geometry
 

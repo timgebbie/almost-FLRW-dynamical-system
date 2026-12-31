@@ -2,7 +2,7 @@
 
 The repository studies how constrained almost-FLRW solutions evolve in the exact $`1+3`$ covariant equations. Its principal deliverable is a phase-space representation that distinguishes motion within FL, departure from FL and the conditions under which the departure stays small. A change of proper resolution asks which physical information survives.
 
-[Resume](NEXT.md) · [Correspondence](stream/README.md) · [Scientific objective](PROJECT-PLAN.md#scientific-objective) · [Claims and limits](AUDIT.md#claim-status) · [Version policy](VERSION_POLICY.md)
+[Resume](NEXT.md) · [Correspondence](stream/README.md) · [Audit procedure](AUDIT-PLAN.md) · [Scientific objective](PROJECT-PLAN.md#scientific-objective) · [Claims and limits](AUDIT.md#claim-status) · [Version policy](VERSION_POLICY.md)
 
 ## Who is responsible for what?
 

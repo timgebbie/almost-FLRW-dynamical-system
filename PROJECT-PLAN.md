@@ -1,6 +1,6 @@
 # Project plan — Almost-FLRW dynamical systems
 
-**Version:** v1.10.0 · 31 December 2026 · E6 under review
+**Version:** v1.10.1 · 31 December 2026 · E6 under review
 
 ## Scientific objective
 
@@ -20,7 +20,7 @@ RW denotes geometrical symmetry; FL adds the field equations and dynamics. The a
 
 The [FL reference](README.md#f1--flrw-from-first-principles) fixes the background flow. The [plane estimate](supplementary-materials/STAGE-D18-BOUNDS.md) controls a restricted family at fixed resolution. [Fig. 23](README.md#f23--how-a-hidden-octopole-reaches-the-dipole) links the resolved third dipole derivative to an underlying spatial derivative at the initial event. The [fixed-length estimate](supplementary-materials/STAGE-E5-RESOLVED-DIPOLE.md) controls that longitudinal component on the same regular interval. [Fig. 24](README.md#f24--what-a-vanishing-dipole-can-conceal) gives a longitudinal mixed derivative bound and an example where the mean profiles fail to determine the signed values. Extending the argument to all tensor components requires a specified connection.
 
-[Next gate](#next-gate) · [Version roadmap](#version-roadmap) · [Evidence by stage](#programme)
+[Next gate](#next-gate) · [Audit procedure](AUDIT-PLAN.md) · [Version roadmap](#version-roadmap) · [Evidence by stage](#programme)
 
 ## Scientific deliverables
 
@@ -43,7 +43,7 @@ The [division of responsibilities](CUSTODY.md) separates physical assumptions, m
 
 ### Version roadmap
 
-This is the single forward plan under [Secs. 2 and 13 of the version policy](VERSION_POLICY.md#13-current-and-future-situation). **v1.9.0 is the latest accepted scientific checkpoint.** The v1.10.0 study is under review. Scientific development is [paused](AUDIT.md#project-audit-and-pause) at this point. Proposed versions indicate a possible sequence of compatible contributions. No future version, tag or candidate is authorised by this table.
+This is the single forward plan under [Secs. 2 and 13 of the version policy](VERSION_POLICY.md#13-current-and-future-situation). **v1.9.0 is the latest accepted scientific checkpoint.** The v1.10.0 study and its v1.10.1 correction are under review. Scientific development is [paused](AUDIT.md#project-audit-and-pause) at this point. Proposed versions indicate a possible sequence of compatible contributions. No future version, tag or candidate is authorised by this table.
 
 | Version | Decision | Evidence required before advancing |
 |---|---|---|
@@ -57,13 +57,14 @@ This is the single forward plan under [Secs. 2 and 13 of the version policy](VER
 | v1.8.0 · accepted | Does the stress response admit a predictive balance? | Test a matched pair with the stress response supplied. Bound the next source or exhibit its independent effect on the ordered dipole derivatives. |
 | v1.9.0 · accepted | Does a bound on the resolved third dipole derivative persist on a common interval? | Use the D18 assumptions and both proper lengths. Control motion of the ends, area, energy and the constraints or identify the first missing estimate. |
 | v1.10.0 · under review | How does the order of spatial and time differentiation affect the resolved dipole? | Use the central dust frame. Derive both orders, test the commutator at the same lengths and recover FL. Identify any additional connection data needed. |
+| v1.10.1 · under review | Can invalid data or missing review fields pass the checks? | Reject non-finite data and undefined normalisations. Verify the newest audit entry independently. Preserve the valid physical outputs. |
 | v1.11.0 · proposed | What part of a resolved trajectory is controlled and what determines its velocity? | Verify the returned tensor estimate or obstruction for this model. Confront the linked views with the FL control and the paired profiles. Identify which directions need more state information. |
 
-Use the next patch on the active line for corrections, for example v1.10.1 after v1.10.0. An unforeseen compatible investigation can take the next minor number if it resolves a named obstruction. Record the reason, test and affected proposals in [AUDIT](AUDIT.md), then move only unopened proposals. A major scientific milestone does not by itself warrant v2.0.0. A different accepted baseline requires a separate decision. The RG project has its own version sequence.
+Use the next patch on the active line for corrections, for example v1.10.2 after v1.10.1. An unforeseen compatible investigation can take the next minor number if it resolves a named obstruction. Record the reason, test and affected proposals in [AUDIT](AUDIT.md), then move only unopened proposals. A major scientific milestone does not by itself warrant v2.0.0. A different accepted baseline requires a separate decision. The RG project has its own version sequence.
 
 ## Next gate
 
-**Review v1.10.0.** Which derivatives can be recovered from a dipole that vanishes on a dust worldline? Read [Fig. 24](README.md#f24--what-a-vanishing-dipole-can-conceal) with the [derivation](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md) and [E5 acceptance](AUDIT.md#e5-acceptance).
+**Review v1.10.0 with the [v1.10.1 maintenance findings](AUDIT.md#maintenance-review).** Which derivatives can be recovered from a dipole that vanishes on a dust worldline? Read [Fig. 24](README.md#f24--what-a-vanishing-dipole-can-conceal) with the [derivation](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md) and [E5 acceptance](AUDIT.md#e5-acceptance).
 
 | Physical test | Evidence to review |
 |---|---|
@@ -71,7 +72,7 @@ Use the next patch on the active line for corrections, for example v1.10.1 after
 | What changes with the order of operations? | Compare Eq. (3) with a spatial derivative of the time rate. Test Eq. (1) and the independent local averages in Eq. (7) at both lengths. |
 | What does the estimate assume? | Check Eq. (8) against the common smooth interval, positive radiation energy and full D18 norm. The two components do not exhaust the tensor conditions. |
 
-**Paused after E6.** The separate theory stream addresses the 45 ordered smallness norms of the resolved dipole, quadrupole and octopole and the seven bounded fourth-moment norms together. The question requires a stated comparison connection acting on every index, including [the transverse term](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md#6-which-geometry-enters). The two mean profiles already fail to determine the evolution. No further component survey is needed to decide that issue.
+**Paused after E6.** [B-T#1](stream/B-T.md) records the open question under [CUSTODY](CUSTODY.md). [T-B#1](stream/T-B.md) confirms receipt and the E2 sign check. The separate theory stream addresses the 45 ordered smallness norms of the resolved dipole, quadrupole and octopole and the seven bounded fourth-moment norms together. The question requires a stated comparison connection acting on every index, including [the transverse term](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md#6-which-geometry-enters). The two mean profiles already fail to determine the evolution. No further component survey is needed to decide that issue.
 
 **Proposed v1.11.0.** Reopen with an explicit argument or obstruction as described in [NEXT](NEXT.md#when-to-resume). Check its hypotheses in the plane model. Determine the effect on the [linked phase-space representation](#accepted-fixed-resolution-representation) at the two lengths. Identify the controlled departures and distinguish a projection with multiple possible velocities from a state with a determined evolution law. Use one comparison with the FL control and paired solutions. Preserve any missing term and its geometric consequence. A closed effective system requires consistent transport and constraints as well as the radiation bounds.
 
@@ -246,7 +247,7 @@ Stages E and F may inform one another, but the closure and physical source ident
 
 ## Programme
 
-Record through the review of v1.10.0. The [roadmap](#version-roadmap) governs proposed work. Earlier experiment specifications below are retained for reproducibility.
+Record through the review of v1.10.1. The [roadmap](#version-roadmap) governs proposed work. Earlier experiment specifications below are retained for reproducibility.
 
 | Stage | Scope | Evidence at the checkpoint |
 |---|---|---|
@@ -281,7 +282,7 @@ Record through the review of v1.10.0. The [roadmap](#version-roadmap) governs pr
 | E3 | Evolution of the flux response and hidden stress | v1.7.0 accepted, [width evolution](supplementary-materials/STAGE-E3-WIDTH-EVOLUTION.md) |
 | E4 | Stress response and the ordered third dipole derivative | v1.8.0 accepted, [octopole control](supplementary-materials/STAGE-E4-STRESS-RESPONSE.md) |
 | E5 | Resolved longitudinal dipole on a common regular interval | v1.9.0 accepted, [finite-time bound](supplementary-materials/STAGE-E5-RESOLVED-DIPOLE.md) |
-| E6 | Derivative order and longitudinal expansion | v1.10.0 under review, [mixed dipole derivatives](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md) |
+| E6 | Derivative order and longitudinal expansion | v1.10.0 under review with [v1.10.1 maintenance](AUDIT.md#maintenance-review), [mixed dipole derivatives](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md) |
 
 ## P2 — numerical cross-check and diagnostic histories (accepted)
 

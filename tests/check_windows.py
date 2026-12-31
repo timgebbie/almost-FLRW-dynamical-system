@@ -45,6 +45,52 @@ x = 2*np.pi*np.arange(win['centre_count'])/nx
 assert (match['anchor'], nx, k, eta, len(x), len(tau)) == (0, 128, 4, .02, 32, 31)
 assert np.array_equal(L, [np.pi/8, np.pi/4])
 assert np.allclose(np.diff(tau), tau[1], rtol=0, atol=1e-15)
+
+
+def check_window_domain():
+    """Start with the flat anchor and invalidate one input at a time."""
+    state = np.repeat(np.array([0., 0., 1., 1., 0., m0, r0, 0., 0., 0., 0.])[:, None], nx, axis=1)
+    params = dict(data=state, centres=x[:2], widths=L, order=order, lam=lam)
+    valid = resolve(**params)
+    assert np.allclose(valid['r'], r0) and np.allclose(valid['h'], 1)
+
+    def reject(**changes):
+        with np.testing.assert_raises(ValueError):
+            resolve(**{**params, **changes})
+
+    for bad in (np.nan, np.inf, -np.inf):
+        reject(order=bad)
+        reject(widths=[L[0], bad])
+        reject(centres=[x[0], bad])
+        reject(lam=bad)
+        field = np.zeros(nx)
+        field[-1] = bad
+        reject(energy_rate=field)
+        reject(extra={'test_moment': field})
+        for slot in (2, 6):
+            broken = state.copy()
+            broken[slot, -1] = bad
+            reject(data=broken)
+    reject(order=1)
+    reject(order=3.5)
+    reject(centres=[])
+    reject(widths=[])
+    reject(widths=[0.])
+    reject(widths=[2*np.pi])
+    zero = state.copy()
+    zero[2:4] = 0
+    reject(data=zero)
+    dark = state.copy()
+    dark[6] = 0
+    reject(data=dark)
+    # Finite input can still overflow the quadratic constraint terms.
+    extreme = state.copy()
+    extreme[4] = 1e160
+    with np.errstate(over='ignore', invalid='ignore'):
+        reject(data=extreme)
+
+
+check_window_domain()
 histories = table('D17-comparison')
 
 

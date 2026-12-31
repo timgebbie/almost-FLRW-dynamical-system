@@ -62,9 +62,16 @@ def validate(files):
                    if s.startswith('**Review** ')), '')
     require(status, 'Missing checkpoint status')
     for name in LIVE:
+        # A maintenance review can retain the preceding scientific status.
+        # An identical historical entry must not fill a missing current field.
+        current_text = files[name]
+        if name == 'AUDIT.md':
+            sections = re.split(r'^## ', current_text, maxsplit=2, flags=re.M)
+            require(len(sections) >= 2, 'Missing current audit section')
+            current_text = sections[0] + sections[1]
         for record in (PRIORITY, MILESTONE, status):
             prefix = record.split(' ', 1)[0]+' '
-            live = next((s for s in files[name].splitlines() if s.startswith(prefix)), '')
+            live = next((s for s in current_text.splitlines() if s.startswith(prefix)), '')
             require(live == record, 'Scope or review mismatch in '+name)
     plan = files['PROJECT-PLAN.md']
     roadmap = plan.partition('### Version roadmap\n')[2].partition('\n## ')[0]
@@ -112,6 +119,7 @@ def self_test(files):
                         ('PROJECT-PLAN.md', '### Version roadmap'),
                         ('README.md', PRIORITY), ('PROJECT-PLAN.md', '## Scientific objective'),
                         ('VERSION_POLICY.md', '### 2.4 Release candidates'),
+                        ('AUDIT.md', PRIORITY), ('AUDIT.md', MILESTONE),
                         ('AUDIT.md', '**Review** '), ('CHANGELOG.md', '## v')]:
         try:
             validate({**files, path: files[path].replace(token, 'changed', 1)})
