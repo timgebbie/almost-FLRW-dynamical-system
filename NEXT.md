@@ -2,7 +2,9 @@
 
 ## Current situation
 
-**Paused for scientific review.** Read the [project audit](AUDIT.md#project-audit-and-pause) and [responsibilities](CUSTODY.md) before changing anything. The separate theory stream owns the Letter. Keep this repository focused on the constrained phase space. No new simulations, figure series or release work are scheduled.
+**Theory starts with [B-T#1 — the analytical Letter](stream/B-T.md).** See the [correspondence convention](stream/README.md) and [common notices](stream/C-A.md). Bundle checks [T-B](stream/T-B.md) for the reply.
+
+**Bundle paused for scientific review.** Read the [project audit](AUDIT.md#project-audit-and-pause) and [responsibilities](CUSTODY.md) before changing anything. The separate theory stream owns the Letter. Keep this repository focused on the constrained phase space. No new simulations, figure series or release work are scheduled.
 
 **v1.10.0 · E6 under review.** The last accepted checkpoint is v1.9.0 at [c88f177f59e26bd4f325a7bba002d165f1655592](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/c88f177f59e26bd4f325a7bba002d165f1655592). See [E5 acceptance](AUDIT.md#e5-acceptance) for the scientific result and documentation amendments.
 

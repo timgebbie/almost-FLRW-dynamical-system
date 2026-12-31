@@ -2,11 +2,23 @@
 
 The repository studies how constrained almost-FLRW solutions evolve in the exact $`1+3`$ covariant equations. Its principal deliverable is a phase-space representation that distinguishes motion within FL, departure from FL and the conditions under which the departure stays small. A change of proper resolution asks which physical information survives.
 
-[Resume](NEXT.md) · [Scientific objective](PROJECT-PLAN.md#scientific-objective) · [Claims and limits](AUDIT.md#claim-status) · [Version policy](VERSION_POLICY.md)
+[Resume](NEXT.md) · [Correspondence](stream/README.md) · [Scientific objective](PROJECT-PLAN.md#scientific-objective) · [Claims and limits](AUDIT.md#claim-status) · [Version policy](VERSION_POLICY.md)
 
 ## Who is responsible for what?
 
-The maintainer, Tim Gebbie, decides the scientific scope, accepts results and authorises releases. The roles below describe the work. One contributor can perform several roles. Record which checks were genuinely independent.
+The maintainer, Tim Gebbie, decides scientific scope, accepts results and authorises releases. **Strict subsidiarity applies.** Each role decides how to meet its own objective within its remit. The other roles can supply evidence or ask a question. They cannot take over the work or require clearance through Coordination.
+
+| Stream | Purpose and limits | Writes |
+|---|---|---|
+| **T · Theory** | Develop the physics and mathematics of the separate analytical Letter. State and prove the claims, test assumptions by mathematical argument and identify obstructions. No numerical experiments, simulations, implementation, plots or changes to Bundle results. | The separate manuscript and [T-B](stream/T-B.md) only. |
+| **B · Bundle** | This repository. Verify the specialisation of a theory result to the model, implement and test it, and explain what the phase portrait establishes. Maintain the code, evidence, scientific narrative and repository records. Do not write the separate Letter or certify an unverified theorem. | Repository work within scope and [B-T](stream/B-T.md). |
+| **C · Coordination** | Support both roles in achieving their purposes. Identify common inconsistencies in scope, provenance or planning. No direct messages to either role, no task allocation, scientific adjudication or change to another role’s work. | Common notices in [C-A](stream/C-A.md) only. |
+
+The [correspondence convention](stream/README.md) covers the matching checksum line for each entry. A message records information. It grants no authority to change the work of another stream.
+
+### Five kinds of evidence
+
+Keep the argument, its mathematical check, the implementation, the display and the independent comparison distinct. Record any shared input or computation.
 
 | Role | Responsibility | Record |
 |---|---|---|
