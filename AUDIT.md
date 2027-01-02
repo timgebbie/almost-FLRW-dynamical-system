@@ -1,6 +1,22 @@
 # Almost-FLRW dynamical systems · v1.11.0
 
-[Planning decision](#history-comparison) · [E7 review](#e7-review) · [Maintenance](#maintenance-review) · [E6 review](#e6-review) · [Project audit](#project-audit-and-pause) · [Responsibilities](CUSTODY.md) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Planning decision](#classical-curvature-and-matter-growth) · [E7 review](#e7-review) · [Maintenance](#maintenance-review) · [E6 review](#e6-review) · [Project audit](#project-audit-and-pause) · [Responsibilities](CUSTODY.md) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## Classical curvature and matter growth
+
+**2 January 2027 · v1.11.0 · planning amendment under [Sec. 2.5](VERSION_POLICY.md#25-documentation-only-amendments).** [Previous plan](https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/0405a462fef1fe0ccbcb7400c2b568be04f213d7/PROJECT-PLAN.md)
+
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** E7 under review. E6 remains under separate review. E5 is accepted. New simulations remain paused.
+
+**Finding.** A contrast history alone leaves the gravitational effect of discarded matter unspecified. [D1](supplementary-materials/STAGE-D-CONTRACT.md#an-exact-sourced-curvature-evolution-law) separates the signed FL term from shear coupled to trace-free curvature and the divergence of the energy flux. [D3](supplementary-materials/STAGE-D3-REGIONAL.md) permits loss of radiation regularity in FL. [D4](supplementary-materials/STAGE-D4-PLANE.md#3-checked-balances) supplies an independent flux test.
+
+**Decision.** Use the [same history](PROJECT-PLAN.md#one-representation-of-the-history) for matter growth, signed curvature and resolved shear. Distinguish an increasing incoming wavenumber from a change of resolution or elapsed proper time. Require a direct check of any claimed divergence, a matter and momentum match and an error bound on retained observables. This refines the existing comparison. No additional checkpoint or claim of nonlinear stability is introduced.
+
+**Checks.** Project controls, E7 algebra, links, local mathematical rendering, hashes and file inventory. The planning change preserves the scientific files, correspondence and all 156 reference outputs byte for byte. No numerical histories were rerun.
 
 ## History comparison
 
@@ -652,7 +668,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[History comparison](#history-comparison) · [v1.11.0 review](#e7-review) · [Planning review](#planning-review) · [v1.10.1 maintenance](#maintenance-review) · [v1.10.0 review](#e6-review) · [E5 acceptance](#e5-acceptance) · [v1.9.0 review](#e5-review) · [E4 acceptance](#e4-acceptance) · [Figure audit](#physics-and-figure-audit) · [v1.8.0 review](#e4-review) · [E3 acceptance](#e3-acceptance) · [Source amendment](#source-amendment-for-stages-e-and-f) · [v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[Curvature and matter](#classical-curvature-and-matter-growth) · [History comparison](#history-comparison) · [v1.11.0 review](#e7-review) · [Planning review](#planning-review) · [v1.10.1 maintenance](#maintenance-review) · [v1.10.0 review](#e6-review) · [E5 acceptance](#e5-acceptance) · [v1.9.0 review](#e5-review) · [E4 acceptance](#e4-acceptance) · [Figure audit](#physics-and-figure-audit) · [v1.8.0 review](#e4-review) · [E3 acceptance](#e3-acceptance) · [Source amendment](#source-amendment-for-stages-e-and-f) · [v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

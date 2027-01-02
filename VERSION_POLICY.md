@@ -622,7 +622,7 @@ The [README summary](README.md#version-control-and-release-policy) lists one ver
 
 **Review** E7 under review. E6 remains under separate review. E5 is accepted. New simulations remain paused.
 
-The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule. The [T-B#2 review](AUDIT.md#e7-review) is a compatible scientific extension under Sec. 2.2. The [history comparison](AUDIT.md#history-comparison) is a planning amendment under Sec. 2.5. The Theory Paper and Letter have their own version history. No further version, release date or tag is assigned.
+The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule. The [T-B#2 review](AUDIT.md#e7-review) is a compatible scientific extension under Sec. 2.2. The [history comparison](AUDIT.md#history-comparison) and its [curvature and matter criteria](AUDIT.md#classical-curvature-and-matter-growth) are planning amendments under Sec. 2.5. The Theory Paper and Letter have their own version history. No further version, release date or tag is assigned.
 
 | Change | Apply the convention |
 |---|---|

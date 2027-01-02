@@ -2,6 +2,7 @@
 
 ## v1.11.0 — 2 January 2027 · E7 under review
 
+- [Classical curvature and matter growth](AUDIT.md#classical-curvature-and-matter-growth). Link signed curvature and contrast in the proposed history. Separate evolution, sensitivity to the incoming wavelength and a change of proper length. Planning amendment under Sec. 2.5.
 - [History comparison](AUDIT.md#history-comparison). Reorder the plan around growing fine matter contrast and the persistence of resolved geometry at fixed length. Separate the physical epochs, the change of band and the FL source test. Planning amendment under Sec. 2.5.
 
 - Derive the conditional [two-length estimate](supplementary-materials/STAGE-E7-PROJECTION.md) for the ordered radiation tensors in the physical central frame.

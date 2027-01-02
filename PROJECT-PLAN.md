@@ -10,7 +10,7 @@ RW denotes geometrical symmetry; FL adds the field equations and dynamics. The a
 
 ## Current situation
 
-**Can initially near-uniform matter develop nonlinear structure while a resolved universe stays almost FLRW?** A small initial contrast, a small resolved departure at one event and stability over a common history are distinct claims. The decisive comparison needs the same evolving inhomogeneous solution at specified physical resolutions.
+**Can matter cluster nonlinearly while the geometry resolved at a fixed proper length stays almost FLRW?** The classical effective theory has to account for the curvature, momentum and stress of the structure it omits. A growing short-scale derivative and a growing matter contrast can occur independently. Test both on constrained data and require one physical history before claiming that they coexist.
 
 **Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
 
@@ -20,22 +20,22 @@ RW denotes geometrical symmetry; FL adds the field equations and dynamics. The a
 
 The [independent review](AUDIT.md#e7-review) of [T-B#2](stream/T-B.md) finds conditional inheritance of the full radiation inventory in the physical central frame. [E7](supplementary-materials/STAGE-E7-PROJECTION.md) distinguishes the local quadrupole and resolved shear velocities. The last accepted scientific result is [E5](AUDIT.md#e5-acceptance). The last release is [v1.0.0](RELEASE-NOTES.md).
 
-[Next gate](#next-gate) · [History](#one-representation-of-the-history) · [Epochs](#epochs-and-domain-of-validity) · [Version roadmap](#version-roadmap) · [Backgrounds](#backgrounds-and-sources) · [Evidence by stage](#programme) · [Handoff](NEXT.md)
+[Next gate](#next-gate) · [Curvature](#curvature-at-fixed-resolution) · [History](#one-representation-of-the-history) · [Epochs](#epochs-and-domain-of-validity) · [Version roadmap](#version-roadmap) · [Backgrounds](#backgrounds-and-sources) · [Evidence by stage](#programme) · [Handoff](NEXT.md)
 
 ## Scientific deliverables
 
-The main comparison follows **one family of constrained solutions** from small initial departures into a regime in which matter clusters. At each marked event compare that solution with its description at a specified proper length. Replacing it by an unrelated smooth solution at the late epoch would leave the question unanswered.
+The target is **one history with a stated domain of validity**. Follow the fine and resolved descriptions of the same constrained solution. Mark where matter first becomes nonlinear, where the resolved estimates hold and where either description ceases to apply. Supply a bound or an explicit obstruction where a history cannot be continued.
 
-| Question | Existing control | Evidence needed |
+| Physical question | Comparison | Evidence needed |
 |---|---|---|
-| What changes within FL? | [Figs. 1–3](README.md#f1--flrw-from-first-principles) give the density orbit, acceleration and signed curvature. | Recover the invariant family for each source model. Record drift along it separately from departures. |
-| Can small seeds grow into nonlinear matter structure? | [D4](supplementary-materials/STAGE-D4-PLANE.md) supplies constrained dust and photon evolution. | A signed contrast history and the first time a prescribed contrast is reached, or a bound or physical endpoint preventing it. |
-| Can a change of description produce almost-FLRW conditions? | [D3](supplementary-materials/STAGE-D3-REGIONAL.md) separates a radiation failure from geometric growth. [D18](supplementary-materials/STAGE-D18-BOUNDS.md) and [E7](supplementary-materials/STAGE-E7-PROJECTION.md) give conditional inheritance. | A match of the coupled geometry, matter and radiation in which the desired fine bound is absent or ineffective. Identify the physical suppression or the obstruction. |
-| Do the conditions persist and predict motion? | [E7, Eqs. (6)–(9)](supplementary-materials/STAGE-E7-PROJECTION.md#3-what-the-paired-data-test) distinguish flux, quadrupole and shear rates. | Propagate the constraints, sources, matching errors and margins from independent data. Identify which velocities require additional fields or history. |
+| What changes within FL? | [Figs. 1–3](README.md#f1--flrw-from-first-principles) give the density orbit, acceleration and signed curvature. | Recover the invariant family for the specified sources. Distinguish a shift along it from a departure. |
+| What grows? | Follow marked matter at fixed initial wavelength. Separately vary the incoming wavelength at matched preparation. | Record the contrast, curvature tensors and their gradients with explicit dependence on amplitude, wavelength and duration. |
+| What survives at length $`L`$? | Match the geometry, matter and radiation of each fine solution. | Identify the surviving source in each constraint and evolution law. Bound the error in independent long-scale observables. |
+| What stays small and what predicts motion? | [D18](supplementary-materials/STAGE-D18-BOUNDS.md) and [E7](supplementary-materials/STAGE-E7-PROJECTION.md) give conditional inheritance. | Derive resolved bounds when a fine estimate is ineffective. Propagate them and check whether the displayed variables determine their own velocities. |
 
 ## Next gate
 
-**Can the proposed comparison represent a growing matter contrast?** Start with the analytic test below. Give the required initial data, the observables preserved at each length and the first possible failure. Do this before a numerical extension. The [E7 review](AUDIT.md#e7-review) and [E6 review](AUDIT.md#e6-review) remain separate decisions. The [original E7 criteria](https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/1d62b9bce73c55a390a46c9c91dc8aada19ca374/PROJECT-PLAN.md#next-gate) remain available.
+**Which matter and curvature data can a resolved description retain consistently?** Use the analytic comparison below. Specify a congruence, regional initial data, material marks, clocks, orientation, source model and expansion scale in advance. The same data must pass the matter and curvature tests before the combined history can be claimed. The [E7 review](AUDIT.md#e7-review) and [E6 review](AUDIT.md#e6-review) remain separate decisions. The [original E7 criteria](https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/1d62b9bce73c55a390a46c9c91dc8aada19ca374/PROJECT-PLAN.md#next-gate) remain available.
 
 ### Growing matter contrast
 
@@ -50,21 +50,47 @@ This follows from dust conservation. It requires no background subtraction or gl
 
 **First proposed data.** In the [D4 plane frame](supplementary-materials/STAGE-D18-BOUNDS.md#2-constrained-evolution) use the expanding flat FL solution as the reference, a uniform isotropic photon sky and uniform initial expansion $`X=Y=1`$ in anchor units. Try longitudinal log stretch zero and transverse log stretch $`B(x)=b_0\cos(kx)`$ with $`k`$ a positive integer. The perturbed initial geometry has intrinsic curvature. Here $`B(x)`$ denotes a frame field. The two marks are at $`x=0,\pi/k`$. Solve the scalar constraint for dust, check momentum, both Weyl constraints, positivity and evolution, and compare with $`b_0=0`$. Carry the initial proper volume factor in the conserved comoving dust mass. Use Raychaudhuri to check the initial sign of the contrast acceleration. State the wavelength cost of every imposed smallness assumption. Do not assume a pure growing mode.
 
+For the wavelength comparison, test whether $`|b_0|k^2`$ controls the leading dust contrast while $`|b_0|k^5`$ enters the third dust derivative in the [D18 norm](supplementary-materials/STAGE-D18-BOUNDS.md#3-finite-time-estimate). Include the quadratic terms in the constraint. The two extrema have separation $`\pi/k`$ in the initial frame. Account for this changing separation when comparing families. Hold the labels fixed as each member evolves.
+
 Choose the initial amplitudes, separation, duration and nonlinear criterion in advance. A density ratio of two, $`|C_{\rm f}|=\ln 2`$, is a useful first comparison. It is neither a universal collapse threshold nor evidence of virialisation. Test the event against turnaround, first loss of smoothness and the end of the chosen interval. If the fine solution stays perturbatively small, record an inheritance control. A fixed-time estimate uniform as the amplitude tends to zero cannot also demonstrate order-one growth in that same norm. State which scale, norm or time interval changes.
+
+### Curvature at fixed resolution
+
+Use the [D1 balance](supplementary-materials/STAGE-D-CONTRACT.md#an-exact-sourced-curvature-evolution-law) in the geodesic irrotational class. With $`H=\Theta/3>0`$, $`q_{\rm dec}=-1-\dot H/H^2`$, $`q_{\rm tot}^a`$ the total energy flux and $`{}^{(3)}S_{ab}={}^{(3)}R_{\langle ab\rangle}`$,
+
+```math
+\mathcal K=-\frac{{}^{(3)}R}{6H^2},\qquad
+\frac{\dot{\mathcal K}}{H}-2q_{\rm dec}\mathcal K
+ =\frac{\sigma^{ab}{}^{(3)}S_{ab}+\kappa D_a q_{\rm tot}^a}{3H^3}.
+```
+
+Use this law on the fine solution and on a compatible reconstructed geometry with its own connection and total sources. Compare each signed term, its integral along the marked line and the initial curvature. In FL the right side vanishes for every curvature sign. [D4](supplementary-materials/STAGE-D4-PLANE.md#3-checked-balances) tests the generation of curvature from a flux divergence. For a transported measurement derive the extra transport and product terms before using a balance law. With rotation use the projected curvature and commutators appropriate to that frame. The intrinsic scalar above needs integrable rest spaces.
+
+**Classical short-scale test.** Hold the proper length, long data, clocks and common smooth interval fixed. Increase the initial physical wavenumber $`k_{\rm phys}`$ in a declared family. First hold the amplitude fixed where admissible, then vary it with $`k_{\rm phys}/H_*`$ and check positivity and the constraints anew. Track $`k_{\rm phys}(\tau)L`$ and the first crossing of the chosen band. This varies the incoming solution. Changing $`L`$ on a given solution tests a different assertion.
+
+- Compare Ricci sources, electric and magnetic Weyl curvature, intrinsic scalar and trace-free curvature in units of $`H_*^2`$. Test their relevant derivatives with one further $`H_*`$ per derivative. Keep the sign of the scalar. Large frame coefficients alone do not measure curvature.
+- Identify the first unbounded quantity by an exact value or lower bound. A growing upper bound leaves the question open. [D3](supplementary-materials/STAGE-D3-REGIONAL.md) tests derivative loss with FL geometry. A family of increasingly short waves supplies no spectrum for a single universe.
+- For each retained observable separate the error of the match from the size of the resolved departure. Check whether both stay controlled as the small-scale cutoff changes, after matching the effective sources. A claim of cutoff independence needs a convergence or error estimate for the matched observable.
 
 ### Matching the resolved matter and geometry
 
-1. Choose a domain, marked observers, clocks, orientation, proper length $`L`$ and physical observables before eliminating short variations. Track the unforced expansion history and the signed photon flux response to a prescribed long quadrupole against the full solution. Specify long-scale matter content independently. A map may discard a short density contrast but must explain how mass, momentum and gravitational effects enter the retained equations.
-2. Compare the original space-time connection used by [E7](supplementary-materials/STAGE-E7-PROJECTION.md#2-resolution-and-the-physical-connection) with any proposed effective connection. Reconstruct the latter, derive the transport discrepancy and effective stress including pressure, flux, anisotropic stress and exchange. Check Jacobi, Gauss, momentum, Ricci and Bianchi propagation and total conservation. An adjustment of the scalar density at preparation tests only one constraint.
-3. Test whether preserving the two **pointwise** dust densities is compatible with the desired bound on the resolved spatial density gradient along an admissible connecting curve. Specify its length and the matter fraction. Where no such comparison is available, leave it undecided. If the map instead preserves a long matter observable, state its response and error independently of the discarded contrast.
-4. Estimate the [geometric terms](supplementary-materials/STAGE-D18-BOUNDS.md#1-what-is-being-counted) on the resolved geometry. Separate shear, rotation, electric and magnetic Weyl fields, and matter, radiation and expansion gradients. Test the sourced radiation equations, ordered derivatives, expansion and dilution margins, and the inverse and rotation estimates. Distinguish a sufficient radiation test from a direct geometric bound. A failed sufficient test alone leaves the geometry undecided.
-5. Seek an interval containing nonlinear fine contrast with small resolved departures, controlled errors in the chosen observables and compatible constraints. Derive the bounds from the incoming data and the eliminated dynamics. Test persistence under admissible changes of those data. Record the first uncontrolled source, constraint, scale crossing or regularity loss if the test fails.
+1. **Matter.** Check the two pointwise densities against the integral of $`|D\ln\rho_{m,L}|`$ on a specified connecting curve in the resolved rest space, allowing for both matching errors. State the length and lower matter fraction. Where the marks cannot be connected this way, leave that test open. If short contrast is discarded, try the mass current through cuts of a marked material tube with its boundary flux accounted for. Specify momentum and its errors independently. This measures matter content without averaging the field equations on a spatial section.
+2. **Geometry.** Distinguish the original central connection of [E7](supplementary-materials/STAGE-E7-PROJECTION.md#2-resolution-and-the-physical-connection) from a reconstructed one. Derive the transport discrepancy, density, pressure, flux, anisotropic stress and exchange. Check Jacobi, Gauss, momentum, Ricci and Bianchi propagation and total conservation. Test the unforced expansion and signed flux response to a prescribed long quadrupole on the same marked lines.
+3. **Bounds.** Estimate the [geometric terms](supplementary-materials/STAGE-D18-BOUNDS.md#1-what-is-being-counted), sourced radiation equations and ordered derivatives, with independent expansion, dilution, inverse and rotation margins. A failed sufficient radiation test leaves the direct geometric estimate open. Check the signed curvature balance separately from almost-RW smallness and the observational flatness tolerance.
+4. **Joint decision.** Seek an interval containing nonlinear fine contrast with small resolved departures, compatible constraints and small errors in the chosen observables. Require estimates from incoming data and eliminated dynamics, uniform over the claimed family and stable under stated changes to the data. Record the first failed bound, missing source, scale crossing or physical endpoint. Two successful tests on unrelated solutions cannot establish coexistence.
 
-**Three outcomes require different evidence.** Inheritance propagates a strong input bound. Generation obtains a required small quantity that the corresponding fine estimate cannot supply. Persistence controls the ensuing history at fixed physical length. None implies an attracting FL orbit. Require uniform estimates over any claimed family of lengths or epochs and state the dependence on the duration.
+**Interpretation.** Inheritance carries a strong input bound forward. Generation obtains a needed resolved bound that the corresponding fine estimate cannot supply. Persistence controls its evolution at fixed length. State which of these is proved, in which norm and for how long. Attraction requires further evidence.
 
 ### One representation of the history
 
-Use the [linked views](README.md#f19--from-the-fl-orbit-to-local-departures) of a single solution family. The FL density orbit gives the reference epoch. At each length trace the signed fine contrast against a resolved departure such as $`\sigma_{ab,L}n^an^b/H_L`$ in a transported direction. Keep the signed quadrupole, radiation fraction offset and a regional bound available at the same event. Include the initial state, first nonlinear contrast, end of control and any change of matter model. Leave unproved intervals unfilled.
+Keep the [linked views](README.md#f19--from-the-fl-orbit-to-local-departures) on one event record. On the FL density orbit locate the reference epoch. For an admissible reconstructed geometry use the proposed coordinates
+
+```math
+\left(C_{\rm f}(\tau),\ \mathcal K_L(A,\tau),\
+\frac{\sigma_{ab,L}n_L^a n_L^b}{H_L}(A,\tau)\right)
+```
+
+with a transported direction on the first mark. Show the matched FL curvature alongside the signed curvature, since curved FL solutions also have zero shear. Retain the signed quadrupole, radiation fraction offset, both Weyl fields, regional bounds and errors at the same event. If only a measurement is available, label it with its physical connection and leave the reconstructed coordinate unfilled. Mark preparation, first nonlinear contrast, loss of control and any change of matter model.
 
 | View | What advances | What must remain fixed |
 |---|---|---|
@@ -137,7 +163,7 @@ This is the single schedule. [Version policy](VERSION_POLICY.md#13-current-and-f
 | v1.10.1 · under review | Do invalid window inputs and stale review fields fail the checks? | Preserve the [regressions and reproduction evidence](AUDIT.md#maintenance-review). |
 | v1.11.0 · under review | Which resolved bounds and velocities follow in the plane class? | [Conditional estimate and projection test](AUDIT.md#e7-review). No closed evolution follows from the two mean profiles. |
 
-The first proposed investigation is the [growing matter contrast](#growing-matter-contrast) and its [resolved match](#matching-the-resolved-matter-and-geometry). Start analytically. New simulations remain paused. No further component survey or new version is scheduled. The following comparisons depend on their own physical prerequisites.
+The [next comparison](#next-gate) tests matter growth and the curvature balance in one resolved description. Start analytically. New simulations remain paused. No further component survey or new version is scheduled. The following comparisons depend on their own physical prerequisites.
 
 | Later question | Prerequisite | Required output |
 |---|---|---|
