@@ -2,7 +2,9 @@
 
 ## Current situation
 
-**The Bundle review of [T-B#2](stream/T-B.md) is complete.** Read [E7](supplementary-materials/STAGE-E7-PROJECTION.md) and its [audit](AUDIT.md#e7-review). All 45 plus seven ordered radiation norms inherit a finite-time bound under the strong D18 assumptions. The same two mean profiles can still have different resolved shear rates. The separate Letter belongs to Theory.
+**Start with the [history comparison](PROJECT-PLAN.md#next-gate).** Establish what matter contrast the initial data can produce and which long-scale quantities a resolved model must reproduce. Read the [planning decision](AUDIT.md#history-comparison) and [epoch limits](PROJECT-PLAN.md#epochs-and-domain-of-validity) first. No new simulation or scientific version has been opened.
+
+**The Bundle review of [T-B#2](stream/T-B.md) is complete.** Read [E7](supplementary-materials/STAGE-E7-PROJECTION.md) and its [audit](AUDIT.md#e7-review). All 45 plus seven ordered radiation norms inherit a finite-time bound under the strong D18 assumptions. The same two mean profiles can still have different resolved shear rates. The separate Paper and Letter belong to Theory.
 
 Read the [decision criteria](PROJECT-PLAN.md#next-gate), [planning amendment](AUDIT.md#planning-review), [responsibilities](CUSTODY.md) and any [common notices](stream/C-A.md). Check the [incoming file](stream/T-B.md) for subsequent corrections. Follow the [correspondence convention](stream/README.md).
 
@@ -43,13 +45,15 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 **Review** E7 under review. E6 remains under separate review. E5 is accepted. New simulations remain paused.
 
-**Separate E6 review.** Read the [decision criteria](PROJECT-PLAN.md#next-gate), [Fig. 24](README.md#f24--what-a-vanishing-dipole-can-conceal), its [derivation](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md) and the [scientific review](AUDIT.md#e6-review).
+**Separate E6 review.** Read the [decision criteria](supplementary-materials/PROJECT-EVIDENCE.md#e6-review-criteria), [Fig. 24](README.md#f24--what-a-vanishing-dipole-can-conceal), its [derivation](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md) and the [scientific review](AUDIT.md#e6-review).
 
 1. Verify the scalar and momentum constraints of the fixed-expansion pair. Use Eq. (6) to explain the signs from the second spatial derivative of the expansion.
 2. Compare the [node histories](outputs/E6-node.csv) with the [checks](diagnostics/E6-comparison.csv). Separate the order of the two derivatives from the order of differentiation and resolution.
 3. Review the conditional estimate in Eq. (8). Keep the central connection distinct from the connection reconstructed from the window area.
 
 ### When to resume
+
+**First analytical task.** For the [proposed constrained pair](PROJECT-PLAN.md#growing-matter-contrast), check positivity, momentum and the Weyl data, the conserved mass per coordinate cell, the initial contrast acceleration and the limiting FL solution. Distinguish an initial growth sign from finite nonlinear growth. Test whether retaining pointwise matter on both marks can satisfy the resolved gradient bound. Identify what a long-scale matter match would have to preserve and how the discarded part enters the stress. Stop at the first uncontrolled step and report its consequence for the [history view](PROJECT-PLAN.md#one-representation-of-the-history).
 
 **E7 decision.** Review [Eqs. (5)–(9)](supplementary-materials/STAGE-E7-PROJECTION.md#2-resolution-and-the-physical-connection). The [independent check](scripts/verify_projection.py) runs with `python scripts/verify_projection.py` in the locked environment and as part of the reference build.
 

@@ -2,6 +2,8 @@
 
 ## v1.11.0 — 2 January 2027 · E7 under review
 
+- [History comparison](AUDIT.md#history-comparison). Reorder the plan around growing fine matter contrast and the persistence of resolved geometry at fixed length. Separate the physical epochs, the change of band and the FL source test. Planning amendment under Sec. 2.5.
+
 - Derive the conditional [two-length estimate](supplementary-materials/STAGE-E7-PROJECTION.md) for the ordered radiation tensors in the physical central frame.
 - Distinguish the E2 flux rate, the local quadrupole rate from E4 and the resolved shear rate from E6. Keep the original Fig. 19 and photon-only reference.
 - Add an [algebraic check](scripts/verify_projection.py) to the reference build. Only the P1 report version changes among the 156 generated files.

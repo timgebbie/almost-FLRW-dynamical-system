@@ -30,7 +30,7 @@ Almost-RW bounds the departures from spatial homogeneity and isotropy. Almost-FL
 
 ## Current situation
 
-**Central question.** For which constraint-compatible data does an almost-FLRW universe remain close to the geometric FL subset as it expands? The [Planck-normalised orbit](#f1--flrw-from-first-principles) is a reference within that subset. The transverse problem concerns shear, rotation, both Weyl tensors, matter gradients and radiation. A trajectory may move away from the reference orbit while remaining exactly FL.
+**Central question.** Can initially near-uniform matter develop nonlinear structure while the geometry at a specified proper length remains almost FLRW? The [Planck-normalised orbit](#f1--flrw-from-first-principles) describes motion within FL. The [proposed history comparison](PROJECT-PLAN.md#one-representation-of-the-history) follows the growth of density contrast between marked worldlines and the signed geometric departure at the same events. Existing plane estimates cover a common smooth interval under stronger initial assumptions.
 
 **What keeps a solution close?** [Free streaming](#f5--can-initial-almost-egs-bounds-propagate) can destroy a radiation derivative bound while the geometry remains exactly FL. Conversely, [the plane estimate](#d18--which-bounds-persist) gives finite-time control if the initial frame and full radiation distribution obey stronger bounds on a common smooth interval.
 
@@ -598,7 +598,7 @@ The [reference record](source/README.md#background-reference-record) distinguish
 
 **Milestone** A single phase-space representation of the stability argument.
 
-The [two-length estimate](supplementary-materials/STAGE-E7-PROJECTION.md) assumes regularity of the full initial brightness and frame. The [next question](PROJECT-PLAN.md#next-gate) is whether a predictive state can retain the missing gradients and boundary information consistently with transport and the constraints. Generation of the bounds by coarse-graining, general rotating stability and the proposed infrared limit remain open.
+The [two-length estimate](supplementary-materials/STAGE-E7-PROJECTION.md) assumes regularity of the full initial brightness and frame. The [next comparison](PROJECT-PLAN.md#next-gate) starts with a small matter contrast and asks what changes if differential expansion makes it large. A successful description must account for the discarded matter and gravitational fields, predict the retained observables and propagate the constraints. The [epoch limits](PROJECT-PLAN.md#epochs-and-domain-of-validity) distinguish the dust test from a history through decoupling and stream crossing. General rotating stability and the infrared limit remain open.
 
 ### Physical time and scale
 
