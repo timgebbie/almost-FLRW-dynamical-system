@@ -2,6 +2,7 @@
 
 ## v1.10.1 — 31 December 2026 · E6 under review
 
+- 2 January 2027 · [Planning amendment](AUDIT.md#planning-review). Put the independent review of T-B#2 first, retain the detailed stage record in the supplement and distinguish the two CMBR background versions.
 - Reject non-finite inputs and results in the [proper-window calculation](functions/proper_window.py). Check invalid data and undefined normalisation alongside the FL control. The valid numerical results are unchanged.
 - Prevent earlier audit entries from supplying missing current fields in the [control check](scripts/check_control.py). Exercise each field independently.
 - Correct the scope and reproduction instructions in the [supplement](supplementary-materials/README.md) and connect the physical inferences in the [README](README.md#current-situation).

@@ -30,7 +30,7 @@ Keep the argument, its mathematical check, the implementation, the display and t
 
 ## Boundary with the theory stream
 
-This project supplies the constrained data, definitions and counterexamples at an identified revision. The theory stream asks which radiation bounds survive resolution and when a retained state determines its evolution. Its manuscript, bibliography, proof development and version history belong there. The historical [P1 draft](preprint/README.md) remains separate.
+This project supplies the constrained data, definitions and counterexamples at an identified revision. The separate Theory stream studies how a change of physical resolution might generate and propagate almost-FLRW conditions in the coupled system. [B-T#1](stream/B-T.md) records Bundle’s narrower two-window question. [T-B#2](stream/T-B.md) is the proposed answer for the plane class. Bundle checks that specialisation independently. Theory retains responsibility for the Letter, its bibliography, proof development and version history. The historical [P1 draft](preprint/README.md) remains separate.
 
 For a result to be used here, identify the following in the existing derivation and audit.
 

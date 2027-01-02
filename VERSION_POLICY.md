@@ -619,9 +619,9 @@ The [README summary](README.md#version-control-and-release-policy) lists one ver
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** E6 under review. E5 is accepted. Development is paused. The two mean profiles leave the direction of motion undetermined.
+**Review** E6 under review. E5 is accepted. Theory has returned T-B#2 for independent review. New simulations remain paused.
 
-The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule. Scientific work is paused. The v1.10.1 maintenance patch preserves the v1.10.0 calculation. The proposed v1.11.0 remains unopened pending a checkable result for the [phase-space comparison](NEXT.md#when-to-resume). The separate theory manuscript has its own version history. No release date or tag is assigned.
+The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule. The v1.10.1 maintenance patch preserves the v1.10.0 calculation. [T-B#2](stream/T-B.md) is available for [Bundle review](NEXT.md#when-to-resume). The proposed v1.11.0 remains unopened. The separate theory manuscript has its own version history. No release date or tag is assigned.
 
 | Change | Apply the convention |
 |---|---|

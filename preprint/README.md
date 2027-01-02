@@ -3,7 +3,7 @@
 Initial development template, aligned to project v0.3.3, not a submitted manuscript.
 The APS PRD REVTeX 4.2 preamble and covariant notation follow Tim Gebbie's actual
 `FrameCovariantCMBR-v1.tex` in the immutable source
-[TG-FrameCovariantCMBR-v1.2.5-arxiv.zip](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/main/source/source-v1.2.5/TG-FrameCovariantCMBR-v1.2.5-arxiv.zip)
+[TG-FrameCovariantCMBR-v1.2.5-arxiv.zip](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/9c87471e930c0da0f4bce37f7b2bcafad14109a4/source/source-v1.2.5/TG-FrameCovariantCMBR-v1.2.5-arxiv.zip)
 (Git blob 47c08de919f026bf5fe8b9a27558b1777e3def3b).
 
 - main.tex: APS two-column source, deliberately limited to the established FLRW baseline.

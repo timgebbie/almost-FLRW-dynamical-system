@@ -6,6 +6,8 @@ The [version reconciliation](../AUDIT.md#version-reconciliation) applies to the 
 
 [Mixed derivatives](STAGE-E6-MIXED-DIPOLE.md) · [Resolved dipole estimate](STAGE-E5-RESOLVED-DIPOLE.md) · [Physics and numerical evidence by figure](FIGURE-EVIDENCE.md) · [Source provenance](../source/README.md)
 
+[Detailed stage record and comparison criteria](PROJECT-EVIDENCE.md) · [Current decisions](../PROJECT-PLAN.md#next-gate)
+
 ## 1. Scope
 
 The exact 1+3 covariant Einstein–matter equations determine the flow on the constrained state space. The FL restriction supplies the density reference. [D3](STAGE-D3-REGIONAL.md) distinguishes failure of a radiation bound from a departure of the geometry from FL. [D18](STAGE-D18-BOUNDS.md#3-finite-time-estimate) controls a restricted plane family on a common smooth interval under stronger initial assumptions.
@@ -14,7 +16,7 @@ At fixed proper length the [mean profiles](STAGE-E2-WINDOW-PREDICTION.md#2-two-i
 
 ### Geometry versus dynamics
 
-Adopt the RW/FL distinction of the [CMBR supplementary conventions](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/main/supplementary-materials/part-II-physics/scope/conventions.tex): RW is the homogeneous and isotropic spatial geometry without the field equations; FL is its Einstein–matter dynamics. The exact EGS geometric conclusion is RW; in the stipulated Einstein–Liouville class the field equations also impose FL dynamics. Almost-RW control, almost-FL evolution and near-flatness are three distinct questions. The exact reductions below use the field equations; the future effective theory must justify not only a RW-like geometry but also its effective Friedmann and Raychaudhuri equations.
+Adopt the RW/FL distinction of the [CMBR supplementary conventions](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/9c87471e930c0da0f4bce37f7b2bcafad14109a4/supplementary-materials/part-II-physics/scope/conventions.tex): RW is the homogeneous and isotropic spatial geometry without the field equations; FL is its Einstein–matter dynamics. The exact EGS geometric conclusion is RW; in the stipulated Einstein–Liouville class the field equations also impose FL dynamics. Almost-RW control, almost-FL evolution and near-flatness are three distinct questions. The exact reductions below use the field equations; the future effective theory must justify not only a RW-like geometry but also its effective Friedmann and Raychaudhuri equations.
 
 ## 2. Source hierarchy and conventions
 
@@ -362,7 +364,7 @@ For these histories, sampled on $`-12\le N\le6`$, maximum matter fractions are a
 
 ### Planck-normalised control
 
-Reuse the upstream [CMBR PLANCK_MODEL](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/main/functions/background/flrw.py) (blob b844e8d1668eb08112f51e6688e46aeb4621375f), with the [reference stamp](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/main/reference/REFERENCE-STAMP-v1.2.0.md). The Planck 2018 VI parameters are $`h=0.6736`$, $`\Omega_bh^2=0.02237`$, $`\Omega_ch^2=0.1200`$, $`T_0=2.7255`$ K. The photon density is derived from the Stefan–Boltzmann constant and critical density: $`\Omega_\gamma h^2=2.4729750\times10^{-5}`$. Thus $`x_0=(0.3137721027,0.00005450240,0,0.6861733949)`$ and the photon-only equality occurs at $`z=5756.03`$. The original comparison explicitly disables all neutrinos. This is a precise match to the related project, not an exact reconstruction of the full Planck neutrino-inclusive cosmology. The other two histories are schematic open models.
+The existing histories use the photon-only [CMBR v1.7.0 PLANCK_MODEL](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/9c87471e930c0da0f4bce37f7b2bcafad14109a4/functions/background/flrw.py) (blob b844e8d1668eb08112f51e6688e46aeb4621375f), with the [reference stamp](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/9c87471e930c0da0f4bce37f7b2bcafad14109a4/reference/REFERENCE-STAMP-v1.2.0.md). The Planck 2018 VI parameters are $`h=0.6736`$, $`\Omega_bh^2=0.02237`$, $`\Omega_ch^2=0.1200`$, $`T_0=2.7255`$ K. The photon density is derived from the Stefan–Boltzmann constant and critical density: $`\Omega_\gamma h^2=2.4729750\times10^{-5}`$. Thus $`x_0=(0.3137721027,0.00005450240,0,0.6861733949)`$ and the photon-only equality occurs at $`z=5756.03`$. The original comparison explicitly disables all neutrinos. This is a precise match to the related project, not an exact reconstruction of the full Planck neutrino-inclusive cosmology. The other two histories are schematic open models. See [the background record](../source/README.md#background-reference-record) for the later neutrino-inclusive model.
 
 ## 6. Verification results
 

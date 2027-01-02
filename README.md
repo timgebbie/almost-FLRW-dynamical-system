@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v1.10.1 · 31 December 2026 · under review**
+**Tim Gebbie · University of Cape Town · v1.10.1 · 2 January 2027 · under review**
 
 **Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
 
@@ -20,7 +20,7 @@ At fixed proper length $`L`$ we follow the dust flow and ask whether the almost-
 
 ## Robertson–Walker geometry and Friedmann–Lemaître dynamics
 
-We follow the [covariant CMBR conventions](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/main/supplementary-materials/part-II-physics/scope/conventions.tex).
+We follow the [covariant CMBR conventions](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/9c87471e930c0da0f4bce37f7b2bcafad14109a4/supplementary-materials/part-II-physics/scope/conventions.tex).
 
 - **Robertson–Walker (RW)** specifies spatially homogeneous and isotropic geometry. Spatial curvature can have either sign or vanish.
 - **Friedmann–Lemaître (FL)** adds the Friedmann constraint and Raychaudhuri evolution for specified sources.
@@ -574,7 +574,9 @@ x'_i=(\bar n-n_i)x_i,\qquad \bar n=n\cdot x,\qquad \sum_i x_i=1.
 x_i(N)=\frac{x_{i0}e^{-n_i(N-N_0)}}{\sum_j x_{j0}e^{-n_j(N-N_0)}}.
 ```
 
-**Planck reference.** The dashed trajectory uses the neutrino-free CMBR comparison model with $`h=0.6736`$, $`\Omega_b h^2=0.02237`$, $`\Omega_c h^2=0.1200`$, $`T_0=2.7255`$ K and $`(\Omega_m,\Omega_r,\Omega_k,\Omega_\Lambda)=(0.31377210,0.00005450,0,0.68617339)`$. This is the dust–photon projection of Planck 2018, not the full neutrino-inclusive Planck fit. $`N=0`$ is today for this curve. [Reference stamp](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/main/reference/REFERENCE-STAMP-v1.2.0.md).
+**Planck reference.** The dashed trajectory uses the neutrino-free CMBR v1.7.0 comparison model with $`h=0.6736`$, $`\Omega_b h^2=0.02237`$, $`\Omega_c h^2=0.1200`$, $`T_0=2.7255`$ K and $`(\Omega_m,\Omega_r,\Omega_k,\Omega_\Lambda)=(0.31377210,0.00005450,0,0.68617339)`$. This is the dust–photon projection of Planck 2018, not the full neutrino-inclusive Planck fit. $`N=0`$ is today for this curve. [Reference stamp](https://github.com/timgebbie/frame-covariant-cmb-reproducibility/blob/9c87471e930c0da0f4bce37f7b2bcafad14109a4/reference/REFERENCE-STAMP-v1.2.0.md).
+
+The [reference record](source/README.md#background-reference-record) distinguishes this control from the proposed comparison with massless neutrinos. All current figures retain the original sources.
 
 ## Future situation
 
@@ -582,7 +584,7 @@ x_i(N)=\frac{x_{i0}e^{-n_i(N-N_0)}}{\sum_j x_{j0}e^{-n_j(N-N_0)}}.
 
 **Milestone** A single phase-space representation of the stability argument.
 
-[The next question](PROJECT-PLAN.md#next-gate) is whether the resolved radiation tensors inherit the regional bounds in the physical central frame. Even if they do, [the same two mean profiles can admit different velocities](#f21--what-information-survives-averaging). A phase portrait must show what fixes the direction of motion or where that direction is undetermined. The general rotating case and the proposed infrared limit remain open.
+[Theory’s conditional estimate](stream/T-B.md) is ready for [independent review](PROJECT-PLAN.md#next-gate). The question is whether the resolved radiation tensors inherit the regional bounds in the physical central frame. Even if they do, [the same two mean profiles can admit different velocities](#f21--what-information-survives-averaging). A phase portrait must show what fixes the direction of motion or where that direction is undetermined. The general rotating case and the proposed infrared limit remain open.
 
 ### Physical time and scale
 
@@ -614,7 +616,7 @@ See [source provenance](source/README.md) for the frozen inputs and distribution
 
 ## Reproduce
 
-[Figure data, numerical checks and assumptions](supplementary-materials/FIGURE-EVIDENCE.md) · [Build instructions](BUILD.md) · [Derivations](supplementary-materials/README.md) · [Responsibilities](CUSTODY.md) · [Theory Letter](stream/B-T.md) · [Resume](NEXT.md)
+[Figure data, numerical checks and assumptions](supplementary-materials/FIGURE-EVIDENCE.md) · [Build instructions](BUILD.md) · [Derivations](supplementary-materials/README.md) · [Responsibilities](CUSTODY.md) · [Theory correspondence](stream/README.md) · [Resume](NEXT.md)
 
 <a id="version-control-policy"></a>
 
@@ -622,7 +624,7 @@ See [source provenance](source/README.md) for the frozen inputs and distribution
 
 The [version policy](VERSION_POLICY.md) governs `vX.Y.Z`, release candidates and immutable tags. [VERSION](VERSION) identifies the working tree. Only v1.0.0 has been released.
 
-**Review** E6 under review. E5 is accepted. Development is paused. The two mean profiles leave the direction of motion undetermined.
+**Review** E6 under review. E5 is accepted. Theory has returned T-B#2 for independent review. New simulations remain paused.
 
 | Version or stage | Verified change | Evidence / status | Release reference |
 |---|---|---|---|

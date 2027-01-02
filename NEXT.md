@@ -2,9 +2,9 @@
 
 ## Current situation
 
-**Theory has acknowledged [B-T#1 — the analytical Letter](stream/B-T.md).** [T-B#1](stream/T-B.md) confirms the E2 sign reversal at a crest. The first deliverable is the central proposition, hypotheses and proof outline, including any obstruction. The pause applies to new Bundle investigations.
+**Review the conditional plane estimate in [T-B#2](stream/T-B.md).** Theory has supplied a statement and argument. Bundle must check the assumptions, the ordered tensor derivatives and the projected velocities. The full coupled problem remains open. The separate Letter belongs to Theory.
 
-**Bundle paused for scientific review.** Read [CUSTODY](CUSTODY.md), the [last audit](AUDIT.md#maintenance-review) and [incoming messages](stream/T-B.md) with any [common notices](stream/C-A.md). See the [correspondence convention](stream/README.md).
+Read the [decision criteria](PROJECT-PLAN.md#next-gate), [planning amendment](AUDIT.md#planning-review), [responsibilities](CUSTODY.md) and any [common notices](stream/C-A.md). Check the [incoming file](stream/T-B.md) for subsequent corrections. Follow the [correspondence convention](stream/README.md).
 
 **When asked for a project audit**, follow [AUDIT-PLAN.md](AUDIT-PLAN.md). Check alignment first. Review the physics and mathematical narrative, the current records and the software independently. Record evidence and limits before classifying any correction. Maintenance does not reopen scientific development.
 
@@ -41,7 +41,7 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** E6 under review. E5 is accepted. Development is paused. The two mean profiles leave the direction of motion undetermined.
+**Review** E6 under review. E5 is accepted. Theory has returned T-B#2 for independent review. New simulations remain paused.
 
 **Review material.** Read the [decision criteria](PROJECT-PLAN.md#next-gate), [Fig. 24](README.md#f24--what-a-vanishing-dipole-can-conceal), its [derivation](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md) and the [scientific review](AUDIT.md#e6-review).
 
@@ -51,13 +51,13 @@ Start with the exact 1+3 covariant equations, specified congruence, projection, 
 
 ### When to resume
 
-**v1.11.0 is proposed and unopened.** Check [T-B](stream/T-B.md) for a result beyond the E2 sign check. Review the tensor estimate or obstruction and its implication for the retained state. A conditional estimate or a definite obstruction is sufficient. Publication is unnecessary.
+**v1.11.0 is proposed and unopened.** The input required for review arrived in [T-B#2](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/911b773883f89a1ef50fba4dc7401e66430b4a7c). Record the review before extending the numerical work.
 
-1. Record the source revision and equation, the allowed data, frame, connection, two proper lengths, interval and norm. Identify what is inherited from the underlying solution and what is predictable from the retained state.
-2. Check the argument against [D18](supplementary-materials/STAGE-D18-BOUNDS.md), including the transverse term in [E6, Sec. 6](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md#6-which-geometry-enters). A bound on a component does not settle the full tensor or close an effective field equation.
-3. Test the implication for [Fig. 19](README.md#f19--from-the-fl-orbit-to-local-departures) using the FL control and the [matched profiles](README.md#f21--what-information-survives-averaging). State which directions of motion are determined and which need extra data. Stop if the result changes no physical inference. Record a failure in the audit.
+1. Reconstruct the D18 full-data estimate in the fixed plane frame. Check the E1 transport, positive denominator and derivative losses at both proper lengths. Include the [transverse connection](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md#6-which-geometry-enters) on all indices.
+2. Report the 45 smallness and seven fourth-moment bounds separately. Identify the first missing hypothesis if the argument fails. A result from strong initial data cannot by itself explain how general coarse-graining generates the bounds.
+3. Recover the FL control, [E2 crest](outputs/E2-pair.csv) and [E6 node](outputs/E6-node.csv). State whether the ambiguity occurs in flux or in a coordinate of [Fig. 19](README.md#f19--from-the-fl-orbit-to-local-departures). Stop and record a negative result if there is no change in physical inference.
 
-Keep routine reproduction and correction of documented errors available during the pause.
+Keep the [photon-only reference](PROJECT-PLAN.md#backgrounds-and-sources) fixed for this review. Treat additional species as a separate comparison. Routine reproduction and documented corrections remain available.
 
 Keep the [effective phase space](PROJECT-PLAN.md#effective-phase-space-and-reconstruction) open. The number of bounded derivatives does not determine its dimension.
 
