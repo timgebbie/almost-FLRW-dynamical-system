@@ -2,7 +2,7 @@
 
 **Tim Gebbie · University of Cape Town · v1.11.0 · 2 January 2027 · under review**
 
-**Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
+**Can matter cluster nonlinearly while the geometry at a fixed proper length stays almost FLRW?** We follow the exact $`1+3`$ covariant equations along matter worldlines. [Fig. 19](#f19--from-the-fl-orbit-to-local-departures) links the FL density orbit to departures in a coupled dust and radiation solution.
 
 ## Conceptual framework
 
@@ -16,7 +16,7 @@
 
 At fixed proper length $`L`$ we follow the dust flow and ask whether the almost-EGS bounds persist. At different lengths we compare the same solution and ask which information survives [coarse-graining](PROJECT-PLAN.md#connection-to-the-covariant-rg-project). The arrows describe a proposed relation between theories. Composition of these maps and the infrared limit remain open.
 
-[Two-length estimate](#which-way-does-the-state-move) · [Latest figure](#f24--what-a-vanishing-dipole-can-conceal) · [Current situation](#current-situation) · [Physical frame and smallness](#physical-frame-and-almost-egs-smallness) · [Linked phase space](#f19--from-the-fl-orbit-to-local-departures) · [Future situation](#future-situation) · [Version policy](#version-control-and-release-policy)
+[Read the figures](#current-situation) · [Equations behind the figures](supplementary-materials/README.md#1-scope) · [Latest figure](#f24--what-a-vanishing-dipole-can-conceal) · [Regional bounds](#physical-frame-and-almost-egs-smallness) · [Projected velocities](#which-way-does-the-state-move) · [Future situation](#future-situation) · [Version policy](#version-control-and-release-policy)
 
 ## Robertson–Walker geometry and Friedmann–Lemaître dynamics
 
@@ -30,20 +30,27 @@ Almost-RW bounds the departures from spatial homogeneity and isotropy. Almost-FL
 
 ## Current situation
 
-**Central question.** Can initially near-uniform matter develop nonlinear structure while the geometry at a specified proper length stays almost FLRW? The [Planck-normalised orbit](#f1--flrw-from-first-principles) describes motion within FL. The [proposed history](PROJECT-PLAN.md#one-representation-of-the-history) links the matter contrast between two worldlines to the signed curvature and shear at a marked event. The [curvature balance](PROJECT-PLAN.md#curvature-at-fixed-resolution) tests which gravitational and matter sources survive at that length.
+**Read [Fig. 19](#f19--from-the-fl-orbit-to-local-departures) from A to C.** The blue curve locates the comparison on the FL orbit. Orange and teal follow the initial quadrupole crest and trough. The arrows advance dust time at one resolution. The two projections show the same worldlines.
 
-**What keeps a solution close?** [Free streaming](#f5--can-initial-almost-egs-bounds-propagate) can destroy a radiation derivative bound while the geometry remains exactly FL. Conversely, [the plane estimate](#d18--which-bounds-persist) gives finite-time control if the initial frame and full radiation distribution obey stronger bounds on a common smooth interval.
-
-**What does the phase portrait retain?** [Fig. 19](#f19--from-the-fl-orbit-to-local-departures) follows signed departures along one solution. Two admissible solutions can have the same mean profiles at both proper lengths and opposite flux rates at a marked crest. [Fig. 21](#f21--what-information-survives-averaging) shows this for the flux rate. [Fig. 24](#f24--what-a-vanishing-dipole-can-conceal) traces the hidden spatial variation to the dust expansion. The conditional estimate bounds the magnitude of the mixed derivatives while the means leave their signs undetermined.
-
-| Physical question | Result | Where to start |
+| Physical question | Where to look | What the comparison establishes |
 |---|---|---|
-| What can the mean dipole hide? | Opposite spatial gradients of its time rate, fixed here by the underlying expansion profile. | [Fig. 24](#f24--what-a-vanishing-dipole-can-conceal) |
-| What survives a change of length? | The resolved dipole can have opposite third derivatives at two lengths. Stronger initial bounds control both magnitudes for finite time. | [Fig. 23](#f23--how-a-hidden-octopole-reaches-the-dipole) and [interval estimate](#does-the-bound-persist) |
-| When do the bounds persist? | Smooth, constraint-compatible plane solutions admit a conditional finite-time estimate. General rotating stability remains open. | [Estimate](#d18--which-bounds-persist) and [Fig. 19](#f19--from-the-fl-orbit-to-local-departures) |
-| Which observations constrain geometry? | Regional radiation bounds and invertibility matter. A single sky can hide essential derivatives or shear components. | [Figs. 10–18](#f10--what-does-the-rotation-bound-control) |
-| What can drive a departure? | Photon stress sources shear. Spatial gradients source flux and intrinsic curvature. Shear can stretch vorticity. | [Figs. 4–9](#f4--exact-axisymmetric-bianchi-i-trajectories) |
-| What evolves within FL? | Density conservation fixes the invariant faces. Raychaudhuri’s equation fixes the acceleration transition. | [Figs. 1–3](#f1--flrw-from-first-principles) |
+| **History** · What evolves within FL? | [Figs. 1–2](#f2--density-and-acceleration-histories) | Density conservation and Raychaudhuri evolution fix the reference orbit and its acceleration transition. |
+| **Curvature** · What changes its sign or magnitude? | [Fig. 3](#f3--signed-near-flatness-within-flrw) and [Fig. 6](#f6--spatial-photon-stress-and-the-local-geometry) | FL preserves the sign. In the plane model a photon flux divergence can generate curvature from flat initial data. |
+| **Stability** · Which quantities stay small? | [Fig. 5](#f5--can-initial-almost-egs-bounds-propagate), [Figs. 10–18](#f10--what-does-the-rotation-bound-control) and [regional estimate](#d18--which-bounds-persist) | Radiation derivatives can lose control even in FL. Stronger initial data give finite-time bounds in the plane class. |
+| **Resolution** · What survives a change of length? | [Fig. 20](#f20--one-radiation-field-at-two-proper-lengths) and [Fig. 23](#f23--how-a-hidden-octopole-reaches-the-dipole) | Two lengths sample one solution. An ordered derivative can change sign while both magnitudes remain bounded. |
+| **Prediction** · Is the velocity determined? | [Fig. 21](#f21--what-information-survives-averaging), [Fig. 24](#f24--what-a-vanishing-dipole-can-conceal) and [velocity tests](#which-way-does-the-state-move) | Equal mean profiles can conceal a flux rate or its spatial gradient. A separate calculation tests the shear rate. |
+
+**Proposed extension.** The [history comparison](PROJECT-PLAN.md#one-representation-of-the-history) would link three signed quantities at the same marked events,
+
+```math
+\underbrace{\ln(\rho_{m,A}/\rho_{m,B})}_{\text{fine matter contrast}}
+\qquad
+\underbrace{-{}^{(3)}R_L/(6H_L^2)}_{\text{resolved curvature}}
+\qquad
+\underbrace{\sigma_{ab,L}n_L^an_L^b/H_L}_{\text{resolved shear}} .
+```
+
+The curvature and shear require a compatible reconstructed geometry in the expanding irrotational example. The present figures leave open whether both stay controlled as the fine contrast becomes nonlinear. [The curvature balance](#what-sources-intrinsic-curvature) identifies the sources that a reconstruction must carry.
 
 ## Physical frame and almost-EGS smallness
 

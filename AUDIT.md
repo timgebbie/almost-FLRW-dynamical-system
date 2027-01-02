@@ -1,6 +1,20 @@
 # Almost-FLRW dynamical systems · v1.11.0
 
-[Planning decision](#classical-curvature-and-matter-growth) · [E7 review](#e7-review) · [Maintenance](#maintenance-review) · [E6 review](#e6-review) · [Project audit](#project-audit-and-pause) · [Responsibilities](CUSTODY.md) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Reading guide](#figure-and-equation-guide) · [Planning decision](#classical-curvature-and-matter-growth) · [E7 review](#e7-review) · [Maintenance](#maintenance-review) · [E6 review](#e6-review) · [Project audit](#project-audit-and-pause) · [Responsibilities](CUSTODY.md) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## Figure and equation guide
+
+**2 January 2027 · v1.11.0 · presentation amendment under [Sec. 2.5](VERSION_POLICY.md#25-documentation-only-amendments).** [Previous presentation](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/2c7710a2d50d714bf41e85a63553ed722cb7b061)
+
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** E7 under review. E6 remains under separate review. E5 is accepted. New simulations remain paused.
+
+The [figure guide](README.md#current-situation) starts with Fig. 19. The [supplement](supplementary-materials/README.md#1-scope) follows the same five questions and locates the equations and limits of each comparison. The [edition history](supplementary-materials/README.md#edition-history) follows the evidence. The proposed three coordinates have no inferred trajectories.
+
+Checked links, local maths rendering, project controls, manifest and file inventory. The figure sequence, captions, supplementary derivations, inputs and all 156 outputs are unchanged. No numerical rerun or change to the supplementary edition.
 
 ## Classical curvature and matter growth
 
@@ -668,7 +682,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[Curvature and matter](#classical-curvature-and-matter-growth) · [History comparison](#history-comparison) · [v1.11.0 review](#e7-review) · [Planning review](#planning-review) · [v1.10.1 maintenance](#maintenance-review) · [v1.10.0 review](#e6-review) · [E5 acceptance](#e5-acceptance) · [v1.9.0 review](#e5-review) · [E4 acceptance](#e4-acceptance) · [Figure audit](#physics-and-figure-audit) · [v1.8.0 review](#e4-review) · [E3 acceptance](#e3-acceptance) · [Source amendment](#source-amendment-for-stages-e-and-f) · [v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[Reading guide](#figure-and-equation-guide) · [Curvature and matter](#classical-curvature-and-matter-growth) · [History comparison](#history-comparison) · [v1.11.0 review](#e7-review) · [Planning review](#planning-review) · [v1.10.1 maintenance](#maintenance-review) · [v1.10.0 review](#e6-review) · [E5 acceptance](#e5-acceptance) · [v1.9.0 review](#e5-review) · [E4 acceptance](#e4-acceptance) · [Figure audit](#physics-and-figure-audit) · [v1.8.0 review](#e4-review) · [E3 acceptance](#e3-acceptance) · [Source amendment](#source-amendment-for-stages-e-and-f) · [v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

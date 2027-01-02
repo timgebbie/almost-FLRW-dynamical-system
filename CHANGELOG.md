@@ -2,6 +2,7 @@
 
 ## v1.11.0 — 2 January 2027 · E7 under review
 
+- [Figure and equation guide](AUDIT.md#figure-and-equation-guide). Align the two reading guides around Fig. 19 and separate the proposed coordinates from existing evidence. Documentation only.
 - [Classical curvature and matter growth](AUDIT.md#classical-curvature-and-matter-growth). Link signed curvature and contrast in the proposed history. Separate evolution, sensitivity to the incoming wavelength and a change of proper length. Planning amendment under Sec. 2.5.
 - [History comparison](AUDIT.md#history-comparison). Reorder the plan around growing fine matter contrast and the persistence of resolved geometry at fixed length. Separate the physical epochs, the change of band and the FL source test. Planning amendment under Sec. 2.5.
 

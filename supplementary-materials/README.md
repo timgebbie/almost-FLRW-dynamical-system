@@ -1,18 +1,22 @@
 # Supplementary materials — Almost-FLRW dynamical systems
 
-**Edition:** v0.31.0 · 2 January 2027 · [E7](STAGE-E7-PROJECTION.md) under review at v1.11.0. E6 remains under review at v1.10.0 with edition v0.30.0. The [v1.10.1 maintenance patch](../AUDIT.md#maintenance-review) leaves the derivations unchanged. E5 was accepted with edition v0.29.0. E4 was accepted with edition v0.28.0. E3 was accepted with edition v0.27.0. E1 and E2 were accepted with editions v0.25.0 and v0.26.0. D19 was accepted with edition v0.24.0. D18 was accepted with edition v0.23.0. D17 was accepted with edition v0.22.0. D16 was accepted with edition v0.21.0. D15 was accepted with edition v0.20.0. D14 was accepted with edition v0.19.0. D13 was accepted with edition v0.18.0. D12 was accepted with edition v0.17.0. D11 was accepted with edition v0.16.0. D10 was accepted with edition v0.15.0. D9 was accepted with edition v0.14.0. Edition v0.13.0 remains with the v1.0.0 release. The accepted P1/P2 derivation and evidence are retained; Sec. 6.5 records the new signed control. See the [D1 exact transverse contract](STAGE-D-CONTRACT.md) for the state, constraints, sourced curvature identity and initial consistency tests; the [D2 homogeneous trajectory study](STAGE-D2-BIANCHI-I.md) executes the first exact restricted evolution. The [D3 regional study](STAGE-D3-REGIONAL.md) gives conditional bounds and an exact obstruction. General closure remains open.
+**Edition v0.31.0 · 2 January 2027 · Bundle v1.11.0** · [E7](STAGE-E7-PROJECTION.md) and [E6](STAGE-E6-MIXED-DIPOLE.md) under separate review · [E5](STAGE-E5-RESOLVED-DIPOLE.md) accepted
 
-The [version reconciliation](../AUDIT.md#version-reconciliation) applies to the D9–D16 project labels. The independent supplementary editions and the calculations are unchanged.
-
-[Inherited bounds and velocities](STAGE-E7-PROJECTION.md) · [Mixed derivatives](STAGE-E6-MIXED-DIPOLE.md) · [Resolved dipole estimate](STAGE-E5-RESOLVED-DIPOLE.md) · [Physics and numerical evidence by figure](FIGURE-EVIDENCE.md) · [Source provenance](../source/README.md)
-
-[Detailed stage record and comparison criteria](PROJECT-EVIDENCE.md) · [Current decisions](../PROJECT-PLAN.md#next-gate)
+[Figures](../README.md#current-situation) · [Numerical evidence](FIGURE-EVIDENCE.md) · [Stage records](PROJECT-EVIDENCE.md) · [Sources](../source/README.md) · [Edition history](#edition-history) · [Current plan](../PROJECT-PLAN.md#next-gate)
 
 ## 1. Scope
 
-The exact 1+3 covariant Einstein–matter equations determine the flow on the constrained state space. The FL restriction supplies the density reference. [D3](STAGE-D3-REGIONAL.md) distinguishes failure of a radiation bound from a departure of the geometry from FL. [D18](STAGE-D18-BOUNDS.md#3-finite-time-estimate) controls a restricted plane family on a common smooth interval under stronger initial assumptions.
+[Fig. 19](../README.md#f19--from-the-fl-orbit-to-local-departures) uses one set of dust worldlines. Read the [initial signs](STAGE-D19-LINKED-VIEWS.md#1-the-initial-data-and-their-signs) before comparing the two projections. Each row below follows the corresponding [question in the README](../README.md#current-situation).
 
-At fixed proper length the [mean profiles](STAGE-E2-WINDOW-PREDICTION.md#2-two-indistinguishable-states) can coincide while their instantaneous flux rates differ. The [mixed derivatives](STAGE-E6-MIXED-DIPOLE.md) identify information lost at a dipole node. A bound inherited from the underlying solution and an evolution equation on the retained state answer different questions.
+| Physical question | Equations and checks | Limit of the inference |
+|---|---|---|
+| **History** | [FL system](#31-matter-model-and-autonomous-system) and [signed control](#65-signed-near-flatness-validation) | The FL reference fixes the epoch. It gives no matter contrast between worldlines. |
+| **Curvature** | [D1 balance](STAGE-D-CONTRACT.md#an-exact-sourced-curvature-evolution-law) and [D4 flux divergence](STAGE-D4-PLANE.md#3-checked-balances) | In the irrotational case separate the signed scalar, trace-free spatial Ricci and Weyl tensors. Test [near-flatness](#46-spatial-near-flatness-as-an-independent-smallness-condition) independently. |
+| **Stability** | [D3 counterexample](STAGE-D3-REGIONAL.md) and [D18 estimate](STAGE-D18-BOUNDS.md#3-finite-time-estimate) | The plane estimate assumes strong initial norms and a common smooth interval. A failed radiation test alone leaves the geometry undecided. |
+| **Resolution** | [E1 proper lengths](STAGE-E1-PROPER-WINDOWS.md) and [E7 derivative bounds](STAGE-E7-PROJECTION.md#2-resolution-and-the-physical-connection) | Transport physical moments before normalising. The central derivatives still use the physical connection. |
+| **Prediction** | [E2 paired data](STAGE-E2-WINDOW-PREDICTION.md#2-two-indistinguishable-states), [E6 node](STAGE-E6-MIXED-DIPOLE.md) and [E7 velocities](STAGE-E7-PROJECTION.md#4-which-velocity-changes-in-the-linked-views) | A flux rate, its gradient, a local quadrupole rate and a resolved shear rate have different tests. |
+
+The [proposed comparison](../PROJECT-PLAN.md#one-representation-of-the-history) needs a material contrast history and a match of curvature and momentum at each length. No existing figure supplies that joint result.
 
 ### Geometry versus dynamics
 
@@ -611,3 +615,15 @@ The [momentum constraint](STAGE-E6-MIXED-DIPOLE.md#3-equal-means-and-opposite-mi
 ## E7 — Which bounds survive, and which way does the state move?
 
 The [two-length proof](STAGE-E7-PROJECTION.md#2-resolution-and-the-physical-connection) controls every ordered radiation norm under the strong D18 data. The [linked views](STAGE-E7-PROJECTION.md#4-which-velocity-changes-in-the-linked-views) distinguish a local quadrupole rate from a resolved shear rate. Both examples admit different tangents at a common projected point. The [algebraic check](../scripts/verify_projection.py) uses the initial angular transport equation and the archived E2 and E6 data.
+
+## Edition history
+
+| Supplement | Record |
+|---|---|
+| v0.31.0 and v0.30.0 | E7 at v1.11.0 and E6 at v1.10.0 remain under review. The [v1.10.1 maintenance patch](../AUDIT.md#maintenance-review) preserved the derivations. |
+| v0.29.0 to v0.25.0 | E5, E4, E3, E2 and E1 accepted in editions v0.29.0, v0.28.0, v0.27.0, v0.26.0 and v0.25.0 respectively. |
+| v0.24.0 to v0.20.0 | D19, D18, D17, D16 and D15 accepted in editions v0.24.0, v0.23.0, v0.22.0, v0.21.0 and v0.20.0 respectively. |
+| v0.19.0 to v0.14.0 | D14, D13, D12, D11, D10 and D9 accepted in editions v0.19.0, v0.18.0, v0.17.0, v0.16.0, v0.15.0 and v0.14.0 respectively. The [version reconciliation](../AUDIT.md#version-reconciliation) concerns project labels. |
+| v0.13.0 | Fixed with the v1.0.0 release. |
+
+The P1 and P2 derivations and their evidence are retained. Sec. 6.5 gives the signed control. [D1](STAGE-D-CONTRACT.md) specifies the data and constraints, [D2](STAGE-D2-BIANCHI-I.md) gives the homogeneous trajectory and [D3](STAGE-D3-REGIONAL.md) tests regional control. General closure remains open.
