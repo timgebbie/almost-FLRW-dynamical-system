@@ -1,6 +1,6 @@
 # Project plan — Almost-FLRW dynamical systems
 
-**Version:** v1.10.1 · 2 January 2027 · E6 under review
+**Version:** v1.11.0 · 2 January 2027 · E7 under review
 
 ## Scientific objective
 
@@ -16,9 +16,9 @@ RW denotes geometrical symmetry; FL adds the field equations and dynamics. The a
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** E6 under review. E5 is accepted. Theory has returned T-B#2 for independent review. New simulations remain paused.
+**Review** E7 under review. E6 remains under separate review. E5 is accepted. New simulations remain paused.
 
-[Theory’s second reply](stream/T-B.md#t-b2--2027-01-02--inheritance-at-two-proper-widths-and-the-missing-flux-phase) supplies a conditional argument for the two proper widths. Bundle can now review it. The last accepted scientific result is [E5](AUDIT.md#e5-acceptance). The current maintenance revision is [v1.10.1](AUDIT.md#maintenance-review) and the last release is [v1.0.0](RELEASE-NOTES.md).
+The [independent review](AUDIT.md#e7-review) of [T-B#2](stream/T-B.md) finds conditional inheritance of the full radiation inventory in the physical central frame. [E7](supplementary-materials/STAGE-E7-PROJECTION.md) distinguishes the local quadrupole and resolved shear velocities. The last accepted scientific result is [E5](AUDIT.md#e5-acceptance). The last release is [v1.0.0](RELEASE-NOTES.md).
 
 [Next gate](#next-gate) · [Version roadmap](#version-roadmap) · [Backgrounds](#backgrounds-and-sources) · [Evidence by stage](#programme) · [Handoff](NEXT.md)
 
@@ -28,21 +28,18 @@ RW denotes geometrical symmetry; FL adds the field equations and dynamics. The a
 |---|---|---|
 | Which changes stay within FL? | [Figs. 1–3](README.md#f1--flrw-from-first-principles) give the exact dust–photon flow, acceleration and signed curvature controls. | Recover the invariant subset for each specified source model. A change along the FL orbit is distinct from a transverse departure. |
 | Do the regional hypotheses propagate? | [D3](supplementary-materials/STAGE-D3-REGIONAL.md) loses a radiation derivative bound in exact FL. [D18](supplementary-materials/STAGE-D18-BOUNDS.md) obtains finite-time control from stronger data in plane symmetry. | State the independent data, interval, constraints, margins and geometric consequences for each class. Keep the rotating case open. |
-| Which bounds survive resolution? | [E5](supplementary-materials/STAGE-E5-RESOLVED-DIPOLE.md) and [E6](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md) address longitudinal components. | Test the complete tensor argument in T-B#2. Identify any dependence on the underlying connection. |
-| Do the displayed variables determine a trajectory? | [E2](supplementary-materials/STAGE-E2-WINDOW-PREDICTION.md#2-two-indistinguishable-states) gives equal profiles with opposite flux rates. [E3–E4](README.md#f23--how-a-hidden-octopole-reaches-the-dipole) expose further missing data. | Show what the [linked views](#accepted-fixed-resolution-representation) retain. Identify unresolved velocities and the extra information a predictive state would require. |
+| Which bounds survive resolution? | [E7, Eq. (5)](supplementary-materials/STAGE-E7-PROJECTION.md#2-resolution-and-the-physical-connection) covers the ordered radiation inventory in the central frame. | Identify what could generate the bounds from weaker data and propagate any effective sources. |
+| Do the displayed variables determine a trajectory? | [E7, Eqs. (6)–(9)](supplementary-materials/STAGE-E7-PROJECTION.md#3-what-the-paired-data-test) separate flux, local quadrupole and resolved shear rates. | Test any proposed additional state against the matched data, its own equations and the constraints. |
 
 ## Next gate
 
-**Bundle review of T-B#2.** Use the [dated proposition](https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/911b773883f89a1ef50fba4dc7401e66430b4a7c/stream/T-B.md) and [the E6 equations](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md). Record separate findings on inheritance, prediction and geometry. Keep E6 acceptance separate from review of the proposed extension.
+**Review the E7 inference.** The [four original tests](https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/1d62b9bce73c55a390a46c9c91dc8aada19ca374/PROJECT-PLAN.md#next-gate) and [dated proposition](https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/911b773883f89a1ef50fba4dc7401e66430b4a7c/stream/T-B.md) fix the scope. [E7](supplementary-materials/STAGE-E7-PROJECTION.md) gives the derivation. [AUDIT](AUDIT.md#e7-review) records the conclusions and limitations. E6 acceptance is a separate decision.
 
-1. **Recover the constrained class.** Start in a specified timelike frame. Specialise to irrotational geodesic dust, collisionless photons and constant Λ on the regular plane domain of [D18, Secs. 2–4](supplementary-materials/STAGE-D18-BOUNDS.md#2-constrained-evolution). Check the initial constraints, their propagation and the third-order frame and full brightness norm. Assume common smooth existence on $`[0,T]`$ before caustics and regularity at the angular poles. Fix $`H_*`$ strictly below the minimum reference expansion rate. Check positive stretch, area and photon energy margins and that both lengths remain below the proper period.
-2. **Check every tensor index.** At proper lengths π/8 and π/4 in units of $`c/H_{\rm ref}`$, transport physical moments, integrate them with the [E1 measure](supplementary-materials/STAGE-E1-PROPER-WINDOWS.md), then divide by the transported energy. Check differentiation of the moving ends, weight and denominator through the required order. Include the projected central connection on all earlier indices and the [transverse term](supplementary-materials/STAGE-E6-MIXED-DIPOLE.md#6-which-geometry-enters). Record the first uncontrolled coefficient if the argument fails.
-3. **Test what a velocity means.** At fixed k = 16 scale the amplitude with ε. Recover zero in FL, the two opposite flux rates at the E2 crest and the zero rate with opposite mixed derivatives at the E6 node. Compare both orders in E6 Eqs. (1)–(8) and distinguish differentiation after resolution from resolving a local derivative. Keep the high-frequency counterexample outside the uniform strong-data assumption.
-4. **State the consequence for the display.** Specify the projection, its retained coordinates and the component whose velocity differs. Test the proposed identification with Fig. 19 explicitly. Record a conditional estimate with its constants, or a precise obstruction with an admissible example. Document each finding in [AUDIT](AUDIT.md). Proceed to a new figure only if the physical inference changes.
+The two lengths preserve the ordered radiation bounds under the D18 assumptions. The projected profiles fail the instantaneous prediction test. In particular, the transverse expansion at the ends changes the initial resolved shear rate. A proposed predictive state must account for this term and its evolution. The corresponding local test uses the octopole gradient. Require consistent constraint propagation and recovery of FL before interpreting a new trajectory. Keep the photon-only comparator fixed and new simulations paused.
 
 ### Radiation smallness at each length
 
-With $`E_0=E(0)\le C_0\epsilon`$ in the [D18 norm](supplementary-materials/STAGE-D18-BOUNDS.md#3-finite-time-estimate), the proposed bound to verify is
+With $`E_0=E(0)\le C_0\epsilon`$ in the [D18 norm](supplementary-materials/STAGE-D18-BOUNDS.md#3-finite-time-estimate), the [conditional result](supplementary-materials/STAGE-E7-PROJECTION.md#2-resolution-and-the-physical-connection) is
 
 ```math
 \max_{\widehat L\in\{\pi/8,\pi/4\}}
@@ -52,7 +49,7 @@ With $`E_0=E(0)\le C_0\epsilon`$ in the [D18 norm](supplementary-materials/STAGE
 
 For each normalised moment form all ordered words in projected time and spatial derivatives scaled by the fixed expansion scale, including the identity. Take a regional supremum of the full tensor norm for each word. The [inventory](supplementary-materials/STAGE-D18-BOUNDS.md#1-what-is-being-counted) defines the counts.
 
-| Moments | Through order | Almost-EGS requirement | T-B#2 proposes under the stronger data |
+| Moments | Through order | Almost-EGS requirement | E7 result under the stronger data |
 |---|---:|---|---|
 | Dipole, quadrupole, octopole | 3 | 45 norms of order ε | Each bounded by a constant times the initial D18 norm |
 | Fourth moment | 2 | 7 uniformly bounded norms | The same smallness estimate, a stronger conclusion |
@@ -71,11 +68,11 @@ Let $`\Phi`$ map a full state to its retained profiles, and let $`X_1,X_2`$ deno
 =\left.\frac{d}{d\tau}\Phi(X_2(\tau))\right|_0 .
 ```
 
-Use the [matched data](outputs/E2-pair.csv) with the orientation and marked centre fixed. At the E2 crest the two phases $`s=\pm1`$ yield $`(\dot j_{\pi/8},\dot j_{\pi/4})=s\,2k\alpha(1,-1)`$ in E2 units. The profiles therefore fail this test in the flux component. At the E6 node opposite mixed derivatives do not imply opposite instantaneous dipole rates. If additional variables restore a rate at one event, determine how those variables evolve and whether they preserve the constraints. The same test applies to any proposed enlargement.
+The [matched data](outputs/E2-pair.csv) hold the orientation and marked centre fixed. At the E2 crest the two phases $`s=\pm1`$ yield $`(\dot j_{\pi/8},\dot j_{\pi/4})=s\,2k\alpha(1,-1)`$ in E2 units. The profiles therefore fail this test in the flux component. At the E6 node opposite mixed derivatives do not imply opposite instantaneous dipole rates. If additional variables restore a rate at one event, determine how those variables evolve and whether they preserve the constraints. The same test applies to any proposed enlargement.
 
 ### Accepted fixed-resolution representation
 
-[Fig. 19](README.md#f19--from-the-fl-orbit-to-local-departures) follows the FL density orbit and displays shear and radiation fraction against expansion and signed quadrupole in one plane solution. Its two transverse views do not include the resolved flux as an axis. Opposite flux rates in E2 alone cannot justify opposite arrows in either view. Show the ambiguity in a labelled flux projection, or derive the difference in a displayed velocity from the field equations. Preserve the [signed controls](outputs/D19-views.csv), physical clock, camera and [visual conventions](supplementary-materials/PROJECT-EVIDENCE.md#accepted-fixed-resolution-representation).
+[Fig. 19](README.md#f19--from-the-fl-orbit-to-local-departures) follows the FL density orbit and displays shear and radiation fraction against expansion and signed quadrupole in one plane solution. Its two transverse views do not include the resolved flux as an axis. Opposite flux rates in E2 alone cannot justify opposite arrows in either view. The [velocity comparison](README.md#which-way-does-the-state-move) separates E2 from the local E4 and resolved E6 tests. Preserve the [signed controls](outputs/D19-views.csv), physical clock, camera and [visual conventions](supplementary-materials/PROJECT-EVIDENCE.md#accepted-fixed-resolution-representation).
 
 ## Future situation
 
@@ -88,9 +85,9 @@ This is the single schedule. [Version policy](VERSION_POLICY.md#13-current-and-f
 | v1.9.0 · accepted | Does the third longitudinal dipole derivative stay controlled? | Conditional E5 estimate on a common smooth interval. |
 | v1.10.0 · under review | What does a vanishing dipole conceal? | Review the E6 constraints, derivative orders and signed slopes independently. |
 | v1.10.1 · under review | Do invalid window inputs and stale review fields fail the checks? | Preserve the [regressions and reproduction evidence](AUDIT.md#maintenance-review). |
-| v1.11.0 · proposed | Which resolved bounds and velocities follow in the plane class? | Apply the [four checks](#next-gate) to T-B#2. Give the inference or obstruction for a named projection. |
+| v1.11.0 · under review | Which resolved bounds and velocities follow in the plane class? | [Conditional estimate and projection test](AUDIT.md#e7-review). No closed evolution follows from the two mean profiles. |
 
-The proposal is unopened. No further component survey is scheduled. The following work depends on its own physical prerequisites and carries no allocated version.
+No further component survey is scheduled. The following work depends on its own physical prerequisites and carries no allocated version.
 
 | Later question | Prerequisite | Required output |
 |---|---|---|

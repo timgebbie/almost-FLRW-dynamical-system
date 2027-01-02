@@ -1,11 +1,11 @@
 # Version and Release Policy
 
-**Status:** v1.10.1 under review on main, untagged · v1.0.0 released on 28 December 2026.
+**Status:** v1.11.0 under review on main, untagged · v1.0.0 released on 28 December 2026.
 **Versioning convention:** Semantic Versioning (`MAJOR.MINOR.PATCH`)  
 **Release tags:** `vMAJOR.MINOR.PATCH`  
 **Scope:** Almost-FLRW dynamical systems; exact FL reference, constrained departures and physical resolution.
 **Project:** AlmostFLRW-DS (`timgebbie/almost-FLRW-dynamical-system`)
-**Version identifier:** `1.10.1`
+**Version identifier:** `1.11.0`
 **Planning authority:** [Project plan](PROJECT-PLAN.md) and [README](README.md)
 
 ---
@@ -190,7 +190,8 @@ For D9–D16 the version column uses reconciled project labels. The [original id
 | 1.8.0 | E4 stress response | [E4 acceptance](AUDIT.md#e4-acceptance) | Accepted checkpoint | 1864b930e15c0da47679d83c54551a9c63002a7b, no tag | Spatial octopole term and initial component bound |
 | 1.9.0 | E5 resolved dipole | [E5 acceptance](AUDIT.md#e5-acceptance) | Accepted checkpoint | c88f177f59e26bd4f325a7bba002d165f1655592, no tag | Conditional interval estimate at two proper lengths |
 | 1.10.0 | E6 mixed derivatives | [E6 review](AUDIT.md#e6-review) | Under review | 069eb5e07619370ffd05eeafabac00c5d131ba84, no tag | Central commutator, fixed-expansion pair and Fig. 24 |
-| 1.10.1 | Proper-window domain correction | [Maintenance review](AUDIT.md#maintenance-review) | Under review | main, no tag | Window checks and current audit validation. Physical outputs unchanged. |
+| 1.10.1 | Proper-window domain correction | [Maintenance review](AUDIT.md#maintenance-review) | Under review | 1d62b9bce73c55a390a46c9c91dc8aada19ca374, no tag | Window checks and current audit validation. Physical outputs unchanged. |
+| 1.11.0 | E7 conditional inheritance and projected velocities | [E7 review](AUDIT.md#e7-review) | Under review | main, no tag | Two fixed lengths, physical central connection and analytic velocity tests |
 
 For every established historical milestone, record:
 
@@ -607,7 +608,7 @@ A direction to proceed with a scientific stage does not authorise a change to th
 |---|---|
 | Latest release | [v1.0.0](RELEASE-NOTES.md), 28 December 2026. The tag is fixed. |
 | Accepted science | [v1.9.0](AUDIT.md#e5-acceptance), conditional interval bound on the third dipole derivative. |
-| Work on main | [v1.10.1](AUDIT.md#maintenance-review), correction to the window calculation. [E6](AUDIT.md#e6-review) remains under review. No release candidate. |
+| Work on main | [v1.11.0](AUDIT.md#e7-review), conditional estimate and projection tests. [E6](AUDIT.md#e6-review) remains under separate review. No release candidate. |
 
 ### Evidence accepted
 
@@ -619,9 +620,9 @@ The [README summary](README.md#version-control-and-release-policy) lists one ver
 
 **Milestone** A single phase-space representation of the stability argument.
 
-**Review** E6 under review. E5 is accepted. Theory has returned T-B#2 for independent review. New simulations remain paused.
+**Review** E7 under review. E6 remains under separate review. E5 is accepted. New simulations remain paused.
 
-The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule. The v1.10.1 maintenance patch preserves the v1.10.0 calculation. [T-B#2](stream/T-B.md) is available for [Bundle review](NEXT.md#when-to-resume). The proposed v1.11.0 remains unopened. The separate theory manuscript has its own version history. No release date or tag is assigned.
+The [project plan](PROJECT-PLAN.md#version-roadmap) is the single schedule. The [T-B#2 review](AUDIT.md#e7-review) is a compatible scientific extension under Sec. 2.2. The separate theory manuscript has its own version history. No further version, release date or tag is assigned.
 
 | Change | Apply the convention |
 |---|---|

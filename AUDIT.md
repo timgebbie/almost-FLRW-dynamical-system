@@ -1,6 +1,26 @@
-# Almost-FLRW dynamical systems · v1.10.1
+# Almost-FLRW dynamical systems · v1.11.0
 
-[Latest review](#planning-review) · [Maintenance](#maintenance-review) · [E6 review](#e6-review) · [Project audit](#project-audit-and-pause) · [Responsibilities](CUSTODY.md) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+[Latest review](#e7-review) · [Maintenance](#maintenance-review) · [E6 review](#e6-review) · [Project audit](#project-audit-and-pause) · [Responsibilities](CUSTODY.md) · [Claim status](#claim-status) · [Audit index](#audit-index) · [Resume](NEXT.md)
+
+## E7 review
+
+**Priority** Regional propagation of the almost-EGS bounds in the exact 1+3 system.
+
+**Milestone** A single phase-space representation of the stability argument.
+
+**Review** E7 under review. E6 remains under separate review. E5 is accepted. New simulations remain paused.
+
+**2 January 2027 · v1.11.0 · supplementary edition v0.31.0.** [Planning baseline](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/1d62b9bce73c55a390a46c9c91dc8aada19ca374) · [T-B#2](stream/T-B.md) · [Derivation](supplementary-materials/STAGE-E7-PROJECTION.md) · [Checks](scripts/verify_projection.py)
+
+**Decision on the estimate.** The conditional argument holds for the two specified lengths on the original plane spacetime. [E7, Eqs. (1)–(5)](supplementary-materials/STAGE-E7-PROJECTION.md#1-what-supplies-the-derivatives) reconstruct the constraint reduction and the mixed estimates from D18. The endpoint map needs no fourth derivative, the energy integral per unit length has a positive floor, and the physical central connection acts on earlier derivative indices. At each length the 45 smallness norms through degree three are bounded by $`C_T E_0`$. The seven fourth-moment norms through degree two obey the same bound, stronger than required. Smooth existence on a common interval and small full initial data are hypotheses. The proof supplies neither a numerical stability threshold nor a derivation of these hypotheses by changing resolution.
+
+**Decision on prediction.** The E2 crest rules out a single flux rate on the stated mean profiles. The E6 fixed-expansion data satisfy both initial constraints. At the node $`D^2\theta=Dj`$ sets the sign in [Eq. (7)](supplementary-materials/STAGE-E7-PROJECTION.md#3-what-the-paired-data-test). The two mixed derivatives of the resolved dipole agree initially while both means of the local mixed derivatives vanish. The initial flux rate also vanishes there. Increasing the mode number with amplitude $`1/k`$ violates the uniform D18 hypothesis.
+
+**Decision on the display.** The E2 flux result alone cannot determine a velocity difference on the axes of Fig. 19. Two independent calculations [identify the affected components](supplementary-materials/STAGE-E7-PROJECTION.md#4-which-velocity-changes-in-the-linked-views). In the local coordinates the E4 node admits opposite quadrupole rates from the octopole gradient. In the resolved coordinates the E6 node admits opposite shear rates from the transverse expansion at the moving ends. Retain the common quadratic terms in the expansion and radiation fraction rates. All departures vanish in the FL control. The [velocity table](README.md#which-way-does-the-state-move) distinguishes these data from the plotted D19 family. No trajectories were added to Fig. 19.
+
+**Verification.** The [new check](scripts/verify_projection.py) enumerates the inventory independently, projects the angular transport equation and uses the unreduced expansion equations. Integrating at fixed offset reproduces the endpoint derivation of Eq. (9) for both lengths. The largest absolute discrepancies are below $`2\times10^{-20}`$ over [256 E2 flux rates](outputs/E2-pair.csv) and $`4.2\times10^{-15}`$ over both mixed orders in [12 initial E6 cases](outputs/E6-node.csv). The node commutator residual stays below $`1.5\times10^{-10}`$ on the saved histories. In the [eight grid comparisons](diagnostics/E6-comparison.csv) the constraint residual stays below $`2.7\times10^{-12}`$. These checks test the algebra and reference tables. The continuum estimate rests on the proof.
+
+**Reproduction and limits.** The [locked build](BUILD.md) regenerated all 156 files byte for byte against the v1.11.0 references. Only the P1 report heading differs from v1.10.1. The 54 figure files, 44 result tables, solver, input parameters and photon-only reference are unchanged. The control self-test, manifest, internal links and local mathematical rendering were checked. Live rendering was not checked. No new simulation, change to the separate Letter, acceptance of E6, tag or release is part of this review. The coupled coarse-graining problem, rotating case and effective geometry remain open.
 
 ## Planning review
 
@@ -587,6 +607,8 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 | Claim | Status | Evidence and outstanding work |
 |---|---|---|
+| Two-length radiation inventory | [E7 under review](#e7-review) | Conditional inheritance from the strong D18 data in the physical central frame. |
+| Projected velocities | [E7 under review](#e7-review) | The E4 local quadrupole and E6 resolved shear give distinct tangents for equal projected states. |
 | Proper-window numerical domain | [v1.10.1 maintenance](#maintenance-review) | Invalid inputs and non-finite results are rejected in the tested cases. Valid reference values are unchanged. |
 | Mixed longitudinal dipole derivatives | [E6 under review](#e6-review) | Conditional finite-time control. Equal mean profiles can conceal different mixed derivatives at a node. |
 | Third time derivative of the resolved longitudinal dipole | [E5 accepted](#e5-acceptance) | Conditional bound on a common interval under D18 hypotheses. |
@@ -614,7 +636,7 @@ The next calculation must derive a sufficient bound for the ordered octopole der
 
 ## Audit index
 
-[Planning review](#planning-review) · [v1.10.1 maintenance](#maintenance-review) · [v1.10.0 review](#e6-review) · [E5 acceptance](#e5-acceptance) · [v1.9.0 review](#e5-review) · [E4 acceptance](#e4-acceptance) · [Figure audit](#physics-and-figure-audit) · [v1.8.0 review](#e4-review) · [E3 acceptance](#e3-acceptance) · [Source amendment](#source-amendment-for-stages-e-and-f) · [v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
+[v1.11.0 review](#e7-review) · [Planning review](#planning-review) · [v1.10.1 maintenance](#maintenance-review) · [v1.10.0 review](#e6-review) · [E5 acceptance](#e5-acceptance) · [v1.9.0 review](#e5-review) · [E4 acceptance](#e4-acceptance) · [Figure audit](#physics-and-figure-audit) · [v1.8.0 review](#e4-review) · [E3 acceptance](#e3-acceptance) · [Source amendment](#source-amendment-for-stages-e-and-f) · [v1.7.0 review](#e3-review) · [E1 and E2 acceptance](#e1-and-e2-acceptance) · [v1.6.0 review](#e2-review) · [Radiation diagnostic and plan audit](#radiation-diagnostic-and-plan-audit) · [v1.5.0 review](#e1-review) · [v1.4.0 acceptance](#d19-acceptance) · [v1.4.0 review](#d19-review) · [Workshop decision](#workshop-decision) · [v1.3.0 acceptance](#d18-acceptance) · [v1.3.0 review](#d18-review) · [v1.2.0](#d17-review) · [Plan triage](#project-plan-triage) · [Configuration correction](#configuration-and-scope-review) · [v1.1.7](#d16-review) · [v1.1.6](#d15-review) · [v1.1.5](#d14-review) · [v1.1.4](#d13-review) · [v1.1.3](#d12-review) · [v1.1.2](#d11-review) · [v1.1.1](#d10-review) · [v1.1.0](#d9-review) · [v1.0.0](#release-review) · [v1.0.0-rc.1](#candidate-review) · [v0.13.0](#d8-review) · [v0.12.0](#review-v0-12-0) · [v0.11.0](#review-v0-11-0) · [v0.10.0](#review-v0-10-0) · [v0.9.0](#review-v0-9-0) · [v0.8.0](#review-v0-8-0) · [v0.7.0](#review-v0-7-0) · [v0.6.0](#review-v0-6-0) · [v0.5.1](#review-v0-5-1) · [v0.5.0](#review-v0-5-0) · [v0.4.0](#review-v0-4-0) · [v0.3.3](#review-v0-3-3)
 
 ---
 

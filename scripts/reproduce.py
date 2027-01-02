@@ -69,6 +69,8 @@ def main():
                      if (ROOT / p).read_bytes() != (base / p).read_bytes()]
         if different:
             raise SystemExit(f'Non-identical files: {different}')
+        subprocess.run([sys.executable, str(ROOT/'scripts/verify_projection.py')],
+                       cwd=ROOT, check=True)
         print(f'{len(expected)} outputs matched byte for byte')
 
 

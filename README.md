@@ -1,6 +1,6 @@
 # Almost-FLRW dynamical systems
 
-**Tim Gebbie · University of Cape Town · v1.10.1 · 2 January 2027 · under review**
+**Tim Gebbie · University of Cape Town · v1.11.0 · 2 January 2027 · under review**
 
 **Dynamics of FLRW and almost-FLRW cosmologies in the exact $`1+3`$ covariant approach.** The calculations follow the density flow within FLRW and examine how shear, vorticity and the radiation multipoles evolve in restricted departures from it.
 
@@ -16,7 +16,7 @@
 
 At fixed proper length $`L`$ we follow the dust flow and ask whether the almost-EGS bounds persist. At different lengths we compare the same solution and ask which information survives [coarse-graining](PROJECT-PLAN.md#connection-to-the-covariant-rg-project). The arrows describe a proposed relation between theories. Composition of these maps and the infrared limit remain open.
 
-[Latest figure](#f24--what-a-vanishing-dipole-can-conceal) · [Current situation](#current-situation) · [Physical frame and smallness](#physical-frame-and-almost-egs-smallness) · [Linked phase space](#f19--from-the-fl-orbit-to-local-departures) · [Future situation](#future-situation) · [Version policy](#version-control-and-release-policy)
+[Two-length estimate](#which-way-does-the-state-move) · [Latest figure](#f24--what-a-vanishing-dipole-can-conceal) · [Current situation](#current-situation) · [Physical frame and smallness](#physical-frame-and-almost-egs-smallness) · [Linked phase space](#f19--from-the-fl-orbit-to-local-departures) · [Future situation](#future-situation) · [Version policy](#version-control-and-release-policy)
 
 ## Robertson–Walker geometry and Friedmann–Lemaître dynamics
 
@@ -60,9 +60,23 @@ The fourth moment and its derivatives through degree two need separate uniform b
 
 **What does $`\epsilon`$ control?** For a family of solutions on a common region, each of the [45 radiation norms](supplementary-materials/STAGE-D18-BOUNDS.md#1-what-is-being-counted) is required to obey a bound $`C_i\epsilon`$, with $`C_i`$ independent of the family member. This includes the values and every ordered spatial and projected time derivative through order three in units of a fixed expansion scale $`H_*`$. The initial brightness amplitude $`\eta`$ fixes one profile. It gives no numerical value for $`\epsilon`$.
 
-At a [fixed proper length](PROJECT-PLAN.md#radiation-smallness-at-each-length) the question is whether the resolved moments still satisfy these bounds. Averaging a moment can make it small while leaving a large spatial gradient or time derivative.
+At both [fixed proper lengths](PROJECT-PLAN.md#radiation-smallness-at-each-length) the stronger D18 initial regularity controls the full set of ordered radiation derivatives on the common smooth interval. The [proof](supplementary-materials/STAGE-E7-PROJECTION.md#2-resolution-and-the-physical-connection) uses the projected connection at the central dust event. Deriving an effective geometry from the means remains open.
 
 For the argument from first principles, start with [density flow](#f1--flrw-from-first-principles), then [departures](#f4--exact-axisymmetric-bianchi-i-trajectories), [regional bounds](#d18--which-bounds-persist) and [proper lengths](#f20--one-radiation-field-at-two-proper-lengths).
+
+## Which way does the state move?
+
+A bound on a departure leaves its direction undetermined. Three pairs of constrained data separate the questions of flux, stress and shear. In each comparison the two phases $`s=\pm1`$ have the same retained coordinates at the marked event. The dots denote derivatives in dust time $`\tau`$.
+
+| Projection | What agrees between phases | Which component differs |
+|---|---|---|
+| [E2 crest](#f21--what-information-survives-averaging) | Mean profiles at both lengths | The flux rates are $`s\,2k\alpha(1,-1)`$. Flux is absent from Fig. 19. |
+| [E4 node](#f23--how-a-hidden-octopole-reaches-the-dipole) | Local $`(h,P,S,\Delta\Omega_r)=(1,0,0,0)`$ | An octopole gradient gives $`\dot P=s\,2kc/35`$ on the axes of Fig. 19. |
+| [E6 node](#f24--what-a-vanishing-dipole-can-conceal) | Mean profiles, central longitudinal expansion and zero flux rate | The resolved shear rates are $`s(2\alpha/3)(-1,1)`$. |
+
+The entries use $`k=16`$ and widths $`(\pi/8,\pi/4)`$ in that order. Here $`c`$ is the E4 octopole amplitude and $`\alpha=r_0\eta/(6k)`$ for the E2 and E6 dipole amplitude $`\eta`$. In E6 the two ends sample the same transverse expansion within each window. Its departure from the reference changes sign between widths. This changes the shear rate even though the flux rate vanishes.
+
+[Equations (8) and (9)](supplementary-materials/STAGE-E7-PROJECTION.md#4-which-velocity-changes-in-the-linked-views) distinguish the local and resolved coordinates. The plotted surface in [Fig. 19](#f19--from-the-fl-orbit-to-local-departures) follows one solution. The wider class admits different tangents at the same projected point.
 
 ## F24 — What a vanishing dipole can conceal
 
@@ -584,7 +598,7 @@ The [reference record](source/README.md#background-reference-record) distinguish
 
 **Milestone** A single phase-space representation of the stability argument.
 
-[Theory’s conditional estimate](stream/T-B.md) is ready for [independent review](PROJECT-PLAN.md#next-gate). The question is whether the resolved radiation tensors inherit the regional bounds in the physical central frame. Even if they do, [the same two mean profiles can admit different velocities](#f21--what-information-survives-averaging). A phase portrait must show what fixes the direction of motion or where that direction is undetermined. The general rotating case and the proposed infrared limit remain open.
+The [two-length estimate](supplementary-materials/STAGE-E7-PROJECTION.md) assumes regularity of the full initial brightness and frame. The [next question](PROJECT-PLAN.md#next-gate) is whether a predictive state can retain the missing gradients and boundary information consistently with transport and the constraints. Generation of the bounds by coarse-graining, general rotating stability and the proposed infrared limit remain open.
 
 ### Physical time and scale
 
@@ -624,11 +638,12 @@ See [source provenance](source/README.md) for the frozen inputs and distribution
 
 The [version policy](VERSION_POLICY.md) governs `vX.Y.Z`, release candidates and immutable tags. [VERSION](VERSION) identifies the working tree. Only v1.0.0 has been released.
 
-**Review** E6 under review. E5 is accepted. Theory has returned T-B#2 for independent review. New simulations remain paused.
+**Review** E7 under review. E6 remains under separate review. E5 is accepted. New simulations remain paused.
 
 | Version or stage | Verified change | Evidence / status | Release reference |
 |---|---|---|---|
-| v1.10.1 | Correct the proper-window input checks. The physical results are unchanged. | [Under review](AUDIT.md#maintenance-review) | [Working tree](VERSION), untagged |
+| v1.11.0 | Inherited radiation bounds and non-unique projected velocities | [Under review](AUDIT.md#e7-review) | [Working tree](VERSION), untagged |
+| v1.10.1 | Correct the proper-window input checks. The physical results are unchanged. | [Under review](AUDIT.md#maintenance-review) | [1d62b9bc](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/1d62b9bce73c55a390a46c9c91dc8aada19ca374) |
 | v1.10.0 | Mixed dipole derivatives and the expansion gradient | [Under review](AUDIT.md#e6-review) | [069eb5e0](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/069eb5e07619370ffd05eeafabac00c5d131ba84) |
 | v1.9.0 | Finite-time bound on the resolved dipole derivative | [Accepted](AUDIT.md#e5-acceptance) | [`c88f177f`](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/c88f177f59e26bd4f325a7bba002d165f1655592) |
 | v1.8.0 | Octopole source of the initial dipole response | [Accepted](AUDIT.md#e4-acceptance) | [`1864b930`](https://github.com/timgebbie/almost-FLRW-dynamical-system/commit/1864b930e15c0da47679d83c54551a9c63002a7b) |

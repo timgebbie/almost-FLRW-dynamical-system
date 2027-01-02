@@ -10,7 +10,7 @@ authors:
   - family-names: Gebbie
     given-names: Tim
     affiliation: University of Cape Town
-version: "1.10.1"
+version: "1.11.0"
 repository-code: "https://github.com/timgebbie/almost-FLRW-dynamical-system"
 license-url: "https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/v1.0.0/LICENSE.md"
 abstract: >-

@@ -1,5 +1,11 @@
 # Change log
 
+## v1.11.0 — 2 January 2027 · E7 under review
+
+- Derive the conditional [two-length estimate](supplementary-materials/STAGE-E7-PROJECTION.md) for the ordered radiation tensors in the physical central frame.
+- Distinguish the E2 flux rate, the local quadrupole rate from E4 and the resolved shear rate from E6. Keep the original Fig. 19 and photon-only reference.
+- Add an [algebraic check](scripts/verify_projection.py) to the reference build. Only the P1 report version changes among the 156 generated files.
+
 ## v1.10.1 — 31 December 2026 · E6 under review
 
 - 2 January 2027 · [Planning amendment](AUDIT.md#planning-review). Put the independent review of T-B#2 first, retain the detailed stage record in the supplement and distinguish the two CMBR background versions.

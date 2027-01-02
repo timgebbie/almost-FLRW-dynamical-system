@@ -1,4 +1,4 @@
-# Evidence and comparison criteria through E6
+# Evidence and comparison criteria through E7
 
 These are the stage records and technical criteria from the [31 December plan](https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/63a2ab23426bf07d7ebece6d1a119cf1e19bc5b2/PROJECT-PLAN.md). Earlier proposals and instructions describe the comparisons as originally designed. The [current plan](../PROJECT-PLAN.md) sets the order of work and the [audit](../AUDIT.md) records the decisions.
 
@@ -19,6 +19,10 @@ These are the stage records and technical criteria from the [31 December plan](h
 | v1.9.0 · accepted | Does a bound on the resolved third dipole derivative persist on a common interval? | Use the D18 assumptions and both proper lengths. Control motion of the ends, area, energy and the constraints or identify the first missing estimate. |
 | v1.10.0 · under review | How does the order of spatial and time differentiation affect the resolved dipole? | Use the central dust frame. Derive both orders, test the commutator at the same lengths and recover FL. Identify any additional connection data needed. |
 | v1.10.1 · under review | Can invalid data or missing review fields pass the checks? | Reject non-finite data and undefined normalisations. Verify the newest audit entry independently. Preserve the valid physical outputs. |
+
+## E7 review criteria
+
+The [four checks](https://github.com/timgebbie/almost-FLRW-dynamical-system/blob/1d62b9bce73c55a390a46c9c91dc8aada19ca374/PROJECT-PLAN.md#next-gate) concern the constrained class, all tensor indices, signed rates and the physical interpretation of the linked views. See the [derivation](STAGE-E7-PROJECTION.md) and [findings](../AUDIT.md#e7-review).
 
 ## E6 review criteria
 
@@ -201,7 +205,7 @@ Stages E and F may inform one another, but the closure and physical source ident
 
 ## Programme
 
-Record through the review of v1.10.1. The [roadmap](../PROJECT-PLAN.md#version-roadmap) governs proposed work. Earlier experiment specifications below are retained for reproducibility.
+Record through the review of v1.11.0. The [roadmap](../PROJECT-PLAN.md#version-roadmap) governs proposed work. Earlier experiment specifications below are retained for reproducibility.
 
 | Stage | Scope | Evidence at the checkpoint |
 |---|---|---|
@@ -237,6 +241,7 @@ Record through the review of v1.10.1. The [roadmap](../PROJECT-PLAN.md#version-r
 | E4 | Stress response and the ordered third dipole derivative | v1.8.0 accepted, [octopole control](STAGE-E4-STRESS-RESPONSE.md) |
 | E5 | Resolved longitudinal dipole on a common regular interval | v1.9.0 accepted, [finite-time bound](STAGE-E5-RESOLVED-DIPOLE.md) |
 | E6 | Derivative order and longitudinal expansion | v1.10.0 under review with [v1.10.1 maintenance](../AUDIT.md#maintenance-review), [mixed dipole derivatives](STAGE-E6-MIXED-DIPOLE.md) |
+| E7 | Inheritance and projected velocities | v1.11.0 under review, [two-length estimate and exact rate comparison](STAGE-E7-PROJECTION.md) |
 
 ## P2 — numerical cross-check and diagnostic histories (accepted)
 
